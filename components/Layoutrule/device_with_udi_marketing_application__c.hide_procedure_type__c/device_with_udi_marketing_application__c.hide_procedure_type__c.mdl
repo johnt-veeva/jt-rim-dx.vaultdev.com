@@ -1,0 +1,15 @@
+RECREATE Layoutrule device_with_udi_marketing_application__c.hide_procedure_type__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('region__vr.name__v != ''European Union'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('application_procedure__rim'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Procedure Type'),
+   order(400)
+);

@@ -1,0 +1,36 @@
+RECREATE Picklist manufacturer_type__rim (
+   label('Manufacturer Type'),
+   active(true),
+   Picklistentry adjuvant__v(
+      value('Adjuvant'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry excipient__v(
+      value('Excipient'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry investigational_product__v(
+      value('Investigational Product'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry medical_device__v(
+      value('Medical Device'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry pharmaceutical_product__v(
+      value('Medicinal Product'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry substance__v(
+      value('Substance'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

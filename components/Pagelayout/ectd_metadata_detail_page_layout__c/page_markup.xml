@@ -1,0 +1,35 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.ectd_metadata__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="application__v" />
+            <vault:field reference="charset__v" />
+            <vault:field reference="context_of_use_uuid__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="document_uuid__v" />
+            <vault:field reference="integrity_check__v" />
+            <vault:field reference="integrity_check_algorithm__v" />
+            <vault:field reference="language__v" />
+            <vault:field reference="media_type__v" />
+            <vault:field reference="priority_number_update_mode__v" />
+            <vault:field reference="reference__v" />
+            <vault:field reference="referenced_document_id__v" />
+            <vault:field reference="referenced_document_major_version__v" />
+            <vault:field reference="referenced_document_minor_version__v" />
+            <vault:field reference="source_file_path__v" />
+            <vault:field reference="status_code__v" />
+            <vault:field reference="submission__v" />
+            <vault:field reference="text_update_mode__v" />
+            <vault:field reference="thumbnail__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="title_update_mode__v" />
+            <vault:field reference="actual_submission_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gather_and_order_success__v (
+   label('Gather and Order Notification'),
+   active(true),
+   description('Results for Gather and Order Formula Ingredients'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Gather and Order Formula Ingredients for ${Custom.ingredientListName} Successful'),
+   notification('<p>Gather and Order Formula Ingredients has completed for <b>${Custom.ingredientListName}</b>.</p><p>See results file for details: <a href="${uiBaseExtUrl}${Custom.resultsFilePath}">Results</a></p>'),
+   email_body('<p>Gather and Order Formula Ingredients has completed for <b>${Custom.ingredientListName}</b>.</p><p>See results file for details: <a href="${uiBaseExtUrl}${Custom.resultsFilePath}">Results</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

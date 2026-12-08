@@ -1,0 +1,16 @@
+RECREATE Tab medtech_applications__c (
+   active(true),
+   all_view_label('All Applications'),
+   enable_global_search(false),
+   filter_criteria('[{"filter":"applicable_product_type__v:[\"medical_device__v\",\"device_led_combination__v\"]","applyOnCreate":"false"}]'),
+   global_search_placeholder(''),
+   label('Applications'),
+   modal_create_record(false),
+   my_view_label('My Applications'),
+   object_type('Objecttype.application__v.manufacturing_site_application__v,global_application__v,investigational_device_application__v,marketing_device_application__v'),
+   order(1100),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Applications'),
+   related_object_ids('registration__rim,country__v,product__v,drug_product__v,packaging__rim,drug_substance__v,packaging__rim,clinical_study__v,nonclinical_study__v')
+);

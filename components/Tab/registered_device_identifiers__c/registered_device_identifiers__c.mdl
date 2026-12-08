@@ -1,0 +1,15 @@
+RECREATE Tab registered_device_identifiers__c (
+   active(false),
+   all_view_label('All Registered DIs'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Registered DIs'),
+   modal_create_record(false),
+   my_view_label('My Registered DIs'),
+   object('registered_device_identifier__v'),
+   order(5300),
+   parent(),
+   prevent_create(true),
+   recent_view_label('Recent Registered DIs')
+);

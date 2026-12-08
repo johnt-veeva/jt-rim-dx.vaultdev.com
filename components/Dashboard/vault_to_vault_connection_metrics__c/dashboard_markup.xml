@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Eighteen-Columns" layoutVersion="V2" combinePromptsBy="referencedField">
+    <vault:chart name="crosslink_documents_created__c" label="Crosslink Documents Created" type="column" report="Report.vault_to_vault_connection_crosslink_1__c">
+        <vault:position row="0" col="0" sizeX="9" sizeY="9" />
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Created Date (Month)" yaxislabel="Record Count" stacking="normal" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="documents.document_creation_date__v" value="" />
+            <vault:grouping key="documents.classification__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="outbound_message_count__c" label="Outbound Message Count" type="column" report="Report.vault_to_vault_connection_outbound_me__c">
+        <vault:position row="9" col="0" sizeX="9" sizeY="9" />
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Created Date (Quarter)" yaxislabel="Outbound Spark Message Count" />
+        <vault:series metric="perf_stats__v.spark_outbound_msg_count__v">
+            <vault:grouping key="perf_stats__v.created_date__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="crosslinks_by_document_type__c" label="Crosslinks by Document Type" type="pie" report="Report.vault_to_vault_connection_crosslink_1__c">
+        <vault:position row="0" col="9" sizeX="9" sizeY="9" />
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="documents.classification__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="inbound_message_count__c" label="Inbound Message Count" type="column" report="Report.vault_to_vault_connection_inbound_mes__c">
+        <vault:position row="9" col="9" sizeX="9" sizeY="9" />
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Created Date (Quarter)" yaxislabel="Inbound Spark Message Count" />
+        <vault:series metric="perf_stats__v.spark_inbound_msg_count__v">
+            <vault:grouping key="perf_stats__v.created_date__v" value="" />
+        </vault:series>
+    </vault:chart>
+</vault:dashboard>

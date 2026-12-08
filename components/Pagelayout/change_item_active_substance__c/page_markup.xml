@@ -1,0 +1,66 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.change_item__v.active_substance_change__v">
+    <vault:page label="Active Substance Change Details" name="active_substance_change_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="change_item__v" />
+                <vault:field reference="change_item_type__v" />
+                <vault:field reference="change_summary__v" />
+                <vault:field reference="product_family__v" />
+                <vault:field reference="active_substance__v" />
+                <vault:field reference="assess_for_cmc_impact__v" />
+                <vault:field reference="assess_for_labeling_impact__v" />
+                <vault:field reference="assess_for_artwork_impact__v" />
+                <vault:field reference="assess_for_other_impact__v" />
+                <vault:spacer />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Change Control Information" name="qms_change_control_information__c" helpContent="Change Control details from QMS">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="qms_change_control_id__v" readOnly="true" />
+                <vault:field reference="qms_change_control_name__v" readOnly="true" />
+                <vault:field reference="qms_change_control_description__v" readOnly="true" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Transactions" name="page2__c">
+        <vault:section title="Events" name="event_change_items__c">
+            <vault:relatedObject relationship="event_change_item__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="event__vr.name__v" width="200px" />
+                <vault:field reference="event__vr.description__v" width="200px" />
+                <vault:field reference="event__vr.impacted_product__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Activities" name="activity_change_items__c">
+            <vault:relatedObject relationship="activity_change_items__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="activity__v" width="200px" />
+                <vault:field reference="impacted_market__v" width="200px" />
+                <vault:field reference="local_disposition__v" width="200px" />
+                <vault:field reference="authorization_effective_date__v" width="200px" />
+                <vault:field reference="activity__vr.related_application__rim" width="200px" />
+                <vault:field reference="activity__vr.regulatory_objective__rim" width="200px" />
+                <vault:field reference="activity__vr.related_submission__rim" width="200px" />
+                <vault:field reference="activity__vr.local_disposition__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="page1__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="status__v" />
+                <vault:field reference="total_events__v" />
+                <vault:field reference="completed_events__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+    </vault:page>
+</vault:pages>

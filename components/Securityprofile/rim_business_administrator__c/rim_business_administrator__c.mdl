@@ -1,0 +1,17 @@
+RECREATE Securityprofile rim_business_administrator__c (
+   label('RIM Business Administrator'),
+   active(true),
+   description('Users with this profile can manage picklists, read/edit/delete for all objects and use Loader, but can''t make config changes. They can create documents and binders and import/export archives. Applicable to: Registrations, Submissions, Archive, Publishing.'),
+   permission_sets('active_dossier_contributor__c',
+      'core_data_contributor__c',
+      'document_user_admin__c',
+      'ha_interaction_contributor__c',
+      'referential_data_admin__c',
+      'report_and_dashboard_contributors__c',
+      'study_data_admin__c',
+      'submissions_archive_contributor__c',
+      'submissions_foundational_data_manager__c',
+      'submissions_publishing_contributor__c',
+      'submission_content_planing_contributor__c',
+      'submission_planning_tracking_contrib__c')
+);

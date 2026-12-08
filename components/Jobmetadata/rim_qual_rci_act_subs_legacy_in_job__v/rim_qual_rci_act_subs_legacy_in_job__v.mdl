@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_qual_rci_act_subs_legacy_in_job__v (
+   label('RCI for Legacy Active Substance Inbound Job (RIM-Quality)'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('A job that transfers Regulatory Change Items data from Quality to RIM (Legacy CCs for Active Substances).'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimqms.enhancedchangecontrol.RimQualityLegacyRegulatoryChangeItemActiveSubstanceWorkerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

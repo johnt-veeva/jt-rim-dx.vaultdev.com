@@ -1,0 +1,152 @@
+RECREATE Rimeventchangetype device_product_change__v (
+   label('Device Product Change'),
+   active(false),
+   primary_event_change_detail('Rimeventchangedetail.device_product_details__v'),
+   related_change_type_add('Picklistentry.add_product_details__v'),
+   related_change_type_picklist('Picklist.related_change_type__v'),
+   related_change_type_replaced_by('Picklistentry.replaced_by_product_details__v'),
+   related_change_type_replacing('Picklistentry.replacing_product_details__v'),
+   related_change_type_update('Picklistentry.update_product_details__v'),
+   related_change_type_withdraw('Picklistentry.withdraw_product_details__v'),
+   type_description('Can be used to add details to an event for a change related to device products.'),
+   Rimeventchangetypedetail active_substance_manufacturing_details__c(
+      label('Active Substance Manufacturing Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(19),
+      type_detail('Rimeventchangedetail.active_substance_manufacturing_details__v')
+   ),
+   Rimeventchangetypedetail active_substance_strength_name_details__c(
+      label('Active Substance Strength & Name Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(20),
+      type_detail('Rimeventchangedetail.active_substance_strength_name_details__v')
+   ),
+   Rimeventchangetypedetail basic_udi_attribute_set_details__v(
+      label('Basic UDI Attribute Set Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(4),
+      type_detail('Rimeventchangedetail.basic_udi_attribute_set_details__v')
+   ),
+   Rimeventchangetypedetail clinical_study_details__v(
+      label('Clinical Study Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(14),
+      type_detail('Rimeventchangedetail.clinical_study_details__v')
+   ),
+   Rimeventchangetypedetail device_certificate_details__v(
+      label('Device Certificate Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(16),
+      type_detail('Rimeventchangedetail.device_certificate_details__v')
+   ),
+   Rimeventchangetypedetail device_critical_warning_details__v(
+      label('Device Critical Warning Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(13),
+      type_detail('Rimeventchangedetail.device_critical_warning_details__v')
+   ),
+   Rimeventchangetypedetail device_description_details__v(
+      label('Device Description Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(8),
+      type_detail('Rimeventchangedetail.device_description_details__v')
+   ),
+   Rimeventchangetypedetail device_indications_for_use_details__v(
+      label('Device Indications for Use Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(11),
+      type_detail('Rimeventchangedetail.device_indications_for_use_details__v')
+   ),
+   Rimeventchangetypedetail device_intended_use_details__v(
+      label('Device Intended Use Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(10),
+      type_detail('Rimeventchangedetail.device_intended_use_details__v')
+   ),
+   Rimeventchangetypedetail device_listing_details__v(
+      label('Device Listing Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(17),
+      type_detail('Rimeventchangedetail.device_listing_details__v')
+   ),
+   Rimeventchangetypedetail device_packaging_details__v(
+      label('Device Packaging Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(2),
+      type_detail('Rimeventchangedetail.device_packaging_details__v')
+   ),
+   Rimeventchangetypedetail device_premarket_submission_details__v(
+      label('Device Premarket Submission Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(18),
+      type_detail('Rimeventchangedetail.device_premarket_submission_details__v')
+   ),
+   Rimeventchangetypedetail device_product_details__v(
+      label('Device Product Details'),
+      active(false),
+      detail_is_required(true),
+      detail_order(1),
+      type_detail('Rimeventchangedetail.device_product_details__v')
+   ),
+   Rimeventchangetypedetail device_shelf_life_details__v(
+      label('Device Shelf Life Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(3),
+      type_detail('Rimeventchangedetail.device_shelf_life_details__v')
+   ),
+   Rimeventchangetypedetail device_storage_and_handling_details__v(
+      label('Device Storage and Handling Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(12),
+      type_detail('Rimeventchangedetail.device_storage_and_handling_details__v')
+   ),
+   Rimeventchangetypedetail device_trade_name_details__v(
+      label('Device Trade Name Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(7),
+      type_detail('Rimeventchangedetail.device_trade_name_details__v')
+   ),
+   Rimeventchangetypedetail nomenclature_code_details__v(
+      label('Nomenclature Code Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(9),
+      type_detail('Rimeventchangedetail.nomenclature_code_details__v')
+   ),
+   Rimeventchangetypedetail nonclinical_study_details__v(
+      label('Nonclinical Study Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(15),
+      type_detail('Rimeventchangedetail.nonclinical_study_details__v')
+   ),
+   Rimeventchangetypedetail udi_attribute_set_details__v(
+      label('UDI Attribute Set Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(5),
+      type_detail('Rimeventchangedetail.udi_attribute_set_details__v')
+   ),
+   Rimeventchangetypedetail udi_clinical_size_details__v(
+      label('UDI Clinical Size Details'),
+      active(false),
+      detail_is_required(false),
+      detail_order(6),
+      type_detail('Rimeventchangedetail.udi_clinical_size_details__v')
+   )
+);

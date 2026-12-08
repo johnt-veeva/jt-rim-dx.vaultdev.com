@@ -1,0 +1,34 @@
+RECREATE Messagegroup rim_record_detail_handler_messages__v (
+   label('RIM Record Detail Handler Message'),
+   active(true),
+   Message action_disabled_message__v(
+      label(),
+      active(true),
+      default_value('Action disabled. (Missing data or insufficient permissions)'),
+      system_managed(true)
+   ),
+   Message action_launch_error_banner_message__v(
+      label(),
+      active(true),
+      default_value('Error launching the action.'),
+      system_managed(true)
+   ),
+   Message create_button_label_message__v(
+      label(),
+      active(true),
+      default_value('Create'),
+      system_managed(true)
+   ),
+   Message run_button_label_message__v(
+      label(),
+      active(true),
+      default_value('Run'),
+      system_managed(true)
+   ),
+   Message view_suggested_action_message__v(
+      label(),
+      active(true),
+      default_value('View Suggested Action'),
+      system_managed(true)
+   )
+);

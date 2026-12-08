@@ -1,0 +1,76 @@
+RECREATE Messagegroup rim_automated_hyperlinking_msg__v (
+   label('Automated Hyperlinking Message'),
+   active(true),
+   Message result_status_invalid_rule__v(
+      label(),
+      active(true),
+      default_value('Invalid Rule'),
+      system_managed(true)
+   ),
+   Message result_status_invalid_url_format__v(
+      label(),
+      active(true),
+      default_value('Invalid URL format'),
+      system_managed(true)
+   ),
+   Message result_status_missing_linking_group__v(
+      label(),
+      active(true),
+      default_value('Missing Linking Group'),
+      system_managed(true)
+   ),
+   Message result_status_multi_target_dest_found__v(
+      label(),
+      active(true),
+      default_value('Multiple Target Destinations Found'),
+      system_managed(true)
+   ),
+   Message result_status_multi_targets_found__v(
+      label(),
+      active(true),
+      default_value('Multiple Targets Found'),
+      system_managed(true)
+   ),
+   Message result_status_no_action__v(
+      label(),
+      active(true),
+      default_value('No Action'),
+      system_managed(true)
+   ),
+   Message result_status_no_matching_rules__v(
+      label(),
+      active(true),
+      default_value('No Matching Rules'),
+      system_managed(true)
+   ),
+   Message result_status_no_rules_to_run__v(
+      label(),
+      active(true),
+      default_value('No Rules To Run'),
+      system_managed(true)
+   ),
+   Message result_status_success__v(
+      label(),
+      active(true),
+      default_value('Success'),
+      system_managed(true)
+   ),
+   Message result_status_target_dest_links_external__v(
+      label(),
+      active(true),
+      default_value('Target Destination Links Externally'),
+      system_managed(true)
+   ),
+   Message result_status_target_dest_not_found__v(
+      label(),
+      active(true),
+      default_value('Target Destination Cannot Be Found'),
+      system_managed(true)
+   ),
+   Message result_status_target_doc_not_found__v(
+      label(),
+      active(true),
+      default_value('Target Document Cannot Be Found'),
+      system_managed(true)
+   )
+);

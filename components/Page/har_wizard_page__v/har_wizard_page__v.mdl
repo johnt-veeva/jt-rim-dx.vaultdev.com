@@ -1,0 +1,14 @@
+RECREATE Page har_wizard_page__v (
+   label('Health Authority Response Wizard'),
+   active(true),
+   client_distribution(),
+   default_client_code('har_wizard_page__v'),
+   description('Health Authority Response Wizard'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.healthauthorityinteractions.response.HealthAuthorityResponseWizardPage'),
+   url_path_name('har-wizard')
+);

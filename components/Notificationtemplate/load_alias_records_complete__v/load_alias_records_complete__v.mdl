@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate load_alias_records_complete__v (
+   label('Load Alias Records Complete'),
+   active(true),
+   description('Message template for successful load of Alias Records in RIM Maintenance'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Alias Records Load has completed.'),
+   notification('<p>Load of Alias Records has completed:</p>
+<p>${Custom.aliasLoadResults}</p>
+<p>Please refer to the results file for more details.</p>'),
+   email_body('<p>Load of Alias Records has completed:</p>
+<p>${Custom.aliasLoadResults}</p>
+<p>Please refer to the results file for more details.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

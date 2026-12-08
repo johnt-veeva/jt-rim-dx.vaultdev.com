@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="true" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.document_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.doc_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.created_by__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.source_document_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.source_document_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.source_owner__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.source_vault_name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="documents.crosslink__v" rightValue="true" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="documents.created_by__v" rightValue="user:vault_app_owner" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="documents.document_creation_date__v" period="MONTH" groupBySortOn="documents.document_creation_date__v" groupBySortOrder="DESCENDING" />
+        <vrp:groupItem index="1" name="documents.classification__v" groupBySortOn="documents.classification__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="documents.document_number__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

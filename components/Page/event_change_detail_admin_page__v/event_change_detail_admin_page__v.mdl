@@ -1,0 +1,14 @@
+RECREATE Page event_change_detail_admin_page__v (
+   label('Event Change Detail Configuration'),
+   active(true),
+   client_distribution(),
+   default_client_code('event_change_detail_admin_page__v'),
+   description('Event Change Detail Configuration'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.registrations.eventviewer.EventChangeDetailAdminPage'),
+   url_path_name('event-change-detail')
+);

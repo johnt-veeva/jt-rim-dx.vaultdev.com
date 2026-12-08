@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_reg_with_reg_as_multipass__c (
+   label('eAF - Registration with Registered AS - Multipass'),
+   active(false),
+   description('Registration with Registered Active Substances (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

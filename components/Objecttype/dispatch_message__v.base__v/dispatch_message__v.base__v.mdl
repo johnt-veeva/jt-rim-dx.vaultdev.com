@@ -1,0 +1,155 @@
+RECREATE Objecttype dispatch_message__v.base__v (
+   label('Base Dispatch Message'),
+   label_plural('Base Dispatch Messages'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield activity__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comparison_action__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield copy_relationships__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dispatch_reason_for_rejection__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dispatch_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dispatched_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_only_dispatch__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_sets__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield exclude_matched_documents__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_content_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ignore_template_constraints__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield matched_docs_locked__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield number_of_excluded_changes__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield number_of_unmapped_documents__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reviewed_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sections_dispatched__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_application__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_submission__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield target_content_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield target_content_plan_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction regenerate_comparison__v(
+      action('dispatch_message__v.regenerate_comparison__v')
+   ),
+   Typeaction review_comparison__v(
+      action('dispatch_message__v.review_comparison__v')
+   )
+);

@@ -1,0 +1,16 @@
+RECREATE Layoutrule application_device_product_layout__v.hide_copackintegral_manufacturing__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('copackaged_or_integral_device__v = false'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('device_drug_product_variant__v',
+      'device_drug_product__v'),
+   hide_sections('manufacturing_details__c'),
+   hide_layout(false),
+   label('Hide Co-pack/Integral & Manufacturing'),
+   order(100)
+);

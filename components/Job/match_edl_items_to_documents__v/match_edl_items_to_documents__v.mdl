@@ -1,0 +1,29 @@
+RECREATE Job match_edl_items_to_documents__v (
+   active(false),
+   active_after_clone(false),
+   auto_complete_workflow_step(false),
+   day_of_month(0),
+   Edlmatchjobaction match_edl_action__c(
+      conditions('{"lhs":"Docfield.binder__v","operator":"=","rhs":["false"],"expressionType":null,"type":"Expression"}',
+         '{"lhs":"Docfield.type__v","operator":"!=","rhs":["submissions__c"],"expressionType":null,"type":"Expression"}',
+         '{"lhs":"Docfield.status__v","operator":"IN","rhs":["label_lifecycle__c.in_approval__c","label_lifecycle__c.in_review1__c","label_lifecycle__c.in_authoring__c","label_lifecycle__c.approved__c","label_lifecycle__c.draft__c","label_lifecycle__c.reviewed__c","label_lifecycle__c.current_inuse__c","general_lifecycle__c.in_approval__c","general_lifecycle__c.planned__v","general_lifecycle__c.reviewed__c","general_lifecycle__c.draft__c","general_lifecycle__c.approved__c","general_lifecycle__c.in_review__c","general_lifecycle__c.in_authoring__c","staged__v.staged__v","batch_import__v.approved__v","label_lifecycle__c.superseded__c","general_lifecycle__c.superseded__c","submission_ready_lifecycle__v.submission_ready__c","submission_ready_lifecycle__v.reviewed__c","submission_ready_lifecycle__v.in_review__c","archive__v.published__v","submission_ready_lifecycle__v.published__v","submission_ready_lifecycle__v.in_approval__c","submission_ready_lifecycle__v.superseded__c"],"expressionType":null,"type":"Expression"}',
+         '{"lhs":"Docfield.type__v","operator":"!=","rhs":["archive__v"],"expressionType":null,"type":"Expression"}'),
+      label('Match EDL Items to Documents'),
+      primary_action(true)
+   ),
+   hourly_interval(),
+   label('Match EDL Items to Documents'),
+   month_repeat_type(),
+   owner('user:User.System'),
+   priority('normal'),
+   repeat_on_days(),
+   schedule('daily'),
+   time('0:00'),
+   timezone('America/New_York'),
+   trigger_date(),
+   type('Jobtype.edl__v'),
+   usages(),
+   use_vault_time(false),
+   week_day(),
+   week_number(0)
+);

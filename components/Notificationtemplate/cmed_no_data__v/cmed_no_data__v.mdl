@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate cmed_no_data__v (
+   label('Create Event Details job no data'),
+   active(true),
+   description('Message for the Create Event Details job when it creates no data'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${Custom.wizardName} for ${Custom.eventName} created no data'),
+   notification('<p>${Custom.wizardName} completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> without creating any data.</p>
+    <p>See the <a href="${Custom.fileInfo}">results file</a> for details and any errors.</p>'),
+   email_body('<p>${Custom.wizardName} completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> without creating any data.</p>
+    <p>See the <a href="${Custom.fileInfo}">results file</a> for details and any errors.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

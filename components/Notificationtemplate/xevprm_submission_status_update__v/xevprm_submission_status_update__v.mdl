@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate xevprm_submission_status_update__v (
+   label('XEVPRM Submission Status Update'),
+   active(true),
+   description('This message template will be used for any changes to the XEVPRM message submission status.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.product_data_message__v'),
+   subject('Notification: ${Object.name__v} Submission Update'),
+   notification('<p>The submission status for ${Object.name__v} has been updated to ${Object.xevprm_submission_status__v}.</p> <p>Details on this update can be found here: <ul> <li> <a href="${productDataMessage}">Submission Status Update</a></li> </ul></p>'),
+   email_body('<p>The submission status for ${Object.name__v} has been updated to ${Object.xevprm_submission_status__v}.</p> <p>Details on this update can be found here: <ul> <li> <a href="${productDataMessage}">Submission Status Update</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.edl_item__v.match_document_mode__v">
+            <lcActionLabelXmlIdentifier>Match Document Mode</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

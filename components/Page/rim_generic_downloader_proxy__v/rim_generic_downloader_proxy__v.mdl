@@ -1,0 +1,14 @@
+RECREATE Page rim_generic_downloader_proxy__v (
+   label('Downloader Proxy'),
+   active(true),
+   client_distribution(),
+   default_client_code('rim_generic_downloader_proxy__v'),
+   description('Redirect page for file download'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.common.fileservice.DownloadProxyPage'),
+   url_path_name('file')
+);

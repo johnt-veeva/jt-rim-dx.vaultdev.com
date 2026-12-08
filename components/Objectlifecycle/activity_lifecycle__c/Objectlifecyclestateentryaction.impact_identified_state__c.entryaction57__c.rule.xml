@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.checkSiblingRecordsBeforeUpdat">
+            <siblingStateOperator>all_records_in</siblingStateOperator>
+            <siblingStateLifecycleState>Objectlifecycle.activity_lifecycle__c.impact_identified_state__c,Objectlifecycle.activity_lifecycle__c.not_applicable__c</siblingStateLifecycleState>
+            <targetObjectField>Object.activity__rim.event__rim</targetObjectField>
+            <targetObjectLifecycleState>Objectlifecycle.events_lifecycle__c.regulatory_assessment_complete_state__c</targetObjectLifecycleState>
+        </action>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.activity_change_item__v.activity__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.activity_change_item_lifecycle__v.impact_identified_state__v</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+        <action type="platform.all.updateRelatedRecordAction">
+            <relationshipField>Object.activity_change_item__v.activity__v</relationshipField>
+            <direction>INBOUND</direction>
+            <targetField>Object.activity_change_item__v.local_disposition__v</targetField>
+            <updateType>formula_builder</updateType>
+            <expression>local_disposition__rim</expression>
+        </action>
+    </actions>
+</rule>

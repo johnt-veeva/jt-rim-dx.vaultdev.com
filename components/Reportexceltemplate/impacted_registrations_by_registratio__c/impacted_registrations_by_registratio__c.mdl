@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impacted_registrations_by_registratio__c (
+   label(),
+   active(true),
+   filename('Impacted Registrations by Registration Holder.xlsx'),
+   template_file('f79c6f73c62c7a525d54338636155da7')
+);

@@ -1,0 +1,22 @@
+RECREATE Messagegroup rim_ectd4_ha_received_trigger_msg__v (
+   label('RIM eCTD 4 HA Received trigger messages'),
+   active(true),
+   Message ecp_on__v(
+      label(),
+      active(true),
+      default_value('HA Received submission must have enable_continuous_publishing__v set to false'),
+      system_managed(true)
+   ),
+   Message missing_date_of_submission__v(
+      label(),
+      active(true),
+      default_value('HA Received submission must have actual_submission_date__rim populated'),
+      system_managed(true)
+   ),
+   Message publishing_tasks_exist__v(
+      label(),
+      active(true),
+      default_value('HA Received submission must not have any in-progress or pending publishing tasks'),
+      system_managed(true)
+   )
+);

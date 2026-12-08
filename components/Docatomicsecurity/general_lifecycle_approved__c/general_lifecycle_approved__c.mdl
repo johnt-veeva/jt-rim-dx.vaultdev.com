@@ -1,0 +1,27 @@
+RECREATE Docatomicsecurity general_lifecycle_approved__c (
+   label('General Lifecycle-Approved'),
+   active(true),
+   document_lifecycle('Doclifecycle.general_lifecycle__c'),
+   state('Doclifecyclestate.approved__c'),
+   Docactionsecurity default_hide__c(
+      label('DEFAULT-Hide'),
+      active(true),
+      role('Doclifecyclerole.DEFAULT'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.approved__c.make_obsolete__vs')
+   ),
+   Docactionsecurity editor_hide__c(
+      label('Editor-Hide'),
+      active(true),
+      role('Doclifecyclerole.editor__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.approved__c.make_obsolete__vs')
+   ),
+   Docactionsecurity owner_execute__c(
+      label('Owner-Execute'),
+      active(true),
+      role('Doclifecyclerole.owner__c'),
+      type('execute__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.approved__c.make_obsolete__vs')
+   )
+);

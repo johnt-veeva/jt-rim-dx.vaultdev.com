@@ -1,0 +1,62 @@
+RECREATE Objecttype product_shelf_life_and_storage__v.device__v (
+   label('Device (deprecated)'),
+   label_plural('Device'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield shelf_life__v(
+      source('custom'),
+      required(true),
+      relationship_criteria([object_type__vr.name__v = 'Packaged Device Product'])
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

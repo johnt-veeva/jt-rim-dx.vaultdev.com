@@ -1,0 +1,46 @@
+RECREATE Picklist method_of_response__v (
+   label('Method of Response'),
+   active(true),
+   Picklistentry submission__v(
+      value('Submission'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry agency_portal__v(
+      value('Agency Portal'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry email__v(
+      value('Email'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry in_person__v(
+      value('In Person'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry letter__v(
+      value('Letter'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry meeting__v(
+      value('Meeting'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry phone_call__v(
+      value('Phone Call'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

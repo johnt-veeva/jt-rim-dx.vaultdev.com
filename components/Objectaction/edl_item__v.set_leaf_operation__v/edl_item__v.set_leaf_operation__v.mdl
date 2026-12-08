@@ -1,0 +1,8 @@
+RECREATE Objectaction edl_item__v.set_leaf_operation__v (
+   label('Set Leaf Operation'),
+   description('Allows a user to select the leaf that is being operated on'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissionspublishing.setleafoperation.SetLeafOperationRecordAction'),
+   active(true),
+   available_all_states(true)
+);

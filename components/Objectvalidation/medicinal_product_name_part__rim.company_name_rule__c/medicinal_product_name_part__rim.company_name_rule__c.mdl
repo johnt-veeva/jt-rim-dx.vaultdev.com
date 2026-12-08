@@ -1,0 +1,8 @@
+RECREATE Objectvalidation medicinal_product_name_part__rim.company_name_rule__c (
+   label('Company Name Rule'),
+   active(true),
+   expression('case(((picklistEquals(name_part_type__rim, Picklist.name_part_type__rim.trademark_or_company_name_part__rim)) && (length(name_part_text__v) > 250)), true, false, true)'),
+   description(),
+   error_message('According to xEVMPD, the company name of the medicinal product cannot exceed 250 characters'),
+   error_location('name_part_text__v')
+);

@@ -1,0 +1,100 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.controlled_vocabulary__rim">
+    <vault:page label="Controlled Vocabulary Detail" name="controlled_vocabulary_detail__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="abbreviation__rim" />
+                <vault:field reference="controlled_vocabulary_type__rim" />
+                <vault:field reference="ha_code_source__rim" />
+                <vault:field reference="health_authority_code__rim" />
+                <vault:field reference="health_authority_status__rim" />
+                <vault:field reference="health_authority_version__rim" />
+                <vault:field reference="valid_as_of__rim" />
+                <vault:field reference="global_term_label__rim" />
+                <vault:field reference="cv_value_filter__rim" />
+                <vault:field reference="parameter__v" />
+                <vault:field reference="spor_rms_id__v" />
+                <vault:field reference="ev_code__v" />
+                <vault:field reference="spor_domain__v" />
+                <vault:field reference="spor_list_id__v" />
+                <vault:field reference="spor_list_name__v" />
+                <vault:field reference="spor_status__v" />
+                <vault:field reference="spor_term__v" />
+                <vault:field reference="spor_version__v" />
+                <vault:field reference="udi_validation_criteria_version__v" />
+                <vault:field reference="requires_description__v" />
+                <vault:field reference="exclude_from_active_dossier__v" />
+                <vault:field reference="ectd_4_display_name__v" />
+                <vault:field reference="ectd_4_code_name__v" />
+                <vault:field reference="ectd_4_oid__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Controlled Vocabulary Translations" name="controlled_vocabulary_translations__c">
+            <vault:relatedObject relationship="controlled_vocabulary_translations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="195px" />
+                <vault:field reference="language__v" width="195px" />
+                <vault:field reference="translation__v" width="195px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Constraints" name="related_constraints__c">
+        <vault:section title="CV_1 Constraints" name="cv_1_constraints__c">
+            <vault:relatedObject relationship="constraints__rimr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="country__rim" width="200px" />
+                <vault:field reference="region__rim" width="200px" />
+                <vault:field reference="cv_1__rim" width="200px" />
+                <vault:field reference="cv_2__rim" width="200px" />
+                <vault:field reference="cv_3__rim" width="200px" />
+                <vault:field reference="cv_4__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="CV_2 Constraints" name="cv_2_constraints__c">
+            <vault:relatedObject relationship="constraints1__rimr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="country__rim" width="200px" />
+                <vault:field reference="region__rim" width="200px" />
+                <vault:field reference="cv_1__rim" width="200px" />
+                <vault:field reference="cv_2__rim" width="200px" />
+                <vault:field reference="cv_3__rim" width="200px" />
+                <vault:field reference="cv_4__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="CV_3 Constraints" name="cv_3_constraints__c">
+            <vault:relatedObject relationship="constraints2__rimr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="country__rim" width="200px" />
+                <vault:field reference="region__rim" width="200px" />
+                <vault:field reference="cv_1__rim" width="200px" />
+                <vault:field reference="cv_2__rim" width="200px" />
+                <vault:field reference="cv_3__rim" width="200px" />
+                <vault:field reference="cv_4__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="CV_4 Constraints" name="cv_4_constraints__c">
+            <vault:relatedObject relationship="constraints3__rimr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="country__rim" width="200px" />
+                <vault:field reference="region__rim" width="200px" />
+                <vault:field reference="cv_1__rim" width="200px" />
+                <vault:field reference="cv_2__rim" width="200px" />
+                <vault:field reference="cv_3__rim" width="200px" />
+                <vault:field reference="cv_4__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:spacer />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="external_id__rim" />
+                <vault:field reference="vault_rim_uuid__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

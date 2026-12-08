@@ -1,0 +1,61 @@
+RECREATE Rimobjectconfiguration reg_objective_extended_ectd_keyword__v (
+   label(),
+   active(true),
+   object('Object.reg_objective_extended_ectd_keyword__v'),
+   Rimfieldconfig extended_ectd_keyword__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.extended_ectd_keyword__v'),
+      object('Object.reg_objective_extended_ectd_keyword__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig regulatory_objective__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.regulatory_objective__v'),
+      object('Object.reg_objective_extended_ectd_keyword__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig regulatory_objective_active_substance__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.regulatory_objective_active_substance__v'),
+      object('Object.reg_objective_extended_ectd_keyword__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig regulatory_objective_product__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.regulatory_objective_product__v'),
+      object('Object.reg_objective_extended_ectd_keyword__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   )
+);

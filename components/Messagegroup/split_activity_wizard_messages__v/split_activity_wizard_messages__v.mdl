@@ -1,0 +1,232 @@
+RECREATE Messagegroup split_activity_wizard_messages__v (
+   label('Split Activity Wizard Message'),
+   active(true),
+   Message application_created_error__v(
+      label(),
+      active(true),
+      default_value('The ${activity} being created is not related to the same ${application} as this ${objectName}'),
+      system_managed(true)
+   ),
+   Message application_selected_error__v(
+      label(),
+      active(true),
+      default_value('The ${activity} being creating is not related to the same ${application} as this ${objectName}'),
+      system_managed(true)
+   ),
+   Message create_new__v(
+      label(),
+      active(true),
+      default_value('Create new'),
+      system_managed(true)
+   ),
+   Message create_update_records_summary_page__v(
+      label(),
+      active(true),
+      default_value('The following records will be either created or updated.'),
+      system_managed(true)
+   ),
+   Message define_activities_description__v(
+      label(),
+      active(true),
+      default_value('Define details for the new ${activity}. Records that you choose to split will re-target to this ${activity}'),
+      system_managed(true)
+   ),
+   Message define_details_for_new_activities__v(
+      label(),
+      active(true),
+      default_value('Define details for new ${activities}'),
+      system_managed(true)
+   ),
+   Message define_labelling_concepts_description__v(
+      label(),
+      active(true),
+      default_value('Select the relationships to split from the existing ${activity}'),
+      system_managed(true)
+   ),
+   Message lcs_copied_summary_page__v(
+      label(),
+      active(true),
+      default_value('${activity_labeling_concept_count} ${activity_labeling_concept} record(s) will be copied onto the new activity record'),
+      system_managed(true)
+   ),
+   Message lcs_copied_summary_page_with_name__v(
+      label(),
+      active(true),
+      default_value('${activity_labeling_concept_count} ${activity_labeling_concept} record(s) will be copied onto the new activity record: ${record_name}'),
+      system_managed(true)
+   ),
+   Message linked_apps_summary_page__v(
+      label(),
+      active(true),
+      default_value('${application_count} ${application} record(s) will be linked to the new ${object_name} record'),
+      system_managed(true)
+   ),
+   Message linked_apps_summary_page_with_name__v(
+      label(),
+      active(true),
+      default_value('${application_count} ${application} record(s) will be linked to the new ${object_name} record: ${record_name}'),
+      system_managed(true)
+   ),
+   Message linked_regs_summary_page__v(
+      label(),
+      active(true),
+      default_value('${registration_count} ${registration} record(s) will be linked to the new ${object_name} record'),
+      system_managed(true)
+   ),
+   Message linked_regs_summary_page_with_name__v(
+      label(),
+      active(true),
+      default_value('${registration_count} ${registration} record(s) will be linked to the new ${object_name} record: ${record_name}'),
+      system_managed(true)
+   ),
+   Message mark_original_relationships_inactive__v(
+      label(),
+      active(true),
+      default_value('Mark original relationships inactive'),
+      system_managed(true)
+   ),
+   Message mark_relationships_inactive_summary_page__v(
+      label(),
+      active(true),
+      default_value('The following records will be marked inactive on the original ${regulatory_objective}:'),
+      system_managed(true)
+   ),
+   Message mark_unused_ros_as_inactive__v(
+      label(),
+      active(true),
+      default_value('Mark unused ${regulatory_objectives} as inactive'),
+      system_managed(true)
+   ),
+   Message mark_unused_submissions_as_inactive__v(
+      label(),
+      active(true),
+      default_value('Mark unused ${submissions} as inactive'),
+      system_managed(true)
+   ),
+   Message marked_as_inactive_summary_page__v(
+      label(),
+      active(true),
+      default_value('${count} ${object_name} record(s) will be marked as inactive'),
+      system_managed(true)
+   ),
+   Message new_object__v(
+      label(),
+      active(true),
+      default_value('New ${objectName}'),
+      system_managed(true)
+   ),
+   Message notify_results_summary_page__v(
+      label(),
+      active(true),
+      default_value('You will be notified of the results.'),
+      system_managed(true)
+   ),
+   Message originated_from_activity__v(
+      label(),
+      active(true),
+      default_value('Originated from ${activity}: '),
+      system_managed(true)
+   ),
+   Message record_created_summary_page__v(
+      label(),
+      active(true),
+      default_value('1 new ${objectName} record will be created'),
+      system_managed(true)
+   ),
+   Message record_created_summary_page_with_name__v(
+      label(),
+      active(true),
+      default_value('1 new ${objectName} record will be created: ${record_name}'),
+      system_managed(true)
+   ),
+   Message record_name_not_unique__v(
+      label(),
+      active(true),
+      default_value('Another record has the same value.'),
+      system_managed(true)
+   ),
+   Message record_name_validation_error__v(
+      label(),
+      active(true),
+      default_value('An error occurred while verifying the record name.'),
+      system_managed(true)
+   ),
+   Message related_object__v(
+      label(),
+      active(true),
+      default_value('Related ${objectName}'),
+      system_managed(true)
+   ),
+   Message relationship_records_summary_page__v(
+      label(),
+      active(true),
+      default_value('${count} ${object_name} record(s)'),
+      system_managed(true)
+   ),
+   Message ro_and_submission_scope__v(
+      label(),
+      active(true),
+      default_value('${regulatory_objective} and ${submission} Scope'),
+      system_managed(true)
+   ),
+   Message ro_record_linked_summary_page__v(
+      label(),
+      active(true),
+      default_value('1 existing ${regulatory_objective} record will be linked to the new ${activity} record'),
+      system_managed(true)
+   ),
+   Message ro_sub_records_associated_summary_page__v(
+      label(),
+      active(true),
+      default_value('1 new ${regulatory_objective} and ${submissions} records will be associated with the records: '),
+      system_managed(true)
+   ),
+   Message select_applications_related_ro__v(
+      label(),
+      active(true),
+      default_value('Select ${applications} related to new ${regulatory_objective} record'),
+      system_managed(true)
+   ),
+   Message select_existing__v(
+      label(),
+      active(true),
+      default_value('Select existing'),
+      system_managed(true)
+   ),
+   Message select_registrations_related_activity__v(
+      label(),
+      active(true),
+      default_value('Select ${registrations} related to new ${activity} record'),
+      system_managed(true)
+   ),
+   Message split_activities__v(
+      label(),
+      active(true),
+      default_value('Split Activities'),
+      system_managed(true)
+   ),
+   Message submission_record_linked_summary_page__v(
+      label(),
+      active(true),
+      default_value('1 existing ${submission} record will be linked to the new ${activity} record'),
+      system_managed(true)
+   ),
+   Message summary_description__v(
+      label(),
+      active(true),
+      default_value('Review the following changes. These will occur when you split the selected ${activities} from the existing ${submission} to create a new ${regulatory_objective} and new ${submission}.'),
+      system_managed(true)
+   ),
+   Message unexpected_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred. The ${activity} Splitting Wizard could not be loaded.'),
+      system_managed(true)
+   ),
+   Message wizard_not_available__v(
+      label(),
+      active(true),
+      default_value('${activity} Splitting Wizard Not Available'),
+      system_managed(true)
+   )
+);

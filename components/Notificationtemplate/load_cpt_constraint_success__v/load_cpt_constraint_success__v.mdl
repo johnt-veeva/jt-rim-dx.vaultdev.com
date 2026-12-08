@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate load_cpt_constraint_success__v (
+   label('Load Content Plan Template Constraint Success'),
+   active(true),
+   description('Message template for Content Plan Template Load Success'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Load ${cptConstraintsLabel} for ${edlName} and ${constraintName} completed successfully'),
+   notification('<p>Load ${cptConstraintsLabel} for ${edlName} and ${constraintName} completed successfully.</p>
+<p>${loadSuccessLink} successes</p>
+<p>${loadFailureLink} failed</p>'),
+   email_body('<p>Load ${cptConstraintsLabel} for ${edlName} and ${constraintName} completed successfully.</p>
+<p>${loadSuccessLink} successes</p>
+<p>${loadFailureLink} failed</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

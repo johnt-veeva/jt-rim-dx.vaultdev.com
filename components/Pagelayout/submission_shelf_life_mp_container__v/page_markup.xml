@@ -1,0 +1,23 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.submission_shelf_life_storage__v.container__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="submission__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="product__v" />
+            <vault:field reference="product_variant__v" />
+            <vault:field reference="container__v" />
+            <vault:field reference="shelf_life__v" />
+            <vault:field reference="storage_condition__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

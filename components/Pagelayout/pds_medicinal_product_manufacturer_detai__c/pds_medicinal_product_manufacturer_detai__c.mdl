@@ -1,0 +1,8 @@
+RECREATE Pagelayout pds_medicinal_product_manufacturer_detai__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('PDS Medicinal Product Manufacturer Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,26 @@
+RECREATE Picklist active_dossier_processing_type__v (
+   label('Active Dossier Processing Type'),
+   active(true),
+   Picklistentry population_from_gcp_dispatch__v(
+      value('Population from Global Content Plan Dispatch'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry population_from_submission__v(
+      value('Population from Submission'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry update_from_regulatory_objective__v(
+      value('Update from Regulatory Objective'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry update_from_country_decision_detail__v(
+      value('Update from Country Decision Detail'),
+      order(3),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('order_asc__sys')
+);

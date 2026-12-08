@@ -1,0 +1,76 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_marketing_authorisation_element__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_medicinal_product_element__v" />
+            <vault:field reference="medicinal_product__v" />
+            <vault:field reference="registration__v" />
+            <vault:field reference="application__v" />
+            <vault:field reference="product__v" />
+            <vault:field reference="regulatory_authorisation_type__v" />
+            <vault:field reference="regulatory_authorisation_type_term__v" />
+            <vault:field reference="regulatory_authorisation_type_term_text__v" />
+            <vault:field reference="regulatory_authorisation_type_code__v" />
+            <vault:field reference="regulatory_authorisation_type_code_text__v" />
+            <vault:field reference="marketing_authorisation_number__v" />
+            <vault:field reference="marketing_authorisation_number_text__v" />
+            <vault:field reference="country__v" />
+            <vault:field reference="country_term__v" />
+            <vault:field reference="country_term_text__v" />
+            <vault:field reference="country_code__v" />
+            <vault:field reference="country_code_text__v" />
+            <vault:field reference="authorisation_status1__v" />
+            <vault:field reference="authorisation_status_term__v" />
+            <vault:field reference="authorisation_status_term_text__v" />
+            <vault:field reference="authorisation_status_code__v" />
+            <vault:field reference="authorisation_status_code_text__v" />
+            <vault:field reference="authorisation_status_date1__v" />
+            <vault:field reference="authorisation_status_date_text__v" />
+            <vault:field reference="date_of_first_authorisation1__v" />
+            <vault:field reference="date_of_first_authorisation_text__v" />
+            <vault:spacer />
+            <vault:field reference="international_birthdate__v" />
+            <vault:field reference="international_birthdate_text__v" />
+            <vault:field reference="marketing_authorisation_holder__v" />
+            <vault:field reference="marketing_authorisation_holder_code__v" />
+            <vault:field reference="marketing_authorisation_holder_code_text__v" />
+            <vault:field reference="marketing_authorisation_regulator1__v" />
+            <vault:field reference="marketing_authorisation_regulator_code__v" />
+            <vault:field reference="marketing_auth_regulator_code_text__v" />
+            <vault:field reference="marketing_auth_regulatory_org_id__v" />
+            <vault:field reference="marketing_auth_regulator_org_id_text__v" />
+            <vault:field reference="regulatory_objective__v" />
+            <vault:field reference="procedure_identifier__v" />
+            <vault:field reference="procedure_identifier_text__v" />
+            <vault:field reference="procedure_type__v" />
+            <vault:field reference="procedure_type_term__v" />
+            <vault:field reference="procedure_type_term_text__v" />
+            <vault:field reference="procedure_type_code__v" />
+            <vault:field reference="procedure_type_code_text__v" />
+            <vault:field reference="procedure_submission_start_date__v" />
+            <vault:field reference="procedure_submission_start_date_text__v" />
+            <vault:field reference="procedure_end_date1__v" />
+            <vault:field reference="procedure_end_date_text__v" />
+            <vault:field reference="regulatory_application_procedure_id__v" />
+            <vault:field reference="regulatory_application_procedure_id_text__v" />
+            <vault:field reference="reg_application_procedure_type__v" />
+            <vault:field reference="reg_application_procedure_type_term__v" />
+            <vault:field reference="reg_application_procedure_type_term_text__v" />
+            <vault:field reference="reg_application_procedure_type_code__v" />
+            <vault:field reference="reg_application_procedure_type_code_text__v" />
+            <vault:field reference="regulatory_application_end_date1__v" />
+            <vault:field reference="regulatory_application_end_date_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="applicable_product_type__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

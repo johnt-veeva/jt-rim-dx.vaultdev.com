@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.regulatory_objective__rim.application_procedure_type__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Clinical Trial Regulation (CTR)</value>
+            </expression>
+        </expression>
+        <expression operator="gt" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="number">
+                <value>Object.regulatory_objective__rim.country_decision_detail_count__v</value>
+            </expression>
+            <expression operator="value" type="number">
+                <value>1</value>
+            </expression>
+        </expression>
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.regulatory_objective__rim.eu_ctr_part__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>part_ii__v</value>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleEntryCriteria.all.validateRelatedRecordEntryCrit">
+            <expression operator="function" qualifier="platform.all.validateRelatedRecord">
+                <expression operator="method" qualifier="platform.all.validateRelatedRecord" type="string">
+                    <value>NONE_INCLUDES</value>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP1</value>
+                    <expression operator="argument" type="string">
+                        <value>Object.country_decision_detail__v.regulatory_objective__v</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP2</value>
+                    <expression operator="argument" type="string">
+                        <value>Objectlifecycle.country_decision_details_lifecycle__c.on_hold_with_health_authority_state__c</value>
+                    </expression>
+                    <expression operator="argument" type="string">
+                        <value>Objectlifecycle.country_decision_details_lifecycle__c.planned_state__c</value>
+                    </expression>
+                    <expression operator="argument" type="string">
+                        <value>Objectlifecycle.country_decision_details_lifecycle__c.on_hold_with_mah_state__c</value>
+                    </expression>
+                    <expression operator="argument" type="string">
+                        <value>Objectlifecycle.country_decision_details_lifecycle__c.in_progress_state__c</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP3</value>
+                    <expression operator="argument" type="string">
+                        <value>INBOUND</value>
+                    </expression>
+                </expression>
+            </expression>
+        </action>
+    </actions>
+</rule>

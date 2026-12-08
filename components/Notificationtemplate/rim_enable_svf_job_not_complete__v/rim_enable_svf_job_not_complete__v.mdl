@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_enable_svf_job_not_complete__v (
+   label('Submissions Archive Filter Update Not Complete'),
+   active(true),
+   description('Submissions Archive Filter Updates are not complete and metadata mapping is not removed from the Submission Metadata object.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Submissions Archive Filter Updates did not complete'),
+   notification('<p>Submissions Archive Filter Updates did not complete. Enable Submissions Archive Filter Updates again but if the problem persists contact Veeva Support. </p>'),
+   email_body('<p>Submissions Archive Filter Updates did not complete. Enable Submissions Archive Filter Updates again but if the problem persists contact Veeva Support. </p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

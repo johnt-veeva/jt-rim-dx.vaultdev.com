@@ -1,0 +1,19 @@
+RECREATE Layoutrule drug_investigational_reg_obj__c.hide_labeling_info__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('labeling_impact__v=false'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('trigger_date__v',
+      'safety_category__v',
+      'corresponding_ccds__v',
+      'corresponding_ccds_unbound__v',
+      'due_date__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Labeling Info'),
+   order(400)
+);

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <expression operator="eq">
+            <expression operator="field" type="boolean">
+                <value>Document.is_a_translation__c</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>true</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="translated__c" label="Change State to Translated" publicKey="change_state_to_translated__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="eq">
+            <expression operator="field" type="boolean">
+                <value>Document.is_a_translation__c</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>false</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="draft__c" label="Change State to Draft" publicKey="change_state_to_draft__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

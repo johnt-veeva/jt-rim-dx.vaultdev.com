@@ -1,0 +1,221 @@
+RECREATE Picklist material_type__c (
+   label('Material Type'),
+   active(false),
+   Picklistentry audio__c(
+      value('Audio'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry book__c(
+      value('Book'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry carrier__c(
+      value('Carrier'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry carton__c(
+      value('Carton'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry catalog__c(
+      value('Catalog'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry cd_rom__c(
+      value('CD-ROM'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry corrective_internet__c(
+      value('Corrective Internet'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry corrective_letter__c(
+      value('Corrective Letter'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry corrective_print_ad__c(
+      value('Corrective Print Ad'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry corrective_tv__c(
+      value('Corrective TV'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry direct_mail__c(
+      value('Direct Mail'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry drug_sample__c(
+      value('Drug Sample'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry electronic_detail_aid__c(
+      value('Electronic Detail Aid'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry exhibit__c(
+      value('Exhibit'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry file_card__c(
+      value('File Card'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry form__c(
+      value('Form'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry formulary_economic__c(
+      value('Formulary Economic'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry formulary_kit__c(
+      value('Formulary Kit'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry giveaway__c(
+      value('Giveaway'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry house_organ__c(
+      value('House Organ'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry kit__c(
+      value('Kit'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry monograph__c(
+      value('Monograph'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry press_release__c(
+      value('Press Release'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry print_ad__c(
+      value('Print Ad'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry promotional_labeling__c(
+      value('Promotional Labeling'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry radio__c(
+      value('Radio'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry reply_card__c(
+      value('Reply Card'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry reprint__c(
+      value('Reprint'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry sales_aid__c(
+      value('Sales Aid'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry slides__c(
+      value('Slides'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry telephone__c(
+      value('Telephone'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry training_materials__c(
+      value('Training Materials'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry tv__c(
+      value('TV'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry video__c(
+      value('Video'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry video_news_release__c(
+      value('Video News Release'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry www_audio__c(
+      value('www-audio'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry www_banner__c(
+      value('www-banner'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry www_ecomm__c(
+      value('www-ecomm'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry www_links__c(
+      value('www-links'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry www_mobile__c(
+      value('www-mobile'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry www_soc_med__c(
+      value('www-soc-med'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry www_video__c(
+      value('www-video'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry www_website__c(
+      value('www-website'),
+      order(42),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="correspondence_with_haqs1__c.documents___health_authority_question__v.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.name__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.date_received__rim" type="documentProperty" index="2" columnWidth="259" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.assigned_department__rim" type="documentProperty" index="3" columnWidth="249" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.question_topic__v" type="documentProperty" index="4" columnWidth="263" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.state__v" type="documentProperty" index="5" columnWidth="260" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.full_question__v" type="documentProperty" index="6" columnWidth="254" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.full_response__v" type="documentProperty" index="7" columnWidth="259" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.question_source__v" type="documentProperty" index="8" columnWidth="271" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.ctd_sections_impacted__v" type="documentProperty" index="9" columnWidth="306" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.health_authority__rim" type="documentProperty" index="10" columnWidth="269" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.product__v" type="documentProperty" index="11" columnWidth="307" />
+        <vrp:column key="correspondence_with_haqs1__c.health_authority_question__rim.applications__v" type="documentProperty" index="12" columnWidth="286" />
+    </vrp:columns>
+</vrp:reportFormat>

@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate extract_mdf_records_failed__v (
+   label('Extract Product MDF Records Failed'),
+   active(true),
+   description('Message template for unsuccessful extract of Product Manufactured Dosage Form Records in RIM Maintenance'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Product Manufactured Dosage Form Records Extract has failed.'),
+   notification('<p>Extract of Product Manufactured Dosage Form Records has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.mdfExtractErrors}</p>'),
+   email_body('<p>Extract of Product Manufactured Dosage Form Records has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.mdfExtractErrors}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

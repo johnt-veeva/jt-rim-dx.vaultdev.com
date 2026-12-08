@@ -1,0 +1,27 @@
+RECREATE Job rim_cleanup_stale_publ_tasks_job__v (
+   active(true),
+   active_after_clone(true),
+   auto_complete_workflow_step(false),
+   day_of_month(0),
+   hourly_interval(),
+   label('Clean Up Stale Rim Publishing Tasks'),
+   month_repeat_type(),
+   owner('user:User.System'),
+   priority('normal'),
+   repeat_on_days(),
+   schedule('daily'),
+   Sdkbatchjobaction rim_cleanup_stale_publ_tasks_action__v(
+      job_metadata('Jobmetadata.rim_cleanup_stale_pub_tasks_job_meta__v'),
+      label('Perform Stale Task Clean Up'),
+      parameters(),
+      primary_action(true)
+   ),
+   time('0:00'),
+   timezone(),
+   trigger_date(),
+   type('Jobtype.sdk_batch_job__v'),
+   usages(),
+   use_vault_time(true),
+   week_day(),
+   week_number(0)
+);

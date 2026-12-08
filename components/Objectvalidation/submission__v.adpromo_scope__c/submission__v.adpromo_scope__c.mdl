@@ -1,0 +1,8 @@
+RECREATE Objectvalidation submission__v.adpromo_scope__c (
+   label('AdPromo Scope'),
+   active(true),
+   expression('If(submission_type__rimr.vault_rim_uuid__v=''f824a103-7e68-4cfd-b21e-d46dbbab4820'', Not(isBlank(adpromo_scope__vr.name__v)), true)'),
+   description(),
+   error_message('AdPromo Scope cannot be null if the Submission Type is Promotional Labeling Advertising.'),
+   error_location('adpromo_scope__v')
+);

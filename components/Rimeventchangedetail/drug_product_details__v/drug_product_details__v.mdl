@@ -1,0 +1,70 @@
+RECREATE Rimeventchangedetail drug_product_details__v (
+   label('Drug Product Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Product records for drug products. Admins must edit this Event Change Detail to select the appropriate Object Type if the default object type is not for drug products.'),
+   detail_object('Object.event_drug_product__rim'),
+   detail_object_type('Objecttype.event_drug_product__rim.drug_product__v'),
+   Rimeventchangedetailfield drug_product__c(
+      label('Product'),
+      active(true),
+      detail_field('Field.drug_product__rim'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_drug_product__rim'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield manufacturer__c(
+      label('Manufacturer'),
+      active(true),
+      detail_field('Field.manufacturer__rim'),
+      detail_field_is_required(false),
+      detail_field_order(3),
+      detail_object('Object.event_drug_product__rim'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield manufacturing_site_role__c(
+      label('Manufacturing Site Role'),
+      active(true),
+      detail_field('Field.manufacturing_site_role__v'),
+      detail_field_is_required(false),
+      detail_field_order(5),
+      detail_object('Object.event_drug_product__rim'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield product_detail__c(
+      label('Product Variant'),
+      active(true),
+      detail_field('Field.product_detail__rim'),
+      detail_field_is_required(false),
+      detail_field_order(2),
+      detail_object('Object.event_drug_product__rim'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield site_product_type__c(
+      label('Site Product Type'),
+      active(true),
+      detail_field('Field.site_product_type__v'),
+      detail_field_is_required(false),
+      detail_field_order(4),
+      detail_object('Object.event_drug_product__rim'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield use_for_content_planning__c(
+      label('Use for Content Planning'),
+      active(true),
+      detail_field('Field.use_for_content_planning__v'),
+      detail_field_is_required(false),
+      detail_field_order(6),
+      detail_object('Object.event_drug_product__rim'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield use_for_registrations__c(
+      label('Use for Registrations'),
+      active(true),
+      detail_field('Field.use_for_registrations__v'),
+      detail_field_is_required(false),
+      detail_field_order(7),
+      detail_object('Object.event_drug_product__rim'),
+      detail_suppress_special_records()
+   )
+);

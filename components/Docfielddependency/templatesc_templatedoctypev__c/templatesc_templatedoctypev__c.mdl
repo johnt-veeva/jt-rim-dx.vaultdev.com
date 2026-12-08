@@ -1,0 +1,13 @@
+RECREATE Docfielddependency templatesc_templatedoctypev__c (
+   doctype('Doctype.templates__c'),
+   docfield(),
+   docfield_multi_value(),
+   docfield_value(),
+   deprule_docfield('Docfield.template_doctype__v'),
+   deprule_docfield_action('isRequired'),
+   deprule_docfield_multi_values(),
+   deprule_docfield_values(),
+   lifecycle(),
+   state(),
+   role()
+);

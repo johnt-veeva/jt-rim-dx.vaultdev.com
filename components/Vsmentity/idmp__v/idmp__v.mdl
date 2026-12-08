@@ -1,0 +1,11 @@
+RECREATE Vsmentity idmp__v (
+   label('IDMP'),
+   active(true),
+   description('Document type classifications specific to the Identification of Medicinal Products (IDMP) regulatory framework. This object categorizes documents according to IDMP standards, which are a set of ISO standards used globally for the unique identification and exchange of regulated medicinal product information with health authorities. It supports regulatory submissions and data exchange workflows by ensuring documents are properly typed in alignment with IDMP requirements. Regulatory affairs teams use this object to classify and retrieve IDMP-compliant documentation within the Regulatory Information Management system.'),
+   synonyms('IDMP document type',
+      'IDMP doctype',
+      'substance document type',
+      'medicinal product document type'),
+   target('Doctype.idmp__v'),
+   target_label('IDMP')
+);

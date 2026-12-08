@@ -1,0 +1,105 @@
+RECREATE Objecttype event_clinical_study__v.base__v (
+   label('Base Event Clinical Study'),
+   label_plural('Base Event Clinical Studies'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield clinical_study__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield clinical_study_subtype__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_study_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield event_autoname_calculation__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_indication__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield indication__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_sent_to_impacted_markets__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield related_change_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield replacement_pair__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield report_level_content_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_content_planning__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield use_for_registrations__v(
+      source('standard'),
+      required(false)
+   )
+);

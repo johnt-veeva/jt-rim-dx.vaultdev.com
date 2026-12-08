@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:downRelationships>
+        <vrt:downRelationship key="admin_prod_active_substance__rim.administered_product__rim" />
+    </vrt:downRelationships>
+</vrt:reportType>

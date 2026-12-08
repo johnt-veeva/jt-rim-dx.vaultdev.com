@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.activity_dependency__v.dependency_action__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>on_approval__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.checkSiblingRecordsBeforeUpdat">
+            <siblingStateOperator>all_records_in</siblingStateOperator>
+            <siblingStateLifecycleState>Objectlifecycle.activity_dependency_lifecycle__c.submitted_state__c,Objectlifecycle.activity_dependency_lifecycle__c.approved_state__c</siblingStateLifecycleState>
+            <targetObjectField>Object.activity_dependency__v.dependent_activity__v</targetObjectField>
+            <targetObjectLifecycleState>Objectlifecycle.activity_lifecycle__c.reference_country_submitted_approved_sta__c</targetObjectLifecycleState>
+        </action>
+    </actions>
+</rule>

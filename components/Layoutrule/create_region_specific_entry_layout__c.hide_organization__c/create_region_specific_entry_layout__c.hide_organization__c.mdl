@@ -1,0 +1,15 @@
+RECREATE Layoutrule create_region_specific_entry_layout__c.hide_organization__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('Not(IsBlank(cv1_type__v))'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('organization__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Organization'),
+   order(100)
+);

@@ -1,0 +1,21 @@
+RECREATE Report xevmpd_bulk_update_report_for_medicin__c (
+   label('XEVMPD Bulk Update Report for Medicinal Product'),
+   active(true),
+   description('Filters can be applied to this report to identify all Medicinal Products for which update submissions are needed in bulk.'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.mp_with_mpreg__v'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('xevmpd__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

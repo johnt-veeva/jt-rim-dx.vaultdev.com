@@ -1,0 +1,105 @@
+RECREATE Objecttype health_authority_message__v.as2_message__v (
+   label('AS2 Message'),
+   label_plural('AS2 Messages'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield core_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield correlation_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield from_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield incoming_message_url__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield log_url__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield message_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield message_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield outgoing_message_url__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield remote_address__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield remote_host__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield remote_port__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submitted_by__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield to_id__v(
+      source('custom'),
+      required(false)
+   )
+);

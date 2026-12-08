@@ -1,0 +1,63 @@
+RECREATE Vsmentity activity_labeling_concept__v (
+   label('Activity Labeling Concept'),
+   active(true),
+   description('Represents a specific labeling change and its context associated with regulatory activities. Allows tracking and management of labeling requirements across activities. Supports standardization of labeling terminology and concepts to ensure consistent classification of labeling activities across markets and products.'),
+   synonyms('labeling concept',
+      'activity label',
+      'labeling activity concept'),
+   target('Object.activity_labeling_concept__v'),
+   target_label('Activity Labeling Concept'),
+   Vsmfield activity__v(
+      label('Activity'),
+      active(true),
+      description('Reference to the regulatory activity associated with this labeling concept linkage. Use this to identify which activity (e.g., a submission or registration activity) is connected to a specific labeling concept.'),
+      example_values(),
+      synonyms('linked activity',
+         'associated activity',
+         'regulatory activity'),
+      target('activity__v'),
+      target_label('Activity'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield event__v(
+      label('Event'),
+      active(true),
+      description('Reference to the regulatory event associated with this labeling concept record. Use to trace which event (e.g., a submission event) triggered or is related to this labeling concept linkage.'),
+      example_values(),
+      synonyms('linked event',
+         'associated event',
+         'regulatory event'),
+      target('event__v'),
+      target_label('Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield labeling_concept__v(
+      label('Labeling Concept'),
+      active(true),
+      description('Reference to the Labeling Concept object that is associated with the activity. This is a core relationship field that links a specific labeling concept (e.g., a defined label claim or content element) to a regulatory activity.'),
+      example_values(),
+      synonyms('concept',
+         'linked concept',
+         'labeling concept reference'),
+      target('labeling_concept__v'),
+      target_label('Labeling Concept'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield local_concept_disposition__v(
+      label('Local Concept Disposition'),
+      active(true),
+      description('Picklist indicating the local market''s disposition or decision regarding the labeling concept for this activity. Reflects how a specific region or affiliate has evaluated or acted upon the concept, such as accepted, rejected, or pending review.'),
+      example_values(),
+      synonyms('disposition',
+         'local disposition',
+         'concept disposition',
+         'local status'),
+      target('local_concept_disposition__v'),
+      target_label('Local Concept Disposition'),
+      vsm_picklist('Vsmpicklist.local_concept_disposition__v'),
+      vsm_picklist_local()
+   )
+);

@@ -1,0 +1,21 @@
+RECREATE Report impact_assessment_with_prompt_for_pr1__c (
+   label('Impact Assessment with Prompt for Registered Product Manufacturers and Packaging Sites'),
+   active(true),
+   description('For use with impact assessment action'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('MultiPass'),
+   report_type('Reporttype.impact_assessment_product_manufacture__c'),
+   editors(),
+   viewers('Group.submission_managers__c'),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('registrations_impact_assessment__v',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

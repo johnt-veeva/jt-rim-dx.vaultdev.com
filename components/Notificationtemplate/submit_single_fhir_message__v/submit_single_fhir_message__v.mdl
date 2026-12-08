@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate submit_single_fhir_message__v (
+   label('Submit Single FHIR Message'),
+   active(true),
+   description('Results notification for the Submit FHIR Messages action.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Submit FHIR Message Results'),
+   notification('<p>The ${Custom.actionLabel} action for ${Custom.ProductDataSubmission} has been completed.</p> <p>Details: <ul> <li> <a href="${Custom.fhirResults}">FHIR Message Submission Result</a></li> </ul></p>'),
+   email_body('<p>The ${Custom.actionLabel} action for ${Custom.ProductDataSubmission} has been completed.</p> <p>Details: <ul> <li> <a href="${Custom.fhirResults}">FHIR Message Submission Result</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

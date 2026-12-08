@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation udi_submission_lif_udi_submission_par__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.udi_submission_lifecycle_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.partially_accepted_by_health_authority_s__c'),
+   state_type('Lifecyclestatetype.udi_submission_partially_accepted_by_ha__v')
+);

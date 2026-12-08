@@ -1,0 +1,31 @@
+RECREATE Picklist production_control_method__v (
+   label('Production Control Method'),
+   active(true),
+   Picklistentry expiration_date__v(
+      value('Expiration Date'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry manufacturing_date__v(
+      value('Manufacturing Date'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry lot_or_batch_number__v(
+      value('Lot or Batch Number'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry serial_number__v(
+      value('Serial Number'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry donation_identification_number__v(
+      value('Donation Identification Number'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

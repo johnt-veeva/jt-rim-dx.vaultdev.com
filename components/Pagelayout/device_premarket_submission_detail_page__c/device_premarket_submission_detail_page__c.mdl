@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_premarket_submission_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Premarket Submission Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

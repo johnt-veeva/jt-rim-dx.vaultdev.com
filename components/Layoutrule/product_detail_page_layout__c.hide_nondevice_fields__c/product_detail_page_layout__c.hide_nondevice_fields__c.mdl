@@ -1,0 +1,16 @@
+RECREATE Layoutrule product_detail_page_layout__c.hide_nondevice_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('Not(Includes(product_category__v, Picklist.product_category__v.pharmaceutical_product__v)) && Not(Includes(product_category__v, Picklist.product_category__v.biologics__v)) && Not(Includes(product_category__v, Picklist.product_category__v.vaccine__v)) && Not(Includes(product_category__v, Picklist.product_category__v.cosmetic__v)) && Not(Includes(product_category__v, Picklist.product_category__v.supplements__v)) && Not(Includes(product_category__v, Picklist.product_category__v.generic__v))'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('generic_name__v',
+      'scientific_name__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Non-Device Fields'),
+   order(100)
+);

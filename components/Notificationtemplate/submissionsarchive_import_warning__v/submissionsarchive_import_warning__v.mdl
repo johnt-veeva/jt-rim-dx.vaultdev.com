@@ -1,0 +1,13 @@
+RECREATE Notificationtemplate submissionsarchive_import_warning__v (
+   label('SubmissionsArchive Import Warning'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('SubmissionsArchive import complete with warnings.'),
+   notification('Submission ${submission__v} completed importing with warnings and is available for viewing. Please refer to your email for details.'),
+   email_body('<p>The import of Submission ${submission__v} for Application ${application__v} completed with the following warnings:</p>
+<p><BLOCKQUOTE>${dynamicMessage}</BLOCKQUOTE></p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

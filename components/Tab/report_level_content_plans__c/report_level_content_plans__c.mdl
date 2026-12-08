@@ -1,0 +1,15 @@
+RECREATE Tab report_level_content_plans__c (
+   active(true),
+   all_view_label('All Report Level Content Plans'),
+   enable_global_search(false),
+   filter_criteria('[{"filter":"parent__v:"}]'),
+   global_search_placeholder(''),
+   label('Report Level Content Plans'),
+   modal_create_record(false),
+   my_view_label('My Report Level Content Plans'),
+   object_type('Objecttype.edl__v.report_level_plan_clinical_study__v,report_level_plan_nonclinical_study__v,report__v'),
+   order(6800),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Report Level Content Plans')
+);

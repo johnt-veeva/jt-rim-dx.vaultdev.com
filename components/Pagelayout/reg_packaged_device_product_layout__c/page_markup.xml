@@ -1,0 +1,31 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.registered_packaged_medicinal_product__v.packaged_device_product__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="registration__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="smallest_salable_unit__v" />
+            <vault:field reference="regulatory_objective__v" />
+            <vault:field reference="use_for_udi__v" />
+            <vault:field reference="udi_publish_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Marketing Details" name="marketing_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="marketing_status__v" />
+            <vault:field reference="marketing_start_date__v" />
+            <vault:field reference="marketing_stop_date__v" />
+            <vault:field reference="marketing_authorization_number__v" />
+            <vault:field reference="authorization_status_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

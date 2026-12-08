@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Three-Columns">
+    <vault:chart name="submission_status__c" label="Submission Status" type="column" featured="true" report="Report.binder_documents__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Section Number" yaxislabel="Record Count (Document)" stacking="normal" />
+        <vault:series metric="RecordCount.documents____binder_section__v">
+            <vault:grouping key="binder_section.bndr_section_number__v" value="" />
+            <vault:grouping key="documents____binder_section__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="all_modules__c" label="All Modules" type="pie" featured="false" report="Report.binder_documents__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount.documents____binder_section__v">
+            <vault:grouping key="documents____binder_section__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="module_3__c" label="Module 3" type="pie" featured="false" report="Report.binder_documents_module_3__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount.documents____binder_section__v">
+            <vault:grouping key="documents____binder_section__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="module_1__c" label="Module 1" type="pie" featured="false" report="Report.binder_documents_module_1__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount.documents____binder_section__v">
+            <vault:grouping key="documents____binder_section__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="module_4__c" label="Module 4" type="pie" featured="false" report="Report.binder_documents_module_4__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount.documents____binder_section__v">
+            <vault:grouping key="documents____binder_section__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="module_2__c" label="Module 2" type="pie" featured="false" report="Report.binder_documents_module_2__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount.documents____binder_section__v">
+            <vault:grouping key="documents____binder_section__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="module_5__c" label="Module 5" type="pie" featured="false" report="Report.binder_documents_module_5__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount.documents____binder_section__v">
+            <vault:grouping key="documents____binder_section__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+</vault:dashboard>

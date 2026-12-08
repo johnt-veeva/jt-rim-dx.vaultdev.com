@@ -1,0 +1,40 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_ingredient_master_file__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="pds_admin_ingredient_manufacturer__v" />
+            <vault:field reference="idmp_attachment__v" />
+            <vault:field reference="attached_document__v" />
+            <vault:field reference="file_type__v" />
+            <vault:field reference="file_type_term__v" />
+            <vault:field reference="file_type_term_text__v" />
+            <vault:field reference="file_type_code__v" />
+            <vault:field reference="file_type_code_text__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="file_identifier_type__v" />
+            <vault:field reference="file_identifier_type_term__v" />
+            <vault:field reference="file_identifier_type_term_text__v" />
+            <vault:field reference="file_identifier_type_code__v" />
+            <vault:field reference="file_identifier_type_code_text__v" />
+            <vault:field reference="file_identifier__v" />
+            <vault:field reference="file_identifier_text__v" />
+            <vault:field reference="submission_date__v" />
+            <vault:field reference="submission_date_text__v" />
+            <vault:field reference="date_of_last_update__v" />
+            <vault:field reference="date_of_last_update_text__v" />
+            <vault:field reference="master_file_holder__v" />
+            <vault:field reference="idmp_admin_product_ingredient_element__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

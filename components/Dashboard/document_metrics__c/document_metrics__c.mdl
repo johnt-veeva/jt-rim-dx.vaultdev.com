@@ -1,0 +1,10 @@
+RECREATE Dashboard document_metrics__c (
+   active(true),
+   label('Document Metrics'),
+   description(),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

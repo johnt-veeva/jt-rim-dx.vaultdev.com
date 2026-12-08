@@ -1,0 +1,292 @@
+RECREATE Objectlifecycle commitment_lifecycle__c (
+   label('Commitment Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.planned_state__c'),
+   description('State change lifecycle for commitments'),
+   Objectlifecyclestate active_state__c(
+      label('Active'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Active; not used'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate completed_state__c(
+      label('Completed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Complete state indicating the commitment is fulfilled.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate delayed_state__c(
+      label('Delayed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('State indicating that the commitment is behind schedule.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__c(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description('Inactive; not used'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate ongoing_state__c(
+      label('Ongoing'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('State indicating commitment is in-progress.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate planned_state__c(
+      label('Planned'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Initial state indicating that the commitment is planned or pending.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate submitted_state__c(
+      label('Submitted'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('State indicating that the study has finished and the study report has been submitted.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate withdrawn_state__c(
+      label('Withdrawn'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('State indicating that either the applicant has ended the commitment before completion or the commitment is no longer needed.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentrycriterion completed_state__c.entrycriteria10__c(
+      rule(@Objectlifecyclestateentrycriterion.completed_state__c.entrycriteria10__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentrycriterion ongoing_state__c.entrycriteria19__c(
+      rule(@Objectlifecyclestateentrycriterion.ongoing_state__c.entrycriteria19__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentrycriterion submitted_state__c.entrycriteria22__c(
+      rule(@Objectlifecyclestateentrycriterion.submitted_state__c.entrycriteria22__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction completed_state__c.change_state_to_open_useraction__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.completed_state__c.change_state_to_open_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction completed_state__c.change_state_to_ongoing_useraction3__c(
+      label('Change State to Ongoing'),
+      rule(@Objectlifecyclestateuseraction.completed_state__c.change_state_to_ongoing_useraction3__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction completed_state__c.change_state_to_submitted_useraction3__c(
+      label('Change State to Submitted'),
+      rule(@Objectlifecyclestateuseraction.completed_state__c.change_state_to_submitted_useraction3__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction delayed_state__c.change_state_to_ongoing_useraction2__c(
+      label('Change State to Ongoing'),
+      rule(@Objectlifecyclestateuseraction.delayed_state__c.change_state_to_ongoing_useraction2__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction delayed_state__c.change_state_to_planned_useraction13__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.delayed_state__c.change_state_to_planned_useraction13__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction delayed_state__c.change_state_to_submitted_useraction2__c(
+      label('Change State to Submitted'),
+      rule(@Objectlifecyclestateuseraction.delayed_state__c.change_state_to_submitted_useraction2__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction delayed_state__c.change_state_to_completed_useraction4__c(
+      label('Change State to Completed'),
+      rule(@Objectlifecyclestateuseraction.delayed_state__c.change_state_to_completed_useraction4__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction delayed_state__c.change_state_to_withdrawn_useraction10__c(
+      label('Change State to Withdrawn'),
+      rule(@Objectlifecyclestateuseraction.delayed_state__c.change_state_to_withdrawn_useraction10__c.rule.xml),
+      order(1004)
+   ),
+   Objectlifecyclestateuseraction ongoing_state__c.change_state_to_submitted_useraction1__c(
+      label('Change State to Submitted'),
+      rule(@Objectlifecyclestateuseraction.ongoing_state__c.change_state_to_submitted_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction ongoing_state__c.change_state_to_delayed_useraction__c(
+      label('Change State to Delayed'),
+      rule(@Objectlifecyclestateuseraction.ongoing_state__c.change_state_to_delayed_useraction__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction ongoing_state__c.change_state_to_closed_useraction__c(
+      label('Change State to Completed'),
+      rule(@Objectlifecyclestateuseraction.ongoing_state__c.change_state_to_closed_useraction__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction ongoing_state__c.change_state_to_planned_useraction12__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.ongoing_state__c.change_state_to_planned_useraction12__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction ongoing_state__c.change_state_to_withdrawn_useraction8__c(
+      label('Change State to Withdrawn'),
+      rule(@Objectlifecyclestateuseraction.ongoing_state__c.change_state_to_withdrawn_useraction8__c.rule.xml),
+      order(1004)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_ongoing_useraction__c(
+      label('Change State to Ongoing'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_ongoing_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_submitted_useraction__c(
+      label('Change State to Submitted'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_submitted_useraction__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_closed_useraction1__c(
+      label('Change State to Completed'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_closed_useraction1__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_withdrawn_useraction2__c(
+      label('Change State to Withdrawn'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_withdrawn_useraction2__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction submitted_state__c.change_state_to_completed_useraction3__c(
+      label('Change State to Completed'),
+      rule(@Objectlifecyclestateuseraction.submitted_state__c.change_state_to_completed_useraction3__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction submitted_state__c.change_state_to_withdrawn_useraction9__c(
+      label('Change State to Withdrawn'),
+      rule(@Objectlifecyclestateuseraction.submitted_state__c.change_state_to_withdrawn_useraction9__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction withdrawn_state__c.change_state_to_ongoing_useraction4__c(
+      label('Change State to Ongoing'),
+      rule(@Objectlifecyclestateuseraction.withdrawn_state__c.change_state_to_ongoing_useraction4__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction withdrawn_state__c.change_state_to_planned_useraction14__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.withdrawn_state__c.change_state_to_planned_useraction14__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.completed_state__c',
+         'Objectlifecyclestate.delayed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.submitted_state__c',
+         'Objectlifecyclestate.withdrawn_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.completed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.completed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.completed_state__c',
+         'Objectlifecyclestate.delayed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.submitted_state__c',
+         'Objectlifecyclestate.withdrawn_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.completed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.completed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.completed_state__c',
+         'Objectlifecyclestate.delayed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.submitted_state__c',
+         'Objectlifecyclestate.withdrawn_state__c'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

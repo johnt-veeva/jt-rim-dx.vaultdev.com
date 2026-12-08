@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="Custom" customActionKey="where_submitted_report__c" label="Where Used in Content Plan Report" publicKey="a1569957792442__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="in">
+            <expression operator="field" type="string">
+                <value>Document.subtype__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>regulatory__c.correspondence__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="Custom" customActionKey="correspondence_with_commitments_report__c" label="Correspondence with Commitments Report" publicKey="a1614432281256__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="Custom" customActionKey="correspondence_with_haq_report__c" label="Correspondence with HAQ Report" publicKey="a16144322812561__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

@@ -1,0 +1,2662 @@
+RECREATE Messagegroup sa_viewer_ectd_40_keyword__v (
+   label('SA Viewer eCTD 4.0 Keyword'),
+   active(true),
+   Message 100000155532__v(
+      label(),
+      active(true),
+      default_value('Summary of Product Characteristics'),
+      system_managed(true)
+   ),
+   Message 100000155533__v(
+      label(),
+      active(true),
+      default_value('Annex II'),
+      system_managed(true)
+   ),
+   Message 100000155534__v(
+      label(),
+      active(true),
+      default_value('Outer Packaging'),
+      system_managed(true)
+   ),
+   Message 100000155535__v(
+      label(),
+      active(true),
+      default_value('Labelling'),
+      system_managed(true)
+   ),
+   Message 100000155536__v(
+      label(),
+      active(true),
+      default_value('Immediate Packaging'),
+      system_managed(true)
+   ),
+   Message 100000155537__v(
+      label(),
+      active(true),
+      default_value('Other Product Information'),
+      system_managed(true)
+   ),
+   Message 100000155538__v(
+      label(),
+      active(true),
+      default_value('Package Leaflet'),
+      system_managed(true)
+   ),
+   Message 100000155539__v(
+      label(),
+      active(true),
+      default_value('Combined File of all Documents'),
+      system_managed(true)
+   ),
+   Message 100000155540__v(
+      label(),
+      active(true),
+      default_value('Mock ups'),
+      system_managed(true)
+   ),
+   Message 100000155541__v(
+      label(),
+      active(true),
+      default_value('Appendix V'),
+      system_managed(true)
+   ),
+   Message 200000004984__v(
+      label(),
+      active(true),
+      default_value('Confidential'),
+      system_managed(true)
+   ),
+   Message 200000004985__v(
+      label(),
+      active(true),
+      default_value('Public'),
+      system_managed(true)
+   ),
+   Message 200000004986__v(
+      label(),
+      active(true),
+      default_value('Restricted'),
+      system_managed(true)
+   ),
+   Message 200000012457__v(
+      label(),
+      active(true),
+      default_value('Analysis'),
+      system_managed(true)
+   ),
+   Message 200000012458__v(
+      label(),
+      active(true),
+      default_value('Article'),
+      system_managed(true)
+   ),
+   Message 200000012459__v(
+      label(),
+      active(true),
+      default_value('Certificate'),
+      system_managed(true)
+   ),
+   Message 200000012460__v(
+      label(),
+      active(true),
+      default_value('Cytology report'),
+      system_managed(true)
+   ),
+   Message 200000012461__v(
+      label(),
+      active(true),
+      default_value('Echocardiogram'),
+      system_managed(true)
+   ),
+   Message 200000012462__v(
+      label(),
+      active(true),
+      default_value('Histopathology report'),
+      system_managed(true)
+   ),
+   Message 200000012463__v(
+      label(),
+      active(true),
+      default_value('Labeling Materials'),
+      system_managed(true)
+   ),
+   Message 200000012464__v(
+      label(),
+      active(true),
+      default_value('Laboratory Report'),
+      system_managed(true)
+   ),
+   Message 200000012465__v(
+      label(),
+      active(true),
+      default_value('Letter'),
+      system_managed(true)
+   ),
+   Message 200000012466__v(
+      label(),
+      active(true),
+      default_value('Medical Records'),
+      system_managed(true)
+   ),
+   Message 200000012467__v(
+      label(),
+      active(true),
+      default_value('Necropsy report'),
+      system_managed(true)
+   ),
+   Message 200000012468__v(
+      label(),
+      active(true),
+      default_value('Other'),
+      system_managed(true)
+   ),
+   Message 200000012469__v(
+      label(),
+      active(true),
+      default_value('Photograph'),
+      system_managed(true)
+   ),
+   Message 200000012470__v(
+      label(),
+      active(true),
+      default_value('Product Label'),
+      system_managed(true)
+   ),
+   Message 200000012471__v(
+      label(),
+      active(true),
+      default_value('QA Report'),
+      system_managed(true)
+   ),
+   Message 200000012472__v(
+      label(),
+      active(true),
+      default_value('Radiographs'),
+      system_managed(true)
+   ),
+   Message 200000012473__v(
+      label(),
+      active(true),
+      default_value('Record'),
+      system_managed(true)
+   ),
+   Message 200000012474__v(
+      label(),
+      active(true),
+      default_value('Sonogram'),
+      system_managed(true)
+   ),
+   Message 200000012475__v(
+      label(),
+      active(true),
+      default_value('Specification'),
+      system_managed(true)
+   ),
+   Message 200000012476__v(
+      label(),
+      active(true),
+      default_value('Computer Tomography'),
+      system_managed(true)
+   ),
+   Message 200000012477__v(
+      label(),
+      active(true),
+      default_value('Investigation report'),
+      system_managed(true)
+   ),
+   Message 200000012478__v(
+      label(),
+      active(true),
+      default_value('Magnetic Resonance Imaging'),
+      system_managed(true)
+   ),
+   Message 200000012479__v(
+      label(),
+      active(true),
+      default_value('Multiple document types'),
+      system_managed(true)
+   ),
+   Message 200000012480__v(
+      label(),
+      active(true),
+      default_value('Promotional Material'),
+      system_managed(true)
+   ),
+   Message 200000017121__v(
+      label(),
+      active(true),
+      default_value('Package Leaflet and Labelling'),
+      system_managed(true)
+   ),
+   Message 200000027914__v(
+      label(),
+      active(true),
+      default_value('Specimens'),
+      system_managed(true)
+   ),
+   Message 200000027915__v(
+      label(),
+      active(true),
+      default_value('List of all authorised presentations (Annex A)'),
+      system_managed(true)
+   ),
+   Message 200000027916__v(
+      label(),
+      active(true),
+      default_value('Restrictions posed by Member States (Annex 127a)'),
+      system_managed(true)
+   ),
+   Message 200000051362__v(
+      label(),
+      active(true),
+      default_value('Application Form'),
+      system_managed(true)
+   ),
+   Message 200000051363__v(
+      label(),
+      active(true),
+      default_value('Tracking Table'),
+      system_managed(true)
+   ),
+   Message 200000051364__v(
+      label(),
+      active(true),
+      default_value('Application Form Annexes'),
+      system_managed(true)
+   ),
+   Message 200000051920__v(
+      label(),
+      active(true),
+      default_value('Response'),
+      system_managed(true)
+   ),
+   Message 200000051921__v(
+      label(),
+      active(true),
+      default_value('Additional data'),
+      system_managed(true)
+   ),
+   Message 200000058832__v(
+      label(),
+      active(true),
+      default_value('Report on Consultation Patient Target Group'),
+      system_managed(true)
+   ),
+   Message ich_document_type_10__v(
+      label(),
+      active(true),
+      default_value('Patient Batch List'),
+      system_managed(true)
+   ),
+   Message ich_document_type_11__v(
+      label(),
+      active(true),
+      default_value('Randomization Scheme'),
+      system_managed(true)
+   ),
+   Message ich_document_type_12__v(
+      label(),
+      active(true),
+      default_value('Audit Certificates Report'),
+      system_managed(true)
+   ),
+   Message ich_document_type_13__v(
+      label(),
+      active(true),
+      default_value('Statistical Methods and Interim Analysis Plan'),
+      system_managed(true)
+   ),
+   Message ich_document_type_14__v(
+      label(),
+      active(true),
+      default_value('Inter-Laboratory Standardization Methods and Quality Assurance'),
+      system_managed(true)
+   ),
+   Message ich_document_type_15__v(
+      label(),
+      active(true),
+      default_value('Study-Based Publications'),
+      system_managed(true)
+   ),
+   Message ich_document_type_16__v(
+      label(),
+      active(true),
+      default_value('Referenced Publications'),
+      system_managed(true)
+   ),
+   Message ich_document_type_17__v(
+      label(),
+      active(true),
+      default_value('Discontinued Patients'),
+      system_managed(true)
+   ),
+   Message ich_document_type_18__v(
+      label(),
+      active(true),
+      default_value('Protocol Deviations'),
+      system_managed(true)
+   ),
+   Message ich_document_type_19__v(
+      label(),
+      active(true),
+      default_value('Patients Excluded from Efficacy Analysis'),
+      system_managed(true)
+   ),
+   Message ich_document_type_1__v(
+      label(),
+      active(true),
+      default_value('Preclinical Study Report'),
+      system_managed(true)
+   ),
+   Message ich_document_type_20__v(
+      label(),
+      active(true),
+      default_value('Demographic Data'),
+      system_managed(true)
+   ),
+   Message ich_document_type_21__v(
+      label(),
+      active(true),
+      default_value('Compliance and Drug Concentration Data'),
+      system_managed(true)
+   ),
+   Message ich_document_type_22__v(
+      label(),
+      active(true),
+      default_value('Individual Efficacy Response Data'),
+      system_managed(true)
+   ),
+   Message ich_document_type_23__v(
+      label(),
+      active(true),
+      default_value('Adverse Event Listings'),
+      system_managed(true)
+   ),
+   Message ich_document_type_24__v(
+      label(),
+      active(true),
+      default_value('Individual Laboratory Measurements by Patient'),
+      system_managed(true)
+   ),
+   Message ich_document_type_25__v(
+      label(),
+      active(true),
+      default_value('Case Report Forms'),
+      system_managed(true)
+   ),
+   Message ich_document_type_26__v(
+      label(),
+      active(true),
+      default_value('Available on Request'),
+      system_managed(true)
+   ),
+   Message ich_document_type_27__v(
+      label(),
+      active(true),
+      default_value('Assay Validation'),
+      system_managed(true)
+   ),
+   Message ich_document_type_28__v(
+      label(),
+      active(true),
+      default_value('Biomarkers'),
+      system_managed(true)
+   ),
+   Message ich_document_type_29__v(
+      label(),
+      active(true),
+      default_value('Data Monitoring Review Committees'),
+      system_managed(true)
+   ),
+   Message ich_document_type_2__v(
+      label(),
+      active(true),
+      default_value('Legacy Clinical Study Report'),
+      system_managed(true)
+   ),
+   Message ich_document_type_30__v(
+      label(),
+      active(true),
+      default_value('Device Information'),
+      system_managed(true)
+   ),
+   Message ich_document_type_31__v(
+      label(),
+      active(true),
+      default_value('Diagnostic Tests'),
+      system_managed(true)
+   ),
+   Message ich_document_type_32__v(
+      label(),
+      active(true),
+      default_value('Gene Therapy'),
+      system_managed(true)
+   ),
+   Message ich_document_type_33__v(
+      label(),
+      active(true),
+      default_value('Patient-Reported Outcomes'),
+      system_managed(true)
+   ),
+   Message ich_document_type_34__v(
+      label(),
+      active(true),
+      default_value('Pharmacodynamics'),
+      system_managed(true)
+   ),
+   Message ich_document_type_35__v(
+      label(),
+      active(true),
+      default_value('Pharmacogenomics'),
+      system_managed(true)
+   ),
+   Message ich_document_type_36__v(
+      label(),
+      active(true),
+      default_value('Pharmacokinetics'),
+      system_managed(true)
+   ),
+   Message ich_document_type_37__v(
+      label(),
+      active(true),
+      default_value('Quality of Life'),
+      system_managed(true)
+   ),
+   Message ich_document_type_38__v(
+      label(),
+      active(true),
+      default_value('Stem Cells'),
+      system_managed(true)
+   ),
+   Message ich_document_type_39__v(
+      label(),
+      active(true),
+      default_value('Abuse Liability'),
+      system_managed(true)
+   ),
+   Message ich_document_type_3__v(
+      label(),
+      active(true),
+      default_value('Synopsis'),
+      system_managed(true)
+   ),
+   Message ich_document_type_40__v(
+      label(),
+      active(true),
+      default_value('Antibody'),
+      system_managed(true)
+   ),
+   Message ich_document_type_41__v(
+      label(),
+      active(true),
+      default_value('Healthcare Utilization'),
+      system_managed(true)
+   ),
+   Message ich_document_type_42__v(
+      label(),
+      active(true),
+      default_value('Other Unspecified Data'),
+      system_managed(true)
+   ),
+   Message ich_document_type_43__v(
+      label(),
+      active(true),
+      default_value('PK/PD Relationship'),
+      system_managed(true)
+   ),
+   Message ich_document_type_44__v(
+      label(),
+      active(true),
+      default_value('Specialty Report'),
+      system_managed(true)
+   ),
+   Message ich_document_type_45__v(
+      label(),
+      active(true),
+      default_value('BIMO'),
+      system_managed(true)
+   ),
+   Message ich_document_type_46__v(
+      label(),
+      active(true),
+      default_value('Foreign Clinical Studies (Non-IND)'),
+      system_managed(true)
+   ),
+   Message ich_document_type_47__v(
+      label(),
+      active(true),
+      default_value('Legacy Data Tabulation Dataset'),
+      system_managed(true)
+   ),
+   Message ich_document_type_48__v(
+      label(),
+      active(true),
+      default_value('Data Tabulation Definition'),
+      system_managed(true)
+   ),
+   Message ich_document_type_49__v(
+      label(),
+      active(true),
+      default_value('Data Listing Dataset'),
+      system_managed(true)
+   ),
+   Message ich_document_type_4__v(
+      label(),
+      active(true),
+      default_value('Study Report Body'),
+      system_managed(true)
+   ),
+   Message ich_document_type_50__v(
+      label(),
+      active(true),
+      default_value('Data Listing Definition'),
+      system_managed(true)
+   ),
+   Message ich_document_type_51__v(
+      label(),
+      active(true),
+      default_value('Legacy Analysis Dataset'),
+      system_managed(true)
+   ),
+   Message ich_document_type_52__v(
+      label(),
+      active(true),
+      default_value('Analysis Program'),
+      system_managed(true)
+   ),
+   Message ich_document_type_53__v(
+      label(),
+      active(true),
+      default_value('Analysis Data Definition'),
+      system_managed(true)
+   ),
+   Message ich_document_type_54__v(
+      label(),
+      active(true),
+      default_value('Annotated CRF'),
+      system_managed(true)
+   ),
+   Message ich_document_type_55__v(
+      label(),
+      active(true),
+      default_value('ECG'),
+      system_managed(true)
+   ),
+   Message ich_document_type_56__v(
+      label(),
+      active(true),
+      default_value('Image'),
+      system_managed(true)
+   ),
+   Message ich_document_type_57__v(
+      label(),
+      active(true),
+      default_value('Subject Profiles'),
+      system_managed(true)
+   ),
+   Message ich_document_type_58__v(
+      label(),
+      active(true),
+      default_value('Safety Report'),
+      system_managed(true)
+   ),
+   Message ich_document_type_59__v(
+      label(),
+      active(true),
+      default_value('Antibacterial'),
+      system_managed(true)
+   ),
+   Message ich_document_type_5__v(
+      label(),
+      active(true),
+      default_value('Protocol or Amendment'),
+      system_managed(true)
+   ),
+   Message ich_document_type_60__v(
+      label(),
+      active(true),
+      default_value('Special Pathogen'),
+      system_managed(true)
+   ),
+   Message ich_document_type_61__v(
+      label(),
+      active(true),
+      default_value('Antiviral'),
+      system_managed(true)
+   ),
+   Message ich_document_type_62__v(
+      label(),
+      active(true),
+      default_value('Integrated Summary of Safety'),
+      system_managed(true)
+   ),
+   Message ich_document_type_63__v(
+      label(),
+      active(true),
+      default_value('Integrated Summary of Efficacy'),
+      system_managed(true)
+   ),
+   Message ich_document_type_64__v(
+      label(),
+      active(true),
+      default_value('PM Description'),
+      system_managed(true)
+   ),
+   Message ich_document_type_66__v(
+      label(),
+      active(true),
+      default_value('Study Data Reviewer''s Guide'),
+      system_managed(true)
+   ),
+   Message ich_document_type_67__v(
+      label(),
+      active(true),
+      default_value('Analysis Data Reviewer''s Guide'),
+      system_managed(true)
+   ),
+   Message ich_document_type_68__v(
+      label(),
+      active(true),
+      default_value('Human Factors Validation Protocol'),
+      system_managed(true)
+   ),
+   Message ich_document_type_69__v(
+      label(),
+      active(true),
+      default_value('Human Factors Validation Report'),
+      system_managed(true)
+   ),
+   Message ich_document_type_6__v(
+      label(),
+      active(true),
+      default_value('Sample Case Report Form'),
+      system_managed(true)
+   ),
+   Message ich_document_type_70__v(
+      label(),
+      active(true),
+      default_value('Human Factors Validation Other'),
+      system_managed(true)
+   ),
+   Message ich_document_type_71__v(
+      label(),
+      active(true),
+      default_value('SDTM Dataset'),
+      system_managed(true)
+   ),
+   Message ich_document_type_72__v(
+      label(),
+      active(true),
+      default_value('SEND Dataset'),
+      system_managed(true)
+   ),
+   Message ich_document_type_73__v(
+      label(),
+      active(true),
+      default_value('ADAM Dataset'),
+      system_managed(true)
+   ),
+   Message ich_document_type_74__v(
+      label(),
+      active(true),
+      default_value('Other CSR Information'),
+      system_managed(true)
+   ),
+   Message ich_document_type_75__v(
+      label(),
+      active(true),
+      default_value('Hepatic Impairment Study'),
+      system_managed(true)
+   ),
+   Message ich_document_type_76__v(
+      label(),
+      active(true),
+      default_value('Renal Impairment Study'),
+      system_managed(true)
+   ),
+   Message ich_document_type_77__v(
+      label(),
+      active(true),
+      default_value('Drug-Drug Interaction Study'),
+      system_managed(true)
+   ),
+   Message ich_document_type_78__v(
+      label(),
+      active(true),
+      default_value('Mass Balance Study'),
+      system_managed(true)
+   ),
+   Message ich_document_type_79__v(
+      label(),
+      active(true),
+      default_value('Population PK Report'),
+      system_managed(true)
+   ),
+   Message ich_document_type_7__v(
+      label(),
+      active(true),
+      default_value('IEC/IRB Consent Form List'),
+      system_managed(true)
+   ),
+   Message ich_document_type_80__v(
+      label(),
+      active(true),
+      default_value('Population PK/PD Report'),
+      system_managed(true)
+   ),
+   Message ich_document_type_81__v(
+      label(),
+      active(true),
+      default_value('PBPK Report'),
+      system_managed(true)
+   ),
+   Message ich_document_type_82__v(
+      label(),
+      active(true),
+      default_value('PBBM Report'),
+      system_managed(true)
+   ),
+   Message ich_document_type_83__v(
+      label(),
+      active(true),
+      default_value('QSP Report'),
+      system_managed(true)
+   ),
+   Message ich_document_type_84__v(
+      label(),
+      active(true),
+      default_value('CP General'),
+      system_managed(true)
+   ),
+   Message ich_document_type_85__v(
+      label(),
+      active(true),
+      default_value('QT Clinical Study'),
+      system_managed(true)
+   ),
+   Message ich_document_type_86__v(
+      label(),
+      active(true),
+      default_value('QT In Vitro Study'),
+      system_managed(true)
+   ),
+   Message ich_document_type_87__v(
+      label(),
+      active(true),
+      default_value('PD In Vivo Study'),
+      system_managed(true)
+   ),
+   Message ich_document_type_88__v(
+      label(),
+      active(true),
+      default_value('PD In Vitro Study'),
+      system_managed(true)
+   ),
+   Message ich_document_type_89__v(
+      label(),
+      active(true),
+      default_value('Integrated Summary of Clinical Pharmacology'),
+      system_managed(true)
+   ),
+   Message ich_document_type_8__v(
+      label(),
+      active(true),
+      default_value('Investigator Site Description'),
+      system_managed(true)
+   ),
+   Message ich_document_type_90__v(
+      label(),
+      active(true),
+      default_value('Integrated Summary of Immunogenicity'),
+      system_managed(true)
+   ),
+   Message ich_document_type_91__v(
+      label(),
+      active(true),
+      default_value('Weight of Evidence'),
+      system_managed(true)
+   ),
+   Message ich_document_type_92__v(
+      label(),
+      active(true),
+      default_value('Animal Rule Efficacy'),
+      system_managed(true)
+   ),
+   Message ich_document_type_93__v(
+      label(),
+      active(true),
+      default_value('Animal Rule Natural History'),
+      system_managed(true)
+   ),
+   Message ich_document_type_94__v(
+      label(),
+      active(true),
+      default_value('Non-Standard Safety Study'),
+      system_managed(true)
+   ),
+   Message ich_document_type_9__v(
+      label(),
+      active(true),
+      default_value('Investigator Signatures'),
+      system_managed(true)
+   ),
+   Message ich_duration_1__v(
+      label(),
+      active(true),
+      default_value('Short'),
+      system_managed(true)
+   ),
+   Message ich_duration_2__v(
+      label(),
+      active(true),
+      default_value('Medium'),
+      system_managed(true)
+   ),
+   Message ich_duration_3__v(
+      label(),
+      active(true),
+      default_value('Long'),
+      system_managed(true)
+   ),
+   Message ich_route_1__v(
+      label(),
+      active(true),
+      default_value('Oral'),
+      system_managed(true)
+   ),
+   Message ich_route_2__v(
+      label(),
+      active(true),
+      default_value('Intravenous'),
+      system_managed(true)
+   ),
+   Message ich_route_3__v(
+      label(),
+      active(true),
+      default_value('Intramuscular'),
+      system_managed(true)
+   ),
+   Message ich_route_4__v(
+      label(),
+      active(true),
+      default_value('Intraperitoneal'),
+      system_managed(true)
+   ),
+   Message ich_route_5__v(
+      label(),
+      active(true),
+      default_value('Subcutaneous'),
+      system_managed(true)
+   ),
+   Message ich_route_6__v(
+      label(),
+      active(true),
+      default_value('Inhalation'),
+      system_managed(true)
+   ),
+   Message ich_route_7__v(
+      label(),
+      active(true),
+      default_value('Topical'),
+      system_managed(true)
+   ),
+   Message ich_route_8__v(
+      label(),
+      active(true),
+      default_value('Other Route of Administration'),
+      system_managed(true)
+   ),
+   Message ich_species_1__v(
+      label(),
+      active(true),
+      default_value('Mouse'),
+      system_managed(true)
+   ),
+   Message ich_species_2__v(
+      label(),
+      active(true),
+      default_value('Rat'),
+      system_managed(true)
+   ),
+   Message ich_species_3__v(
+      label(),
+      active(true),
+      default_value('Hamster'),
+      system_managed(true)
+   ),
+   Message ich_species_4__v(
+      label(),
+      active(true),
+      default_value('Other Rodent'),
+      system_managed(true)
+   ),
+   Message ich_species_5__v(
+      label(),
+      active(true),
+      default_value('Rabbit'),
+      system_managed(true)
+   ),
+   Message ich_species_6__v(
+      label(),
+      active(true),
+      default_value('Dog'),
+      system_managed(true)
+   ),
+   Message ich_species_7__v(
+      label(),
+      active(true),
+      default_value('Non-Human Primate'),
+      system_managed(true)
+   ),
+   Message ich_species_8__v(
+      label(),
+      active(true),
+      default_value('Other Non-Rodent Mammal'),
+      system_managed(true)
+   ),
+   Message ich_species_9__v(
+      label(),
+      active(true),
+      default_value('Non-Mammals'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_10__v(
+      label(),
+      active(true),
+      default_value('10'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_11__v(
+      label(),
+      active(true),
+      default_value('11'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_12__v(
+      label(),
+      active(true),
+      default_value('12'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_13__v(
+      label(),
+      active(true),
+      default_value('13'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_14__v(
+      label(),
+      active(true),
+      default_value('14'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_15__v(
+      label(),
+      active(true),
+      default_value('15'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_16__v(
+      label(),
+      active(true),
+      default_value('16'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_17__v(
+      label(),
+      active(true),
+      default_value('17'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_18__v(
+      label(),
+      active(true),
+      default_value('18'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_19__v(
+      label(),
+      active(true),
+      default_value('19'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_1__v(
+      label(),
+      active(true),
+      default_value('1'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_20__v(
+      label(),
+      active(true),
+      default_value('20'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_21__v(
+      label(),
+      active(true),
+      default_value('21'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_22__v(
+      label(),
+      active(true),
+      default_value('22'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_23__v(
+      label(),
+      active(true),
+      default_value('23'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_24__v(
+      label(),
+      active(true),
+      default_value('24'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_25__v(
+      label(),
+      active(true),
+      default_value('25'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_26__v(
+      label(),
+      active(true),
+      default_value('26'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_27__v(
+      label(),
+      active(true),
+      default_value('27'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_28__v(
+      label(),
+      active(true),
+      default_value('28'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_29__v(
+      label(),
+      active(true),
+      default_value('29'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_2__v(
+      label(),
+      active(true),
+      default_value('2'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_30__v(
+      label(),
+      active(true),
+      default_value('30'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_31__v(
+      label(),
+      active(true),
+      default_value('31'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_32__v(
+      label(),
+      active(true),
+      default_value('32'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_33__v(
+      label(),
+      active(true),
+      default_value('33'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_34__v(
+      label(),
+      active(true),
+      default_value('34'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_35__v(
+      label(),
+      active(true),
+      default_value('35'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_36__v(
+      label(),
+      active(true),
+      default_value('36'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_37__v(
+      label(),
+      active(true),
+      default_value('37'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_38__v(
+      label(),
+      active(true),
+      default_value('38'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_39__v(
+      label(),
+      active(true),
+      default_value('39'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_3__v(
+      label(),
+      active(true),
+      default_value('3'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_40__v(
+      label(),
+      active(true),
+      default_value('40'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_41__v(
+      label(),
+      active(true),
+      default_value('41'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_42__v(
+      label(),
+      active(true),
+      default_value('42'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_43__v(
+      label(),
+      active(true),
+      default_value('43'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_44__v(
+      label(),
+      active(true),
+      default_value('44'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_45__v(
+      label(),
+      active(true),
+      default_value('45'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_46__v(
+      label(),
+      active(true),
+      default_value('46'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_47__v(
+      label(),
+      active(true),
+      default_value('47'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_48__v(
+      label(),
+      active(true),
+      default_value('48'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_49__v(
+      label(),
+      active(true),
+      default_value('49'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_4__v(
+      label(),
+      active(true),
+      default_value('4'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_50__v(
+      label(),
+      active(true),
+      default_value('50'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_51__v(
+      label(),
+      active(true),
+      default_value('51'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_52__v(
+      label(),
+      active(true),
+      default_value('52'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_53__v(
+      label(),
+      active(true),
+      default_value('53'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_54__v(
+      label(),
+      active(true),
+      default_value('54'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_55__v(
+      label(),
+      active(true),
+      default_value('55'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_56__v(
+      label(),
+      active(true),
+      default_value('56'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_57__v(
+      label(),
+      active(true),
+      default_value('57'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_58__v(
+      label(),
+      active(true),
+      default_value('58'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_59__v(
+      label(),
+      active(true),
+      default_value('59'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_5__v(
+      label(),
+      active(true),
+      default_value('5'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_60__v(
+      label(),
+      active(true),
+      default_value('60'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_61__v(
+      label(),
+      active(true),
+      default_value('61'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_62__v(
+      label(),
+      active(true),
+      default_value('62'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_63__v(
+      label(),
+      active(true),
+      default_value('63'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_64__v(
+      label(),
+      active(true),
+      default_value('64'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_65__v(
+      label(),
+      active(true),
+      default_value('65'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_66__v(
+      label(),
+      active(true),
+      default_value('66'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_67__v(
+      label(),
+      active(true),
+      default_value('67'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_68__v(
+      label(),
+      active(true),
+      default_value('68'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_69__v(
+      label(),
+      active(true),
+      default_value('69'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_6__v(
+      label(),
+      active(true),
+      default_value('6'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_70__v(
+      label(),
+      active(true),
+      default_value('70'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_71__v(
+      label(),
+      active(true),
+      default_value('71'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_72__v(
+      label(),
+      active(true),
+      default_value('72'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_73__v(
+      label(),
+      active(true),
+      default_value('73'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_74__v(
+      label(),
+      active(true),
+      default_value('74'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_75__v(
+      label(),
+      active(true),
+      default_value('75'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_76__v(
+      label(),
+      active(true),
+      default_value('76'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_77__v(
+      label(),
+      active(true),
+      default_value('77'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_78__v(
+      label(),
+      active(true),
+      default_value('78'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_79__v(
+      label(),
+      active(true),
+      default_value('79'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_7__v(
+      label(),
+      active(true),
+      default_value('7'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_80__v(
+      label(),
+      active(true),
+      default_value('80'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_81__v(
+      label(),
+      active(true),
+      default_value('81'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_82__v(
+      label(),
+      active(true),
+      default_value('82'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_83__v(
+      label(),
+      active(true),
+      default_value('83'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_84__v(
+      label(),
+      active(true),
+      default_value('84'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_85__v(
+      label(),
+      active(true),
+      default_value('85'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_86__v(
+      label(),
+      active(true),
+      default_value('86'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_87__v(
+      label(),
+      active(true),
+      default_value('87'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_88__v(
+      label(),
+      active(true),
+      default_value('88'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_89__v(
+      label(),
+      active(true),
+      default_value('89'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_8__v(
+      label(),
+      active(true),
+      default_value('8'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_90__v(
+      label(),
+      active(true),
+      default_value('90'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_91__v(
+      label(),
+      active(true),
+      default_value('91'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_92__v(
+      label(),
+      active(true),
+      default_value('92'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_93__v(
+      label(),
+      active(true),
+      default_value('93'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_94__v(
+      label(),
+      active(true),
+      default_value('94'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_95__v(
+      label(),
+      active(true),
+      default_value('95'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_96__v(
+      label(),
+      active(true),
+      default_value('96'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_97__v(
+      label(),
+      active(true),
+      default_value('97'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_98__v(
+      label(),
+      active(true),
+      default_value('98'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_99__v(
+      label(),
+      active(true),
+      default_value('99'),
+      system_managed(true)
+   ),
+   Message ich_study_group_order_9__v(
+      label(),
+      active(true),
+      default_value('9'),
+      system_managed(true)
+   ),
+   Message ich_type_of_control_1__v(
+      label(),
+      active(true),
+      default_value('Placebo'),
+      system_managed(true)
+   ),
+   Message ich_type_of_control_2__v(
+      label(),
+      active(true),
+      default_value('No Treatment'),
+      system_managed(true)
+   ),
+   Message ich_type_of_control_3__v(
+      label(),
+      active(true),
+      default_value('Dose Response with Placebo'),
+      system_managed(true)
+   ),
+   Message ich_type_of_control_4__v(
+      label(),
+      active(true),
+      default_value('Active Control without Placebo'),
+      system_managed(true)
+   ),
+   Message ich_type_of_control_5__v(
+      label(),
+      active(true),
+      default_value('External'),
+      system_managed(true)
+   ),
+   Message jp_adam_20100305__v(
+      label(),
+      active(true),
+      default_value('2010-03-05'),
+      system_managed(true)
+   ),
+   Message jp_adam_20101006__v(
+      label(),
+      active(true),
+      default_value('2010-10-06'),
+      system_managed(true)
+   ),
+   Message jp_adam_20110107__v(
+      label(),
+      active(true),
+      default_value('2011-01-07'),
+      system_managed(true)
+   ),
+   Message jp_adam_20110610__v(
+      label(),
+      active(true),
+      default_value('2011-06-10'),
+      system_managed(true)
+   ),
+   Message jp_adam_20110722__v(
+      label(),
+      active(true),
+      default_value('2011-07-22'),
+      system_managed(true)
+   ),
+   Message jp_adam_20140926__v(
+      label(),
+      active(true),
+      default_value('2014-09-26'),
+      system_managed(true)
+   ),
+   Message jp_adam_20151218__v(
+      label(),
+      active(true),
+      default_value('2015-12-18'),
+      system_managed(true)
+   ),
+   Message jp_adam_20160325__v(
+      label(),
+      active(true),
+      default_value('2016-03-25'),
+      system_managed(true)
+   ),
+   Message jp_adam_20160930__v(
+      label(),
+      active(true),
+      default_value('2016-09-30'),
+      system_managed(true)
+   ),
+   Message jp_adam_20161216__v(
+      label(),
+      active(true),
+      default_value('2016-12-16'),
+      system_managed(true)
+   ),
+   Message jp_adam_20170331__v(
+      label(),
+      active(true),
+      default_value('2017-03-31'),
+      system_managed(true)
+   ),
+   Message jp_adam_20170929__v(
+      label(),
+      active(true),
+      default_value('2017-09-29'),
+      system_managed(true)
+   ),
+   Message jp_adam_20181221__v(
+      label(),
+      active(true),
+      default_value('2018-12-21'),
+      system_managed(true)
+   ),
+   Message jp_adam_20190329__v(
+      label(),
+      active(true),
+      default_value('2019-03-29'),
+      system_managed(true)
+   ),
+   Message jp_adam_20191220__v(
+      label(),
+      active(true),
+      default_value('2019-12-20'),
+      system_managed(true)
+   ),
+   Message jp_adam_20200327__v(
+      label(),
+      active(true),
+      default_value('2020-03-27'),
+      system_managed(true)
+   ),
+   Message jp_adam_20200626__v(
+      label(),
+      active(true),
+      default_value('2020-06-26'),
+      system_managed(true)
+   ),
+   Message jp_adam_20200925__v(
+      label(),
+      active(true),
+      default_value('2020-09-25'),
+      system_managed(true)
+   ),
+   Message jp_adam_20201106__v(
+      label(),
+      active(true),
+      default_value('2020-11-06'),
+      system_managed(true)
+   ),
+   Message jp_adam_20211217__v(
+      label(),
+      active(true),
+      default_value('2021-12-17'),
+      system_managed(true)
+   ),
+   Message jp_adam_20220624__v(
+      label(),
+      active(true),
+      default_value('2022-06-24'),
+      system_managed(true)
+   ),
+   Message jp_adam_20230331__v(
+      label(),
+      active(true),
+      default_value('2023-03-31'),
+      system_managed(true)
+   ),
+   Message jp_adam_20230630__v(
+      label(),
+      active(true),
+      default_value('2023-06-30'),
+      system_managed(true)
+   ),
+   Message jp_adam_20240329__v(
+      label(),
+      active(true),
+      default_value('2024-03-29'),
+      system_managed(true)
+   ),
+   Message jp_adam_20240927__v(
+      label(),
+      active(true),
+      default_value('2024-09-27'),
+      system_managed(true)
+   ),
+   Message jp_adam_20250328__v(
+      label(),
+      active(true),
+      default_value('2025-03-28'),
+      system_managed(true)
+   ),
+   Message jp_adam_20250926__v(
+      label(),
+      active(true),
+      default_value('2025-09-26'),
+      system_managed(true)
+   ),
+   Message jp_adam_20260327__v(
+      label(),
+      active(true),
+      default_value('2026-03-27'),
+      system_managed(true)
+   ),
+   Message jp_adam_20260925__v(
+      label(),
+      active(true),
+      default_value('2026-09-25'),
+      system_managed(true)
+   ),
+   Message jp_analysis_type_other__v(
+      label(),
+      active(true),
+      default_value('JP Other'),
+      system_managed(true)
+   ),
+   Message jp_cdisc_integrated__v(
+      label(),
+      active(true),
+      default_value('Integrated Analysis Data in CDISC Format'),
+      system_managed(true)
+   ),
+   Message jp_cdisc_single__v(
+      label(),
+      active(true),
+      default_value('Single Study Data in CDISC Format'),
+      system_managed(true)
+   ),
+   Message jp_non_cp__v(
+      label(),
+      active(true),
+      default_value('Not Clinical Pharmacology Study Results'),
+      system_managed(true)
+   ),
+   Message jp_not_cdisc__v(
+      label(),
+      active(true),
+      default_value('Study Data Not in CDISC Format'),
+      system_managed(true)
+   ),
+   Message jp_other_cp__v(
+      label(),
+      active(true),
+      default_value('Other Type of Analysis on Clinical Pharmacology Study Results'),
+      system_managed(true)
+   ),
+   Message jp_pbpk__v(
+      label(),
+      active(true),
+      default_value('Physiologically-based Pharmacokinetic Model Analysis'),
+      system_managed(true)
+   ),
+   Message jp_pop__v(
+      label(),
+      active(true),
+      default_value('Population Approach'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20090217__v(
+      label(),
+      active(true),
+      default_value('2009-02-17'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20090218__v(
+      label(),
+      active(true),
+      default_value('2009-02-18'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20090501__v(
+      label(),
+      active(true),
+      default_value('2009-05-01'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20090706__v(
+      label(),
+      active(true),
+      default_value('2009-07-06'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20091006__v(
+      label(),
+      active(true),
+      default_value('2009-10-06'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20100305__v(
+      label(),
+      active(true),
+      default_value('2010-03-05'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20100408__v(
+      label(),
+      active(true),
+      default_value('2010-04-08'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20100702__v(
+      label(),
+      active(true),
+      default_value('2010-07-02'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20101006__v(
+      label(),
+      active(true),
+      default_value('2010-10-06'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20101022__v(
+      label(),
+      active(true),
+      default_value('2010-10-22'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20110107__v(
+      label(),
+      active(true),
+      default_value('2011-01-07'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20110408__v(
+      label(),
+      active(true),
+      default_value('2011-04-08'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20110610__v(
+      label(),
+      active(true),
+      default_value('2011-06-10'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20110722__v(
+      label(),
+      active(true),
+      default_value('2011-07-22'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20111209__v(
+      label(),
+      active(true),
+      default_value('2011-12-09'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20120323__v(
+      label(),
+      active(true),
+      default_value('2012-03-23'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20120629__v(
+      label(),
+      active(true),
+      default_value('2012-06-29'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20120803__v(
+      label(),
+      active(true),
+      default_value('2012-08-03'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20121221__v(
+      label(),
+      active(true),
+      default_value('2012-12-21'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20130412__v(
+      label(),
+      active(true),
+      default_value('2013-04-12'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20130628__v(
+      label(),
+      active(true),
+      default_value('2013-06-28'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20131004__v(
+      label(),
+      active(true),
+      default_value('2013-10-04'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20131220__v(
+      label(),
+      active(true),
+      default_value('2013-12-20'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20140328__v(
+      label(),
+      active(true),
+      default_value('2014-03-28'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20140627__v(
+      label(),
+      active(true),
+      default_value('2014-06-27'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20140926__v(
+      label(),
+      active(true),
+      default_value('2014-09-26'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20141006__v(
+      label(),
+      active(true),
+      default_value('2014-10-06'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20141219__v(
+      label(),
+      active(true),
+      default_value('2014-12-19'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20150327__v(
+      label(),
+      active(true),
+      default_value('2015-03-27'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20150626__v(
+      label(),
+      active(true),
+      default_value('2015-06-26'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20150925__v(
+      label(),
+      active(true),
+      default_value('2015-09-25'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20151218__v(
+      label(),
+      active(true),
+      default_value('2015-12-18'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20160325__v(
+      label(),
+      active(true),
+      default_value('2016-03-25'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20160624__v(
+      label(),
+      active(true),
+      default_value('2016-06-24'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20160930__v(
+      label(),
+      active(true),
+      default_value('2016-09-30'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20161216__v(
+      label(),
+      active(true),
+      default_value('2016-12-16'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20170331__v(
+      label(),
+      active(true),
+      default_value('2017-03-31'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20170630__v(
+      label(),
+      active(true),
+      default_value('2017-06-30'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20170929__v(
+      label(),
+      active(true),
+      default_value('2017-09-29'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20171222__v(
+      label(),
+      active(true),
+      default_value('2017-12-22'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20180330__v(
+      label(),
+      active(true),
+      default_value('2018-03-30'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20180629__v(
+      label(),
+      active(true),
+      default_value('2018-06-29'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20180928__v(
+      label(),
+      active(true),
+      default_value('2018-09-28'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20181221__v(
+      label(),
+      active(true),
+      default_value('2018-12-21'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20190329__v(
+      label(),
+      active(true),
+      default_value('2019-03-29'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20190628__v(
+      label(),
+      active(true),
+      default_value('2019-06-28'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20190927__v(
+      label(),
+      active(true),
+      default_value('2019-09-27'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20191220__v(
+      label(),
+      active(true),
+      default_value('2019-12-20'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20200327__v(
+      label(),
+      active(true),
+      default_value('2020-03-27'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20200508__v(
+      label(),
+      active(true),
+      default_value('2020-05-08'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20200626__v(
+      label(),
+      active(true),
+      default_value('2020-06-26'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20200925__v(
+      label(),
+      active(true),
+      default_value('2020-09-25'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20201106__v(
+      label(),
+      active(true),
+      default_value('2020-11-06'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20201218__v(
+      label(),
+      active(true),
+      default_value('2020-12-18'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20210326__v(
+      label(),
+      active(true),
+      default_value('2021-03-26'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20210625__v(
+      label(),
+      active(true),
+      default_value('2021-06-25'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20210924__v(
+      label(),
+      active(true),
+      default_value('2021-09-24'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20211217__v(
+      label(),
+      active(true),
+      default_value('2021-12-17'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20220325__v(
+      label(),
+      active(true),
+      default_value('2022-03-25'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20220624__v(
+      label(),
+      active(true),
+      default_value('2022-06-24'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20220930__v(
+      label(),
+      active(true),
+      default_value('2022-09-30'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20221216__v(
+      label(),
+      active(true),
+      default_value('2022-12-16'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20230331__v(
+      label(),
+      active(true),
+      default_value('2023-03-31'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20230630__v(
+      label(),
+      active(true),
+      default_value('2023-06-30'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20230929__v(
+      label(),
+      active(true),
+      default_value('2023-09-29'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20231215__v(
+      label(),
+      active(true),
+      default_value('2023-12-15'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20240329__v(
+      label(),
+      active(true),
+      default_value('2024-03-29'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20240927__v(
+      label(),
+      active(true),
+      default_value('2024-09-27'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20250328__v(
+      label(),
+      active(true),
+      default_value('2025-03-28'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20250926__v(
+      label(),
+      active(true),
+      default_value('2025-09-26'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20260327__v(
+      label(),
+      active(true),
+      default_value('2026-03-27'),
+      system_managed(true)
+   ),
+   Message jp_sdtm_20260925__v(
+      label(),
+      active(true),
+      default_value('2026-09-25'),
+      system_managed(true)
+   ),
+   Message jp_sts__v(
+      label(),
+      active(true),
+      default_value('Two Stage Approach (Standard Pharmacokinetic or Pharmacokinetic/Pharmacodynamic Analysis)'),
+      system_managed(true)
+   ),
+   Message jp_study_data_category_other__v(
+      label(),
+      active(true),
+      default_value('JP Other'),
+      system_managed(true)
+   ),
+   Message jp_terminology_analysis_other__v(
+      label(),
+      active(true),
+      default_value('JP Other'),
+      system_managed(true)
+   ),
+   Message jp_terminology_tabulation_other__v(
+      label(),
+      active(true),
+      default_value('JP Other'),
+      system_managed(true)
+   ),
+   Message us_form_type_10__v(
+      label(),
+      active(true),
+      default_value('Form FDA 3988: Transmittal of PMR/PMC Submissions for Drugs and Biologics'),
+      system_managed(true)
+   ),
+   Message us_form_type_11__v(
+      label(),
+      active(true),
+      default_value('Form FDA 3938: Drug Master File'),
+      system_managed(true)
+   ),
+   Message us_form_type_1__v(
+      label(),
+      active(true),
+      default_value('Form FDA 1571: Investigational New Drug Application (IND)'),
+      system_managed(true)
+   ),
+   Message us_form_type_2__v(
+      label(),
+      active(true),
+      default_value('Form FDA 356h: Application to Market a New Drug, Biologic, or an Antibiotic Drug for Human Use'),
+      system_managed(true)
+   ),
+   Message us_form_type_3__v(
+      label(),
+      active(true),
+      default_value('Form FDA 3397: User Fee Cover Sheet'),
+      system_managed(true)
+   ),
+   Message us_form_type_4__v(
+      label(),
+      active(true),
+      default_value('Form FDA 2252: Transmittal of Annual Reports for Drugs and Biologics for Human Use'),
+      system_managed(true)
+   ),
+   Message us_form_type_5__v(
+      label(),
+      active(true),
+      default_value('Form FDA 2253: Transmittal of Advertisements and Promotional Labeling for Drugs and Biologics for Human Use'),
+      system_managed(true)
+   ),
+   Message us_form_type_6__v(
+      label(),
+      active(true),
+      default_value('Form FDA 2567: Transmittal of Labels and Circulars'),
+      system_managed(true)
+   ),
+   Message us_form_type_7__v(
+      label(),
+      active(true),
+      default_value('Form FDA 3674: Certification of Compliance'),
+      system_managed(true)
+   ),
+   Message us_form_type_8__v(
+      label(),
+      active(true),
+      default_value('Form FDA 3792: Biosimilar User Fee Cover Sheet (BsUFA)'),
+      system_managed(true)
+   ),
+   Message us_form_type_9__v(
+      label(),
+      active(true),
+      default_value('Form FDA 3794: Generic Drug User Fee Cover Sheet (GDUFA)'),
+      system_managed(true)
+   ),
+   Message us_promo_document_type_1__v(
+      label(),
+      active(true),
+      default_value('Promotional 2253'),
+      system_managed(true)
+   ),
+   Message us_promo_document_type_2__v(
+      label(),
+      active(true),
+      default_value('Request For Advisory Launch'),
+      system_managed(true)
+   ),
+   Message us_promo_document_type_3__v(
+      label(),
+      active(true),
+      default_value('Request For Advisory Non-Launch'),
+      system_managed(true)
+   ),
+   Message us_promo_document_type_4__v(
+      label(),
+      active(true),
+      default_value('Presubmission Accelerated Launch'),
+      system_managed(true)
+   ),
+   Message us_promo_document_type_5__v(
+      label(),
+      active(true),
+      default_value('Presubmission Accelerated Non-launch'),
+      system_managed(true)
+   ),
+   Message us_promo_document_type_6__v(
+      label(),
+      active(true),
+      default_value('Pre-Dissemination Review of Television Ads'),
+      system_managed(true)
+   ),
+   Message us_promo_material_audience_type_1__v(
+      label(),
+      active(true),
+      default_value('Consumer'),
+      system_managed(true)
+   ),
+   Message us_promo_material_audience_type_2__v(
+      label(),
+      active(true),
+      default_value('Professional'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_10__v(
+      label(),
+      active(true),
+      default_value('File Card'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_11__v(
+      label(),
+      active(true),
+      default_value('Formulary Economic'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_12__v(
+      label(),
+      active(true),
+      default_value('Formulary Kit'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_13__v(
+      label(),
+      active(true),
+      default_value('Giveaway'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_14__v(
+      label(),
+      active(true),
+      default_value('House Organ'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_15__v(
+      label(),
+      active(true),
+      default_value('Kit'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_16__v(
+      label(),
+      active(true),
+      default_value('Monograph'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_17__v(
+      label(),
+      active(true),
+      default_value('Other'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_18__v(
+      label(),
+      active(true),
+      default_value('Press Release'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_19__v(
+      label(),
+      active(true),
+      default_value('Print Ad'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_1__v(
+      label(),
+      active(true),
+      default_value('Audio'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_20__v(
+      label(),
+      active(true),
+      default_value('Print Other'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_21__v(
+      label(),
+      active(true),
+      default_value('Promotional Labeling'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_22__v(
+      label(),
+      active(true),
+      default_value('Radio'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_23__v(
+      label(),
+      active(true),
+      default_value('Reply Card'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_24__v(
+      label(),
+      active(true),
+      default_value('Reprint'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_25__v(
+      label(),
+      active(true),
+      default_value('Sales Aid'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_26__v(
+      label(),
+      active(true),
+      default_value('Slides'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_27__v(
+      label(),
+      active(true),
+      default_value('Telephone'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_28__v(
+      label(),
+      active(true),
+      default_value('TV'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_29__v(
+      label(),
+      active(true),
+      default_value('Video News Release'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_2__v(
+      label(),
+      active(true),
+      default_value('Book'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_30__v(
+      label(),
+      active(true),
+      default_value('Video'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_31__v(
+      label(),
+      active(true),
+      default_value('www-banner'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_32__v(
+      label(),
+      active(true),
+      default_value('www-ecomm'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_33__v(
+      label(),
+      active(true),
+      default_value('www-links'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_34__v(
+      label(),
+      active(true),
+      default_value('www-other'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_35__v(
+      label(),
+      active(true),
+      default_value('www-soc-med'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_36__v(
+      label(),
+      active(true),
+      default_value('www-website'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_37__v(
+      label(),
+      active(true),
+      default_value('www-video'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_38__v(
+      label(),
+      active(true),
+      default_value('www-mobile'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_39__v(
+      label(),
+      active(true),
+      default_value('Corrective Internet'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_3__v(
+      label(),
+      active(true),
+      default_value('Carrier'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_40__v(
+      label(),
+      active(true),
+      default_value('Corrective Letter'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_41__v(
+      label(),
+      active(true),
+      default_value('Corrective Print Ad'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_42__v(
+      label(),
+      active(true),
+      default_value('Corrective TV'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_43__v(
+      label(),
+      active(true),
+      default_value('Electronic Detail Aid'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_44__v(
+      label(),
+      active(true),
+      default_value('Form'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_45__v(
+      label(),
+      active(true),
+      default_value('Training Materials'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_46__v(
+      label(),
+      active(true),
+      default_value('www-audio'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_47__v(
+      label(),
+      active(true),
+      default_value('PDURS'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_4__v(
+      label(),
+      active(true),
+      default_value('Carton'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_5__v(
+      label(),
+      active(true),
+      default_value('Catalog'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_6__v(
+      label(),
+      active(true),
+      default_value('CD-ROM'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_7__v(
+      label(),
+      active(true),
+      default_value('Direct Mail'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_8__v(
+      label(),
+      active(true),
+      default_value('Drug Sample'),
+      system_managed(true)
+   ),
+   Message us_promo_material_type_9__v(
+      label(),
+      active(true),
+      default_value('Exhibit'),
+      system_managed(true)
+   )
+);

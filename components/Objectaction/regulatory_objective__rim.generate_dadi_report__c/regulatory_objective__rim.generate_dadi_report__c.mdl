@@ -1,0 +1,8 @@
+RECREATE Objectaction regulatory_objective__rim.generate_dadi_report__c (
+   label('Generate eAF Report'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.idmp.dadireport.action.DadiReportUserAction'),
+   active(true),
+   available_all_states(false)
+);

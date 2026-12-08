@@ -1,0 +1,94 @@
+RECREATE Objectworkflow active_dossier_update_country_on_adi__v (
+   label('Active Dossier Update Country on ADI'),
+   active(true),
+   object_lifecycles('Objectlifecycle.active_dossier_item_detail_lifecycle__v'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description('Update the country field on the Active Dossier Item based on the Active Dossier Status and Country values.'),
+   auto_start(true),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep clear_status__c(
+      label('Clear Status'),
+      type('action'),
+      next_steps('Objectworkflowstep.state_change_to_active__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.clear_status__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__v(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__v.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep is_pending__c(
+      label('Is Pending'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.is_pending__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep make_current__c(
+      label('Make Current'),
+      type('action'),
+      next_steps('Objectworkflowstep.state_change_to_active__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.make_current__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep make_deprecated__c(
+      label('Make Deprecated'),
+      type('action'),
+      next_steps('Objectworkflowstep.state_change_to_active__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.make_deprecated__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep make_dispatched__c(
+      label('Make Dispatched'),
+      type('action'),
+      next_steps('Objectworkflowstep.state_change_to_active__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.make_dispatched__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep make_superseded__c(
+      label('Make Superseded'),
+      type('action'),
+      next_steps('Objectworkflowstep.state_change_to_active__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.make_superseded__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__v(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.is_pending__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__v.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep state_change_to_active__c(
+      label('State Change to Active'),
+      type('changestate'),
+      next_steps('Objectworkflowstep.end__v'),
+      tags(),
+      step_detail(@Objectworkflowstep.state_change_to_active__c.step_detail.xml),
+      description()
+   )
+);

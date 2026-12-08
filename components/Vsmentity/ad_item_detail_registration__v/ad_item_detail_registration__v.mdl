@@ -1,0 +1,38 @@
+RECREATE Vsmentity ad_item_detail_registration__v (
+   label('AD Item Detail Registration'),
+   active(true),
+   description('Join identifying the Registration related to the Active Dossier Item Detail that is auto-populated based on the match between related registrations, fields on the Active Dossier Item Detail, and the referenced document metadata. This object allows users to track which Registration is related to a particular ADID.'),
+   synonyms('AD item detail reg',
+      'item detail reg',
+      'ADID Registration',
+      'ADID Reg',
+      'ADID license'),
+   target('Object.ad_item_detail_registration__v'),
+   target_label('AD Item Detail Registration'),
+   Vsmfield active_dossier_item_detail__v(
+      label('Active Dossier Item Detail'),
+      active(true),
+      description('References the active dossier item detail record associated with this AD Item Detail Registration. Links the registration entry to the corresponding active dossier content, enabling traceability between regulatory submissions and dossier structure.'),
+      example_values(),
+      synonyms('dossier item detail',
+         'item detail',
+         'ADID'),
+      target('active_dossier_item_detail__v'),
+      target_label('Active Dossier Item Detail'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield registration__v(
+      label('Registration'),
+      active(true),
+      description('References the Registration record to which this AD Item Detail Registration is associated. Establishes the relationship between a specific active dossier item detail and its corresponding regulatory registration, enabling navigation between registration and dossier content.'),
+      example_values(),
+      synonyms('linked registration',
+         'parent registration',
+         'regulatory registration'),
+      target('registration__v'),
+      target_label('Registration'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

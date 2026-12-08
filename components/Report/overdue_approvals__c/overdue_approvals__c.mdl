@@ -1,0 +1,21 @@
+RECREATE Report overdue_approvals__c (
+   label('Overdue Approvals'),
+   active(true),
+   description(),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Workflow'),
+   report_type(),
+   editors('Group.business_administrators__v'),
+   viewers('Group.all_internal_users__v'),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('workflow__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate meddra_import_complete__v (
+   label('MedDRA Import Complete'),
+   active(true),
+   description('Message template for MedDRA import results.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: MedDRA ${medDRAAction} Complete'),
+   notification('<p>${medDRAAction} has completed for MedDRA version ${medDRAVersion}.</p><ul><li>${numSucesses} Successes:</li><ul><li>${numCreated} Created</li><li>${numUpdated} Updated</li></ul><li>${numFailures} Failures</li></ul><p>${resultsFileLink}</p>'),
+   email_body('<p>${medDRAAction} has completed for MedDRA version ${medDRAVersion}.</p><ul><li>${numSucesses} Successes:</li><ul><li>${numCreated} Created</li><li>${numUpdated} Updated</li></ul><li>${numFailures} Failures</li></ul><p>${resultsFileLink}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

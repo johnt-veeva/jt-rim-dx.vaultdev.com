@@ -1,0 +1,8 @@
+RECREATE Objectaction submission__v.rim_set_default_overlay__v (
+   label('Set Default Overlay'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissionspublishing.overlays.SetDefaultOverlayUserAction'),
+   active(true),
+   available_all_states(true)
+);

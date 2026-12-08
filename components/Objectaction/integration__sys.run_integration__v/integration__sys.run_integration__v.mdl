@@ -1,0 +1,8 @@
+RECREATE Objectaction integration__sys.run_integration__v (
+   label('Run Integration'),
+   description('Runs the integration immediately, processing any active records since the Last Successful Run time'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.connectors.RunIntegrationAction'),
+   active(true),
+   available_all_states(true)
+);

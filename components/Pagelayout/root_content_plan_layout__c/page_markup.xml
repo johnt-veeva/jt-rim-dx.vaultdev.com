@@ -1,0 +1,95 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.edl__v.root_content_plan__rim">
+    <vault:page label="Root Content Plan Details" name="root_content_plan_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="region__rim" />
+                <vault:field reference="country__rim" />
+                <vault:field reference="primary_application__v" />
+                <vault:field reference="primary_submission__v" />
+                <vault:field reference="section_owner__rim" />
+                <vault:field reference="notes__v" />
+                <vault:control reference="publishing_status_edl__v" name="publishing_status_edl__c" />
+                <vault:field reference="related_binder__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Important Dates" name="important_dates__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="planned_complete_date__rim" />
+                <vault:field reference="baseline_complete_date__rim" />
+                <vault:field reference="actual_complete_date__rim" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Matching Fields" name="matching_fields__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="batch_update__v" />
+                <vault:field reference="matching_fields__v" />
+                <vault:field reference="last_matched_time__v" />
+                <vault:field reference="application__rim" />
+                <vault:field reference="submission__rim" />
+                <vault:field reference="product__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Content Plan Sections" name="content_plan_sections__c">
+            <vault:relatedObject relationship="parent_inbound__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="192px" />
+                <vault:field reference="section_owner__rim" width="192px" />
+                <vault:field reference="planned_complete_date__rim" width="192px" />
+                <vault:field reference="baseline_complete_date__rim" width="192px" />
+                <vault:field reference="actual_complete_date__rim" width="192px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Content Plan Items" name="content_plan_items__c">
+            <vault:relatedObject relationship="edl_item__vr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="190px" />
+                <vault:field reference="deliverable_owner__rim" width="190px" />
+                <vault:field reference="baseline_complete_date__rim" width="111px" />
+                <vault:field reference="planned_complete_date__rim" width="111px" />
+                <vault:field reference="actual_complete_date__rim" width="130px" />
+                <vault:field reference="classification__v" width="190px" />
+                <vault:field reference="expected_steady_state_count__v" width="190px" />
+                <vault:field reference="steady_state_doc_count__v" width="190px" />
+                <vault:field reference="all_doc_count__v" width="190px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Publishing Details" name="publishing_details__c">
+        <vault:section title="Publishing Details" name="publishing_details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="xml_element_name__v" />
+                <vault:field reference="xml_title__v" />
+                <vault:field reference="xml_element_id__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Open Validation Results" name="open_validation_results__c">
+            <vault:relatedObject relationship="inline_validation_result__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:vqlFilterCriteria query="occurrences__v &gt; '0'" applyOnCreate="false" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="occurrences__v" width="200px" />
+                <vault:field reference="rule_severity__v" width="200px" />
+                <vault:field reference="description__v" width="200px" />
+                <vault:field reference="problem__v" width="200px" />
+                <vault:field reference="corrective_action__v" width="200px" />
+                <vault:field reference="validation_result_status__v" width="200px" />
+                <vault:field reference="modified_date__v" width="200px" />
+                <vault:field reference="edl__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="source_edl_template__v" />
+                <vault:field reference="cleanup_status__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="copied_from__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+    </vault:page>
+</vault:pages>

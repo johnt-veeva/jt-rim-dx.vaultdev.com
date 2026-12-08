@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetNewMajorVersion" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetFieldFromFormula" property="Document.approved_date__c" expression="today()" treatBlankAsZero="false" errorHandlingType="smartErrorHandling" />
+            </action>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetFieldFromFormula" property="Document.ready_for_publishing__v" expression="true" treatBlankAsZero="false" errorHandlingType="smartErrorHandling" />
+            </action>
+        </actions>
+    </rule>
+</rules>

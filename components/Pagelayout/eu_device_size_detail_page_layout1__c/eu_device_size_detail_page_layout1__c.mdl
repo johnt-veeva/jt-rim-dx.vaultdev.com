@@ -1,0 +1,8 @@
+RECREATE Pagelayout eu_device_size_detail_page_layout1__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('EU Device Size Detail Page Layout1'),
+   page_markup(@page_markup.xml)
+);

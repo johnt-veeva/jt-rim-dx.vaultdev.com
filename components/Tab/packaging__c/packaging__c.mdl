@@ -1,0 +1,13 @@
+RECREATE Tab packaging__c (
+   active(true),
+   all_view_label('All Packaging'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Packaging'),
+   my_view_label('My Packaging'),
+   object('packaging__rim'),
+   order(3600),
+   parent(),
+   recent_view_label('Recent Packaging'),
+   related_object_ids('container__rim,shelf_life__rim,product_detail__v')
+);

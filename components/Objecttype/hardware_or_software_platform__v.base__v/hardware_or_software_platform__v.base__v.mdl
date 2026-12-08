@@ -1,0 +1,69 @@
+RECREATE Objecttype hardware_or_software_platform__v.base__v (
+   label('Base Hardware or Software Platform'),
+   label_plural('Base Hardware and Software Platforms'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturer__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield model_or_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield platform_type__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield trade_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield vault_rim_uuid__v(
+      source('standard'),
+      required(false)
+   )
+);

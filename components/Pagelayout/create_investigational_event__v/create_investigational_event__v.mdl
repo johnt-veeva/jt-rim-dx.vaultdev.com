@@ -1,0 +1,8 @@
+RECREATE Pagelayout create_investigational_event__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(true),
+   label('Create (Investigational)'),
+   page_markup(@page_markup.xml)
+);

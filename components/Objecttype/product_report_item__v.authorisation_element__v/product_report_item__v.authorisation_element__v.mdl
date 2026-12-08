@@ -1,0 +1,209 @@
+RECREATE Objecttype product_report_item__v.authorisation_element__v (
+   label('Authorisation Element'),
+   label_plural('Authorisation Elements'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield application__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_country__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_country_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_country_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_date_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_number__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_number_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_procedure__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_procedure_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_procedure_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_status__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_status_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorisation_status_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield classification_system__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield eu_number__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield eu_number_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield intensive_monitoring_status__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield intensive_monitoring_status_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield intensive_monitoring_status_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield legal_basis__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield legal_basis_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield legal_basis_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield medicinal_product__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield medicinal_product_registration__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mrpdcp_number__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield mrpdcpemea_number_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield orphan_drug_status__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield orphan_drug_status_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield orphan_drug_status_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_data_submission__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_report__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield registration__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield withdrawn_date__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield withdrawn_date_text__v(
+      source('custom'),
+      required(false)
+   )
+);

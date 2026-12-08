@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Three-Columns">
+    <vault:chart name="submission_calendar__c" label="Submission Calendar" type="bar" featured="true" report="Report.submission_calendar__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Planned Submission Date (Month)" yaxislabel="Record Count (Application)" stacking="normal" />
+        <vault:series metric="RecordCount.submission__v___application__v">
+            <vault:grouping key="submission__v.planned_submission_date__rim" value="" />
+            <vault:grouping key="submission__v.application__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="submissions_by_type__c" label="Submissions by Type" type="column" featured="false" report="Report.submissions_by_type__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Submission Type" yaxislabel="Record Count (Submission)" stacking="normal" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="submission__v.submission_type__rim" value="" />
+            <vault:grouping key="submission__v.planned_submission_date__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="regulatory_objective_status__c" label="Regulatory Objective Status" type="column" featured="false" report="Report.regulatory_objective_progress__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Product Family" yaxislabel="Record Count (Regulatory Objective)" stacking="normal" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="regulatory_objective__rim.product_family__v" value="" />
+            <vault:grouping key="regulatory_objective__rim.state__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:spacer />
+    <vault:chart name="submissions_next_month__c" label="Submissions Next Month" type="number" featured="false" report="Report.submissions_next_month__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.submission__v___application__v" unitlabel="  ">
+            <vault:grouping key="submission__v.submission_type__rim" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="in_progress_submission_tracker__c" label="In Progress Submission Tracker" type="column" featured="false" report="Report.in_progress_submissions__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Application" yaxislabel="Record Count (Submission)" stacking="normal" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="submission__v.application__v" value="" />
+            <vault:grouping key="submission__v.submission_type__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="submitted_submissions_by_type__c" label="Submitted Submissions by Type" type="pie" featured="false" report="Report.submitted_submissions_by_type__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="submission__v.submission_type__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="workload_quarterly__c" label="Workload Quarterly" type="column" featured="false" report="Report.workload_quarterly1__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Target Approval Date (Quarter)" yaxislabel="Record Count (Regulatory Objective)" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="regulatory_objective__rim.target_approval_date__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="archived_submissions_last_7_days__c" label="Archived Submissions Last 7 Days" type="pie" featured="false" report="Report.submissions_archived_in_the_last_7_da__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="submission__v.actual_submission_date__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:spacer />
+</vault:dashboard>

@@ -1,0 +1,8 @@
+RECREATE Objectaction edl__v.dispatch_global_content_plan__v (
+   label('Dispatch Global Content Plan'),
+   description('Dispatch one or more Content Plan sections of the Global Content Plan'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissions.globalcontentplan.actions.DispatchSectionGlobalContentPlanAction'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,94 @@
+RECREATE Objectworkflow approval_mdw_general_lifecycle__c (
+   label('Approval Workflow'),
+   active(true),
+   object_lifecycles('Objectlifecycle.envelope_lifecycle__sys'),
+   document_content_lifecycle('Doclifecycle.general_lifecycle__c'),
+   record_content_lifecycle(),
+   description('Route document for approval.'),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Document'),
+   class(),
+   cardinality('OneOrMany'),
+   show_fields(),
+   bound_create_draft(false),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep approval_outcome__c(
+      label('Approval Outcome'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.approval_outcome__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep approval_task__c(
+      label('Approval Task'),
+      type('contenttask'),
+      next_steps('Objectworkflowstep.approval_task_state_change__c'),
+      tags('Approval'),
+      step_detail(@Objectworkflowstep.approval_task__c.step_detail.xml),
+      description('Task to approve documents')
+   ),
+   Objectworkflowstep approval_task_state_change__c(
+      label('Approval task state change'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.approval_outcome__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.approval_task_state_change__c.step_detail.xml),
+      description('Change state on individual documents in the MDW based on the verdicts selected.')
+   ),
+   Objectworkflowstep change_status_to_draft__c(
+      label('Change status to Draft'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_status_to_draft__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_status_to_in_approval__c(
+      label('Change Status to In Approval'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.approval_task__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_status_to_in_approval__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep notification_approved__c(
+      label('Notification: All Documents Approved'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.notification_approved__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep notification_rejected__c(
+      label('Notification: At least one Rejection'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.notification_rejected__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.change_status_to_in_approval__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   )
+);

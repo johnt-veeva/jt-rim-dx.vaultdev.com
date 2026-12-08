@@ -1,0 +1,3004 @@
+RECREATE Messagegroup eu_ectd_40_keywords_1__v (
+   label('EU eCTD 4.0 Keywords (1)'),
+   active(true),
+   Message 100000073362__v(
+      label(),
+      active(true),
+      default_value('Oral suspension'),
+      system_managed(true)
+   ),
+   Message 100000073363__v(
+      label(),
+      active(true),
+      default_value('Oral gel'),
+      system_managed(true)
+   ),
+   Message 100000073364__v(
+      label(),
+      active(true),
+      default_value('Powder for oral solution'),
+      system_managed(true)
+   ),
+   Message 100000073365__v(
+      label(),
+      active(true),
+      default_value('Granules for oral solution'),
+      system_managed(true)
+   ),
+   Message 100000073366__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for oral solution'),
+      system_managed(true)
+   ),
+   Message 100000073368__v(
+      label(),
+      active(true),
+      default_value('Powder for syrup'),
+      system_managed(true)
+   ),
+   Message 100000073369__v(
+      label(),
+      active(true),
+      default_value('Soluble tablet'),
+      system_managed(true)
+   ),
+   Message 100000073370__v(
+      label(),
+      active(true),
+      default_value('Herbal tea'),
+      system_managed(true)
+   ),
+   Message 100000073371__v(
+      label(),
+      active(true),
+      default_value('Instant herbal tea'),
+      system_managed(true)
+   ),
+   Message 100000073372__v(
+      label(),
+      active(true),
+      default_value('Granules'),
+      system_managed(true)
+   ),
+   Message 100000073373__v(
+      label(),
+      active(true),
+      default_value('Gastro-resistant granules'),
+      system_managed(true)
+   ),
+   Message 100000073374__v(
+      label(),
+      active(true),
+      default_value('Modified-release granules'),
+      system_managed(true)
+   ),
+   Message 100000073375__v(
+      label(),
+      active(true),
+      default_value('Capsule, hard'),
+      system_managed(true)
+   ),
+   Message 100000073376__v(
+      label(),
+      active(true),
+      default_value('Gastro-resistant capsule, hard'),
+      system_managed(true)
+   ),
+   Message 100000073377__v(
+      label(),
+      active(true),
+      default_value('Chewable capsule, soft'),
+      system_managed(true)
+   ),
+   Message 100000073378__v(
+      label(),
+      active(true),
+      default_value('Prolonged-release capsule, soft'),
+      system_managed(true)
+   ),
+   Message 100000073379__v(
+      label(),
+      active(true),
+      default_value('Modified-release capsule, soft'),
+      system_managed(true)
+   ),
+   Message 100000073380__v(
+      label(),
+      active(true),
+      default_value('Coated tablet'),
+      system_managed(true)
+   ),
+   Message 100000073642__v(
+      label(),
+      active(true),
+      default_value('Oral drops, solution'),
+      system_managed(true)
+   ),
+   Message 100000073643__v(
+      label(),
+      active(true),
+      default_value('Oral drops, suspension'),
+      system_managed(true)
+   ),
+   Message 100000073644__v(
+      label(),
+      active(true),
+      default_value('Oral drops, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073645__v(
+      label(),
+      active(true),
+      default_value('Oral liquid'),
+      system_managed(true)
+   ),
+   Message 100000073646__v(
+      label(),
+      active(true),
+      default_value('Oral solution'),
+      system_managed(true)
+   ),
+   Message 100000073647__v(
+      label(),
+      active(true),
+      default_value('Oral emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073648__v(
+      label(),
+      active(true),
+      default_value('Oral paste'),
+      system_managed(true)
+   ),
+   Message 100000073649__v(
+      label(),
+      active(true),
+      default_value('Powder for oral suspension'),
+      system_managed(true)
+   ),
+   Message 100000073650__v(
+      label(),
+      active(true),
+      default_value('Granules for oral suspension'),
+      system_managed(true)
+   ),
+   Message 100000073651__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for oral suspension'),
+      system_managed(true)
+   ),
+   Message 100000073652__v(
+      label(),
+      active(true),
+      default_value('Syrup'),
+      system_managed(true)
+   ),
+   Message 100000073653__v(
+      label(),
+      active(true),
+      default_value('Granules for syrup'),
+      system_managed(true)
+   ),
+   Message 100000073654__v(
+      label(),
+      active(true),
+      default_value('Dispersible tablet'),
+      system_managed(true)
+   ),
+   Message 100000073655__v(
+      label(),
+      active(true),
+      default_value('Oral powder'),
+      system_managed(true)
+   ),
+   Message 100000073656__v(
+      label(),
+      active(true),
+      default_value('Effervescent powder'),
+      system_managed(true)
+   ),
+   Message 100000073657__v(
+      label(),
+      active(true),
+      default_value('Effervescent granules'),
+      system_managed(true)
+   ),
+   Message 100000073658__v(
+      label(),
+      active(true),
+      default_value('Prolonged-release granules'),
+      system_managed(true)
+   ),
+   Message 100000073659__v(
+      label(),
+      active(true),
+      default_value('Cachet'),
+      system_managed(true)
+   ),
+   Message 100000073660__v(
+      label(),
+      active(true),
+      default_value('Capsule, soft'),
+      system_managed(true)
+   ),
+   Message 100000073661__v(
+      label(),
+      active(true),
+      default_value('Gastro-resistant capsule, soft'),
+      system_managed(true)
+   ),
+   Message 100000073662__v(
+      label(),
+      active(true),
+      default_value('Prolonged-release capsule, hard'),
+      system_managed(true)
+   ),
+   Message 100000073663__v(
+      label(),
+      active(true),
+      default_value('Modified-release capsule, hard'),
+      system_managed(true)
+   ),
+   Message 100000073664__v(
+      label(),
+      active(true),
+      default_value('Tablet'),
+      system_managed(true)
+   ),
+   Message 100000073665__v(
+      label(),
+      active(true),
+      default_value('Film-coated tablet'),
+      system_managed(true)
+   ),
+   Message 100000073666__v(
+      label(),
+      active(true),
+      default_value('Orodispersible tablet'),
+      system_managed(true)
+   ),
+   Message 100000073667__v(
+      label(),
+      active(true),
+      default_value('Gastro-resistant tablet'),
+      system_managed(true)
+   ),
+   Message 100000073668__v(
+      label(),
+      active(true),
+      default_value('Modified-release tablet'),
+      system_managed(true)
+   ),
+   Message 100000073669__v(
+      label(),
+      active(true),
+      default_value('Medicated chewing-gum'),
+      system_managed(true)
+   ),
+   Message 100000073670__v(
+      label(),
+      active(true),
+      default_value('Pillules'),
+      system_managed(true)
+   ),
+   Message 100000073673__v(
+      label(),
+      active(true),
+      default_value('Gargle'),
+      system_managed(true)
+   ),
+   Message 100000073674__v(
+      label(),
+      active(true),
+      default_value('Gargle, powder for solution'),
+      system_managed(true)
+   ),
+   Message 100000073675__v(
+      label(),
+      active(true),
+      default_value('Oromucosal suspension'),
+      system_managed(true)
+   ),
+   Message 100000073677__v(
+      label(),
+      active(true),
+      default_value('Mouthwash'),
+      system_managed(true)
+   ),
+   Message 100000073678__v(
+      label(),
+      active(true),
+      default_value('Gingival solution'),
+      system_managed(true)
+   ),
+   Message 100000073679__v(
+      label(),
+      active(true),
+      default_value('Oromucosal paste'),
+      system_managed(true)
+   ),
+   Message 100000073680__v(
+      label(),
+      active(true),
+      default_value('Gingival gel'),
+      system_managed(true)
+   ),
+   Message 100000073681__v(
+      label(),
+      active(true),
+      default_value('Effervescent tablet'),
+      system_managed(true)
+   ),
+   Message 100000073682__v(
+      label(),
+      active(true),
+      default_value('Oral lyophilisate'),
+      system_managed(true)
+   ),
+   Message 100000073683__v(
+      label(),
+      active(true),
+      default_value('Prolonged-release tablet'),
+      system_managed(true)
+   ),
+   Message 100000073684__v(
+      label(),
+      active(true),
+      default_value('Chewable tablet'),
+      system_managed(true)
+   ),
+   Message 100000073685__v(
+      label(),
+      active(true),
+      default_value('Oral gum'),
+      system_managed(true)
+   ),
+   Message 100000073689__v(
+      label(),
+      active(true),
+      default_value('Concentrate for gargle'),
+      system_managed(true)
+   ),
+   Message 100000073690__v(
+      label(),
+      active(true),
+      default_value('Gargle, tablet for solution'),
+      system_managed(true)
+   ),
+   Message 100000073691__v(
+      label(),
+      active(true),
+      default_value('Oromucosal solution'),
+      system_managed(true)
+   ),
+   Message 100000073694__v(
+      label(),
+      active(true),
+      default_value('Mouthwash, tablet for solution'),
+      system_managed(true)
+   ),
+   Message 100000073695__v(
+      label(),
+      active(true),
+      default_value('Oromucosal gel'),
+      system_managed(true)
+   ),
+   Message 100000073696__v(
+      label(),
+      active(true),
+      default_value('Oromucosal cream'),
+      system_managed(true)
+   ),
+   Message 100000073697__v(
+      label(),
+      active(true),
+      default_value('Gingival paste'),
+      system_managed(true)
+   ),
+   Message 100000073698__v(
+      label(),
+      active(true),
+      default_value('Sublingual tablet'),
+      system_managed(true)
+   ),
+   Message 100000073699__v(
+      label(),
+      active(true),
+      default_value('Buccal tablet'),
+      system_managed(true)
+   ),
+   Message 100000073700__v(
+      label(),
+      active(true),
+      default_value('Compressed lozenge'),
+      system_managed(true)
+   ),
+   Message 100000073701__v(
+      label(),
+      active(true),
+      default_value('Oromucosal capsule'),
+      system_managed(true)
+   ),
+   Message 100000073702__v(
+      label(),
+      active(true),
+      default_value('Muco-adhesive buccal tablet'),
+      system_managed(true)
+   ),
+   Message 100000073703__v(
+      label(),
+      active(true),
+      default_value('Lozenge'),
+      system_managed(true)
+   ),
+   Message 100000073704__v(
+      label(),
+      active(true),
+      default_value('Pastille'),
+      system_managed(true)
+   ),
+   Message 100000073705__v(
+      label(),
+      active(true),
+      default_value('Dental gel'),
+      system_managed(true)
+   ),
+   Message 100000073707__v(
+      label(),
+      active(true),
+      default_value('Dental powder'),
+      system_managed(true)
+   ),
+   Message 100000073708__v(
+      label(),
+      active(true),
+      default_value('Dental suspension'),
+      system_managed(true)
+   ),
+   Message 100000073709__v(
+      label(),
+      active(true),
+      default_value('Toothpaste'),
+      system_managed(true)
+   ),
+   Message 100000073710__v(
+      label(),
+      active(true),
+      default_value('Periodontal gel'),
+      system_managed(true)
+   ),
+   Message 100000073711__v(
+      label(),
+      active(true),
+      default_value('Bath additive'),
+      system_managed(true)
+   ),
+   Message 100000073712__v(
+      label(),
+      active(true),
+      default_value('Cream'),
+      system_managed(true)
+   ),
+   Message 100000073713__v(
+      label(),
+      active(true),
+      default_value('Ointment'),
+      system_managed(true)
+   ),
+   Message 100000073714__v(
+      label(),
+      active(true),
+      default_value('Medicated plaster'),
+      system_managed(true)
+   ),
+   Message 100000073715__v(
+      label(),
+      active(true),
+      default_value('Shampoo'),
+      system_managed(true)
+   ),
+   Message 100000073716__v(
+      label(),
+      active(true),
+      default_value('Cutaneous spray, suspension'),
+      system_managed(true)
+   ),
+   Message 100000073717__v(
+      label(),
+      active(true),
+      default_value('Cutaneous liquid'),
+      system_managed(true)
+   ),
+   Message 100000073718__v(
+      label(),
+      active(true),
+      default_value('Concentrate for cutaneous solution'),
+      system_managed(true)
+   ),
+   Message 100000073719__v(
+      label(),
+      active(true),
+      default_value('Cutaneous emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073720__v(
+      label(),
+      active(true),
+      default_value('Cutaneous patch'),
+      system_managed(true)
+   ),
+   Message 100000073721__v(
+      label(),
+      active(true),
+      default_value('Periodontal powder'),
+      system_managed(true)
+   ),
+   Message 100000073722__v(
+      label(),
+      active(true),
+      default_value('Dental stick'),
+      system_managed(true)
+   ),
+   Message 100000073723__v(
+      label(),
+      active(true),
+      default_value('Dental solution'),
+      system_managed(true)
+   ),
+   Message 100000073724__v(
+      label(),
+      active(true),
+      default_value('Dental emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073725__v(
+      label(),
+      active(true),
+      default_value('Periodontal insert'),
+      system_managed(true)
+   ),
+   Message 100000073726__v(
+      label(),
+      active(true),
+      default_value('Gel'),
+      system_managed(true)
+   ),
+   Message 100000073727__v(
+      label(),
+      active(true),
+      default_value('Cutaneous paste'),
+      system_managed(true)
+   ),
+   Message 100000073728__v(
+      label(),
+      active(true),
+      default_value('Cutaneous foam'),
+      system_managed(true)
+   ),
+   Message 100000073729__v(
+      label(),
+      active(true),
+      default_value('Cutaneous spray, solution'),
+      system_managed(true)
+   ),
+   Message 100000073730__v(
+      label(),
+      active(true),
+      default_value('Cutaneous spray, powder'),
+      system_managed(true)
+   ),
+   Message 100000073731__v(
+      label(),
+      active(true),
+      default_value('Cutaneous solution'),
+      system_managed(true)
+   ),
+   Message 100000073732__v(
+      label(),
+      active(true),
+      default_value('Cutaneous suspension'),
+      system_managed(true)
+   ),
+   Message 100000073733__v(
+      label(),
+      active(true),
+      default_value('Cutaneous powder'),
+      system_managed(true)
+   ),
+   Message 100000073734__v(
+      label(),
+      active(true),
+      default_value('Solution for iontophoresis'),
+      system_managed(true)
+   ),
+   Message 100000073735__v(
+      label(),
+      active(true),
+      default_value('Collodion'),
+      system_managed(true)
+   ),
+   Message 100000073736__v(
+      label(),
+      active(true),
+      default_value('Poultice'),
+      system_managed(true)
+   ),
+   Message 100000073741__v(
+      label(),
+      active(true),
+      default_value('Transdermal patch'),
+      system_managed(true)
+   ),
+   Message 100000073742__v(
+      label(),
+      active(true),
+      default_value('Medicated nail lacquer'),
+      system_managed(true)
+   ),
+   Message 100000073743__v(
+      label(),
+      active(true),
+      default_value('Cutaneous stick'),
+      system_managed(true)
+   ),
+   Message 100000073744__v(
+      label(),
+      active(true),
+      default_value('Impregnated dressing'),
+      system_managed(true)
+   ),
+   Message 100000073756__v(
+      label(),
+      active(true),
+      default_value('Solution for skin-prick test'),
+      system_managed(true)
+   ),
+   Message 100000073757__v(
+      label(),
+      active(true),
+      default_value('Plaster for provocation test'),
+      system_managed(true)
+   ),
+   Message 100000073758__v(
+      label(),
+      active(true),
+      default_value('Eye gel'),
+      system_managed(true)
+   ),
+   Message 100000073759__v(
+      label(),
+      active(true),
+      default_value('Eye drops, solution'),
+      system_managed(true)
+   ),
+   Message 100000073760__v(
+      label(),
+      active(true),
+      default_value('Eye drops, suspension'),
+      system_managed(true)
+   ),
+   Message 100000073769__v(
+      label(),
+      active(true),
+      default_value('Transdermal system'),
+      system_managed(true)
+   ),
+   Message 100000073770__v(
+      label(),
+      active(true),
+      default_value('Solution for skin-scratch test'),
+      system_managed(true)
+   ),
+   Message 100000073771__v(
+      label(),
+      active(true),
+      default_value('Eye cream'),
+      system_managed(true)
+   ),
+   Message 100000073772__v(
+      label(),
+      active(true),
+      default_value('Eye ointment'),
+      system_managed(true)
+   ),
+   Message 100000073773__v(
+      label(),
+      active(true),
+      default_value('Eye drops, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073774__v(
+      label(),
+      active(true),
+      default_value('Eye drops, powder and solvent for solution'),
+      system_managed(true)
+   ),
+   Message 100000073775__v(
+      label(),
+      active(true),
+      default_value('Eye drops, solvent for reconstitution'),
+      system_managed(true)
+   ),
+   Message 100000073776__v(
+      label(),
+      active(true),
+      default_value('Eye lotion'),
+      system_managed(true)
+   ),
+   Message 100000073777__v(
+      label(),
+      active(true),
+      default_value('Ophthalmic insert'),
+      system_managed(true)
+   ),
+   Message 100000073778__v(
+      label(),
+      active(true),
+      default_value('Ear cream'),
+      system_managed(true)
+   ),
+   Message 100000073779__v(
+      label(),
+      active(true),
+      default_value('Ear ointment'),
+      system_managed(true)
+   ),
+   Message 100000073780__v(
+      label(),
+      active(true),
+      default_value('Ear drops, suspension'),
+      system_managed(true)
+   ),
+   Message 100000073781__v(
+      label(),
+      active(true),
+      default_value('Eye drops, powder and solvent for suspension'),
+      system_managed(true)
+   ),
+   Message 100000073783__v(
+      label(),
+      active(true),
+      default_value('Eye lotion, solvent for reconstitution'),
+      system_managed(true)
+   ),
+   Message 100000073784__v(
+      label(),
+      active(true),
+      default_value('Ophthalmic strip'),
+      system_managed(true)
+   ),
+   Message 100000073785__v(
+      label(),
+      active(true),
+      default_value('Ear gel'),
+      system_managed(true)
+   ),
+   Message 100000073786__v(
+      label(),
+      active(true),
+      default_value('Ear drops, solution'),
+      system_managed(true)
+   ),
+   Message 100000073787__v(
+      label(),
+      active(true),
+      default_value('Ear drops, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073788__v(
+      label(),
+      active(true),
+      default_value('Ear powder'),
+      system_managed(true)
+   ),
+   Message 100000073789__v(
+      label(),
+      active(true),
+      default_value('Ear spray, suspension'),
+      system_managed(true)
+   ),
+   Message 100000073790__v(
+      label(),
+      active(true),
+      default_value('Ear wash, solution'),
+      system_managed(true)
+   ),
+   Message 100000073791__v(
+      label(),
+      active(true),
+      default_value('Ear tampon'),
+      system_managed(true)
+   ),
+   Message 100000073792__v(
+      label(),
+      active(true),
+      default_value('Nasal cream'),
+      system_managed(true)
+   ),
+   Message 100000073793__v(
+      label(),
+      active(true),
+      default_value('Nasal gel'),
+      system_managed(true)
+   ),
+   Message 100000073794__v(
+      label(),
+      active(true),
+      default_value('Nasal drops, solution'),
+      system_managed(true)
+   ),
+   Message 100000073795__v(
+      label(),
+      active(true),
+      default_value('Nasal drops, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073796__v(
+      label(),
+      active(true),
+      default_value('Nasal spray, solution'),
+      system_managed(true)
+   ),
+   Message 100000073797__v(
+      label(),
+      active(true),
+      default_value('Nasal spray, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073798__v(
+      label(),
+      active(true),
+      default_value('Nasal stick'),
+      system_managed(true)
+   ),
+   Message 100000073801__v(
+      label(),
+      active(true),
+      default_value('Ear drops, powder and solvent for suspension'),
+      system_managed(true)
+   ),
+   Message 100000073802__v(
+      label(),
+      active(true),
+      default_value('Ear spray, solution'),
+      system_managed(true)
+   ),
+   Message 100000073803__v(
+      label(),
+      active(true),
+      default_value('Ear spray, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073804__v(
+      label(),
+      active(true),
+      default_value('Ear wash, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073805__v(
+      label(),
+      active(true),
+      default_value('Ear stick'),
+      system_managed(true)
+   ),
+   Message 100000073806__v(
+      label(),
+      active(true),
+      default_value('Nasal ointment'),
+      system_managed(true)
+   ),
+   Message 100000073807__v(
+      label(),
+      active(true),
+      default_value('Nasal drops, suspension'),
+      system_managed(true)
+   ),
+   Message 100000073808__v(
+      label(),
+      active(true),
+      default_value('Nasal powder'),
+      system_managed(true)
+   ),
+   Message 100000073809__v(
+      label(),
+      active(true),
+      default_value('Nasal spray, suspension'),
+      system_managed(true)
+   ),
+   Message 100000073810__v(
+      label(),
+      active(true),
+      default_value('Nasal wash'),
+      system_managed(true)
+   ),
+   Message 100000073815__v(
+      label(),
+      active(true),
+      default_value('Pessary'),
+      system_managed(true)
+   ),
+   Message 100000073817__v(
+      label(),
+      active(true),
+      default_value('Effervescent vaginal tablet'),
+      system_managed(true)
+   ),
+   Message 100000073819__v(
+      label(),
+      active(true),
+      default_value('Rectal cream'),
+      system_managed(true)
+   ),
+   Message 100000073820__v(
+      label(),
+      active(true),
+      default_value('Rectal foam'),
+      system_managed(true)
+   ),
+   Message 100000073822__v(
+      label(),
+      active(true),
+      default_value('Tablet for vaginal solution'),
+      system_managed(true)
+   ),
+   Message 100000073825__v(
+      label(),
+      active(true),
+      default_value('Medicated vaginal tampon'),
+      system_managed(true)
+   ),
+   Message 100000073827__v(
+      label(),
+      active(true),
+      default_value('Rectal gel'),
+      system_managed(true)
+   ),
+   Message 100000073828__v(
+      label(),
+      active(true),
+      default_value('Rectal ointment'),
+      system_managed(true)
+   ),
+   Message 100000073829__v(
+      label(),
+      active(true),
+      default_value('Rectal solution'),
+      system_managed(true)
+   ),
+   Message 100000073830__v(
+      label(),
+      active(true),
+      default_value('Rectal suspension'),
+      system_managed(true)
+   ),
+   Message 100000073831__v(
+      label(),
+      active(true),
+      default_value('Powder for rectal solution'),
+      system_managed(true)
+   ),
+   Message 100000073832__v(
+      label(),
+      active(true),
+      default_value('Powder for rectal suspension'),
+      system_managed(true)
+   ),
+   Message 100000073833__v(
+      label(),
+      active(true),
+      default_value('Tablet for rectal solution'),
+      system_managed(true)
+   ),
+   Message 100000073834__v(
+      label(),
+      active(true),
+      default_value('Tablet for rectal suspension'),
+      system_managed(true)
+   ),
+   Message 100000073835__v(
+      label(),
+      active(true),
+      default_value('Nebuliser solution'),
+      system_managed(true)
+   ),
+   Message 100000073836__v(
+      label(),
+      active(true),
+      default_value('Powder for nebuliser suspension'),
+      system_managed(true)
+   ),
+   Message 100000073837__v(
+      label(),
+      active(true),
+      default_value('Nebuliser emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073838__v(
+      label(),
+      active(true),
+      default_value('Pressurised inhalation, suspension'),
+      system_managed(true)
+   ),
+   Message 100000073839__v(
+      label(),
+      active(true),
+      default_value('Inhalation powder'),
+      system_managed(true)
+   ),
+   Message 100000073840__v(
+      label(),
+      active(true),
+      default_value('Inhalation powder, pre-dispensed'),
+      system_managed(true)
+   ),
+   Message 100000073841__v(
+      label(),
+      active(true),
+      default_value('Rectal emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073842__v(
+      label(),
+      active(true),
+      default_value('Concentrate for rectal solution'),
+      system_managed(true)
+   ),
+   Message 100000073843__v(
+      label(),
+      active(true),
+      default_value('Suppository'),
+      system_managed(true)
+   ),
+   Message 100000073844__v(
+      label(),
+      active(true),
+      default_value('Rectal capsule'),
+      system_managed(true)
+   ),
+   Message 100000073845__v(
+      label(),
+      active(true),
+      default_value('Rectal tampon'),
+      system_managed(true)
+   ),
+   Message 100000073846__v(
+      label(),
+      active(true),
+      default_value('Nebuliser suspension'),
+      system_managed(true)
+   ),
+   Message 100000073847__v(
+      label(),
+      active(true),
+      default_value('Powder for nebuliser solution'),
+      system_managed(true)
+   ),
+   Message 100000073848__v(
+      label(),
+      active(true),
+      default_value('Pressurised inhalation, solution'),
+      system_managed(true)
+   ),
+   Message 100000073849__v(
+      label(),
+      active(true),
+      default_value('Pressurised inhalation, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073850__v(
+      label(),
+      active(true),
+      default_value('Inhalation powder, hard capsule'),
+      system_managed(true)
+   ),
+   Message 100000073851__v(
+      label(),
+      active(true),
+      default_value('Inhalation vapour, powder'),
+      system_managed(true)
+   ),
+   Message 100000073852__v(
+      label(),
+      active(true),
+      default_value('Inhalation vapour, capsule'),
+      system_managed(true)
+   ),
+   Message 100000073853__v(
+      label(),
+      active(true),
+      default_value('Inhalation vapour, tablet'),
+      system_managed(true)
+   ),
+   Message 100000073854__v(
+      label(),
+      active(true),
+      default_value('Inhalation vapour, liquid'),
+      system_managed(true)
+   ),
+   Message 100000073856__v(
+      label(),
+      active(true),
+      default_value('Emulsion for injection'),
+      system_managed(true)
+   ),
+   Message 100000073857__v(
+      label(),
+      active(true),
+      default_value('Concentrate for solution for injection'),
+      system_managed(true)
+   ),
+   Message 100000073858__v(
+      label(),
+      active(true),
+      default_value('Emulsion for infusion'),
+      system_managed(true)
+   ),
+   Message 100000073859__v(
+      label(),
+      active(true),
+      default_value('Powder for solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000073860__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000073861__v(
+      label(),
+      active(true),
+      default_value('Inhalation vapour, solution'),
+      system_managed(true)
+   ),
+   Message 100000073862__v(
+      label(),
+      active(true),
+      default_value('Inhalation vapour, ointment'),
+      system_managed(true)
+   ),
+   Message 100000073863__v(
+      label(),
+      active(true),
+      default_value('Solution for injection'),
+      system_managed(true)
+   ),
+   Message 100000073864__v(
+      label(),
+      active(true),
+      default_value('Suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000073865__v(
+      label(),
+      active(true),
+      default_value('Gel for injection'),
+      system_managed(true)
+   ),
+   Message 100000073866__v(
+      label(),
+      active(true),
+      default_value('Powder for solution for injection'),
+      system_managed(true)
+   ),
+   Message 100000073867__v(
+      label(),
+      active(true),
+      default_value('Powder for suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000073868__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for solution for injection'),
+      system_managed(true)
+   ),
+   Message 100000073869__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000073870__v(
+      label(),
+      active(true),
+      default_value('Solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000073871__v(
+      label(),
+      active(true),
+      default_value('Concentrate for solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000073874__v(
+      label(),
+      active(true),
+      default_value('Implant'),
+      system_managed(true)
+   ),
+   Message 100000073875__v(
+      label(),
+      active(true),
+      default_value('Implantation chain'),
+      system_managed(true)
+   ),
+   Message 100000073876__v(
+      label(),
+      active(true),
+      default_value('Solution for peritoneal dialysis'),
+      system_managed(true)
+   ),
+   Message 100000073877__v(
+      label(),
+      active(true),
+      default_value('Solution for haemodiafiltration'),
+      system_managed(true)
+   ),
+   Message 100000073878__v(
+      label(),
+      active(true),
+      default_value('Concentrate for solution for haemodialysis'),
+      system_managed(true)
+   ),
+   Message 100000073879__v(
+      label(),
+      active(true),
+      default_value('Bladder irrigation'),
+      system_managed(true)
+   ),
+   Message 100000073880__v(
+      label(),
+      active(true),
+      default_value('Urethral gel'),
+      system_managed(true)
+   ),
+   Message 100000073881__v(
+      label(),
+      active(true),
+      default_value('Solvent for parenteral use'),
+      system_managed(true)
+   ),
+   Message 100000073883__v(
+      label(),
+      active(true),
+      default_value('Implantation tablet'),
+      system_managed(true)
+   ),
+   Message 100000073884__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for implantation paste'),
+      system_managed(true)
+   ),
+   Message 100000073885__v(
+      label(),
+      active(true),
+      default_value('Solution for haemofiltration'),
+      system_managed(true)
+   ),
+   Message 100000073886__v(
+      label(),
+      active(true),
+      default_value('Solution for haemodialysis'),
+      system_managed(true)
+   ),
+   Message 100000073888__v(
+      label(),
+      active(true),
+      default_value('Powder for bladder irrigation'),
+      system_managed(true)
+   ),
+   Message 100000073889__v(
+      label(),
+      active(true),
+      default_value('Urethral stick'),
+      system_managed(true)
+   ),
+   Message 100000073890__v(
+      label(),
+      active(true),
+      default_value('Endotracheopulmonary instillation, powder for solution'),
+      system_managed(true)
+   ),
+   Message 100000073891__v(
+      label(),
+      active(true),
+      default_value('Endotracheopulmonary instillation, powder and solvent for solution'),
+      system_managed(true)
+   ),
+   Message 100000073892__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for endocervical gel'),
+      system_managed(true)
+   ),
+   Message 100000073895__v(
+      label(),
+      active(true),
+      default_value('Intrauterine delivery system'),
+      system_managed(true)
+   ),
+   Message 100000073900__v(
+      label(),
+      active(true),
+      default_value('Denture lacquer'),
+      system_managed(true)
+   ),
+   Message 100000073901__v(
+      label(),
+      active(true),
+      default_value('Endotracheopulmonary instillation, solution'),
+      system_managed(true)
+   ),
+   Message 100000073902__v(
+      label(),
+      active(true),
+      default_value('Endotracheopulmonary instillation, suspension'),
+      system_managed(true)
+   ),
+   Message 100000073903__v(
+      label(),
+      active(true),
+      default_value('Endocervical gel'),
+      system_managed(true)
+   ),
+   Message 100000073912__v(
+      label(),
+      active(true),
+      default_value('Anticoagulant and preservative solution for blood'),
+      system_managed(true)
+   ),
+   Message 100000073913__v(
+      label(),
+      active(true),
+      default_value('Solution for blood fraction modification'),
+      system_managed(true)
+   ),
+   Message 100000073915__v(
+      label(),
+      active(true),
+      default_value('Radiopharmaceutical precursor'),
+      system_managed(true)
+   ),
+   Message 100000073916__v(
+      label(),
+      active(true),
+      default_value('Radionuclide generator'),
+      system_managed(true)
+   ),
+   Message 100000073917__v(
+      label(),
+      active(true),
+      default_value('Gastroenteral solution'),
+      system_managed(true)
+   ),
+   Message 100000073918__v(
+      label(),
+      active(true),
+      default_value('Gastroenteral suspension'),
+      system_managed(true)
+   ),
+   Message 100000073919__v(
+      label(),
+      active(true),
+      default_value('Solution for organ preservation'),
+      system_managed(true)
+   ),
+   Message 100000073920__v(
+      label(),
+      active(true),
+      default_value('Stomach irrigation'),
+      system_managed(true)
+   ),
+   Message 100000073921__v(
+      label(),
+      active(true),
+      default_value('Kit for radiopharmaceutical preparation'),
+      system_managed(true)
+   ),
+   Message 100000073923__v(
+      label(),
+      active(true),
+      default_value('Gastroenteral emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073924__v(
+      label(),
+      active(true),
+      default_value('Irrigation solution'),
+      system_managed(true)
+   ),
+   Message 100000073925__v(
+      label(),
+      active(true),
+      default_value('Sealant'),
+      system_managed(true)
+   ),
+   Message 100000073926__v(
+      label(),
+      active(true),
+      default_value('Impregnated pad'),
+      system_managed(true)
+   ),
+   Message 100000073927__v(
+      label(),
+      active(true),
+      default_value('Medicated sponge'),
+      system_managed(true)
+   ),
+   Message 100000073928__v(
+      label(),
+      active(true),
+      default_value('Medicated thread'),
+      system_managed(true)
+   ),
+   Message 100000073929__v(
+      label(),
+      active(true),
+      default_value('Medicinal gas, compressed'),
+      system_managed(true)
+   ),
+   Message 100000073930__v(
+      label(),
+      active(true),
+      default_value('Medicinal gas, liquefied'),
+      system_managed(true)
+   ),
+   Message 100000073941__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for sealant'),
+      system_managed(true)
+   ),
+   Message 100000073942__v(
+      label(),
+      active(true),
+      default_value('Living tissue equivalent'),
+      system_managed(true)
+   ),
+   Message 100000073943__v(
+      label(),
+      active(true),
+      default_value('Intestinal gel'),
+      system_managed(true)
+   ),
+   Message 100000073944__v(
+      label(),
+      active(true),
+      default_value('Solution for provocation test'),
+      system_managed(true)
+   ),
+   Message 100000073945__v(
+      label(),
+      active(true),
+      default_value('Medicinal gas, cryogenic'),
+      system_managed(true)
+   ),
+   Message 100000073971__v(
+      label(),
+      active(true),
+      default_value('Chewable/dispersible tablet'),
+      system_managed(true)
+   ),
+   Message 100000073972__v(
+      label(),
+      active(true),
+      default_value('Concentrate and solvent for concentrate for solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000073975__v(
+      label(),
+      active(true),
+      default_value('Concentrate and solvent for solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000073976__v(
+      label(),
+      active(true),
+      default_value('Concentrate for cutaneous spray, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000073977__v(
+      label(),
+      active(true),
+      default_value('Concentrate for oral/rectal solution'),
+      system_managed(true)
+   ),
+   Message 100000073980__v(
+      label(),
+      active(true),
+      default_value('Cutaneous spray, ointment'),
+      system_managed(true)
+   ),
+   Message 100000073988__v(
+      label(),
+      active(true),
+      default_value('Concentrate and solvent for cutaneous solution'),
+      system_managed(true)
+   ),
+   Message 100000073989__v(
+      label(),
+      active(true),
+      default_value('Concentrate and solvent for solution for injection'),
+      system_managed(true)
+   ),
+   Message 100000073990__v(
+      label(),
+      active(true),
+      default_value('Concentrate and solvent for suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000073991__v(
+      label(),
+      active(true),
+      default_value('Concentrate for oral solution'),
+      system_managed(true)
+   ),
+   Message 100000073994__v(
+      label(),
+      active(true),
+      default_value('Dental paste'),
+      system_managed(true)
+   ),
+   Message 100000073995__v(
+      label(),
+      active(true),
+      default_value('Ear/eye ointment'),
+      system_managed(true)
+   ),
+   Message 100000073996__v(
+      label(),
+      active(true),
+      default_value('Emulsion for injection/infusion'),
+      system_managed(true)
+   ),
+   Message 100000073999__v(
+      label(),
+      active(true),
+      default_value('Granules and solvent for suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000074001__v(
+      label(),
+      active(true),
+      default_value('Ear/eye drops, solution'),
+      system_managed(true)
+   ),
+   Message 100000074003__v(
+      label(),
+      active(true),
+      default_value('Endosinusial wash, suspension'),
+      system_managed(true)
+   ),
+   Message 100000074004__v(
+      label(),
+      active(true),
+      default_value('Gargle/mouthwash'),
+      system_managed(true)
+   ),
+   Message 100000074007__v(
+      label(),
+      active(true),
+      default_value('Granules for vaginal solution'),
+      system_managed(true)
+   ),
+   Message 100000074008__v(
+      label(),
+      active(true),
+      default_value('Inhalation vapour, effervescent tablet'),
+      system_managed(true)
+   ),
+   Message 100000074009__v(
+      label(),
+      active(true),
+      default_value('Inhalation vapour, impregnated pad'),
+      system_managed(true)
+   ),
+   Message 100000074012__v(
+      label(),
+      active(true),
+      default_value('Oral solution/concentrate for nebuliser solution'),
+      system_managed(true)
+   ),
+   Message 100000074015__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for concentrate for solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000074016__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for cutaneous solution'),
+      system_managed(true)
+   ),
+   Message 100000074017__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for gingival gel'),
+      system_managed(true)
+   ),
+   Message 100000074018__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for prolonged-release suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000074020__v(
+      label(),
+      active(true),
+      default_value('Powder for intravesical suspension'),
+      system_managed(true)
+   ),
+   Message 100000074021__v(
+      label(),
+      active(true),
+      default_value('Inhalation powder, tablet'),
+      system_managed(true)
+   ),
+   Message 100000074022__v(
+      label(),
+      active(true),
+      default_value('Inhalation vapour, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000074025__v(
+      label(),
+      active(true),
+      default_value('Oral/rectal suspension'),
+      system_managed(true)
+   ),
+   Message 100000074026__v(
+      label(),
+      active(true),
+      default_value('Oromucosal patch'),
+      system_managed(true)
+   ),
+   Message 100000074027__v(
+      label(),
+      active(true),
+      default_value('Oromucosal/laryngopharyngeal solution'),
+      system_managed(true)
+   ),
+   Message 100000074029__v(
+      label(),
+      active(true),
+      default_value('Powder for concentrate for solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000074030__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for endosinusial solution'),
+      system_managed(true)
+   ),
+   Message 100000074031__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for intraocular instillation solution'),
+      system_managed(true)
+   ),
+   Message 100000074032__v(
+      label(),
+      active(true),
+      default_value('Powder and suspension for suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000074033__v(
+      label(),
+      active(true),
+      default_value('Powder for intravesical solution'),
+      system_managed(true)
+   ),
+   Message 100000074034__v(
+      label(),
+      active(true),
+      default_value('Powder for oral/rectal suspension'),
+      system_managed(true)
+   ),
+   Message 100000074037__v(
+      label(),
+      active(true),
+      default_value('Solution for haemodialysis/haemofiltration'),
+      system_managed(true)
+   ),
+   Message 100000074038__v(
+      label(),
+      active(true),
+      default_value('Solution for injection/infusion'),
+      system_managed(true)
+   ),
+   Message 100000074044__v(
+      label(),
+      active(true),
+      default_value('Radiopharmaceutical precursor, solution'),
+      system_managed(true)
+   ),
+   Message 100000074048__v(
+      label(),
+      active(true),
+      default_value('Suspension and effervescent granules for oral suspension'),
+      system_managed(true)
+   ),
+   Message 100000074051__v(
+      label(),
+      active(true),
+      default_value('Tablet and solvent for rectal suspension'),
+      system_managed(true)
+   ),
+   Message 100000074053__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for dental gel'),
+      system_managed(true)
+   ),
+   Message 100000074054__v(
+      label(),
+      active(true),
+      default_value('Powder for solution for intraocular irrigation'),
+      system_managed(true)
+   ),
+   Message 100000074055__v(
+      label(),
+      active(true),
+      default_value('Solvent for solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000074056__v(
+      label(),
+      active(true),
+      default_value('Gas and solvent for dispersion for injection/infusion'),
+      system_managed(true)
+   ),
+   Message 100000074057__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for solution for injection/infusion'),
+      system_managed(true)
+   ),
+   Message 100000074058__v(
+      label(),
+      active(true),
+      default_value('Oral drops, powder for suspension'),
+      system_managed(true)
+   ),
+   Message 100000074061__v(
+      label(),
+      active(true),
+      default_value('Suspension and solution for spray'),
+      system_managed(true)
+   ),
+   Message 100000074064__v(
+      label(),
+      active(true),
+      default_value('Tablet and powder for oral solution'),
+      system_managed(true)
+   ),
+   Message 100000074067__v(
+      label(),
+      active(true),
+      default_value('Solvent for solution for intraocular irrigation'),
+      system_managed(true)
+   ),
+   Message 100000074068__v(
+      label(),
+      active(true),
+      default_value('Dispersion for injection'),
+      system_managed(true)
+   ),
+   Message 100000074069__v(
+      label(),
+      active(true),
+      default_value('Concentrate for solution for injection/infusion'),
+      system_managed(true)
+   ),
+   Message 100000074070__v(
+      label(),
+      active(true),
+      default_value('Inhalation solution'),
+      system_managed(true)
+   ),
+   Message 100000075573__v(
+      label(),
+      active(true),
+      default_value('Orodispersible film'),
+      system_managed(true)
+   ),
+   Message 100000075574__v(
+      label(),
+      active(true),
+      default_value('Buccal film'),
+      system_managed(true)
+   ),
+   Message 100000075576__v(
+      label(),
+      active(true),
+      default_value('Implantation suspension'),
+      system_managed(true)
+   ),
+   Message 100000075578__v(
+      label(),
+      active(true),
+      default_value('Concentrate for emulsion for infusion'),
+      system_managed(true)
+   ),
+   Message 100000075579__v(
+      label(),
+      active(true),
+      default_value('Cutaneous spray, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000075580__v(
+      label(),
+      active(true),
+      default_value('Emulsion and suspension for emulsion for injection'),
+      system_managed(true)
+   ),
+   Message 100000075584__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for dispersion for injection'),
+      system_managed(true)
+   ),
+   Message 100000075586__v(
+      label(),
+      active(true),
+      default_value('Powder for implantation suspension'),
+      system_managed(true)
+   ),
+   Message 100000075589__v(
+      label(),
+      active(true),
+      default_value('Solution for sealant'),
+      system_managed(true)
+   ),
+   Message 100000111533__v(
+      label(),
+      active(true),
+      default_value('Dispersion for infusion'),
+      system_managed(true)
+   ),
+   Message 100000111534__v(
+      label(),
+      active(true),
+      default_value('Concentrate for dispersion for infusion'),
+      system_managed(true)
+   ),
+   Message 100000116131__v(
+      label(),
+      active(true),
+      default_value('Oromucosal ointment'),
+      system_managed(true)
+   ),
+   Message 100000116134__v(
+      label(),
+      active(true),
+      default_value('Transdermal gel'),
+      system_managed(true)
+   ),
+   Message 100000116135__v(
+      label(),
+      active(true),
+      default_value('Transdermal spray, solution'),
+      system_managed(true)
+   ),
+   Message 100000116138__v(
+      label(),
+      active(true),
+      default_value('Intravesical solution'),
+      system_managed(true)
+   ),
+   Message 100000116142__v(
+      label(),
+      active(true),
+      default_value('Intraperitoneal solution'),
+      system_managed(true)
+   ),
+   Message 100000116145__v(
+      label(),
+      active(true),
+      default_value('Concentrate for intravesical solution'),
+      system_managed(true)
+   ),
+   Message 100000116146__v(
+      label(),
+      active(true),
+      default_value('Concentrate for solution for peritoneal dialysis'),
+      system_managed(true)
+   ),
+   Message 100000116148__v(
+      label(),
+      active(true),
+      default_value('Cutaneous/nasal ointment'),
+      system_managed(true)
+   ),
+   Message 100000116151__v(
+      label(),
+      active(true),
+      default_value('Ear/eye/nasal drops, solution'),
+      system_managed(true)
+   ),
+   Message 100000116155__v(
+      label(),
+      active(true),
+      default_value('Granules and solvent for oral suspension'),
+      system_managed(true)
+   ),
+   Message 100000116156__v(
+      label(),
+      active(true),
+      default_value('Granules for oral/rectal suspension'),
+      system_managed(true)
+   ),
+   Message 100000116161__v(
+      label(),
+      active(true),
+      default_value('Mouthwash, powder for solution'),
+      system_managed(true)
+   ),
+   Message 100000116163__v(
+      label(),
+      active(true),
+      default_value('Nasal/oromucosal solution'),
+      system_managed(true)
+   ),
+   Message 100000116164__v(
+      label(),
+      active(true),
+      default_value('Nasal/oromucosal spray, solution'),
+      system_managed(true)
+   ),
+   Message 100000116165__v(
+      label(),
+      active(true),
+      default_value('Nasal spray, powder for solution'),
+      system_managed(true)
+   ),
+   Message 100000116167__v(
+      label(),
+      active(true),
+      default_value('Nasal spray, solution/oromucosal solution'),
+      system_managed(true)
+   ),
+   Message 100000116168__v(
+      label(),
+      active(true),
+      default_value('Oral drops, granules for solution'),
+      system_managed(true)
+   ),
+   Message 100000116169__v(
+      label(),
+      active(true),
+      default_value('Oral drops, liquid'),
+      system_managed(true)
+   ),
+   Message 100000116170__v(
+      label(),
+      active(true),
+      default_value('Oral/rectal solution'),
+      system_managed(true)
+   ),
+   Message 100000116171__v(
+      label(),
+      active(true),
+      default_value('Oromucosal/laryngopharyngeal solution/spray, solution'),
+      system_managed(true)
+   ),
+   Message 100000116172__v(
+      label(),
+      active(true),
+      default_value('Powder and gel for gel'),
+      system_managed(true)
+   ),
+   Message 100000116173__v(
+      label(),
+      active(true),
+      default_value('Powder and solution for solution for injection'),
+      system_managed(true)
+   ),
+   Message 100000116174__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for epilesional solution'),
+      system_managed(true)
+   ),
+   Message 100000116175__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for intravesical solution'),
+      system_managed(true)
+   ),
+   Message 100000116176__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for intravesical suspension'),
+      system_managed(true)
+   ),
+   Message 100000116177__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for nebuliser solution'),
+      system_managed(true)
+   ),
+   Message 100000116180__v(
+      label(),
+      active(true),
+      default_value('Powder for concentrate for dispersion for infusion'),
+      system_managed(true)
+   ),
+   Message 100000116181__v(
+      label(),
+      active(true),
+      default_value('Powder for concentrate for intravesical suspension'),
+      system_managed(true)
+   ),
+   Message 100000116182__v(
+      label(),
+      active(true),
+      default_value('Powder for concentrate for solution for haemodialysis'),
+      system_managed(true)
+   ),
+   Message 100000116183__v(
+      label(),
+      active(true),
+      default_value('Powder for concentrate for solution for injection/infusion'),
+      system_managed(true)
+   ),
+   Message 100000116184__v(
+      label(),
+      active(true),
+      default_value('Powder for dental solution'),
+      system_managed(true)
+   ),
+   Message 100000116185__v(
+      label(),
+      active(true),
+      default_value('Powder for epilesional solution'),
+      system_managed(true)
+   ),
+   Message 100000116186__v(
+      label(),
+      active(true),
+      default_value('Powder for solution for injection/infusion'),
+      system_managed(true)
+   ),
+   Message 100000125705__v(
+      label(),
+      active(true),
+      default_value('Oromucosal spray, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000125706__v(
+      label(),
+      active(true),
+      default_value('Oromucosal spray, solution'),
+      system_managed(true)
+   ),
+   Message 100000125707__v(
+      label(),
+      active(true),
+      default_value('Oromucosal spray, suspension'),
+      system_managed(true)
+   ),
+   Message 100000125708__v(
+      label(),
+      active(true),
+      default_value('Sublingual film'),
+      system_managed(true)
+   ),
+   Message 100000125711__v(
+      label(),
+      active(true),
+      default_value('Ear/eye drops, suspension'),
+      system_managed(true)
+   ),
+   Message 100000125735__v(
+      label(),
+      active(true),
+      default_value('Transdermal solution'),
+      system_managed(true)
+   ),
+   Message 100000125736__v(
+      label(),
+      active(true),
+      default_value('Prolonged-release suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000125737__v(
+      label(),
+      active(true),
+      default_value('Cutaneous solution/concentrate for oromucosal solution'),
+      system_managed(true)
+   ),
+   Message 100000125746__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for emulsion for injection'),
+      system_managed(true)
+   ),
+   Message 100000125747__v(
+      label(),
+      active(true),
+      default_value('Nasal drops, powder and solvent for solution'),
+      system_managed(true)
+   ),
+   Message 100000125750__v(
+      label(),
+      active(true),
+      default_value('Powder for intravesical solution/solution for injection'),
+      system_managed(true)
+   ),
+   Message 100000125754__v(
+      label(),
+      active(true),
+      default_value('Intravesical solution/solution for injection'),
+      system_managed(true)
+   ),
+   Message 100000136318__v(
+      label(),
+      active(true),
+      default_value('Concentrate and solvent for solution for injection/infusion'),
+      system_managed(true)
+   ),
+   Message 100000136325__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for solution for injection/skin-prick test'),
+      system_managed(true)
+   ),
+   Message 100000143497__v(
+      label(),
+      active(true),
+      default_value('Concentrate for oral suspension'),
+      system_managed(true)
+   ),
+   Message 100000143498__v(
+      label(),
+      active(true),
+      default_value('Sublingual spray, emulsion'),
+      system_managed(true)
+   ),
+   Message 100000143499__v(
+      label(),
+      active(true),
+      default_value('Sublingual spray, solution'),
+      system_managed(true)
+   ),
+   Message 100000143500__v(
+      label(),
+      active(true),
+      default_value('Sublingual spray, suspension'),
+      system_managed(true)
+   ),
+   Message 100000143501__v(
+      label(),
+      active(true),
+      default_value('Dental cement'),
+      system_managed(true)
+   ),
+   Message 100000143502__v(
+      label(),
+      active(true),
+      default_value('Powder and solution for dental cement'),
+      system_managed(true)
+   ),
+   Message 100000143503__v(
+      label(),
+      active(true),
+      default_value('Powder for dental cement'),
+      system_managed(true)
+   ),
+   Message 100000143504__v(
+      label(),
+      active(true),
+      default_value('Solution for dental cement'),
+      system_managed(true)
+   ),
+   Message 100000143523__v(
+      label(),
+      active(true),
+      default_value('Powder for dispersion for infusion'),
+      system_managed(true)
+   ),
+   Message 100000143524__v(
+      label(),
+      active(true),
+      default_value('Implantation matrix'),
+      system_managed(true)
+   ),
+   Message 100000143525__v(
+      label(),
+      active(true),
+      default_value('Powder for cutaneous solution'),
+      system_managed(true)
+   ),
+   Message 100000143526__v(
+      label(),
+      active(true),
+      default_value('Powder for solution for iontophoresis'),
+      system_managed(true)
+   ),
+   Message 100000143527__v(
+      label(),
+      active(true),
+      default_value('Solution for cardioplegia'),
+      system_managed(true)
+   ),
+   Message 100000143546__v(
+      label(),
+      active(true),
+      default_value('Endotracheopulmonary instillation, powder and solvent for suspension'),
+      system_managed(true)
+   ),
+   Message 100000143547__v(
+      label(),
+      active(true),
+      default_value('Impregnated plug'),
+      system_managed(true)
+   ),
+   Message 100000143550__v(
+      label(),
+      active(true),
+      default_value('Gargle/nasal wash'),
+      system_managed(true)
+   ),
+   Message 100000143551__v(
+      label(),
+      active(true),
+      default_value('Inhalation vapour, impregnated plug'),
+      system_managed(true)
+   ),
+   Message 100000143552__v(
+      label(),
+      active(true),
+      default_value('Powder, solvent and matrix for implantation matrix'),
+      system_managed(true)
+   ),
+   Message 100000145128__v(
+      label(),
+      active(true),
+      default_value('Ear/nasal drops, suspension'),
+      system_managed(true)
+   ),
+   Message 100000156088__v(
+      label(),
+      active(true),
+      default_value('Sealant matrix'),
+      system_managed(true)
+   ),
+   Message 100000157838__v(
+      label(),
+      active(true),
+      default_value('Sealant powder'),
+      system_managed(true)
+   ),
+   Message 100000162557__v(
+      label(),
+      active(true),
+      default_value('Concentrate for solution for intraocular irrigation'),
+      system_managed(true)
+   ),
+   Message 100000164467__v(
+      label(),
+      active(true),
+      default_value('Powder for concentrate and solution for solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000169806__v(
+      label(),
+      active(true),
+      default_value('Prolonged-release solution for injection'),
+      system_managed(true)
+   ),
+   Message 100000169869__v(
+      label(),
+      active(true),
+      default_value('Urethral emulsion'),
+      system_managed(true)
+   ),
+   Message 100000171934__v(
+      label(),
+      active(true),
+      default_value('Emulsion for suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000173955__v(
+      label(),
+      active(true),
+      default_value('Dispersible tablets for dose dispenser'),
+      system_managed(true)
+   ),
+   Message 100000173956__v(
+      label(),
+      active(true),
+      default_value('Powder for prolonged-release suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000173957__v(
+      label(),
+      active(true),
+      default_value('Laryngopharyngeal spray, solution'),
+      system_managed(true)
+   ),
+   Message 100000173958__v(
+      label(),
+      active(true),
+      default_value('Matrix for implantation matrix'),
+      system_managed(true)
+   ),
+   Message 100000173960__v(
+      label(),
+      active(true),
+      default_value('Nasal drops, powder for solution'),
+      system_managed(true)
+   ),
+   Message 100000173961__v(
+      label(),
+      active(true),
+      default_value('Powder for gel'),
+      system_managed(true)
+   ),
+   Message 100000173962__v(
+      label(),
+      active(true),
+      default_value('Powder for dental gel'),
+      system_managed(true)
+   ),
+   Message 100000173963__v(
+      label(),
+      active(true),
+      default_value('Powder for dispersion for injection'),
+      system_managed(true)
+   ),
+   Message 100000173964__v(
+      label(),
+      active(true),
+      default_value('Powder for endocervical gel'),
+      system_managed(true)
+   ),
+   Message 100000173965__v(
+      label(),
+      active(true),
+      default_value('Powder for endosinusial solution'),
+      system_managed(true)
+   ),
+   Message 100000173966__v(
+      label(),
+      active(true),
+      default_value('Powder for intraocular instillation solution'),
+      system_managed(true)
+   ),
+   Message 100000173996__v(
+      label(),
+      active(true),
+      default_value('Concentrate for concentrate for solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000173997__v(
+      label(),
+      active(true),
+      default_value('Concentrate for nebuliser solution'),
+      system_managed(true)
+   ),
+   Message 100000173998__v(
+      label(),
+      active(true),
+      default_value('Concentrate for oromucosal solution'),
+      system_managed(true)
+   ),
+   Message 100000173999__v(
+      label(),
+      active(true),
+      default_value('Concentrate for suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000174000__v(
+      label(),
+      active(true),
+      default_value('Dispersion for concentrate for dispersion for infusion'),
+      system_managed(true)
+   ),
+   Message 100000174001__v(
+      label(),
+      active(true),
+      default_value('Ear drops, powder for suspension'),
+      system_managed(true)
+   ),
+   Message 100000174002__v(
+      label(),
+      active(true),
+      default_value('Effervescent granules for oral suspension'),
+      system_managed(true)
+   ),
+   Message 100000174003__v(
+      label(),
+      active(true),
+      default_value('Emulsion for emulsion for injection'),
+      system_managed(true)
+   ),
+   Message 100000174004__v(
+      label(),
+      active(true),
+      default_value('Endotracheopulmonary instillation, powder for suspension'),
+      system_managed(true)
+   ),
+   Message 100000174005__v(
+      label(),
+      active(true),
+      default_value('Eye drops, powder for solution'),
+      system_managed(true)
+   ),
+   Message 100000174006__v(
+      label(),
+      active(true),
+      default_value('Eye drops, powder for suspension'),
+      system_managed(true)
+   ),
+   Message 100000174007__v(
+      label(),
+      active(true),
+      default_value('Gas for dispersion for infusion'),
+      system_managed(true)
+   ),
+   Message 100000174008__v(
+      label(),
+      active(true),
+      default_value('Gas for dispersion for injection'),
+      system_managed(true)
+   ),
+   Message 100000174009__v(
+      label(),
+      active(true),
+      default_value('Gel for gel'),
+      system_managed(true)
+   ),
+   Message 100000174010__v(
+      label(),
+      active(true),
+      default_value('Granules for rectal suspension'),
+      system_managed(true)
+   ),
+   Message 100000174011__v(
+      label(),
+      active(true),
+      default_value('Laryngopharyngeal solution'),
+      system_managed(true)
+   ),
+   Message 100000174012__v(
+      label(),
+      active(true),
+      default_value('Powder for gingival gel'),
+      system_managed(true)
+   ),
+   Message 100000174013__v(
+      label(),
+      active(true),
+      default_value('Powder for implantation matrix'),
+      system_managed(true)
+   ),
+   Message 100000174014__v(
+      label(),
+      active(true),
+      default_value('Powder for implantation paste'),
+      system_managed(true)
+   ),
+   Message 100000174015__v(
+      label(),
+      active(true),
+      default_value('Solvent for...'),
+      system_managed(true)
+   ),
+   Message 100000174016__v(
+      label(),
+      active(true),
+      default_value('Suspension for emulsion for injection'),
+      system_managed(true)
+   ),
+   Message 100000174017__v(
+      label(),
+      active(true),
+      default_value('Suspension for oral suspension'),
+      system_managed(true)
+   ),
+   Message 100000174019__v(
+      label(),
+      active(true),
+      default_value('Suspension for suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000174020__v(
+      label(),
+      active(true),
+      default_value('Powder for emulsion for injection'),
+      system_managed(true)
+   ),
+   Message 100000174021__v(
+      label(),
+      active(true),
+      default_value('Endosinusial solution'),
+      system_managed(true)
+   ),
+   Message 100000174022__v(
+      label(),
+      active(true),
+      default_value('Epilesional solution'),
+      system_managed(true)
+   ),
+   Message 100000174023__v(
+      label(),
+      active(true),
+      default_value('Implantation paste'),
+      system_managed(true)
+   ),
+   Message 100000174024__v(
+      label(),
+      active(true),
+      default_value('Intraocular instillation solution'),
+      system_managed(true)
+   ),
+   Message 100000174025__v(
+      label(),
+      active(true),
+      default_value('Intravesical suspension'),
+      system_managed(true)
+   ),
+   Message 100000174026__v(
+      label(),
+      active(true),
+      default_value('Gas for dispersion for injection/infusion'),
+      system_managed(true)
+   ),
+   Message 100000174027__v(
+      label(),
+      active(true),
+      default_value('Powder for sealant'),
+      system_managed(true)
+   ),
+   Message 100000174028__v(
+      label(),
+      active(true),
+      default_value('Powder for solution for skin-prick test'),
+      system_managed(true)
+   ),
+   Message 100000174029__v(
+      label(),
+      active(true),
+      default_value('Solution for solution for injection'),
+      system_managed(true)
+   ),
+   Message 100000174031__v(
+      label(),
+      active(true),
+      default_value('Coated granules'),
+      system_managed(true)
+   ),
+   Message 100000174032__v(
+      label(),
+      active(true),
+      default_value('Solution for suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000174033__v(
+      label(),
+      active(true),
+      default_value('Granules for suspension for injection'),
+      system_managed(true)
+   ),
+   Message 100000174034__v(
+      label(),
+      active(true),
+      default_value('Dispersion for injection/infusion'),
+      system_managed(true)
+   ),
+   Message 100000174047__v(
+      label(),
+      active(true),
+      default_value('Solution for injection/skin-prick test'),
+      system_managed(true)
+   ),
+   Message 100000174048__v(
+      label(),
+      active(true),
+      default_value('Powder for solution for injection/skin-prick test'),
+      system_managed(true)
+   ),
+   Message 100000174051__v(
+      label(),
+      active(true),
+      default_value('Solution for solution for infusion'),
+      system_managed(true)
+   ),
+   Message 100000174052__v(
+      label(),
+      active(true),
+      default_value('Tablet for cutaneous solution'),
+      system_managed(true)
+   ),
+   Message 100000174055__v(
+      label(),
+      active(true),
+      default_value('Solution for intraocular irrigation'),
+      system_managed(true)
+   ),
+   Message 100000174065__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for syrup'),
+      system_managed(true)
+   ),
+   Message 200000002245__v(
+      label(),
+      active(true),
+      default_value('Transdermal ointment'),
+      system_managed(true)
+   ),
+   Message 200000002381__v(
+      label(),
+      active(true),
+      default_value('Sublingual powder'),
+      system_managed(true)
+   ),
+   Message 200000003182__v(
+      label(),
+      active(true),
+      default_value('Oral herbal material'),
+      system_managed(true)
+   ),
+   Message 200000003236__v(
+      label(),
+      active(true),
+      default_value('Solution for cardioplegia/organ preservation'),
+      system_managed(true)
+   ),
+   Message 200000003547__v(
+      label(),
+      active(true),
+      default_value('Powder for vaginal solution'),
+      system_managed(true)
+   ),
+   Message 200000003971__v(
+      label(),
+      active(true),
+      default_value('Intrauterine gel'),
+      system_managed(true)
+   ),
+   Message 200000004200__v(
+      label(),
+      active(true),
+      default_value('Nebuliser dispersion'),
+      system_managed(true)
+   ),
+   Message 200000004201__v(
+      label(),
+      active(true),
+      default_value('Solution and dispersion for nebuliser dispersion'),
+      system_managed(true)
+   ),
+   Message 200000004719__v(
+      label(),
+      active(true),
+      default_value('Tablet with sensor'),
+      system_managed(true)
+   ),
+   Message 200000004819__v(
+      label(),
+      active(true),
+      default_value('Effervescent powder and powder for oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000005069__v(
+      label(),
+      active(true),
+      default_value('Medicinal leech'),
+      system_managed(true)
+   ),
+   Message 200000005113__v(
+      label(),
+      active(true),
+      default_value('Medicinal larvae'),
+      system_managed(true)
+   ),
+   Message 200000005547__v(
+      label(),
+      active(true),
+      default_value('Powder and solution for suspension for injection'),
+      system_managed(true)
+   ),
+   Message 200000010390__v(
+      label(),
+      active(true),
+      default_value('Urethral ointment'),
+      system_managed(true)
+   ),
+   Message 200000010456__v(
+      label(),
+      active(true),
+      default_value('Prolonged-release wound solution'),
+      system_managed(true)
+   ),
+   Message 200000010610__v(
+      label(),
+      active(true),
+      default_value('Prolonged-release dispersion for injection'),
+      system_managed(true)
+   ),
+   Message 200000010684__v(
+      label(),
+      active(true),
+      default_value('Sublingual lyophilisate'),
+      system_managed(true)
+   ),
+   Message 200000012529__v(
+      label(),
+      active(true),
+      default_value('Gastro-resistant oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000012530__v(
+      label(),
+      active(true),
+      default_value('Prolonged-release oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000012531__v(
+      label(),
+      active(true),
+      default_value('Modified-release oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000015705__v(
+      label(),
+      active(true),
+      default_value('Concentrate for dispersion for injection'),
+      system_managed(true)
+   ),
+   Message 200000016182__v(
+      label(),
+      active(true),
+      default_value('Concentrate and solvent for dispersion for injection'),
+      system_managed(true)
+   ),
+   Message 200000016184__v(
+      label(),
+      active(true),
+      default_value('Cutaneous/oromucosal solution'),
+      system_managed(true)
+   ),
+   Message 200000016200__v(
+      label(),
+      active(true),
+      default_value('Concentrate and solvent for intravesical solution'),
+      system_managed(true)
+   ),
+   Message 200000017694__v(
+      label(),
+      active(true),
+      default_value('Oromucosal pouch'),
+      system_managed(true)
+   ),
+   Message 200000017728__v(
+      label(),
+      active(true),
+      default_value('Impregnated cutaneous swab'),
+      system_managed(true)
+   ),
+   Message 200000017730__v(
+      label(),
+      active(true),
+      default_value('Prolonged-release pessary'),
+      system_managed(true)
+   ),
+   Message 200000018780__v(
+      label(),
+      active(true),
+      default_value('Oromucosal film'),
+      system_managed(true)
+   ),
+   Message 200000018781__v(
+      label(),
+      active(true),
+      default_value('Pharmaceutical dose form not applicable'),
+      system_managed(true)
+   ),
+   Message 200000018798__v(
+      label(),
+      active(true),
+      default_value('Effervescent powder and suspension for oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000023323__v(
+      label(),
+      active(true),
+      default_value('Not assigned'),
+      system_managed(true)
+   ),
+   Message 200000025198__v(
+      label(),
+      active(true),
+      default_value('Film-coated granules'),
+      system_managed(true)
+   ),
+   Message 200000025250__v(
+      label(),
+      active(true),
+      default_value('Concentrate for emulsion for injection'),
+      system_managed(true)
+   ),
+   Message 200000025251__v(
+      label(),
+      active(true),
+      default_value('Concentrate and solvent for emulsion for injection'),
+      system_managed(true)
+   ),
+   Message 200000026022__v(
+      label(),
+      active(true),
+      default_value('Effervescent granules and suspension for oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000027169__v(
+      label(),
+      active(true),
+      default_value('Eye drops, prolonged-release solution'),
+      system_managed(true)
+   ),
+   Message 200000028191__v(
+      label(),
+      active(true),
+      default_value('Concentrate and solvent for oral solution'),
+      system_managed(true)
+   ),
+   Message 200000028537__v(
+      label(),
+      active(true),
+      default_value('Prolonged-release chewable tablet'),
+      system_managed(true)
+   ),
+   Message 200000028941__v(
+      label(),
+      active(true),
+      default_value('Concentrate for cutaneous emulsion'),
+      system_managed(true)
+   ),
+   Message 200000030000__v(
+      label(),
+      active(true),
+      default_value('Powder for prolonged-release oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000030146__v(
+      label(),
+      active(true),
+      default_value('Suspension and gel for gel'),
+      system_managed(true)
+   ),
+   Message 200000031084__v(
+      label(),
+      active(true),
+      default_value('Suspension for gel'),
+      system_managed(true)
+   ),
+   Message 200000032295__v(
+      label(),
+      active(true),
+      default_value('Powder for solution for provocation test'),
+      system_managed(true)
+   ),
+   Message 200000032313__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for solution for provocation test'),
+      system_managed(true)
+   ),
+   Message 200000032317__v(
+      label(),
+      active(true),
+      default_value('Oromucosal drops, emulsion'),
+      system_managed(true)
+   ),
+   Message 200000032318__v(
+      label(),
+      active(true),
+      default_value('Oromucosal drops, solution'),
+      system_managed(true)
+   ),
+   Message 200000032319__v(
+      label(),
+      active(true),
+      default_value('Oromucosal drops, suspension'),
+      system_managed(true)
+   ),
+   Message 200000032347__v(
+      label(),
+      active(true),
+      default_value('Powder and tablet for oral solution'),
+      system_managed(true)
+   ),
+   Message 200000032348__v(
+      label(),
+      active(true),
+      default_value('Suspension and effervescent powder for oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000032349__v(
+      label(),
+      active(true),
+      default_value('Dispersion, powder and solvent for concentrate for dispersion for infusion'),
+      system_managed(true)
+   ),
+   Message 200000032350__v(
+      label(),
+      active(true),
+      default_value('Powder and effervescent powder for oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000032420__v(
+      label(),
+      active(true),
+      default_value('Granules for gastro-resistant oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000032421__v(
+      label(),
+      active(true),
+      default_value('Powder for gastro-resistant oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000032422__v(
+      label(),
+      active(true),
+      default_value('Granules for modified-release oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000032423__v(
+      label(),
+      active(true),
+      default_value('Granules for prolonged-release oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000032424__v(
+      label(),
+      active(true),
+      default_value('Powder and solvent for gastro-resistant oral suspension'),
+      system_managed(true)
+   ),
+   Message 200000032717__v(
+      label(),
+      active(true),
+      default_value('Implantation gel'),
+      system_managed(true)
+   ),
+   Message 200000032718__v(
+      label(),
+      active(true),
+      default_value('Dispersion for implantation gel'),
+      system_managed(true)
+   ),
+   Message 200000032719__v(
+      label(),
+      active(true),
+      default_value('Solution for implantation gel'),
+      system_managed(true)
+   ),
+   Message 200000041049__v(
+      label(),
+      active(true),
+      default_value('Dispersion and solution for implantation gel'),
+      system_managed(true)
+   ),
+   Message 200000041090__v(
+      label(),
+      active(true),
+      default_value('Intracameral implant'),
+      system_managed(true)
+   ),
+   Message 200000041091__v(
+      label(),
+      active(true),
+      default_value('Intravitreal implant'),
+      system_managed(true)
+   )
+);

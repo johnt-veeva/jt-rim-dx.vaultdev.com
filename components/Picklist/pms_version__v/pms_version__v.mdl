@@ -1,0 +1,16 @@
+RECREATE Picklist pms_version__v (
+   label('PMS version'),
+   active(true),
+   Picklistentry v5__v(
+      value('v5'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry v5alpha__v(
+      value('v5-alpha'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

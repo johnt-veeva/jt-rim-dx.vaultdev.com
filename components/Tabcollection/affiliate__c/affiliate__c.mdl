@@ -1,0 +1,95 @@
+RECREATE Tabcollection affiliate__c (
+   label('Affiliate'),
+   active(true),
+   help_content(),
+   Tabcollectionitem affiliate_home__c(
+      label(),
+      active(true),
+      tabs(),
+      order(0),
+      tab('Tab.affiliate_home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem applications1__c(
+      label(),
+      active(true),
+      tabs(),
+      order(5),
+      tab('Tab.applications__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem ha_interactions__c(
+      label('HA Interactions'),
+      active(true),
+      tabs('Tab.commitments__c',
+         'Tab.correspondence__c',
+         'Tab.health_authority_questions__c',
+         'Tab.health_authority_meetings__c',
+         'Tab.health_authority_responses__c'),
+      order(3),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem home__c(
+      label(),
+      active(true),
+      tabs(),
+      order(1),
+      tab('Tab.home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem library__c(
+      label(),
+      active(true),
+      tabs(),
+      order(2),
+      tab('Tab.library__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem registrations__c(
+      label('Registrations'),
+      active(true),
+      tabs('Tab.registrations__c',
+         'Tab.events__c',
+         'Tab.activities__c',
+         'Tab.change_items__c'),
+      order(4),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem regulatory_objectives1__c(
+      label(),
+      active(true),
+      tabs(),
+      order(6),
+      tab('Tab.regulatory_objective__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem submissions1__c(
+      label(),
+      active(true),
+      tabs(),
+      order(7),
+      tab('Tab.submissions__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem viewer1__c(
+      label(),
+      active(true),
+      tabs(),
+      order(8),
+      tab('Tab.submissions_archive_viewer_tab__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem xevmpd_idmp__c(
+      label('XEVMPD / IDMP'),
+      active(true),
+      tabs('Tab.product_data_message__c',
+         'Tab.xevmpd_product_report_validation_result__c',
+         'Tab.xevmpd_product_data_submission__c',
+         'Tab.idmp_product_data_submission__c'),
+      order(9),
+      tab(),
+      type('Menu')
+   )
+);

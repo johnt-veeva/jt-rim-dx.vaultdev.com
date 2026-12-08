@@ -1,0 +1,14 @@
+RECREATE Page rim_link_evaluator__v (
+   label('Link Evaluator'),
+   active(true),
+   client_distribution(),
+   default_client_code('link_evaluator__v'),
+   description(),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.submissionspublishing.linkevaluator.RimLinkEvaluatorPageController'),
+   url_path_name('rim-link-evaluator')
+);

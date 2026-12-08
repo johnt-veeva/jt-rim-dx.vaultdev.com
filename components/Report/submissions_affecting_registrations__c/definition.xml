@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.country__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.product_family__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.pharmaceutical_product__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.presentation__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.application__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.description_of_change__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.initial_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.actual_approval_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission_regulatory_objective__v___submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission_regulatory_objective__v___submission__v.submission_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission_regulatory_objective__v___submission__v.application__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission_regulatory_objective__v___submission__v.application_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission_regulatory_objective__v___submission__v.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission_regulatory_objective__v___submission__v.planned_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission_regulatory_objective__v___submission__v.actual_submission_date__rim" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

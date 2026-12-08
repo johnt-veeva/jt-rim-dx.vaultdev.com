@@ -1,0 +1,16 @@
+RECREATE Tab health_authority_meetings__c (
+   active(true),
+   all_view_label('All Health Authority Meetings'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Health Authority Meetings'),
+   modal_create_record(false),
+   my_view_label('My Health Authority Meetings'),
+   object('ha_meeting__v'),
+   order(6500),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Health Authority Meetings'),
+   related_object_ids('regulatory_objective__rim,clinical_study__v,health_authority_question__rim,commitment__rim,product__v')
+);

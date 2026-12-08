@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.edit_active_dossier__v (
+   label('Edit Active Dossier'),
+   description('Action to redirect to Active Dossier editor'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.EventEditActiveDossier'),
+   active(true),
+   available_all_states(true)
+);

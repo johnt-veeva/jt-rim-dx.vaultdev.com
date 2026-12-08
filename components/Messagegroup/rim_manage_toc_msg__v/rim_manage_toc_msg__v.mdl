@@ -1,0 +1,250 @@
+RECREATE Messagegroup rim_manage_toc_msg__v (
+   label('RIM manage table of contents messages'),
+   active(true),
+   Message activate__v(
+      label(),
+      active(true),
+      default_value('Activate'),
+      system_managed(true)
+   ),
+   Message activate_all_below__v(
+      label(),
+      active(true),
+      default_value('Activate all below'),
+      system_managed(true)
+   ),
+   Message apply_column_filter__v(
+      label(),
+      active(true),
+      default_value('Apply column filter'),
+      system_managed(true)
+   ),
+   Message base_toc_missing__v(
+      label(),
+      active(true),
+      default_value('The Table of Contents has not been generated or is not up to date. Please generate the Table of Contents and try again. Error id=${err_id}'),
+      system_managed(true)
+   ),
+   Message bookmark__v(
+      label(),
+      active(true),
+      default_value('Bookmark'),
+      system_managed(true)
+   ),
+   Message bookmark_level__v(
+      label(),
+      active(true),
+      default_value('Bookmark Level'),
+      system_managed(true)
+   ),
+   Message cancel__v(
+      label(),
+      active(true),
+      default_value('Cancel'),
+      system_managed(true)
+   ),
+   Message clear_filter__v(
+      label(),
+      active(true),
+      default_value('Clear'),
+      system_managed(true)
+   ),
+   Message close__v(
+      label(),
+      active(true),
+      default_value('Close'),
+      system_managed(true)
+   ),
+   Message confirm__v(
+      label(),
+      active(true),
+      default_value('Confirm'),
+      system_managed(true)
+   ),
+   Message demote__v(
+      label(),
+      active(true),
+      default_value('Demote'),
+      system_managed(true)
+   ),
+   Message document__v(
+      label(),
+      active(true),
+      default_value('Document'),
+      system_managed(true)
+   ),
+   Message edit__v(
+      label(),
+      active(true),
+      default_value('Edit'),
+      system_managed(true)
+   ),
+   Message edlitem_missing__v(
+      label(),
+      active(true),
+      default_value('The ${edlitem_label} does not exist, you do not have permission to view and edit it, or it is not a Table of Contents. Error id=${err_id}'),
+      system_managed(true)
+   ),
+   Message expand__v(
+      label(),
+      active(true),
+      default_value('Expand'),
+      system_managed(true)
+   ),
+   Message filter__v(
+      label(),
+      active(true),
+      default_value('Filter'),
+      system_managed(true)
+   ),
+   Message generate__v(
+      label(),
+      active(true),
+      default_value('Generate'),
+      system_managed(true)
+   ),
+   Message generate_load_message__v(
+      label(),
+      active(true),
+      default_value('Generating Table of Contents'),
+      system_managed(true)
+   ),
+   Message inactivate__v(
+      label(),
+      active(true),
+      default_value('Inactivate'),
+      system_managed(true)
+   ),
+   Message inactivate_all_below__v(
+      label(),
+      active(true),
+      default_value('Inactivate all below'),
+      system_managed(true)
+   ),
+   Message include_all_to_defined_level__v(
+      label(),
+      active(true),
+      default_value('Include all to defined level'),
+      system_managed(true)
+   ),
+   Message include_all_to_defined_level_info__v(
+      label(),
+      active(true),
+      default_value('Include Table of Contents (TOC) rows up to this level. Use the ''Level'' column as a guide. (E.g., selecting ''2'' keeps Levels 1 & 2).'),
+      system_managed(true)
+   ),
+   Message include_bookmarks_to_defined_level__v(
+      label(),
+      active(true),
+      default_value('Include bookmarks to defined level'),
+      system_managed(true)
+   ),
+   Message include_bookmarks_to_defined_level_info__v(
+      label(),
+      active(true),
+      default_value('Include bookmarks within documents up to this level. Use the ''Bookmark Level'' column as a guide. (E.g., selecting ''2'' keeps Levels 1 & 2).'),
+      system_managed(true)
+   ),
+   Message internal_error__v(
+      label(),
+      active(true),
+      default_value('An error has occurred, please try again. If the issue persists, please contact your system administrator. Error id=${err_id}'),
+      system_managed(true)
+   ),
+   Message level__v(
+      label(),
+      active(true),
+      default_value('Level'),
+      system_managed(true)
+   ),
+   Message loading_message__v(
+      label(),
+      active(true),
+      default_value('Loading Table Data'),
+      system_managed(true)
+   ),
+   Message matched_document__v(
+      label(),
+      active(true),
+      default_value('Matched Document'),
+      system_managed(true)
+   ),
+   Message move_down__v(
+      label(),
+      active(true),
+      default_value('Move down'),
+      system_managed(true)
+   ),
+   Message move_up__v(
+      label(),
+      active(true),
+      default_value('Move up'),
+      system_managed(true)
+   ),
+   Message name__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message optimistic_lock_failure__v(
+      label(),
+      active(true),
+      default_value('The Table of Contents you are trying to edit has been updated. Please refresh the page and try again. Error id=${err_id}'),
+      system_managed(true)
+   ),
+   Message promote__v(
+      label(),
+      active(true),
+      default_value('Promote'),
+      system_managed(true)
+   ),
+   Message reset__v(
+      label(),
+      active(true),
+      default_value('Reset'),
+      system_managed(true)
+   ),
+   Message reset_all_below__v(
+      label(),
+      active(true),
+      default_value('Reset all below'),
+      system_managed(true)
+   ),
+   Message reset_dialog_message__v(
+      label(),
+      active(true),
+      default_value('This will remove all edits for this Table of Contents.'),
+      system_managed(true)
+   ),
+   Message reset_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Reset Table of Contents'),
+      system_managed(true)
+   ),
+   Message reset_load_message__v(
+      label(),
+      active(true),
+      default_value('Resetting Table of Contents'),
+      system_managed(true)
+   ),
+   Message show_inactive__v(
+      label(),
+      active(true),
+      default_value('Show inactive'),
+      system_managed(true)
+   ),
+   Message title__v(
+      label(),
+      active(true),
+      default_value('Edit Table of Contents'),
+      system_managed(true)
+   ),
+   Message type__v(
+      label(),
+      active(true),
+      default_value('Type'),
+      system_managed(true)
+   )
+);

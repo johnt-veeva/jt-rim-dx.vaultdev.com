@@ -1,0 +1,42 @@
+RECREATE Rimobjectmapping ro_app_indication__v (
+   label(),
+   active(true),
+   source_object('Object.regulatory_objective_indication__v'),
+   target_object('Object.application_indication__rim'),
+   Rimfieldmapping full_indication_text__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.full_indication_text__v'),
+      source_object('Object.regulatory_objective_indication__v'),
+      target_field('Field.full_indication_text__v'),
+      target_object('Object.application_indication__rim')
+   ),
+   Rimfieldmapping indication__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.indication__v'),
+      source_object('Object.regulatory_objective_indication__v'),
+      target_field('Field.therapeutic_indication__rim'),
+      target_object('Object.application_indication__rim')
+   ),
+   Rimfieldmapping indication_translation__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.indication_translation__v'),
+      source_object('Object.regulatory_objective_indication__v'),
+      target_field('Field.indication_translation__v'),
+      target_object('Object.application_indication__rim')
+   ),
+   Rimfieldmapping orphan_designation__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.orphan_designation__v'),
+      source_object('Object.regulatory_objective_indication__v'),
+      target_field('Field.orphan_designation__v'),
+      target_object('Object.application_indication__rim')
+   )
+);

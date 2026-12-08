@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="target_document.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="target_document.doc_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="relationships___target_doc_id__v.relationship_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="relationships___target_doc_id__v.target_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="relationships___source_doc_id__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="relationships___source_doc_id__v.status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="relationships___source_doc_id__v.subtype__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="relationships___source_doc_id__v.classification__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="relationships___target_doc_id__v.relationship_type__v" rightValue="datasheet__c" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="INNER" leftValue="InnerJoin.target_document" rightValue="relationships___source_doc_id__v" labelLanguage="en" type="INNER" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="target_document.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

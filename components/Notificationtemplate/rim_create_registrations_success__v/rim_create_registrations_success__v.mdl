@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_create_registrations_success__v (
+   label('Create Registrations Results - Success'),
+   active(true),
+   description('Message template for communicating the results of Create Registrations when successful.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Create Registrations for ${applicationName}-${submissionName} Successful'),
+   notification('<p>Create Registrations has completed for submission <b>${submissionName}</b> of application <b>${applicationName}</b>.</p><p>See results file for details, including any warnings: <a href="${fileInfo}">Results</a></p>'),
+   email_body('<p>Create Registrations has completed for submission <b>${submissionName}</b> of application <b>${applicationName}</b>.</p><p>See results file for details, including any warnings: <a href="${fileInfo}">Results</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

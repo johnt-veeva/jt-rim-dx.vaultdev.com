@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_pack_with_mpr_and_reg_multipass__c (
+   label('eAF - Packaging with MPR and Reg - Multipass'),
+   active(false),
+   description('Packaging with Medicinal Product Registration and Registration'),
+   primary_object('packaging__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,13 @@
+RECREATE Jobmetadata export_metadata_update__v (
+   label('Export eCTD 4.0 metadata update'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('This job collects the eCTD 4.0 metadata update information of submissions and export to a downloadable file.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionsarchive.metadataupdate.ExportMetadataUpdateJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

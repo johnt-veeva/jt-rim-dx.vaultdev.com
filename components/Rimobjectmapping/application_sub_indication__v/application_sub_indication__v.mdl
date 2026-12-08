@@ -1,0 +1,87 @@
+RECREATE Rimobjectmapping application_sub_indication__v (
+   label(),
+   active(true),
+   source_object('Object.application_indication__rim'),
+   target_object('Object.submission_indication__rim'),
+   Rimfieldmapping full_indication_text__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.full_indication_text__v'),
+      source_object('Object.application_indication__rim'),
+      target_field('Field.full_indication_text__v'),
+      target_object('Object.submission_indication__rim')
+   ),
+   Rimfieldmapping indication_display_name__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.indication_display_name__v'),
+      source_object('Object.application_indication__rim'),
+      target_field('Field.indication_display_name__v'),
+      target_object('Object.submission_indication__rim')
+   ),
+   Rimfieldmapping indication_translation__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.indication_translation__v'),
+      source_object('Object.application_indication__rim'),
+      target_field('Field.indication_translation__v'),
+      target_object('Object.submission_indication__rim')
+   ),
+   Rimfieldmapping orphan_designation__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.orphan_designation__v'),
+      source_object('Object.application_indication__rim'),
+      target_field('Field.orphan_designation__v'),
+      target_object('Object.submission_indication__rim')
+   ),
+   Rimfieldmapping output_name__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.output_name__v'),
+      source_object('Object.application_indication__rim'),
+      target_field('Field.output_name__v'),
+      target_object('Object.submission_indication__rim')
+   ),
+   Rimfieldmapping therapeutic_indication__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.therapeutic_indication__rim'),
+      source_object('Object.application_indication__rim'),
+      target_field('Field.indication__rim'),
+      target_object('Object.submission_indication__rim')
+   ),
+   Rimfieldmapping use_for_content_planning__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.use_for_content_planning__v'),
+      source_object('Object.application_indication__rim'),
+      target_field('Field.use_for_content_planning__rim'),
+      target_object('Object.submission_indication__rim')
+   ),
+   Rimfieldmapping use_for_registrations__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.use_for_registrations__v'),
+      source_object('Object.application_indication__rim'),
+      target_field('Field.use_for_registrations__v'),
+      target_object('Object.submission_indication__rim')
+   ),
+   Rimfieldmapping xml_indication__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.xml_indication__v'),
+      source_object('Object.application_indication__rim'),
+      target_field('Field.xml_indication__v'),
+      target_object('Object.submission_indication__rim')
+   )
+);

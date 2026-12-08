@@ -1,0 +1,22 @@
+RECREATE Savedview inactive_templates1__c (
+   label('Inactive Templates'),
+   description('Displays content plan records that are in Inactive status.'),
+   tab('Tab.content_plan_templates__c'),
+   created_by('System'),
+   icon('FILE_ARCHIVE_O'),
+   search_criteria('{"facetOverride":"status__v,region__rim,country__rim","searchString":"","facetFilters":"_adv.status__v::[\"inactive__v\"]","maxResults":"25","sortOrder":"asc","objectName":"edl_template__v","sortBy":"name__v","returnFields":"name__v#description__c#parent__v#created_by__v#created_date__v#modified_by__v#modified_date__v#external_id__rim#vault_rim_uuid__v"}'),
+   view_layout('{"viewColumns":{"vault_rim_uuid__v":{"name":"vault_rim_uuid__v","order":8.0,"width":160},"modified_date__v":{"name":"modified_date__v","order":6.0,"width":160},"external_id__rim":{"name":"external_id__rim","order":7.0,"width":160},"name__v":{"name":"name__v","order":0.0,"width":314},"parent__v":{"name":"parent__v","order":2.0,"width":200},"created_date__v":{"name":"created_date__v","order":4.0,"width":160},"description__c":{"name":"description__c","order":1.0,"width":160},"modified_by__v":{"name":"modified_by__v","order":5.0,"width":200},"created_by__v":{"name":"created_by__v","order":3.0,"width":200}},"truncateText":false}'),
+   mandatory(true),
+   view_layout_type('REPORTING'),
+   search_criteria_list(),
+   collection(),
+   report_layouts(),
+   vql_search_criteria(),
+   managed(true),
+   owner('System'),
+   status('active__v'),
+   grid_id(),
+   grid_location(),
+   object_public_key(),
+   view_type('tab')
+);

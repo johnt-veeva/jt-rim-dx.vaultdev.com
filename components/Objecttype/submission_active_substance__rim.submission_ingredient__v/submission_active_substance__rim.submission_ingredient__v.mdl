@@ -1,0 +1,127 @@
+RECREATE Objecttype submission_active_substance__rim.submission_ingredient__v (
+   label('Submission Ingredient (deprecated)'),
+   label_plural('Submission Ingredients'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield active_substance__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield applicable_ingredient_restriction__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield application_source__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield compliance_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield compliance_status_icon__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_upper_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_source__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield formula__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([id IN (SELECT product_detail__rim FROM submissions_pharma_prod__rimr WHERE submission__rim = {{this.submission__rim}})])
+   ),
+   Typefield formula_ingredient__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield manufacturer__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield maximum_concentration_allowed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield output_name__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([id IN (SELECT pharmaceutical_product__rim FROM submission_pharmaceutical_products__rimr WHERE submission__rim = {{this.submission__rim}})])
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_content_planning__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_drug_substance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_drug_substance_manufacturer__v(
+      source('standard'),
+      required(false)
+   )
+);

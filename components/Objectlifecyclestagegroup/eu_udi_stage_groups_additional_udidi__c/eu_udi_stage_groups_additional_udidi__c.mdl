@@ -1,0 +1,31 @@
+RECREATE Objectlifecyclestagegroup eu_udi_stage_groups_additional_udidi__c (
+   label('EU UDI Stage Groups - Additional UDI-DI Registration'),
+   active(true),
+   description(),
+   object_lifecycle('Objectlifecycle.udi_submission_lifecycle_lifecycle__c'),
+   object_type('Objecttype.udi_submission__v.additional_udi_submission__v'),
+   Objectlifecyclestage completed__c(
+      label('Completed'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.accepted_by_health_authority_state__c',
+         'Objectlifecyclestate.canceled_state__c',
+         'Objectlifecyclestate.failed_to_generate_state__c',
+         'Objectlifecyclestate.rejected_by_health_authority_state__c'),
+      order(3)
+   ),
+   Objectlifecyclestage ready_to_review__c(
+      label('Ready to Review'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.ready_to_review_state__c'),
+      order(1)
+   ),
+   Objectlifecyclestage ready_to_submit__c(
+      label('Ready to Submit'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.ready_to_submit_state__c'),
+      order(2)
+   )
+);

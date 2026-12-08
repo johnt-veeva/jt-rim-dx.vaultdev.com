@@ -1,0 +1,8 @@
+RECREATE Objectaction exception_message__sys.rerun_integration_rim_quality_ecc_action__v (
+   label('Rerun Integration'),
+   description('Action to rerun the RIM-Quality Enhanced Change Control integration.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.connectors.rimqms.enhancedchangecontrol.RerunIntegrationAction'),
+   active(true),
+   available_all_states(true)
+);

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:upRelationships>
+        <vrt:upRelationship key="submission_validation_result__v.edl_item__v" />
+        <vrt:upRelationship key="submission_validation_result__v.edl__v" />
+    </vrt:upRelationships>
+</vrt:reportType>

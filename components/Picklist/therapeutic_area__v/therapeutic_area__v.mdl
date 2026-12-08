@@ -1,0 +1,206 @@
+RECREATE Picklist therapeutic_area__v (
+   label('Therapeutic Area'),
+   active(true),
+   Picklistentry cardiologyvascular_diseases__c(
+      value('Cardiology/Vascular Diseases'),
+      order(0),
+      active(false)
+   ),
+   Picklistentry cardiologyvascular_diseases__v(
+      value('Cardiology/Vascular Diseases'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry dentalmaxillofacial_surgery__c(
+      value('Dental/Maxillofacial Surgery'),
+      order(2),
+      active(false)
+   ),
+   Picklistentry dentalmaxillofacial_surgery__v(
+      value('Dental/Maxillofacial Surgery'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry dermatologyplastic_surgery__c(
+      value('Dermatology/Plastic Surgery'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry dermatologyplastic_surgery__v(
+      value('Dermatology/Plastic Surgery'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry endocrinology__c(
+      value('Endocrinology'),
+      order(6),
+      active(false)
+   ),
+   Picklistentry endocrinology__v(
+      value('Endocrinology'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry gastroenterology__c(
+      value('Gastroenterology'),
+      order(8),
+      active(false)
+   ),
+   Picklistentry gastroenterology__v(
+      value('Gastroenterology'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry hematology__c(
+      value('Hematology'),
+      order(10),
+      active(false)
+   ),
+   Picklistentry hematology__v(
+      value('Hematology'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry immunologyinfectious_diseases__c(
+      value('Immunology/Infectious Diseases'),
+      order(12),
+      active(false)
+   ),
+   Picklistentry immunologyinfectious_diseases__v(
+      value('Immunology/Infectious Diseases'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry musculoskeletal__c(
+      value('Musculoskeletal'),
+      order(14),
+      active(false)
+   ),
+   Picklistentry musculoskeletal__v(
+      value('Musculoskeletal'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry nephrologyurology__c(
+      value('Nephrology/Urology'),
+      order(16),
+      active(false)
+   ),
+   Picklistentry nephrologyurology__v(
+      value('Nephrology/Urology'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry neurology__c(
+      value('Neurology'),
+      order(18),
+      active(false)
+   ),
+   Picklistentry neurology__v(
+      value('Neurology'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry obstetricsgynecology__c(
+      value('Obstetrics/Gynecology'),
+      order(20),
+      active(false)
+   ),
+   Picklistentry obstetricsgynecology__v(
+      value('Obstetrics/Gynecology'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry oncology__c(
+      value('Oncology'),
+      order(22),
+      active(false)
+   ),
+   Picklistentry oncology__v(
+      value('Oncology'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry ophthalmology__c(
+      value('Ophthalmology'),
+      order(24),
+      active(false)
+   ),
+   Picklistentry ophthalmology__v(
+      value('Ophthalmology'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry otolaryngology__c(
+      value('Otolaryngology'),
+      order(26),
+      active(false)
+   ),
+   Picklistentry otolaryngology__v(
+      value('Otolaryngology'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry pediatricsneonatology__c(
+      value('Pediatrics/Neonatology'),
+      order(28),
+      active(false)
+   ),
+   Picklistentry pediatricsneonatology__v(
+      value('Pediatrics/Neonatology'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry pharmacologytoxicology__c(
+      value('Pharmacology/Toxicology'),
+      order(30),
+      active(false)
+   ),
+   Picklistentry pharmacologytoxicology__v(
+      value('Pharmacology/Toxicology'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry psychiatrypsychology__c(
+      value('Psychiatry/Psychology'),
+      order(32),
+      active(false)
+   ),
+   Picklistentry psychiatrypsychology__v(
+      value('Psychiatry/Psychology'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry pulmonaryrespiratory_diseases__c(
+      value('Pulmonary/Respiratory Diseases'),
+      order(34),
+      active(false)
+   ),
+   Picklistentry pulmonaryrespiratory_diseases__v(
+      value('Pulmonary/Respiratory Diseases'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry rheumatology__c(
+      value('Rheumatology'),
+      order(36),
+      active(false)
+   ),
+   Picklistentry rheumatology__v(
+      value('Rheumatology'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry traumaemergency_medicine__c(
+      value('Trauma/Emergency Medicine'),
+      order(38),
+      active(false)
+   ),
+   Picklistentry traumaemergency_medicine__v(
+      value('Trauma/Emergency Medicine'),
+      order(39),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

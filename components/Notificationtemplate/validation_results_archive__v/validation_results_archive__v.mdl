@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate validation_results_archive__v (
+   label('Validation Results Archive'),
+   active(true),
+   description('Failure message when archiving validation results for a Submission or Report Level Content Plan'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Validation Results Archive Completed with Failures'),
+   notification('<p>The Validation Results Archive job has completed with failures. The log is available here: <a href="${log_file_location}">View Log</a> </p>'),
+   email_body('<p>The Validation Results Archive job has completed with failures. The log is available here: <a href="${log_file_location}">View Log</a> </p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

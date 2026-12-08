@@ -1,0 +1,69 @@
+RECREATE Tabcollection product_data__c (
+   label('Product Data'),
+   active(true),
+   help_content(),
+   Tabcollectionitem administered_products__c(
+      label(),
+      active(true),
+      tabs(),
+      order(1),
+      tab('Tab.administered_products__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem indications__c(
+      label(),
+      active(true),
+      tabs(),
+      order(4),
+      tab('Tab.indications__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem manufacturers__c(
+      label(),
+      active(true),
+      tabs(),
+      order(2),
+      tab('Tab.manufacturers__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem medicinal_products__c(
+      label(),
+      active(true),
+      tabs(),
+      order(5),
+      tab('Tab.medicinal_products__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem organizations__c(
+      label(),
+      active(true),
+      tabs(),
+      order(3),
+      tab('Tab.organizations__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem packaging1__c(
+      label('Packaging'),
+      active(true),
+      tabs('Tab.packaging__c',
+         'Tab.containers__c',
+         'Tab.physical_characteristics__c',
+         'Tab.shelf_life__c',
+         'Tab.components__c'),
+      order(6),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem products1__c(
+      label('Products'),
+      active(true),
+      tabs('Tab.products__c',
+         'Tab.drug_products__c',
+         'Tab.product_details__c',
+         'Tab.active_substances__c',
+         'Tab.inactive_ingredients__c'),
+      order(0),
+      tab(),
+      type('Menu')
+   )
+);

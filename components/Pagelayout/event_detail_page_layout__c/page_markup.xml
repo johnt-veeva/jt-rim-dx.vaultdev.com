@@ -1,0 +1,106 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.event__rim.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="impacted_product__rim" />
+            <vault:field reference="planned_start_date__rim" />
+            <vault:field reference="planned_completion_date__rim" />
+            <vault:field reference="related_change_control_number__rim" />
+            <vault:field reference="description__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+            <vault:field reference="applicable_product_type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Activities" name="activities__c">
+        <vault:relatedObject relationship="activities__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="state__v" width="200px" />
+            <vault:field reference="impacted_market__rim" width="200px" />
+            <vault:field reference="local_disposition__rim" width="200px" />
+            <vault:field reference="impacted_product__rim" width="200px" />
+            <vault:field reference="impacted_presentation__rim" width="200px" />
+            <vault:field reference="related_application__rim" width="200px" />
+            <vault:field reference="related_submission__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Regulatory Objectives" name="regulatory_objectives__c">
+        <vault:relatedObject relationship="event_regulatory_objectives__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="regulatory_objective__vr.name__v" width="200px" />
+            <vault:field reference="regulatory_objective__vr.actual_approval_date__rim" width="200px" />
+            <vault:field reference="regulatory_objective__vr.application__rim" width="200px" />
+            <vault:field reference="regulatory_objective__vr.description_of_change__rim" width="200px" />
+            <vault:field reference="regulatory_objective__vr.expected_ha_response_date__rim" width="200px" />
+            <vault:field reference="regulatory_objective__vr.initial_submission_date__rim" width="200px" />
+            <vault:field reference="regulatory_objective__vr.target_approval_date__rim" width="200px" />
+            <vault:field reference="regulatory_objective__vr.regulatory_objective_type__rim" width="200px" />
+            <vault:field reference="regulatory_objective__vr.state__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Submissions" name="submissions__c">
+        <vault:relatedObject relationship="event_submissions1__rimr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="submission__rimr.name__v" width="200px" />
+            <vault:field reference="submission__rimr.application__v" width="200px" />
+            <vault:field reference="submission__rimr.submission_type__rim" width="200px" />
+            <vault:field reference="submission__rimr.submission_subtype__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Event Products" name="event_drug_products__c">
+        <vault:relatedObject relationship="event_drug_products__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="195px" />
+            <vault:field reference="drug_product__rimr.name__v" width="195px" />
+            <vault:field reference="product_detail__rim" width="195px" />
+            <vault:field reference="manufacturer__rim" width="195px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Event Packaging" name="packaging__c">
+        <vault:relatedObject relationship="event_packaging__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="packaging__rimr.name__v" width="200px" />
+            <vault:field reference="packaging__rim" width="200px" />
+            <vault:field reference="drug_product__rim" width="200px" />
+            <vault:field reference="product_detail__rim" width="200px" />
+            <vault:field reference="packaging_site__rim" width="200px" />
+            <vault:field reference="finished_product_manufacturer__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Event Active Substances" name="event_active_substances__c">
+        <vault:relatedObject relationship="event_active_substances__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="195px" />
+            <vault:field reference="active_substance__rimr.name__v" width="195px" />
+            <vault:field reference="manufacturer__rim" width="195px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Event Inactive Ingredients" name="event_inactive_ingredients__c">
+        <vault:relatedObject relationship="event_inactive_ingredients__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="197px" />
+            <vault:field reference="inactive_ingredient__rimr.name__v" width="197px" />
+            <vault:field reference="inactive_ingredient__rimr.ingredient_role__rim" width="197px" />
+            <vault:field reference="drug_product__v" width="197px" />
+            <vault:field reference="manufacturer__rim" width="197px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Event Indications" name="therapeutic_indications__c">
+        <vault:relatedObject relationship="event_indications__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="indication__rimr.name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="object_type__v" />
+            <vault:spacer />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+</vault:page>

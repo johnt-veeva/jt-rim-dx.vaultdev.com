@@ -1,0 +1,41 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.drug_product__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="manufactured_dosage_form__rim" />
+            <vault:field reference="product__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="eu_birthdate__rim" />
+            <vault:field reference="international_birthdate__rim" />
+            <vault:field reference="idmp_applicable_product_type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Product Variants" name="product_details__c">
+        <vault:relatedObject relationship="product_details__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="object_type__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Manufacturers" name="manufacturers__c">
+        <vault:relatedObject relationship="pharma_product_manufacturers__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="manufacturer__rimr.name__v" width="200px" />
+            <vault:field reference="manufacturer__rimr.manufacturer_type__v" width="200px" />
+            <vault:field reference="manufacturer__rimr.organization__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Product Families" name="products__c">
+        <vault:relatedObject relationship="product_pharmaceutical_products__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="product__rimr.name__v" width="195px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

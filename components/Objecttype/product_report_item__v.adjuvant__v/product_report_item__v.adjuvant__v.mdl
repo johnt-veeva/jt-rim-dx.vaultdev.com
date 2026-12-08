@@ -1,0 +1,125 @@
+RECREATE Objecttype product_report_item__v.adjuvant__v (
+   label('Adjuvant'),
+   label_plural('Adjuvants'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield active_substance_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield active_substance_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield concentration_type_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield concentration_type_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_product__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield high_amount_strength_unit_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield high_amount_strength_value_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield low_amount_strength_unit_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield low_amount_strength_value_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield medicinal_product__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_data_submission__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_detail__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_detail_active_substance__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_report__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype activity_with_regulatory_objective_an__c (
+   label('Activity with Regulatory Objective and Submission'),
+   active(true),
+   description('Activity with Regulatory Objective and Related Submission'),
+   primary_object('activity__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

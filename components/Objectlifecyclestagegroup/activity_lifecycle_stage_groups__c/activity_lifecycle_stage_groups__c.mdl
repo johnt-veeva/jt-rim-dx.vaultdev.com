@@ -1,0 +1,43 @@
+RECREATE Objectlifecyclestagegroup activity_lifecycle_stage_groups__c (
+   label('Activity Lifecycle Stage Groups'),
+   active(true),
+   description('Lifecycle stage groups for activities.'),
+   object_lifecycle('Objectlifecycle.activity_lifecycle__c'),
+   object_type('Objecttype.activity__rim.base__v'),
+   Objectlifecyclestage closed__c(
+      label('Closed'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.approved_ready_for_implementation_state__c',
+         'Objectlifecyclestate.completed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.not_applicable__c',
+         'Objectlifecyclestate.not_approved_state__c'),
+      order(4)
+   ),
+   Objectlifecyclestage in_assessment__c(
+      label('In Assessment'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.impact_identified_state__c',
+         'Objectlifecyclestate.in_assessment_state__c'),
+      order(2)
+   ),
+   Objectlifecyclestage in_progress__c(
+      label('In Progress'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.partially_approved_state__c'),
+      order(3)
+   ),
+   Objectlifecyclestage planned__c(
+      label('Planned'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.reference_country_submitted_approved_sta__c',
+         'Objectlifecyclestate.waiting_for_reference_country_state__c'),
+      order(1)
+   )
+);

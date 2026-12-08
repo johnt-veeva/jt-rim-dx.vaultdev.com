@@ -1,0 +1,8 @@
+RECREATE Objectaction submission__v.cancel_import__v (
+   label('Cancel Import'),
+   description('Cancels the process of importing submission to Submissions Archive'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.CancelImportSubmissionArchiveAction'),
+   active(true),
+   available_all_states(true)
+);

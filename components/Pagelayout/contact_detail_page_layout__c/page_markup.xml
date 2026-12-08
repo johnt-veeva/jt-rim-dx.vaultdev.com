@@ -1,0 +1,48 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.contact__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="contact_type__rim" />
+            <vault:field reference="contact_subtype__v" />
+            <vault:field reference="organization__rim" />
+            <vault:field reference="email_address__rim" />
+            <vault:field reference="telephone_number_type__rim" />
+            <vault:field reference="telephone_number__rim" />
+            <vault:field reference="qppv_code__v" />
+            <vault:field reference="contact_uuid__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Name Parts" name="details2__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="prefix__rim" />
+            <vault:field reference="given_name__rim" />
+            <vault:field reference="middle_name__v" />
+            <vault:field reference="family_name__rim" />
+            <vault:field reference="suffix__rim" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Contact Phone Numbers" name="contact_phone_numbers__c">
+        <vault:relatedObject relationship="contact_phone_numbers__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="contact__v" width="200px" />
+            <vault:field reference="country__v" width="200px" />
+            <vault:field reference="country_tel_code__v" width="200px" />
+            <vault:field reference="area_code__v" width="200px" />
+            <vault:field reference="telephone_number__v" width="200px" />
+            <vault:field reference="telephone_capabilities__v" width="200px" />
+            <vault:field reference="extension__v" width="200px" />
+            <vault:field reference="telephone_number_type__v" width="200px" />
+            <vault:field reference="telephone_use__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

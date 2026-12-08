@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="packaging__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="packaging_product_detail__rim___packaging__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="packaging_product_detail__rim___packaging__rim.product_detail__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="packaging_product_detail__rim___packaging__rim.quantity__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="packaging_product_detail__rim___packaging__rim.quantity_unit__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="packaging_product_detail__rim___packaging__rim.unit_of_presentation__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="packaging_product_detail__rim___packaging__rim.device_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="packaging_product_detail__rim___product_detail__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="packaging_product_detail__rim___product_detail__rim.manufactured_dosage_form__rim" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="packaging__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

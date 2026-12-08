@@ -1,0 +1,22 @@
+RECREATE Report psur_annex_i_report__c (
+   label('PSUR Annex I Report'),
+   active(true),
+   description('Report to gather data required for PSUR Annex 1 Report'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.registration__c'),
+   editors('Group.business_administrators__v'),
+   viewers('Group.all_internal_users__v',
+      'Group.business_administrators__v'),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('registered_details__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

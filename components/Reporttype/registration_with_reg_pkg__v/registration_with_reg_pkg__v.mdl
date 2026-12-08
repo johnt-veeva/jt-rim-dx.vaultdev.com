@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_reg_pkg__v (
+   label('Impact Assessment - Packaging'),
+   active(true),
+   description('Registration with Registered Packaging (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

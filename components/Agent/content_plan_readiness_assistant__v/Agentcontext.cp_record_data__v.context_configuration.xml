@@ -1,0 +1,10 @@
+<vault:configuration xmlns:vault="VeevaVault">
+    <vault:input name="objectFields" type="JsonObject">{
+    "Details": {
+        "Content Plan ID": "${id}",
+        "primary_submission__vr.event__v": "${primary_submission__vr.event__v}",
+        "submission__rimr.event__vr.event_complete_date__v": "${submission__rimr.event__vr.event_complete_date__v}",
+        "primary_submission__v": "${primary_submission__v}"
+    }
+}</vault:input>
+</vault:configuration>

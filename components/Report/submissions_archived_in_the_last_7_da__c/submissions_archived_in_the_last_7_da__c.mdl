@@ -1,0 +1,20 @@
+RECREATE Report submissions_archived_in_the_last_7_da__c (
+   label('Submissions Archived in the Last 7 Days'),
+   active(true),
+   description('Provides an overview of submissions archived in the last 7 days'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.submission_app_reg_objective__v'),
+   editors(),
+   viewers('Group.submission_managers__c'),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

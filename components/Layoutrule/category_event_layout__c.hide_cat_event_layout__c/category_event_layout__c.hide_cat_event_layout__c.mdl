@@ -1,0 +1,15 @@
+RECREATE Layoutrule category_event_layout__c.hide_cat_event_layout__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('constraint_scope__v != ''category_event__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(true),
+   label('Hide Category Event Layout'),
+   order(100)
+);

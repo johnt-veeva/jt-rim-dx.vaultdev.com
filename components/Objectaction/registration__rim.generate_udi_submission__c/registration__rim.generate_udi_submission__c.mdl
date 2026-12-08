@@ -1,0 +1,8 @@
+RECREATE Objectaction registration__rim.generate_udi_submission__c (
+   label('Generate UDI Submission'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.udi.action.UDIRegistrationRecordAction'),
+   active(true),
+   available_all_states(false)
+);

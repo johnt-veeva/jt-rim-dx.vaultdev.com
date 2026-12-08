@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_package_marketing_status_detail_pag__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP Package Marketing Status Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

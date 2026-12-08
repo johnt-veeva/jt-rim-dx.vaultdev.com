@@ -1,0 +1,9 @@
+RECREATE Tab rim_loader__v (
+   active(true),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('RIM Maintenance'),
+   order(6000),
+   parent(),
+   vault_target('rim_loader__v')
+);

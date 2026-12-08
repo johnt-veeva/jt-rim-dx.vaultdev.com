@@ -1,0 +1,13 @@
+RECREATE Docfielddependency correspondencesc_submissionv2__c (
+   doctype('Doctype.regulatory__c.correspondence__c'),
+   docfield('Docfield.correspondence_scope__v'),
+   docfield_multi_value('submission__v'),
+   docfield_value(),
+   deprule_docfield('Docfield.applications__v'),
+   deprule_docfield_action('isRequired'),
+   deprule_docfield_multi_values(),
+   deprule_docfield_values(),
+   lifecycle(),
+   state(),
+   role()
+);

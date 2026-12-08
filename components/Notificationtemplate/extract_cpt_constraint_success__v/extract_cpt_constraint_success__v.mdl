@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate extract_cpt_constraint_success__v (
+   label('Extract Content Plan Template Constraint Success'),
+   active(true),
+   description('Message template for Content Plan Template Extract Success'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Extract ${cptConstraintsLabel} for ${edlName} and ${constraintName} successfully exported
+'),
+   notification('<p>${cptConstraintsWithLink} for ${edlNameHierarchyLink} and ${constraintName} successfully exported. Your file will expire on ${cptConstraintExportExpirationDate}.</p>
+'),
+   email_body('<p>${cptConstraintsWithLink} for ${edlNameHierarchyLink} and ${constraintName} successfully exported. Your file will expire on ${cptConstraintExportExpirationDate}.</p>
+'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

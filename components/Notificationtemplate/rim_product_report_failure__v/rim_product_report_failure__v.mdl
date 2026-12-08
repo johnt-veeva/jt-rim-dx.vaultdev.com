@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_product_report_failure__v (
+   label('Product Report Failure'),
+   active(true),
+   description('Message template for communicating failures when generating product report data'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${actionLabel} could not be completed'),
+   notification('<p>Product report for ${objectLabel}: ${objectRecordName} was not created for the following reason(s):</p> <p>${listOfErrors}</p>'),
+   email_body('<p>Product report for ${objectLabel}: ${objectRecordName} was not created for the following reason(s):</p> <p>${listOfErrors}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

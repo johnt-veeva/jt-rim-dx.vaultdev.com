@@ -1,0 +1,34 @@
+RECREATE Vsmpicklist approval_type__v (
+   label('Approval Type'),
+   active(true),
+   description('Defines approval type categories used by active_dossier_item_detail__v.approval_type__v, including Explicit Approval, Implicit Approval, and Partial Approval, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.approval_type__v'),
+   target_label('Approval Type'),
+   Vsmvalue explicit_approval__v(
+      label('Explicit Approval'),
+      active(true),
+      description('Indicates that a formal, documented approval was issued by the Health Authority.'),
+      synonyms('formal approval',
+         'official approval'),
+      target('explicit_approval__v'),
+      target_label('Explicit Approval')
+   ),
+   Vsmvalue implicit_approval__v(
+      label('Implicit Approval'),
+      active(true),
+      description('Indicates that the conditions of the submission type were met, but a formal approval letter was not issued.'),
+      synonyms('implied approval',
+         'conditions met'),
+      target('implicit_approval__v'),
+      target_label('Implicit Approval')
+   ),
+   Vsmvalue partial_approval__v(
+      label('Partial Approval'),
+      active(true),
+      description('Indicates that a regulatory authority granted an approval for only part of the proposed change or event.'),
+      synonyms(),
+      target('partial_approval__v'),
+      target_label('Partial Approval')
+   )
+);

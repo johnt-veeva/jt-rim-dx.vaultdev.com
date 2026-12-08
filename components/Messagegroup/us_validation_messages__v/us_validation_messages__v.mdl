@@ -1,0 +1,363 @@
+RECREATE Messagegroup us_validation_messages__v (
+   label('US Validation Related Message'),
+   active(true),
+   Message rule_501_details_displayname__v(
+      label(),
+      active(true),
+      default_value('controlActProcess.subject.submissionUnit.componentOf1.submission.componentOf.application.referencedBy.keywordDefinition.value.item.displayName@value has exceeded the max character limit (512)'),
+      system_managed(true)
+   ),
+   Message rule_501_details_document_title__v(
+      label(),
+      active(true),
+      default_value('controlActProcess.subject.submissionUnit.componentOf1.submission.componentOf.application.component.document.title@value has exceeded the max character limit (512)'),
+      system_managed(true)
+   ),
+   Message rule_501_details_su_title__v(
+      label(),
+      active(true),
+      default_value('controlActProcess.subject.submissionUnit.title@value has exceeded the max character limit (128)'),
+      system_managed(true)
+   ),
+   Message rule_502_details_1__v(
+      label(),
+      active(true),
+      default_value('The Submission Unit Type ${submission_unit_type_code} is not permitted for the selected Regulatory Activity. While the Application Type ${application_type_code} and Submission Type ${submission_type_code} are a valid combination, the specific Submission Unit Type you selected is not supported for this activity.'),
+      system_managed(true)
+   ),
+   Message rule_502_details_2__v(
+      label(),
+      active(true),
+      default_value('The Submission Type ${submission_type_code} is not valid for an Application Type ${application_type_code}. Because this combination of Application and Submission Type is invalid, the Submission Unit Type was not validated. Please correct the Submission Type to match the Application Type.'),
+      system_managed(true)
+   ),
+   Message rule_504_details__v(
+      label(),
+      active(true),
+      default_value('Submissions ${submission_uuids} for application ${application_number} do not have the same sequence number. Ensure the sequence number for each submission within each application are the same.'),
+      system_managed(true)
+   ),
+   Message rule_506_details__v(
+      label(),
+      active(true),
+      default_value('The submission referenced by Submission ${submission_uuid} for Application ${application_number} has not been previously submitted to the Health Authority.'),
+      system_managed(true)
+   ),
+   Message rule_507_details__v(
+      label(),
+      active(true),
+      default_value('The Submissions included in this Grouped Submission must have the same Submission Type, please review the Submission and Submission Type records: ${combinations}'),
+      system_managed(true)
+   ),
+   Message rule_508_details_header__v(
+      label(),
+      active(true),
+      default_value('The submitted submission-type is not valid for the specified application-type. Please resubmit the submission using a submission-type that is valid for this application type.'),
+      system_managed(true)
+   ),
+   Message rule_508_details_repeatable__v(
+      label(),
+      active(true),
+      default_value('The submission-type ${submission_type_code} is not permitted for an application-type of ${application_type_code}.'),
+      system_managed(true)
+   ),
+   Message rule_508_details_repeatable_ha_center__v(
+      label(),
+      active(true),
+      default_value('The submission-type ${submission_type_code} is not permitted for an application-type of ${application_type_code} for a submission to ${health_authority_division}.'),
+      system_managed(true)
+   ),
+   Message rule_509_details__v(
+      label(),
+      active(true),
+      default_value('The Applications included in this Grouped Submission must be of the same Application Type, please review the Application and Application Type records: ${combinations}'),
+      system_managed(true)
+   ),
+   Message rule_510_details__v(
+      label(),
+      active(true),
+      default_value('The application number is not formatted correctly. The value ${application_number} provided in the application.id.item@extension attribute is invalid because it does not contain exactly six digits. Please correct the application number to a six-digit value and resubmit.'),
+      system_managed(true)
+   ),
+   Message rule_511_details__v(
+      label(),
+      active(true),
+      default_value('The application number in the submissionunit.xml file does not match the application number found on the submitted FDA form.
+
+Application Number in XML: ${application_number}
+Application Number on Form ${form_name}: ${invalid_form_text}'),
+      system_managed(true)
+   ),
+   Message rule_512_1571_only_for_ind__v(
+      label(),
+      active(true),
+      default_value('Form 1571 is only applicable for IND submissions'),
+      system_managed(true)
+   ),
+   Message rule_512_2252_not_for_ind__v(
+      label(),
+      active(true),
+      default_value('Form 2252 is not applicable for IND submissions'),
+      system_managed(true)
+   ),
+   Message rule_512_2252_only_for_an_reports__v(
+      label(),
+      active(true),
+      default_value('Form 2252 is only applicable for Annual Reports'),
+      system_managed(true)
+   ),
+   Message rule_512_2253_only_for_promo_label__v(
+      label(),
+      active(true),
+      default_value('Form 2253 is only applicable for Promotional Labeling Advertising submissions'),
+      system_managed(true)
+   ),
+   Message rule_512_356h_not_for_ind__v(
+      label(),
+      active(true),
+      default_value('Form 356h is not applicable for IND submissions'),
+      system_managed(true)
+   ),
+   Message rule_512_356h_not_for_promo_label__v(
+      label(),
+      active(true),
+      default_value('Form 356h is not applicable for Promotional Labeling Advertising submissions'),
+      system_managed(true)
+   ),
+   Message rule_513_details__v(
+      label(),
+      active(true),
+      default_value('The applicant.sponsorOrganization.name.part@value (company name) is missing for the following Application(s): ${application_number}'),
+      system_managed(true)
+   ),
+   Message rule_514_details__v(
+      label(),
+      active(true),
+      default_value('Cross-referenced application number is not formatted correctly. The value ${extension} is invalid because it does not include a case-sensitive, uppercase prefix (e.g. IND, MF) followed by a six-digit number. Please update the application reference in the next submission sequence to match the correct format (e.g. IND123456).'),
+      system_managed(true)
+   ),
+   Message rule_516_failed_to_open_ts_xpt_file__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file (${src_file_path}) was not found, or could not be opened (${xpt_element})'),
+      system_managed(true)
+   ),
+   Message rule_516_incomplete_read__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file (${src_file_path}) is too short'),
+      system_managed(true)
+   ),
+   Message rule_516_invalid_column_type__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file (${src_file_path}) has an invalid column type of (${xpt_element})'),
+      system_managed(true)
+   ),
+   Message rule_516_invalid_date_format__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file (${src_file_path}) has an invalid date format of (${xpt_element})'),
+      system_managed(true)
+   ),
+   Message rule_516_invalid_header__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file (${src_file_path}) has an invalid header'),
+      system_managed(true)
+   ),
+   Message rule_516_invalid_null_flavor__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file (${src_file_path}) has an unexpected null flavor of (${xpt_element})'),
+      system_managed(true)
+   ),
+   Message rule_516_missing_column__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file (${src_file_path}) is missing the following column(s): (${xpt_element})'),
+      system_managed(true)
+   ),
+   Message rule_516_missing_study_start_date_2__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file ${src_file_path} is missing its study start date'),
+      system_managed(true)
+   ),
+   Message rule_516_missing_study_start_date__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file ${src_file_path} is missing it\''s study start date'),
+      system_managed(true)
+   ),
+   Message rule_516_no_ts_xpt_file__v(
+      label(),
+      active(true),
+      default_value('No ts.xpt file was found for study ${study_id} at section ${code}'),
+      system_managed(true)
+   ),
+   Message rule_516_null_conflict_detailed__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file ${src_file_path} has a conflicting null flavor value for parameter (${xpt_element}). Null flavors should only be populated when there is no TSVAL value.'),
+      system_managed(true)
+   ),
+   Message rule_516_numeric_unsupported__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file ${src_file_path} has an unexpected numeric column (${xpt_element})'),
+      system_managed(true)
+   ),
+   Message rule_516_unexpected_clinical_ssd__v(
+      label(),
+      active(true),
+      default_value('Unexpected study start date code STSTDTC for clinical ts.xpt ${src_file_path}, expected SSTDTC'),
+      system_managed(true)
+   ),
+   Message rule_516_unexpected_nonclinical_ssd__v(
+      label(),
+      active(true),
+      default_value('Unexpected study start date code SSTDTC for nonclinical ts.xpt ${src_file_path}, expected STSTDTC'),
+      system_managed(true)
+   ),
+   Message rule_517_define_file_tag_not_allowed__v(
+      label(),
+      active(true),
+      default_value('ICH Document Type code must be one of (${keyword_code}) for define file ${filename} in section ${code}'),
+      system_managed(true)
+   ),
+   Message rule_517_xpt_file_tag_not_allowed__v(
+      label(),
+      active(true),
+      default_value('ICH Document Type code must be one of (${keyword_code}) for XPT file ${filename} in section ${code}'),
+      system_managed(true)
+   ),
+   Message rule_518_missed_files__v(
+      label(),
+      active(true),
+      default_value('Missed required files: (${filename})'),
+      system_managed(true)
+   ),
+   Message rule_519_non_unique_xpt_identity__v(
+      label(),
+      active(true),
+      default_value('File ''${filename}'' titled ''${document_title}'' is not unique within Submission(s): (${sequence_number}).'),
+      system_managed(true)
+   ),
+   Message rule_526_missing_any_application_form__v(
+      label(),
+      active(true),
+      default_value('The submission is missing a required FDA fillable form. Missing 2252, 356h or 1571 for ${submission_type_name}'),
+      system_managed(true)
+   ),
+   Message rule_526_missing_application_form__v(
+      label(),
+      active(true),
+      default_value('The submission is missing a required FDA fillable form. Missing ${form_name} for ${submission_type_name}'),
+      system_managed(true)
+   ),
+   Message rule_526_missing_fillable_form__v(
+      label(),
+      active(true),
+      default_value('The form provided ${form_name} is not a fillable form. Please ensure you attach a valid fillable form before resubmitting '),
+      system_managed(true)
+   ),
+   Message rule_527_app_type_file_ext_prohibited__v(
+      label(),
+      active(true),
+      default_value('File extension of (${file_extension}) is not allowed in section (${ectd_heading}) for application type (${application_type})'),
+      system_managed(true)
+   ),
+   Message rule_527_file_extension_not_allowed__v(
+      label(),
+      active(true),
+      default_value('File extension of (${file_extension}) is not allowed in section (${ectd_heading})'),
+      system_managed(true)
+   ),
+   Message rule_534_details_bookmark_pane_1__v(
+      label(),
+      active(true),
+      default_value('Bookmarks exist for document and Initial View does not open with bookmarks pane. Ensure Navigation Tab is set correctly.'),
+      system_managed(true)
+   ),
+   Message rule_534_details_bookmark_pane_2__v(
+      label(),
+      active(true),
+      default_value('Bookmarks do not exist for document and Initial View opens with bookmark pane. Ensure Navigation Tab is set correctly.'),
+      system_managed(true)
+   ),
+   Message rule_534_details_initial_view_mag__v(
+      label(),
+      active(true),
+      default_value('Initial View for Magnification is not set to Default'),
+      system_managed(true)
+   ),
+   Message rule_534_details_initial_view_pg__v(
+      label(),
+      active(true),
+      default_value('Initial View for Page Layout is not set to Default'),
+      system_managed(true)
+   ),
+   Message rule_534_details_missing_pg_mode__v(
+      label(),
+      active(true),
+      default_value('Page Mode not found'),
+      system_managed(true)
+   ),
+   Message rule_554_details_1__v(
+      label(),
+      active(true),
+      default_value('Missing keyword code for keyword with type ich_keyword_type_8 for a ts.xpt file CPI'),
+      system_managed(true)
+   ),
+   Message rule_554_details_2__v(
+      label(),
+      active(true),
+      default_value('The ts.xpt file was not found or could not be opened'),
+      system_managed(true)
+   ),
+   Message rule_554_details_3__v(
+      label(),
+      active(true),
+      default_value('Study Id from keyword code with type ich_keyword_type_8 ${code} did not match any Study Ids found in ts.xpt file ${ts_xpt_study_ids}'),
+      system_managed(true)
+   ),
+   Message rule_555_details__v(
+      label(),
+      active(true),
+      default_value('A duplicate Study ID was found under the same eCTD heading within this application. The Study ID ${study_id} is used for more than one study group under the eCTD heading ${ectd_heading}, creating a conflict with content in sequence ${sequence_number}. If this was not intended, please correct the Study ID to ensure each study under this heading is uniquely identified.'),
+      system_managed(true)
+   ),
+   Message rule_559_details__v(
+      label(),
+      active(true),
+      default_value('Contact type should not be changed for contact with ID: ${uuid}. If the Contact Person has a new role, a new callBackContact element should be submitted.'),
+      system_managed(true)
+   ),
+   Message rule_560_details__v(
+      label(),
+      active(true),
+      default_value('The Submission Unit Type ${submission_unit_type_code} has already been used for this Regulatory Activity.
+
+Certain submission unit types (application, original, report, correspondence) should only be submitted once per Regulatory Activity.'),
+      system_managed(true)
+   ),
+   Message rule_561_details_1__v(
+      label(),
+      active(true),
+      default_value('The Submission Type for this sequence does not match the established Submission Type for the Regulatory Activity. All sequences within a single Regulatory Activity must share the exact same Submission Type. The type submitted ${submission_type_code} differs from the type defined ${initial_submission_type_code} by the initial sequence of this activity.'),
+      system_managed(true)
+   ),
+   Message rule_561_details_2__v(
+      label(),
+      active(true),
+      default_value('The Submission Type validation failed because the referenced Regulatory Activity contains inconsistent Submission Types in its history. Analysis of the historical data for this activity found multiple conflicting types ${submission_type_code}.'),
+      system_managed(true)
+   ),
+   Message study_id_and_ctd_heading_prefix_details__v(
+      label(),
+      active(true),
+      default_value('Study ''${study_id}'' in section ${code}: ${element}'),
+      system_managed(true)
+   )
+);

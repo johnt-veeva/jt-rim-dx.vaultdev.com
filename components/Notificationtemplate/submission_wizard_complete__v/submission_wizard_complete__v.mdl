@@ -1,0 +1,30 @@
+RECREATE Notificationtemplate submission_wizard_complete__v (
+   label('Submission Wizard Complete'),
+   active(true),
+   description('Message template for successful completion of the Submission Wizard'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Submission Wizard has completed for ${Custom.object} ${Custom.recordName}.'),
+   notification('<p>The Submission Wizard has completed for ${Custom.object} ${Custom.recordLink}.</p>
+<p><b>Details:</b></p>
+<ul>
+<li><b>Submission: </b>${Custom.submissionLink}</li>
+<li><b>Regulatory Objective:</b> ${Custom.regObjLink}</li>
+<li>${Custom.subWizSuccesses}</li>
+<li>${Custom.subWizFailures}</li>
+<li><b>Start Time: </b>${Custom.subWizStartTime}</li>
+<li><b>Duration: </b>${Custom.subWizDuration}</li>
+</ul>'),
+   email_body('<p>The Submission Wizard has completed for ${Custom.object} ${Custom.recordLink}.</p>
+<p><b>Details:</b></p>
+<ul>
+<li><b>Submission: </b>${Custom.submissionLink}</li>
+<li><b>Regulatory Objective:</b> ${Custom.regObjLink}</li>
+<li>${Custom.subWizSuccesses}</li>
+<li>${Custom.subWizFailures}</li>
+<li><b>Start Time: </b>${Custom.subWizStartTime}</li>
+<li><b>Duration: </b>${Custom.subWizDuration}</li>
+</ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

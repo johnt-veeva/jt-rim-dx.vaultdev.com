@@ -1,0 +1,69 @@
+RECREATE Objecttype distribution_across_species__v.base__v (
+   label('Base Distribution Across Species'),
+   label_plural('Base Distributions Across Species'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dose_factor__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield percent_of_distribution__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield target_species__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield target_species_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield volume_of_sales__v(
+      source('standard'),
+      required(true)
+   )
+);

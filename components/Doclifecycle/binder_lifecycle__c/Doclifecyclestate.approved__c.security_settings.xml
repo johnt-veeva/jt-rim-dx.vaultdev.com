@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<permissions>
+    <permission name="create_anchors__v" roles="approver__c,consumer__c,editor__c,owner__c,reviewer__c,viewer__c" />
+    <permission name="version__v" roles="owner__c" />
+    <permission name="view_document_content__v" roles="approver__c,consumer__c,editor__c,owner__c,reviewer__c,viewer__c" />
+    <permission name="view_documents__v" roles="approver__c,consumer__c,editor__c,owner__c,reviewer__c,viewer__c" />
+</permissions>

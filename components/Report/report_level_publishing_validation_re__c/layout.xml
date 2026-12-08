@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="submission_validation_result__v.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="submission_validation_result__v.problem__v" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="submission_validation_result__v.occurrences__v" type="documentProperty" index="2" columnWidth="83" />
+        <vrp:column key="submission_validation_result__v.description__v" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="submission_validation_result__v.corrective_action__v" type="documentProperty" index="4" columnWidth="176" />
+        <vrp:column key="submission_validation_result__v.validation_result_status__v" type="documentProperty" index="5" columnWidth="114" />
+        <vrp:column key="submission_validation_result__v.object_count__v" type="documentProperty" index="6" columnWidth="111" vaultLanguageAlias="Validation Result Count" />
+        <vrp:column key="submission_validation_result__v___edl_item__v.name__v" type="documentProperty" index="7" columnWidth="200" />
+        <vrp:column key="submission_validation_result__v___edl_item__v.edl__v" type="documentProperty" index="8" columnWidth="155" />
+        <vrp:column key="submission_validation_result__v___edl_item__v.xml_xlinkhref__v" type="documentProperty" index="9" columnWidth="176" />
+        <vrp:column key="submission_validation_result__v___edl_item__v.source_for_published_document__v" type="documentProperty" index="10" columnWidth="202" />
+        <vrp:column key="submission_validation_result__v___edl_item__v.xml_title__v" type="documentProperty" index="11" columnWidth="155" />
+    </vrp:columns>
+</vrp:reportFormat>

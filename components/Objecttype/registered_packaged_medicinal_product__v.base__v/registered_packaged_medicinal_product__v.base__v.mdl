@@ -1,0 +1,193 @@
+RECREATE Objecttype registered_packaged_medicinal_product__v.base__v (
+   label('Base Registered Packaged Medicinal Prod'),
+   label_plural('Base Registered Packaged Medicinal Prod'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorization_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorization_status_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield data_carrier__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield data_carrier_identifier__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield legal_status_of_supply__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_authorization_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_stop_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_substatus__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_substatus_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_substatus_scope__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_substatus_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medical_device_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield national_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield package_pms_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield packaging__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield pcid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield regulatory_objective__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield restore_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_of_supply_shortage__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_of_supply_shortage_comment__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield smallest_salable_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status_reason__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield udi_publish_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield upd_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield use_for_idmp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield use_for_udi__v(
+      source('standard'),
+      required(false)
+   )
+);

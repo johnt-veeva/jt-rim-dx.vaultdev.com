@@ -1,0 +1,12 @@
+RECREATE Jobmetadata generate_idmp_viewer_job__v (
+   label('Generate IDMP Data View'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Generate IDMP Data View job'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.job.GenerateIdmpDataViewerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

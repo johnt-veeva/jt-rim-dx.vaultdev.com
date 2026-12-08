@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="registration_with_application1__c.registration__rim.pharmaceutical_product__rim" joinKey="product_with_registration__c.drug_product__v.id" nameRef="join_ref_1__v" joinType="outer">
+            <vrt:joinRelationships>
+                <vrt:joinRelationship key="product_with_registration__c.registration__rim___pharmaceutical_product__rim.id" joinKey="registration_with_registered_active_1__c.registration__rim.id" nameRef="join_ref_2__v" joinType="outer" />
+            </vrt:joinRelationships>
+        </vrt:joinRelationship>
+    </vrt:joinRelationships>
+</vrt:reportType>

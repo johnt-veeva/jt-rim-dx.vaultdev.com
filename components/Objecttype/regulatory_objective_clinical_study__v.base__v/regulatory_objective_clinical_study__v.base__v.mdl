@@ -1,0 +1,97 @@
+RECREATE Objecttype regulatory_objective_clinical_study__v.base__v (
+   label('Base Regulatory Objective Clinical Study'),
+   label_plural('Base Regulatory Objective Clinical Stud'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield application_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation_ro__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_study__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield clinical_study_subtype__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_study_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield indication__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield originating_event_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_objective__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield regulatory_objective_indication__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_change_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_registrations__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield use_for_udi__v(
+      source('standard'),
+      required(false)
+   )
+);

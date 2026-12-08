@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:rules>
+        <vwf:rule>
+            <actions>
+                <action type="workflowActionStep.rim_v.registrationVerificationAction">
+                    <decisionKey>rejectedOption</decisionKey>
+                </action>
+            </actions>
+        </vwf:rule>
+    </vwf:rules>
+</vwf:stepdetails>

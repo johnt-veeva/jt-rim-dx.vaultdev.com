@@ -1,0 +1,36 @@
+RECREATE Picklist display_multiple__v (
+   label('Display Multiple'),
+   active(true),
+   Picklistentry inactive_ingredient__v(
+      value('Inactive Ingredient'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry manufacturer__v(
+      value('Manufacturer'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry product_variant__v(
+      value('Product Variant'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry registration__v(
+      value('Registration'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry predecessor__v(
+      value('Predecessor'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry successor__v(
+      value('Successor'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

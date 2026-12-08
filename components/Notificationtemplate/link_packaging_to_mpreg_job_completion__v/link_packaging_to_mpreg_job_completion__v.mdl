@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate link_packaging_to_mpreg_job_completion__v (
+   label('Link Packaging to MP-Reg'),
+   active(true),
+   description('Link Packaging to Medicinal Product Registration action results.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${Custom.actionLabel} action completed'),
+   notification('<b>${Custom.actionLabel} Action Completed With ${Custom.status}</b><br>${Custom.actionLabel} action for ${Custom.objectLabel} record ${Custom.recordUrl} completed with ${Custom.status}. See details below:<ul><li>${Custom.resultDetails}</li></ul>'),
+   email_body('<b>${Custom.actionLabel} Action Completed With ${Custom.status}</b><br>${Custom.actionLabel} action for ${Custom.objectLabel} record ${Custom.recordUrl} completed with ${Custom.status}. See details below:<ul><li>${Custom.resultDetails}</li></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

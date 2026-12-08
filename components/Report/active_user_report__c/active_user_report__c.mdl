@@ -1,0 +1,20 @@
+RECREATE Report active_user_report__c (
+   label('Active User Report'),
+   active(true),
+   description('Displays Active users by last log in time stamp with the people who logged in least recently listed first so a decision can be made to potentially inactivate users'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.user__v'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype registration__c (
+   label('Registration'),
+   active(true),
+   description('Registration'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.event_change_item__v.change_item__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.change_item_lifecycle__v.in_assessment_state__v</targetLifecycle>
+            <direction>JOIN</direction>
+            <relatedRecordCriteriaSection>
+                <relatedRecordCriteriaOperator>include</relatedRecordCriteriaOperator>
+                <relatedRecordLifecycleStates>
+                    <value>change_item_lifecycle__v.planned_state__v</value>
+                </relatedRecordLifecycleStates>
+            </relatedRecordCriteriaSection>
+        </action>
+    </actions>
+</rule>

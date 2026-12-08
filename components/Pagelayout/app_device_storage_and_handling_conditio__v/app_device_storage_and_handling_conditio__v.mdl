@@ -1,0 +1,8 @@
+RECREATE Pagelayout app_device_storage_and_handling_conditio__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Application Device Storage and Handling Condition Layout'),
+   page_markup(@page_markup.xml)
+);

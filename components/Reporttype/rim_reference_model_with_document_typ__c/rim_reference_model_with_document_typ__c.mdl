@@ -1,0 +1,9 @@
+RECREATE Reporttype rim_reference_model_with_document_typ__c (
+   label('RIM Reference Model with Document Type Detail and RIM Reference M'),
+   active(true),
+   description('RIM Reference Model with Primary Document Type and RIM Reference Model Mappings'),
+   primary_object('rim_reference_model__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,270 @@
+RECREATE Vsmpicklist ha_code_source__v (
+   label('HA Code Source'),
+   active(true),
+   description('Defines ha code source values used by shelf_life__rim.condition_type_source__c, including FDA, EDQM, XEVMPD, and IDMP, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.ha_code_source__rim'),
+   target_label('HA Code Source'),
+   Vsmvalue au__v(
+      label('AU'),
+      active(true),
+      description('The Therapeutic Goods Administration, part of the Australian Government Department of Health.'),
+      synonyms('Australia',
+         'TGA'),
+      target('au__v'),
+      target_label('AU')
+   ),
+   Vsmvalue bih__v(
+      label('BiH'),
+      active(true),
+      description('The Agency for Medicinal Products and Medical Devices of Bosnia and Herzegovina.'),
+      synonyms('Bosnia and Herzegovina',
+         'ALMBiH'),
+      target('bih__v'),
+      target_label('BiH')
+   ),
+   Vsmvalue ch__v(
+      label('CH'),
+      active(true),
+      description('The Swiss surveillance authority for medicines and medical devices.'),
+      synonyms('Switzerland',
+         'Swissmedic',
+         'Confoederatio Helvetica'),
+      target('ch__v'),
+      target_label('CH')
+   ),
+   Vsmvalue cn__v(
+      label('CN'),
+      active(true),
+      description('The National Medical Products Administration of China.'),
+      synonyms('China',
+         'NMPA',
+         'CFDA'),
+      target('cn__v'),
+      target_label('CN')
+   ),
+   Vsmvalue eaeu__v(
+      label('EAEU'),
+      active(true),
+      description('Regional body (Russia, Belarus, Kazakhstan, etc.) with harmonized pharmacopoeia and storage standards.'),
+      synonyms('Eurasian Economic Union',
+         'EEU',
+         'Eurasian Union'),
+      target('eaeu__v'),
+      target_label('EAEU')
+   ),
+   Vsmvalue ec__v(
+      label('European Commission'),
+      active(true),
+      description('The executive branch of the EU that helps define legal packaging and labeling requirements.'),
+      synonyms('EC',
+         'Brussels'),
+      target('ec__v'),
+      target_label('European Commission')
+   ),
+   Vsmvalue ecowas__v(
+      label('ECOWAS'),
+      active(true),
+      description('Regional organization in West Africa working toward regulatory harmonization for medicines.'),
+      synonyms('Economic Community of West African States',
+         'West African Health Organization',
+         'WAHO'),
+      target('ecowas__v'),
+      target_label('ECOWAS')
+   ),
+   Vsmvalue edqm__v(
+      label('EDQM'),
+      active(true),
+      description('Provides the "Standard Terms" database for pharmaceutical forms, routes of administration, and containers used in the EU.'),
+      synonyms('European Directorate for the Quality of Medicines & HealthCare',
+         'council of Europe',
+         'Standard Terms database'),
+      target('edqm__rim'),
+      target_label('EDQM')
+   ),
+   Vsmvalue ema__v(
+      label('EMA'),
+      active(true),
+      description('The decentralized agency of the EU responsible for the scientific evaluation and monitoring of medicines.'),
+      synonyms('European Medicines Agency',
+         'EMEA'),
+      target('ema__rim'),
+      target_label('EMA')
+   ),
+   Vsmvalue fda__v(
+      label('FDA'),
+      active(true),
+      description('The US regulatory body that provides standardized storage statements for drug labeling.'),
+      synonyms('Food and Drug Administration',
+         'US FDA'),
+      target('fda__rim'),
+      target_label('FDA')
+   ),
+   Vsmvalue gcc__v(
+      label('GCC'),
+      active(true),
+      description('Regional organization for member states in the Gulf (Saudi Arabia, UAE, etc.) providing harmonized storage requirements.'),
+      synonyms('Gulf Cooperation Council',
+         'Gulf Health Council',
+         'GHC',
+         'Middle East'),
+      target('gcc__v'),
+      target_label('GCC')
+   ),
+   Vsmvalue hc__v(
+      label('HC'),
+      active(true),
+      description('The Canadian federal department responsible for helping the people of Canada maintain and improve their health.'),
+      synonyms('Health Canada',
+         'Santé Canada'),
+      target('hc__v'),
+      target_label('HC')
+   ),
+   Vsmvalue ich__v(
+      label('ICH'),
+      active(true),
+      description('An initiative that brings together regulatory authorities and pharmaceutical industry to achieve greater harmonization (e.g., ICH Q1A for stability testing).'),
+      synonyms('International Council for Harmonisation',
+         'Harmonisation Council',
+         'ICH Guidelines'),
+      target('ich__rim'),
+      target_label('ICH')
+   ),
+   Vsmvalue idmp__v(
+      label('IDMP'),
+      active(true),
+      description('The ISO suite of standards (ISO 11615, etc.) intended to globally harmonize the identification of drugs.'),
+      synonyms('Identification of Medicinal Products',
+         'ISO IDMP',
+         'SPOR'),
+      target('idmp__rim'),
+      target_label('IDMP')
+   ),
+   Vsmvalue jo__v(
+      label('JO'),
+      active(true),
+      description('The Jordan Food and Drug Administration.'),
+      synonyms('Jordan',
+         'JFDA'),
+      target('jo__v'),
+      target_label('JO')
+   ),
+   Vsmvalue jp__v(
+      label('JP'),
+      active(true),
+      description('Refers to the Japanese Pharmacopoeia or PMDA-specific storage condition requirements.'),
+      synonyms('Japan',
+         'PMDA',
+         'Japanese Pharmacopeia'),
+      target('jp__v'),
+      target_label('JP')
+   ),
+   Vsmvalue kr__v(
+      label('KR'),
+      active(true),
+      description('The Ministry of Food and Drug Safety of South Korea.'),
+      synonyms('South Korea',
+         'Korea',
+         'MFDS',
+         'KFDA'),
+      target('kr__v'),
+      target_label('KR')
+   ),
+   Vsmvalue other__v(
+      label('Other'),
+      active(true),
+      description('A placeholder for sources not explicitly listed in the picklist.'),
+      synonyms('miscellaneous',
+         'nonstandard',
+         'alternate source'),
+      target('other__rim'),
+      target_label('Other')
+   ),
+   Vsmvalue sg__v(
+      label('SG'),
+      active(true),
+      description('The Health Sciences Authority of Singapore.'),
+      synonyms('Singapore',
+         'HSA'),
+      target('sg__v'),
+      target_label('SG')
+   ),
+   Vsmvalue th__v(
+      label('TH'),
+      active(true),
+      description('The Food and Drug Administration of Thailand.'),
+      synonyms('Thailand',
+         'Thai FDA'),
+      target('th__v'),
+      target_label('TH')
+   ),
+   Vsmvalue tn__v(
+      label('TN'),
+      active(true),
+      description('The Direction de la Pharmacie et du Médicament of Tunisia.'),
+      synonyms('Tunisia',
+         'DPM'),
+      target('tn__v'),
+      target_label('TN')
+   ),
+   Vsmvalue ua__v(
+      label('UA'),
+      active(true),
+      description('The State Expert Center of the Ministry of Health of Ukraine.'),
+      synonyms('Ukraine',
+         'SEC',
+         'SEC MoH'),
+      target('ua__v'),
+      target_label('UA')
+   ),
+   Vsmvalue ucum__v(
+      label('UCUM'),
+      active(true),
+      description('A code system intended to include all units of measures contemporarily used in international science and engineering.'),
+      synonyms('Unified Code for Units of Measure',
+         'Unit Codes',
+         'ISO 11240'),
+      target('ucum__v'),
+      target_label('UCUM')
+   ),
+   Vsmvalue us__v(
+      label('US'),
+      active(true),
+      description('General reference to United States national standards, often used if USP (US Pharmacopeia) is the source.'),
+      synonyms('United States',
+         'USP',
+         'US Pharmacopeia'),
+      target('us__v'),
+      target_label('US')
+   ),
+   Vsmvalue who__v(
+      label('WHO'),
+      active(true),
+      description('International body providing global guidelines on stability testing and storage for essential medicines.'),
+      synonyms('World Health Organization',
+         'World Health Org.'),
+      target('who__v'),
+      target_label('WHO')
+   ),
+   Vsmvalue xevmpd__v(
+      label('XEVMPD'),
+      active(true),
+      description('The current EMA standard for reporting medicinal product data; includes a specific list of controlled storage conditions.'),
+      synonyms('Extended EudraVigilance Medicinal Product Dictionary',
+         'Article 57',
+         'EVMPD',
+         'Art. 57'),
+      target('xevmpd__rim'),
+      target_label('XEVMPD')
+   ),
+   Vsmvalue za__v(
+      label('ZA'),
+      active(true),
+      description('The South African Health Products Regulatory Authority.'),
+      synonyms('South Africa',
+         'SAHPRA',
+         'MCC'),
+      target('za__v'),
+      target_label('ZA')
+   )
+);

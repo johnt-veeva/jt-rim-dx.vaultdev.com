@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.edl__v.parent__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleUserAction.rim_v.cpHierarchyStateChangeAction">
+            <nextState key="active_state__c" />
+            <excludeStates>
+                <excludeState key="inactive_state__c" />
+            </excludeStates>
+            <activeTasksCheck key="true" />
+        </action>
+    </actions>
+</rule>

@@ -1,0 +1,21 @@
+RECREATE Report commitments_due_in_next_6_months1__c (
+   label('Commitments Due in Next 6 Months'),
+   active(true),
+   description(),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.commitment_with_application_and_docum__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('health_authority_interaction__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

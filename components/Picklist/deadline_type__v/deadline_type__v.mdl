@@ -1,0 +1,21 @@
+RECREATE Picklist deadline_type__v (
+   label('Deadline Type'),
+   active(true),
+   Picklistentry date_specific__v(
+      value('Date Specific'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry conditional__v(
+      value('Conditional'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry openended__v(
+      value('Open-Ended'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

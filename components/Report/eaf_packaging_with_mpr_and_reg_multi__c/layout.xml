@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="COMPLEX" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enablePersonalLayout>false</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="packaging__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="medicinal_product_registration__v___packaging__v.name__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="medicinal_product_registration__v___registration__v.name__v" type="documentProperty" index="2" columnWidth="200" />
+        <vrp:column key="medicinal_product_registration__v___registration__v.country__rim" type="documentProperty" index="3" columnWidth="155" />
+    </vrp:columns>
+    <vrp:relationshipObjectJoinTypes>
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1705570355779" vobjectJoinType="COMPLEX" />
+    </vrp:relationshipObjectJoinTypes>
+</vrp:reportFormat>

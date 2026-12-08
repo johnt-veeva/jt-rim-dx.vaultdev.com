@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate dataset_import_document_complete__v (
+   label('Dataset Import Document Complete'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Dataset Import Complete'),
+   notification('Vault created documents from the uploaded file <b>${batchImportFilename}</b>.'),
+   email_body('<p>${notificationMessage}</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

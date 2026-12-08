@@ -1,0 +1,292 @@
+RECREATE Messagegroup health_authority_response__v (
+   label('Health Authority Response Message'),
+   active(true),
+   Message clear_all_filters__v(
+      label(),
+      active(true),
+      default_value('Clear all filters'),
+      system_managed(true)
+   ),
+   Message completed_successfully__v(
+      label(),
+      active(true),
+      default_value('completed successfully'),
+      system_managed(true)
+   ),
+   Message completed_with_failures__v(
+      label(),
+      active(true),
+      default_value('completed with failures'),
+      system_managed(true)
+   ),
+   Message cp_toggle_help__v(
+      label(),
+      active(true),
+      default_value('If selected, a ${cp_object} will be created for the Response ${submission_object} as inactive.'),
+      system_managed(true)
+   ),
+   Message document_response_field_error__v(
+      label(),
+      active(true),
+      default_value('The Health Authority Response document field is inactive or not configured on the document type.'),
+      system_managed(true)
+   ),
+   Message document_type__v(
+      label(),
+      active(true),
+      default_value('Document Type'),
+      system_managed(true)
+   ),
+   Message document_type_selector_placeholder__v(
+      label(),
+      active(true),
+      default_value('Select a document type, subtype, or classification'),
+      system_managed(true)
+   ),
+   Message failed_to_complete__v(
+      label(),
+      active(true),
+      default_value('failed to complete'),
+      system_managed(true)
+   ),
+   Message failures__v(
+      label(),
+      active(true),
+      default_value('${count} failures'),
+      system_managed(true)
+   ),
+   Message fatal_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred. ${action_name} could not be loaded.'),
+      system_managed(true)
+   ),
+   Message fatal_error_title__v(
+      label(),
+      active(true),
+      default_value('${action_name} Not Available'),
+      system_managed(true)
+   ),
+   Message filters__v(
+      label(),
+      active(true),
+      default_value('Filters'),
+      system_managed(true)
+   ),
+   Message generate_formatted_output_error__v(
+      label(),
+      active(true),
+      default_value('Unable to create formatted output. ${error_message}'),
+      system_managed(true)
+   ),
+   Message generate_response_document__v(
+      label(),
+      active(true),
+      default_value('Generate Response Document'),
+      system_managed(true)
+   ),
+   Message generate_response_document_help__v(
+      label(),
+      active(true),
+      default_value('To generate a response document, please select the formatted output template to use. This will generate a response document using the selected formatted output template with the ${object_label}. Otherwise, select Not Applicable to skip document generation.'),
+      system_managed(true)
+   ),
+   Message generic_error_detail__v(
+      label(),
+      active(true),
+      default_value('Error encountered while processing:${line_break}${bold_start}Object${bold_end}: ${object_label}${line_break}${bold_start}Field${bold_end}: ${field_list}${line_break}${line_break}If this error persists, please contact your Vault administrator.'),
+      system_managed(true)
+   ),
+   Message help_description__v(
+      label(),
+      active(true),
+      default_value('This guided flow will help you initiate a response to ${object_label}. You will be prompted for various data throughout the process.'),
+      system_managed(true)
+   ),
+   Message initiate_response_internal_error__v(
+      label(),
+      active(true),
+      default_value('Error occurred while attempting to perform ${action}. Please contact your Vault administrator if this error persists.'),
+      system_managed(true)
+   ),
+   Message match_document_action_type__v(
+      label(),
+      active(true),
+      default_value('Match Document'),
+      system_managed(true)
+   ),
+   Message match_response_document_error__v(
+      label(),
+      active(true),
+      default_value('Unable to match response document. ${error_message}'),
+      system_managed(true)
+   ),
+   Message must_select_record_error__v(
+      label(),
+      active(true),
+      default_value('At least one record must be selected to proceed.'),
+      system_managed(true)
+   ),
+   Message no_document_type_error__v(
+      label(),
+      active(true),
+      default_value('Unable to determine valid document type to create response document with.'),
+      system_managed(true)
+   ),
+   Message no_matching_content_plan_item_error__v(
+      label(),
+      active(true),
+      default_value('Unable to determine where to match the response document into the ${submission_object} ${cp_object}. There is no single matching ${cpi_object} with the single Document Type/Subtype/Classification, ${application_object}, and ${submission_object}.'),
+      system_managed(true)
+   ),
+   Message not_applicable__v(
+      label(),
+      active(true),
+      default_value('Not Applicable'),
+      system_managed(true)
+   ),
+   Message object_field_configuration_error__v(
+      label(),
+      active(true),
+      default_value('The ${field_name} field is inactive or not configured on ${object_label}.'),
+      system_managed(true)
+   ),
+   Message parent_child_selector_tooltip__v(
+      label(),
+      active(true),
+      default_value('If applicable, please select an existing or create a new ${child_object} record. If there is no Response ${child_object}, please clear the ${parent_object} if populated in order to continue.'),
+      system_managed(true)
+   ),
+   Message record_selector_tooltip__v(
+      label(),
+      active(true),
+      default_value('Please select an existing or create a new ${object_label} record.'),
+      system_managed(true)
+   ),
+   Message records_selected__v(
+      label(),
+      active(true),
+      default_value('${count} records selected'),
+      system_managed(true)
+   ),
+   Message records_will_be_created__v(
+      label(),
+      active(true),
+      default_value('The following records will be created if they do not already exist:'),
+      system_managed(true)
+   ),
+   Message records_will_be_updated__v(
+      label(),
+      active(true),
+      default_value('The following records will be updated:'),
+      system_managed(true)
+   ),
+   Message refine_selection_help__v(
+      label(),
+      active(true),
+      default_value('Please confirm the ${object_label} to proceed with the response.'),
+      system_managed(true)
+   ),
+   Message refine_selection_title__v(
+      label(),
+      active(true),
+      default_value('Refine Selection'),
+      system_managed(true)
+   ),
+   Message reorder_selection_help__v(
+      label(),
+      active(true),
+      default_value('Select the ${object_label} order to generate the response document.'),
+      system_managed(true)
+   ),
+   Message reorder_selection_title__v(
+      label(),
+      active(true),
+      default_value('Reorder Selection'),
+      system_managed(true)
+   ),
+   Message response_details_help__v(
+      label(),
+      active(true),
+      default_value('Enter the ${object_label} details below.'),
+      system_managed(true)
+   ),
+   Message response_details_row__v(
+      label(),
+      active(true),
+      default_value('${object_label}: ${record_name}'),
+      system_managed(true)
+   ),
+   Message response_details_title__v(
+      label(),
+      active(true),
+      default_value('Response Details'),
+      system_managed(true)
+   ),
+   Message response_document__v(
+      label(),
+      active(true),
+      default_value('Response Document'),
+      system_managed(true)
+   ),
+   Message response_document_created__v(
+      label(),
+      active(true),
+      default_value('A response document will be created from '),
+      system_managed(true)
+   ),
+   Message response_parent_child_label__v(
+      label(),
+      active(true),
+      default_value('Response ${parent_object} and ${child_object}'),
+      system_managed(true)
+   ),
+   Message response_submission__v(
+      label(),
+      active(true),
+      default_value('Response Submission'),
+      system_managed(true)
+   ),
+   Message response_template__v(
+      label(),
+      active(true),
+      default_value('Response Template'),
+      system_managed(true)
+   ),
+   Message results_file__v(
+      label(),
+      active(true),
+      default_value('Results file'),
+      system_managed(true)
+   ),
+   Message ro_selector_help__v(
+      label(),
+      active(true),
+      default_value('Select the ${ro_object} to relate to the Response ${submission_object}.'),
+      system_managed(true)
+   ),
+   Message select_limit_reached__v(
+      label(),
+      active(true),
+      default_value('You may only select up to ${count} ${object_label}.'),
+      system_managed(true)
+   ),
+   Message submission_content_plan_created__v(
+      label(),
+      active(true),
+      default_value('A ${object_label} ${field_label} will be created for the ${object_label}.'),
+      system_managed(true)
+   ),
+   Message successes__v(
+      label(),
+      active(true),
+      default_value('${count} successes'),
+      system_managed(true)
+   ),
+   Message summary_title__v(
+      label(),
+      active(true),
+      default_value('Summary'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,13 @@
+RECREATE Jobmetadata migrate_src_file_path_from_cdn_to_sm__v (
+   label('Migrate source file path to submission metadata'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('This job migrates the source file path, referenced document ID, referenced document major/minor versions fields from the CDN record into the corresponding submission metadata record.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionsarchive.jobs.MigrateSrcFilePathFromCDNToSMJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

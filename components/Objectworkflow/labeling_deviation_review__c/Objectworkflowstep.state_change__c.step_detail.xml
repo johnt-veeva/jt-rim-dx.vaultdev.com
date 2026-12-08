@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:rules>
+        <vwf:rule key="nt-1-1657227665733">
+            <expression operator="in" qualifier="veeva.ecm.common.care.condition.metadata.field">
+                <expression operator="field" type="string">
+                    <value>Object.labeling_deviation__v.deviation_review_disposition__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>accepted_for_dependent_countries__v</value>
+                </expression>
+            </expression>
+            <actions>
+                <action type="workflowContentAction.base.changeContentRecordLifecycleSt">
+                    <lifecycle>labeling_deviation_lifecycle__v</lifecycle>
+                    <lifecycleState>accepted_state__c</lifecycleState>
+                </action>
+            </actions>
+        </vwf:rule>
+        <vwf:rule key="nt-2-1657227702601">
+            <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+                <expression operator="field" type="string">
+                    <value>Object.labeling_deviation__v.deviation_review_disposition__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>request_revision__v</value>
+                </expression>
+            </expression>
+            <actions>
+                <action type="workflowContentAction.base.changeContentRecordLifecycleSt">
+                    <lifecycle>labeling_deviation_lifecycle__v</lifecycle>
+                    <lifecycleState>revision_requested_state__c</lifecycleState>
+                </action>
+            </actions>
+        </vwf:rule>
+    </vwf:rules>
+</vwf:stepdetails>

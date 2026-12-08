@@ -1,0 +1,12 @@
+RECREATE Jobmetadata generate_ingredient_list_documents__v (
+   label('Generate Ingredient List Documents'),
+   active(false),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job generates/updates ingredient list documents'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.regulatoryone.ingredientlist.job.GenerateIngredientListDocumentsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

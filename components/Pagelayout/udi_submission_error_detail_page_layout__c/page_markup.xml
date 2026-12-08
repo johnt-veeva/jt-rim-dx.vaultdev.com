@@ -1,0 +1,28 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.udi_submission_error__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="udi_submission__v" />
+            <vault:field reference="correlation_id__v" />
+            <vault:field reference="message_id__v" />
+            <vault:field reference="item_with_error__v" />
+            <vault:field reference="section__v" />
+            <vault:spacer />
+            <vault:field reference="error_code__v" />
+            <vault:field reference="error_details__v" />
+            <vault:field reference="additional_error_details__v" />
+            <vault:field reference="error_message__v" />
+            <vault:field reference="message_value__v" />
+            <vault:field reference="xpath__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

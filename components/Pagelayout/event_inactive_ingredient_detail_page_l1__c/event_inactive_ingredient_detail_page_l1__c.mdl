@@ -1,0 +1,8 @@
+RECREATE Pagelayout event_inactive_ingredient_detail_page_l1__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Event Inactive Ingredient'),
+   page_markup(@page_markup.xml)
+);

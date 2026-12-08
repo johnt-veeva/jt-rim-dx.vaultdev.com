@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.udi_submission__v.udi_submission_accepted_by_ha__c">
+            <lcActionLabelXmlIdentifier>Set to Accepted by Health Authority</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate submissions_archive_bulk_export_size__v (
+   label('Submissions Archive Bulk Export Size Failure'),
+   active(true),
+   description('Submissions Archive Bulk Export did not complete due to FTP size'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Submissions Archive Bulk Export did not complete due to size.'),
+   notification('<p>Submissions Archive Bulk Export ${saeJobGroup} did not export successfully. The Submissions Archive Export folder on FTP contains ${size}, exceeding the vault limit of ${saeFtpLimit}. </p><p>Reduce the Submissions Archive Export contents on FTP and re-initiate the export. </p>'),
+   email_body('<p>Submissions Archive Bulk Export ${saeJobGroup} did not export successfully. The Submissions Archive Export folder on FTP contains ${size}, exceeding the vault limit of ${saeFtpLimit}. </p><p>Reduce the size of the Submissions Archive Export contents and repeat the export. </p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

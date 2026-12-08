@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate submissions_archive_bulk_export_complete__v (
+   label('Submissions Archive Bulk Export Complete'),
+   active(true),
+   description('Submissions Archive Bulk Export is complete and available for download from the user’s Vault File Staging Server (FSS) folder'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Submissions Archive Bulk Export is complete and available on File Staging Server'),
+   notification('<p>Submissions Archive Bulk Export ${saeJobGroup} is ready for download from the Vault File Staging Server containing ${saeFileCount} files and ${saeSize} GB. </p><p>The export will be automatically removed from the File Staging Server on ${saeJobGroupExpirationDate}.</p>'),
+   email_body('<p>Submissions Archive Bulk Export ${saeJobGroup} is ready for download from the Vault File Staging Server containing ${saeFileCount} files and ${saeSize} GB. </p><p>The export will be automatically removed from the File Staging Server on ${saeJobGroupExpirationDate}.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

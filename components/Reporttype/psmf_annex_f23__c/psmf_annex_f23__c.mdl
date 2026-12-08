@@ -1,0 +1,9 @@
+RECREATE Reporttype psmf_annex_f23__c (
+   label('PSMF Annex F2.3'),
+   active(true),
+   description(),
+   primary_object('event_with_regulatory_objective__c.event__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

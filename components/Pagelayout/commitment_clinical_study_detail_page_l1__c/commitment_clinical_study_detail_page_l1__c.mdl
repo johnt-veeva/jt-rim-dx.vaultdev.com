@@ -1,0 +1,8 @@
+RECREATE Pagelayout commitment_clinical_study_detail_page_l1__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Commitment Clinical Study Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

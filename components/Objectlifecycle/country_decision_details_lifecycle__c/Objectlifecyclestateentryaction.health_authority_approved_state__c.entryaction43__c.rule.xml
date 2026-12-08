@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.country_decision_detail__v.country__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>European Union</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.country_decision_detail__v.country_decision_date__v</targetField>
+            <expression>regulatory_objective__vr.actual_approval_date__rim</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+    </actions>
+</rule>

@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_compare_merge_message_layo__c (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Submission Compare & Merge Message Layout'),
+   page_markup(@page_markup.xml)
+);

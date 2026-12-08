@@ -1,0 +1,9 @@
+RECREATE Reporttype impact_assessment_packaging_across_re__c (
+   label('Impact Assessment - Packaging Across Registered Details'),
+   active(true),
+   description('Impact Assessment - Packaging Across Registered Details'),
+   primary_object('registration_for_impact_assessment__c.registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

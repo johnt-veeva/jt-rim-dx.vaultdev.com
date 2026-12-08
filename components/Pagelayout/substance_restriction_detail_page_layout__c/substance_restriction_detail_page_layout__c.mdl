@@ -1,0 +1,8 @@
+RECREATE Pagelayout substance_restriction_detail_page_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Substance Restriction Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,37 @@
+RECREATE Notificationtemplate copy_into_content_plan_failed__v (
+   label('Copy into Content Plan Failed'),
+   active(true),
+   description('Message template for incomplete Copy Into Content Plan action with failures.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Copy into ${hierarchyRootNameNoLink} has failed to complete.'),
+   notification('<p>The copy of ${sourceObject} ${contentPlanSource} into ${edlObjectLabel} ${hierarchyRootName} has failed to complete due to errors.</p>
+<p><b>Details:</b></p>
+<ul>
+<li>Source Plan Name: ${edlNameHierarchyLink}</li>
+<li>Source Record: ${contentPlanSource}</li>
+<li>Target Plan Name: ${hierarchyRootName}</li>
+<li>Target Record: ${contentPlanTarget}</li>
+<li>Start Time: ${copyIntoStartTime}</li>
+<li>Duration: ${copyIntoDuration}</li>
+</ul>
+<p><b>Errors:</b></p>
+<blockquote>${copyIntoErrorsList}</blockquote>
+<p>Please assess the errors to determine the next steps.</p>'),
+   email_body('<p>The copy of ${sourceObject} ${contentPlanSource} into ${edlObjectLabel} ${hierarchyRootName} has failed to complete due to errors.</p>
+<p><b>Details:</b></p>
+<ul>
+<li>Source Plan Name: ${edlNameHierarchyLink}</li>
+<li>Source Record: ${contentPlanSource}</li>
+<li>Target Plan Name: ${hierarchyRootName}</li>
+<li>Target Record: ${contentPlanTarget}</li>
+<li>Start Time: ${copyIntoStartTime}</li>
+<li>Duration: ${copyIntoDuration}</li>
+</ul>
+<p><b>Errors:</b></p>
+<blockquote>${copyIntoErrorsList}</blockquote>
+<p>Please assess the errors to determine the next steps.</p>
+'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

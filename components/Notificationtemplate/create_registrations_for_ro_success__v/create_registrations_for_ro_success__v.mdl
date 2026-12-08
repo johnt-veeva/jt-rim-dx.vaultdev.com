@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate create_registrations_for_ro_success__v (
+   label('Create Registrations from RO - Success'),
+   active(true),
+   description('Message template for communicating a successful bulk creation of registration data from a regulatory objective.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${Custom.createRegistrationsActionLabel} Successful for ${Custom.regulatoryObjectiveName}'),
+   notification('<p>${Custom.createRegistrationsActionLabel} has completed for <a href="${Custom.regulatoryObjectiveUrl}">${Custom.regulatoryObjectiveName}</a>.</p><p>See <a href="${fileInfo}">results file</a> for details, including any warnings.</a></p>'),
+   email_body('<p>${Custom.createRegistrationsActionLabel} has completed for <a href="${Custom.regulatoryObjectiveUrl}">${Custom.regulatoryObjectiveName}</a>.</p><p>See <a href="${fileInfo}">results file</a> for details, including any warnings.</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,138 @@
+RECREATE Rimeventchangetype drug_product_change__v (
+   label('Drug Product Change'),
+   active(true),
+   primary_event_change_detail('Rimeventchangedetail.drug_product_details__v'),
+   related_change_type_add('Picklistentry.add_product_details__v'),
+   related_change_type_picklist('Picklist.related_change_type__v'),
+   related_change_type_replaced_by('Picklistentry.replaced_by_product_details__v'),
+   related_change_type_replacing('Picklistentry.replacing_product_details__v'),
+   related_change_type_update('Picklistentry.update_product_details__v'),
+   related_change_type_withdraw('Picklistentry.withdraw_product_details__v'),
+   type_description('Can be used to add details to an event for a change related to drug products.'),
+   Rimeventchangetypedetail active_substance_manufacturing_details__c(
+      label('Active Substance Manufacturing Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(5),
+      type_detail('Rimeventchangedetail.active_substance_manufacturing_details__v')
+   ),
+   Rimeventchangetypedetail active_substance_strength_name_details__c(
+      label('Active Substance Strength & Name Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(6),
+      type_detail('Rimeventchangedetail.active_substance_strength_name_details__v')
+   ),
+   Rimeventchangetypedetail bulk_product_shelf_life_details__v(
+      label('Bulk Product Shelf Life Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(9),
+      type_detail('Rimeventchangedetail.bulk_product_shelf_life_details__v')
+   ),
+   Rimeventchangetypedetail clinical_study_details__v(
+      label('Clinical Study Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(13),
+      type_detail('Rimeventchangedetail.clinical_study_details__v')
+   ),
+   Rimeventchangetypedetail copack_integral_device_product_details__v(
+      label('Co-Pack/Integral Device Product Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(2),
+      type_detail('Rimeventchangedetail.copack_integral_device_product_details__v')
+   ),
+   Rimeventchangetypedetail drug_packaging_details__v(
+      label('Drug Packaging Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(3),
+      type_detail('Rimeventchangedetail.drug_packaging_details__v')
+   ),
+   Rimeventchangetypedetail drug_product_details__v(
+      label('Drug Product Details'),
+      active(true),
+      detail_is_required(true),
+      detail_order(1),
+      type_detail('Rimeventchangedetail.drug_product_details__v')
+   ),
+   Rimeventchangetypedetail drug_trade_name_details__v(
+      label('Drug Trade Name Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(11),
+      type_detail('Rimeventchangedetail.drug_trade_name_details__v')
+   ),
+   Rimeventchangetypedetail inactive_ingredient_manufacturing_detail__c(
+      label('Inactive Ingredient Manufacturing Detail'),
+      active(true),
+      detail_is_required(false),
+      detail_order(7),
+      type_detail('Rimeventchangedetail.inactive_ingredient_manufacturing_detail__v')
+   ),
+   Rimeventchangetypedetail inactive_ingredient_strength_name_detail__c(
+      label('Inactive Ingredient Strength Name Detail'),
+      active(true),
+      detail_is_required(false),
+      detail_order(8),
+      type_detail('Rimeventchangedetail.inactive_ingredient_strength_name_detail__v')
+   ),
+   Rimeventchangetypedetail indication_details__v(
+      label('Indication Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(12),
+      type_detail('Rimeventchangedetail.indication_details__v')
+   ),
+   Rimeventchangetypedetail labeling_concepts__c(
+      label('Labeling Concepts'),
+      active(true),
+      detail_is_required(false),
+      detail_order(16),
+      type_detail('Rimeventchangedetail.labeling_concepts__v')
+   ),
+   Rimeventchangetypedetail manufactured_dosage_form__c(
+      label('Manufactured Dosage Form'),
+      active(true),
+      detail_is_required(false),
+      detail_order(15),
+      type_detail('Rimeventchangedetail.manufactured_dosage_form__v')
+   ),
+   Rimeventchangetypedetail nonclinical_study_details__v(
+      label('Nonclinical Study Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(14),
+      type_detail('Rimeventchangedetail.nonclinical_study_details__v')
+   ),
+   Rimeventchangetypedetail packaging_changes__c(
+      label('Packaging Changes'),
+      active(true),
+      detail_is_required(false),
+      detail_order(17),
+      type_detail('Rimeventchangedetail.packaging_changes__v')
+   ),
+   Rimeventchangetypedetail packaginglevel_drug_shelf_life_details__v(
+      label('Packaging-Level Drug Shelf Life Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(10),
+      type_detail('Rimeventchangedetail.packaginglevel_drug_shelf_life_details__v')
+   ),
+   Rimeventchangetypedetail pharmaceutical_form_details__v(
+      label('Pharmaceutical Form Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(4),
+      type_detail('Rimeventchangedetail.pharmaceutical_form_details__v')
+   ),
+   Rimeventchangetypedetail product_changes__c(
+      label('Product Changes'),
+      active(true),
+      detail_is_required(false),
+      detail_order(18),
+      type_detail('Rimeventchangedetail.product_changes__v')
+   )
+);

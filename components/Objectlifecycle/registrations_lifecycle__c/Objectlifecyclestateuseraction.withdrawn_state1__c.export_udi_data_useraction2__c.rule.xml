@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="ne" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.registration__rim.region__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>European Union</value>
+            </expression>
+        </expression>
+        <expression operator="ne" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.registration__rim.country__rim</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>United States</value>
+            </expression>
+        </expression>
+        <expression operator="ne" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.registration__rim.country__rim</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Switzerland</value>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="Objectaction.registration__rim.udi_general_data_export__v">
+            <lcActionLabelXmlIdentifier>Export UDI Data</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

@@ -1,0 +1,8 @@
+RECREATE Objectvalidation change_item__v.validate_product_family__v (
+   label('Validate Product Family (Deprecated)'),
+   active(false),
+   expression('If(object_type__vr.api_name__v != ''change_item__v'', product_family__v = change_item__vr.product_family__v, true)'),
+   description(),
+   error_message('Value must match the value of this field on this detail''s Change Item.'),
+   error_location('product_family__v')
+);

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="eq">
+                        <expression operator="field" type="number">
+                            <value>Document.annotations_unresolved__v</value>
+                        </expression>
+                        <expression operator="value" type="number">
+                            <value>0</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+            <action type="platform.all.validateCheckedOutDocumentLife">
+                <publicKey>validate_checked_out_document1bbfc0b14d4d4d2b8ba1bbfc46bac227__c</publicKey>
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="eq">
+            <expression operator="field" type="boolean">
+                <value>Document.is_a_translation__c</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>true</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="RelationshipExists" property="translation__v" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="ContentHasBeenUploaded" />
+            </action>
+        </actions>
+    </rule>
+</rules>

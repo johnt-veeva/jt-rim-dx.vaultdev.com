@@ -1,0 +1,9 @@
+RECREATE Reporttype event_with_regulatory_objective__c (
+   label('Event with Regulatory Objective'),
+   active(true),
+   description('Event with Regulatory Objective'),
+   primary_object('event__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

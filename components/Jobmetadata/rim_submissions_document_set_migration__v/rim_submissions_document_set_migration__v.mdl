@@ -1,0 +1,14 @@
+RECREATE Jobmetadata rim_submissions_document_set_migration__v (
+   label('RIM Submissions Document Set Migration'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('RIM Submissions Document Set Migration'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissions.documentsetmanagement.datamigration.job.DocumentSetMigrationJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

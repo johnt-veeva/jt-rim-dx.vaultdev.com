@@ -1,0 +1,34 @@
+RECREATE Messagegroup idmp_sdk_notification_token_messages__v (
+   label('IDMP SDK Notification Message'),
+   active(true),
+   Message generate_idmp_record_body__v(
+      label(),
+      active(true),
+      default_value('Please see the attached file below for IDMP records creation result details.'),
+      system_managed(true)
+   ),
+   Message record_generation_body__v(
+      label(),
+      active(true),
+      default_value('Please see the attached file below for ${object_name} automatic record creation result details.'),
+      system_managed(true)
+   ),
+   Message record_generation_title__v(
+      label(),
+      active(true),
+      default_value('${object_name} Record Generation'),
+      system_managed(true)
+   ),
+   Message two_object_record_generation_body__v(
+      label(),
+      active(true),
+      default_value('Please see the attached file below for ${object_name_1} and ${object_name_2} automatic record creation result details.'),
+      system_managed(true)
+   ),
+   Message two_object_record_generation_title__v(
+      label(),
+      active(true),
+      default_value('${object_name_1} and ${object_name_2} Record Generation'),
+      system_managed(true)
+   )
+);

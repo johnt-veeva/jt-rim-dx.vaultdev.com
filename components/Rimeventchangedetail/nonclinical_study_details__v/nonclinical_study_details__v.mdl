@@ -1,0 +1,52 @@
+RECREATE Rimeventchangedetail nonclinical_study_details__v (
+   label('Nonclinical Study Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Nonclinical Study records.'),
+   detail_object('Object.event_nonclinical_study__v'),
+   detail_object_type(),
+   Rimeventchangedetailfield nonclinical_study__v(
+      label('Nonclinical Study'),
+      active(true),
+      detail_field('Field.nonclinical_study__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_nonclinical_study__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield nonclinical_study_subtype__v(
+      label('Nonclinical Study Subtype'),
+      active(true),
+      detail_field('Field.nonclinical_study_subtype__v'),
+      detail_field_is_required(),
+      detail_field_order(3),
+      detail_object('Object.event_nonclinical_study__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield nonclinical_study_type__v(
+      label('Nonclinical Study Type'),
+      active(true),
+      detail_field('Field.nonclinical_study_type__v'),
+      detail_field_is_required(),
+      detail_field_order(2),
+      detail_object('Object.event_nonclinical_study__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield use_for_content_planning__v(
+      label('Use for Content Planning'),
+      active(true),
+      detail_field('Field.use_for_content_planning__v'),
+      detail_field_is_required(),
+      detail_field_order(4),
+      detail_object('Object.event_nonclinical_study__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield use_for_registrations__v(
+      label('Use for Registrations'),
+      active(true),
+      detail_field('Field.use_for_registrations__v'),
+      detail_field_is_required(),
+      detail_field_order(5),
+      detail_object('Object.event_nonclinical_study__v'),
+      detail_suppress_special_records()
+   )
+);

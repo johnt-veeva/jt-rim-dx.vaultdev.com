@@ -1,0 +1,8 @@
+RECREATE Pagelayout app_authorization_device_listing_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Application Authorization Device Listing'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate create_published_content_success__v (
+   label('Create Published Content - Success'),
+   active(true),
+   description('Success message when publishing matched documents for a report level content plan and creating submission ready binder.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${publishDocsActionLabel} job successfully completed'),
+   notification('<p>Your Binder, <b>${docName}</b>, and published documents created from ${edlObjectLabel} <b>${edlNameHierarchyLink}</b> are now available in Vault.</p>'),
+   email_body('<p>Your Binder, <b>${docName}</b>, and published documents created from ${edlObjectLabel} <b>${edlNameHierarchyLink}</b> are now available in Vault.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

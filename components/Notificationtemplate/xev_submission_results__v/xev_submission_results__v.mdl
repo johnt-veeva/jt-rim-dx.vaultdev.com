@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate xev_submission_results__v (
+   label('XEVMPD Submission Results'),
+   active(true),
+   description('Notification sent upon completion of the XEVMPD attachment only submission.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${Custom.actionLabel} Results'),
+   notification('<b>${Custom.actionLabel} Results:</b><br>${Custom.resultsSummary}<li><a href="${Custom.xevmpdResults}">Submission result</a></li>'),
+   email_body('<b>${Custom.actionLabel} Results:</b><br>${Custom.resultsSummary}<li><a href="${Custom.xevmpdResults}">Submission result</a></li>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

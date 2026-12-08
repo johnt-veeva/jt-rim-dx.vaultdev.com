@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:upRelationships>
+        <vrt:upRelationship key="exception_message__sys.integration__sys" />
+    </vrt:upRelationships>
+    <vrt:downRelationships>
+        <vrt:downRelationship key="exception_item__sys.exception_message__sys" />
+    </vrt:downRelationships>
+</vrt:reportType>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="in" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.edl_item__v.object_type__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Base Content Plan Item</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Clinical (Module 5)</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Device Submission Plan Item</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Nonclinical (Module 4)</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Other</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Quality (Module 3)</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Regional (Module 1)</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Summary (Module 2)</value>
+            </expression>
+        </expression>
+        <expression operator="function" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="method" qualifier="veeva.ecm.common.care.condition.metadata.field" type="string">
+                <value>NE</value>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP0</value>
+                <expression operator="argument" type="string">
+                    <value>OUTBOUND</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP1</value>
+                <expression operator="argument" type="string">
+                    <value>Object.edl_item__v.primary_submission__v</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP2</value>
+                <expression operator="argument" type="string">
+                    <value>Object.submission__v.object_type__v</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP3</value>
+                <expression operator="argument" type="string">
+                    <value>Global Submission</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP4</value>
+                <expression operator="argument" type="string">
+                    <value>string</value>
+                </expression>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleUserAction.rim_v.openInSAUserAction" />
+    </actions>
+</rule>

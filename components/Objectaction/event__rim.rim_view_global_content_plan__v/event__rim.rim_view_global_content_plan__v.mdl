@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.rim_view_global_content_plan__v (
+   label('Global Content Plan'),
+   description('View Global Content Plan'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.ViewGlobalContentPlanAction'),
+   active(true),
+   available_all_states(true)
+);

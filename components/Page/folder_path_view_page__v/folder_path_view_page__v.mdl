@@ -1,0 +1,14 @@
+RECREATE Page folder_path_view_page__v (
+   label('Folder Path View'),
+   active(true),
+   client_distribution(),
+   default_client_code('folder_path_view_page__v'),
+   description('Folder Path View'),
+   disable_chrome(true),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.submissionsarchive.folderpathview.FolderPathViewPage'),
+   url_path_name('folder-path-view')
+);

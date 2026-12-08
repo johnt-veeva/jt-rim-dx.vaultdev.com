@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.marketing_status__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.marketing_start_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.country__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.registration_holder__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.legal_status_of_supply__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.registration_number__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.registration_start_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.eu_renewal_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___application__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___application__rim.application_procedure__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___application__rim.region__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___application__rim.lead_market__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___application__rim.product__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___pharmaceutical_product__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___pharmaceutical_product__rim.manufactured_dosage_form__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___presentation__rim.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="registration__rim.state__v" rightValue="Approved/Authorized" labelValues="Approved/Authorized" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="registration__rim.object_type__v" rightValue="Marketed Drug Product Registration" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="registration__rim.country__rim" groupBySortOn="registration__rim.country__rim" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="registration__rim.pharmaceutical_product__rim" groupBySortOn="registration__rim.pharmaceutical_product__rim" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="registration__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

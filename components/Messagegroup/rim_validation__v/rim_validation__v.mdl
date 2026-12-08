@@ -1,0 +1,28 @@
+RECREATE Messagegroup rim_validation__v (
+   label('RIM Validation Message'),
+   active(true),
+   Message contains_backslash_error__v(
+      label(),
+      active(true),
+      default_value('Cannot contain the ''\'' character.'),
+      system_managed(true)
+   ),
+   Message invalid_controlled_field__v(
+      label(),
+      active(true),
+      default_value('Invalid value [${record_name}] specified for parameter [${field_name}] : Please verify the values are correct for constraining fields [${constraining_field_name}].'),
+      system_managed(true)
+   ),
+   Message mdl_invalid_field_name_format__v(
+      label(),
+      active(true),
+      default_value('Field can only contain: a-z, 0-9, and one consecutive underscore (_); it cannot start or end with an underscore.'),
+      system_managed(true)
+   ),
+   Message missing_required_field__v(
+      label(),
+      active(true),
+      default_value('Missing required parameter [${field_name}].'),
+      system_managed(true)
+   )
+);

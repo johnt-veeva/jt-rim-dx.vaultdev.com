@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate xevmpd_bulk_submit__v (
+   label('XEVMPD Bulk Submit Results'),
+   active(true),
+   description('Results message for XEVMPD Bulk Submission results.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('XEVMPD Bulk Submit Results'),
+   notification('<p>The ${actionLabel} has been completed. Because you have submitted multiple messages, you will not receive an individual notification for each acknowledgement. Please refer to the Product Data Message Report for more details on submission status.</p> <p>Details: <ul> <li> <a href="${bulkXevmpdSubmitResults}">Impacted Product Data Messages</a></li> </ul></p>'),
+   email_body('<p>The ${actionLabel} has been completed. Because you have submitted multiple messages, you will not receive an individual notification for each acknowledgement. Please refer to the Product Data Message Report for more details on submission status.</p> <p>Details: <ul> <li> <a href="${bulkXevmpdSubmitResults}">Impacted Product Data Messages</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

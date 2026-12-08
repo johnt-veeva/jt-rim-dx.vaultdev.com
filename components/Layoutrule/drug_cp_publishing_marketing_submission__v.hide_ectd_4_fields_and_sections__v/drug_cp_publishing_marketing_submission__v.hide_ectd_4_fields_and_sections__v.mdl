@@ -1,0 +1,16 @@
+RECREATE Layoutrule drug_cp_publishing_marketing_submission__v.hide_ectd_4_fields_and_sections__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('plan_template__rimr.name__v != ''eCTD 4 Content Plan Template'' || IsBlank(plan_template__rim)'),
+   focus_on_layout(false),
+   hidden_pages('extended_ectd_keywords__c'),
+   hide_controls(),
+   hide_fields('submission_uuid__v',
+      'submission_unit_uuid__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide eCTD 4 fields and sections'),
+   order(2300)
+);

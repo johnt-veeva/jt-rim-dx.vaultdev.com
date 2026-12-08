@@ -1,0 +1,8 @@
+RECREATE Objectaction regulatory_objective__rim.generate_idmp_records__c (
+   label('Generate IDMP Records'),
+   description('This action is used to generate data across all medicinal products related to the regulatory objective.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.idmp.generateidmprecords.action.GenerateIdmpRecordsAction'),
+   active(true),
+   available_all_states(false)
+);

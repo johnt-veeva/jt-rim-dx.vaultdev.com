@@ -1,0 +1,8 @@
+RECREATE Pagelayout event_authorization_device_cert_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Event Authorization Device Certificate'),
+   page_markup(@page_markup.xml)
+);

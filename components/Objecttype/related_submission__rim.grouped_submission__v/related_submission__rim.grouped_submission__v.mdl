@@ -1,0 +1,67 @@
+RECREATE Objecttype related_submission__rim.grouped_submission__v (
+   label('Grouped Submission'),
+   label_plural('Grouped Submissions'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lead_submission__rim(
+      source('application'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_application__rim(
+      source('application'),
+      required(true),
+      relationship_criteria([id != {{this.lead_submission__rimr.application__v}} and application_type__rim = {{this.lead_submission__rimr.application_type__v}} and status__v = 'active__v'])
+   ),
+   Typefield related_submission_id__rim(
+      source('application'),
+      required(false),
+      relationship_criteria([id != {{this.lead_submission__rim}} and submission_type__rim = {{this.lead_submission__rimr.submission_type__rim}} and status__v = 'active__v'])
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

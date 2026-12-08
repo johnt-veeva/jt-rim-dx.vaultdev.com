@@ -1,0 +1,8 @@
+RECREATE Objectvalidation medicinal_product__rim.authorisation_type_required__c (
+   label('Authorisation Type Required'),
+   active(true),
+   expression('If((authorisation_type__vr.name__v!=''Authorised Medicinal Product''),true,Not(isBlank(country__v)))'),
+   description('Authorisation Type is required. As Authorisation type is defaulted to Authorised Medicinal Product when left blank, the validation rule is checking the country field which will be always blank if user don’t populate Authorisation type.'),
+   error_message('Authorisation Type is Required'),
+   error_location('authorisation_type__v')
+);

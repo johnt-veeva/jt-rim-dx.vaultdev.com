@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="eaf_human_variation_product_data__c.medicinal_product_registration__v___medicinal_product__v.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="eaf_human_variation_product_data__c.medicinal_product_registration__v___medicinal_product__v.pms_id__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="eaf_human_variation_product_data__c.medicinal_product_registration__v___medicinal_product__v.mpid__rim" type="documentProperty" index="2" columnWidth="200" />
+        <vrp:column key="eaf_human_variation_product_data__c.registration__rim.root_marketing_authorisation_number__v" type="documentProperty" index="3" columnWidth="200" />
+        <vrp:column key="eaf_human_variation_product_data__c.registration__rim.idmp_procedure_number__v" type="documentProperty" index="4" columnWidth="241" />
+        <vrp:column key="eaf_human_variation_product_data__c.registration__rim___application__rim.name__v" type="documentProperty" index="5" columnWidth="200" />
+        <vrp:column key="eaf_human_variation_product_data__c.registration__rim.registration_holder__rim" type="documentProperty" index="6" columnWidth="200" />
+        <vrp:column key="eaf_human_variation_product_data__c.registration__rim.country__rim" type="documentProperty" index="7" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registration_regulatory_objective__rim___regulatory_objective__rim.variation_scope__v" type="documentProperty" index="8" columnWidth="240" />
+        <vrp:column key="join_ref_1__v.registration_regulatory_objective__rim___regulatory_objective__rim.regulatory_objective_type__rim" type="documentProperty" index="9" columnWidth="326" />
+        <vrp:column key="join_ref_3__v.regulatory_objective__rim___application__rim.domain__v" type="documentProperty" index="10" columnWidth="200" />
+        <vrp:column key="join_ref_3__v.regulatory_objective__rim.regulatory_objective_type__rim" type="documentProperty" index="11" columnWidth="200" />
+        <vrp:column key="join_ref_3__v.regulatory_objective__rim___application__rim.application_type__rim" type="documentProperty" index="12" columnWidth="200" />
+        <vrp:column key="join_ref_3__v.regulatory_objective__rim.types_of_changes__v" type="documentProperty" index="13" columnWidth="200" />
+        <vrp:column key="join_ref_3__v.regulatory_objective__rim.procedure_tracking_number__rim" type="documentProperty" index="14" columnWidth="200" />
+        <vrp:column key="join_ref_3__v.regulatory_objective__rim___application__rim.lead_market__rim" type="documentProperty" index="15" columnWidth="172" />
+    </vrp:columns>
+</vrp:reportFormat>

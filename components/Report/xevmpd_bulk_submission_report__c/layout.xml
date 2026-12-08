@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enableMergeCells>false</vrp:enableMergeCells>
+    <vrp:mergeCellsWithinView>false</vrp:mergeCellsWithinView>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="product_data_submission__v.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="product_data_submission__v.bulk_action_id__v" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="product_data_submission__v.change_summary__v" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="product_data_submission__v.message_due_date__v" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="product_data_submission__v.operation_type__v" type="documentProperty" index="4" columnWidth="155" />
+        <vrp:column key="product_data_submission__v___medicinal_product__v.name__v" type="documentProperty" index="5" columnWidth="200" />
+        <vrp:column key="product_data_message__v___product_data_submission__v.name__v" type="documentProperty" index="6" columnWidth="200" />
+        <vrp:column key="product_data_message__v___product_data_submission__v.message_number__v" type="documentProperty" index="7" columnWidth="155" />
+        <vrp:column key="product_data_message__v___product_data_submission__v.xevprm_submission_status__v" type="documentProperty" index="8" columnWidth="184" />
+        <vrp:column key="product_data_message__v___product_data_submission__v.mdn_received__v" type="documentProperty" index="9" columnWidth="155" />
+        <vrp:column key="product_data_message__v___product_data_submission__v.level_1_acknowledgement_received__v" type="documentProperty" index="10" columnWidth="224" />
+        <vrp:column key="product_data_message__v___product_data_submission__v.level_1_result__v" type="documentProperty" index="11" columnWidth="155" />
+        <vrp:column key="product_data_message__v___product_data_submission__v.level_2_acknowledgement_received__v" type="documentProperty" index="12" columnWidth="224" />
+        <vrp:column key="product_data_message__v___product_data_submission__v.level_2_result__v" type="documentProperty" index="13" columnWidth="155" />
+        <vrp:column key="product_data_message__v___product_data_submission__v.level_3_acknowledgement_received__v" type="documentProperty" index="14" columnWidth="224" />
+        <vrp:column key="product_data_message__v___product_data_submission__v.level_3_result__v" type="documentProperty" index="15" columnWidth="155" />
+        <vrp:column key="product_report_validation_result__v___product_data_submission__v.name__v" type="documentProperty" index="16" columnWidth="200" />
+    </vrp:columns>
+    <vrp:relationshipObjectJoinTypes>
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1575588406421" vobjectJoinType="NONE" />
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1575588406653" vobjectJoinType="NONE" />
+    </vrp:relationshipObjectJoinTypes>
+</vrp:reportFormat>

@@ -1,0 +1,8 @@
+RECREATE Objectaction submission__v.view_content_plan__v (
+   label('Content Plan'),
+   description('View Content Plan'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.ViewContentPlanSubmissionAction'),
+   active(true),
+   available_all_states(true)
+);

@@ -1,0 +1,20 @@
+RECREATE Layoutrule complex_product_detail_page_layout__c.hide_drug_fields_for_complex_devices__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('Not(Includes(applicable_product_type__v, Picklist.applicable_product_type__v.drug__v))'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('idmp_applicable_product_type__v',
+      'comparator_product__v',
+      'eu_birthdate__rim',
+      'manufactured_dosage_form__rim',
+      'international_birthdate__rim'),
+   hide_sections('packaging__c',
+      'administered_products__c'),
+   hide_layout(false),
+   label('Hide Drug Fields For Complex Devices'),
+   order(100)
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype medicinal_product_with_registration__c (
+   label('Medicinal Product with Registration - Multipass'),
+   active(true),
+   description('Medicinal Product with Registrations for use in the DADI product report.'),
+   primary_object('medicinal_product__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

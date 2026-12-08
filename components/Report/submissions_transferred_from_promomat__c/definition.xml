@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.application__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.xml_submission_id__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.submission_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.submission_subtype__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.adpromo_scope__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.planned_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.actual_submission_date__rim" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="ISNOTNULL" leftValue="submission__v.related_compliance_package_id__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="ISNOTNULL" leftValue="submission__v.actual_submission_date__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="submission__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="event_with_activity__c.event__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="event_with_activity__c.event__rim.planned_start_date__rim" type="documentProperty" index="1" columnWidth="175" />
+        <vrp:column key="event_with_activity__c.event__rim.planned_completion_date__rim" type="documentProperty" index="2" columnWidth="211" />
+        <vrp:column key="event_with_activity__c.event__rim.state__v" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="event_with_activity__c.event__rim.object_type__v" type="documentProperty" index="4" columnWidth="155" />
+        <vrp:column key="event_with_activity__c.event__rim.impacted_product__rim" type="documentProperty" index="5" columnWidth="208" />
+        <vrp:column key="join_ref_1__v.activity__rim.name__v" type="documentProperty" index="6" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.activity__rim.impacted_market__rim" type="documentProperty" index="7" columnWidth="174" />
+        <vrp:column key="join_ref_1__v.activity__rim.state__v" type="documentProperty" index="8" columnWidth="164" />
+        <vrp:column key="join_ref_1__v.activity__rim.local_disposition__rim" type="documentProperty" index="9" columnWidth="179" />
+        <vrp:column key="join_ref_1__v.activity__rim.planned_start_date__rim" type="documentProperty" index="10" columnWidth="185" />
+        <vrp:column key="join_ref_1__v.activity__rim.actual_start_date__rim" type="documentProperty" index="11" columnWidth="176" />
+        <vrp:column key="join_ref_1__v.activity__rim.planned_completion_date__rim" type="documentProperty" index="12" columnWidth="221" />
+        <vrp:column key="join_ref_1__v.activity__rim.actual_completion_date__rim" type="documentProperty" index="13" columnWidth="211" />
+        <vrp:column key="join_ref_1__v.activity__rim___regulatory_objective__rim.name__v" type="documentProperty" index="14" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.activity__rim___regulatory_objective__rim.state__v" type="documentProperty" index="15" columnWidth="235" />
+        <vrp:column key="join_ref_1__v.activity__rim___regulatory_objective__rim.initial_submission_date__rim" type="documentProperty" index="16" columnWidth="279" />
+        <vrp:column key="join_ref_1__v.activity__rim___regulatory_objective__rim.expected_ha_response_date__rim" type="documentProperty" index="17" columnWidth="301" />
+        <vrp:column key="join_ref_1__v.activity__rim___regulatory_objective__rim.target_approval_date__rim" type="documentProperty" index="18" columnWidth="357" />
+        <vrp:column key="join_ref_1__v.activity__rim___regulatory_objective__rim.actual_approval_date__rim" type="documentProperty" index="19" columnWidth="348" />
+        <vrp:column key="join_ref_1__v.activity__rim___related_submission__rim.name__v" type="documentProperty" index="20" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.activity__rim___related_submission__rim.copy_from_content_plan__rim" type="documentProperty" index="21" columnWidth="239" />
+        <vrp:column key="join_ref_1__v.activity__rim___related_submission__rim.dispatch_date__rim" type="documentProperty" index="22" columnWidth="183" />
+        <vrp:column key="join_ref_1__v.activity__rim___related_submission__rim.planned_submission_date__rim" type="documentProperty" index="23" columnWidth="245" />
+        <vrp:column key="join_ref_1__v.activity__rim___related_submission__rim.actual_submission_date__rim" type="documentProperty" index="24" columnWidth="235" />
+        <vrp:column key="join_ref_1__v.activity__rim___related_submission__rim.archive_status__v" type="documentProperty" index="25" columnWidth="258" />
+        <vrp:column key="join_ref_1__v.activity__rim___related_submission__rim.procedure_type__v" type="documentProperty" index="26" columnWidth="192" />
+    </vrp:columns>
+</vrp:reportFormat>

@@ -1,0 +1,8 @@
+RECREATE Pagelayout event_device_indications_for_use_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Indications for Use'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,385 @@
+RECREATE Objecttype ingredient_product_report_item__v.excipient__v (
+   label('Excipient'),
+   label_plural('Excipient'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield administered_product__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield administered_product_inactive_ingredient__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_denominator_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_denominator_unit_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_denominator_unit_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_denominator_unit_prefix__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_denominator_unit_prefix_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_denominator_unit_prefix_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_denominator_value__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_denominator_value_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_numerator_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_numerator_unit_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_numerator_unit_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_numerator_unit_prefix__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_numerator_unit_prefix_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_numerator_unit_prefix_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield chr_numerator_value_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_denominator_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_denominator_unit_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_denominator_unit_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_denominator_unit_prefix__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_denominator_unit_prefix_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_denominator_unit_prefix_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_denominator_value__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_denominator_value_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_numerator_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_numerator_unit_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_numerator_unit_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_numerator_unit_prefix__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_numerator_unit_prefix_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_numerator_unit_prefix_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clr_numerator_value_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield concentration_type_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield concentration_type_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inactive_high_range_concentration_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield inactive_high_range_concentration_value__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield inactive_high_range_presentation_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield inactive_high_range_presentation_value__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield inactive_ingredient1__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield inactive_ingredient_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield inactive_ingredient_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield inactive_ingredient_concentration_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield inactive_low_range_concentration_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield inactive_low_range_concentration_value__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield inactive_low_range_presentation_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield inactive_low_range_presentation_value__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield medicinal_product__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield phr_denominator_prefix_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_denominator_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_denominator_unit_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_denominator_unit_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_denominator_unit_prefix__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_denominator_unit_prefix_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_denominator_value__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_denominator_value_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_numerator_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_numerator_unit_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_numerator_unit_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_numerator_unit_prefix__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_numerator_unit_prefix_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_numerator_unit_prefix_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield phr_numerator_value_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_denominator_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_denominator_unit_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_denominator_unit_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_denominator_unit_prefix__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_denominator_unit_prefix_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_denominator_unit_prefix_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_denominator_value__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_denominator_value_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_numerator_unit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_numerator_unit_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_numerator_unit_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_numerator_unit_prefix__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_numerator_unit_prefix_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_numerator_unit_prefix_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield plr_numerator_value_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_data_submission__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_report__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

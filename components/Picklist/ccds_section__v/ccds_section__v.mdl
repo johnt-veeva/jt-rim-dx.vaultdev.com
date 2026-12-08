@@ -1,0 +1,111 @@
+RECREATE Picklist ccds_section__v (
+   label('CCDS Section'),
+   active(true),
+   Picklistentry abuse_and_dependence__v(
+      value('Abuse and Dependence'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry adverse_reactions__v(
+      value('Adverse Reactions'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry clinical_efficacy__v(
+      value('Clinical Efficacy/Clinical Studies'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry contraindictions__v(
+      value('Contraindications'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry description__v(
+      value('Description'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry dosage_and_admin__v(
+      value('Dosage and Administration'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry hazardous_tasks__v(
+      value('Driving a Vehicle/Hazardous Tasks'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry compatabilities__v(
+      value('Incompatibilities/Compatibilities'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry indications__v(
+      value('Indications'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry info_for_prescribers__v(
+      value('Information for Prescribers'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry interactions__v(
+      value('Interactions'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry interferences_with_lab_test__v(
+      value('Interferences with Lab/Diagnostic Test'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry nonclinical_safety_data__v(
+      value('Nonclinical Safety Data'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry overdose__v(
+      value('Overdose'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry pharmacology__v(
+      value('Pharmacology'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry preparation_and_handling__v(
+      value('Preparation and Handling'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry reproduction__v(
+      value('Reproduction'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry storage_conditions_and_shelf_life__v(
+      value('Storage Conditions and Shelf Life'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry text_for_patient_leaflet__v(
+      value('Text for Patient Leaflet'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry warnings__v(
+      value('Warnings/Precautions'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry multi_selection__v(
+      value('Multi-Section'),
+      order(20),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

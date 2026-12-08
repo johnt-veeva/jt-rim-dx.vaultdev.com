@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate create_registrations_for_ro_errors__v (
+   label('Create Registrations from RO - Errors'),
+   active(true),
+   description('Message template for communicating a bulk creation attempt, with errors, of registration data from a regulatory objective.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${Custom.createRegistrationsActionLabel} Completed with Errors for ${Custom.regulatoryObjectiveName}'),
+   notification('<p>${Custom.createRegistrationsActionLabel} completed with one or more errors for <a href="${Custom.regulatoryObjectiveUrl}">${Custom.regulatoryObjectiveName}</a>.</p><p>See <a href="${fileInfo}">results file</a> for details.</p>'),
+   email_body('<p>${Custom.createRegistrationsActionLabel} completed with one or more errors for <a href="${Custom.regulatoryObjectiveUrl}">${Custom.regulatoryObjectiveName}</a>.</p><p>See <a href="${fileInfo}">results file</a> for details.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

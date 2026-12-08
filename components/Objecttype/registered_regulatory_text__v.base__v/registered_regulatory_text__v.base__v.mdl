@@ -1,0 +1,105 @@
+RECREATE Objecttype registered_regulatory_text__v.base__v (
+   label('Base Registered Regulatory Text'),
+   label_plural('Base Registered Regulatory Text'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield packaging__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_variant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield regulatory_objective__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_text__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield regulatory_text_translation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_idmp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield use_for_udi__v(
+      source('standard'),
+      required(false)
+   )
+);

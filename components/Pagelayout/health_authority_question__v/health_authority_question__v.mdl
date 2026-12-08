@@ -1,0 +1,8 @@
+RECREATE Pagelayout health_authority_question__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Health Authority Question Page Layout'),
+   page_markup(@page_markup.xml)
+);

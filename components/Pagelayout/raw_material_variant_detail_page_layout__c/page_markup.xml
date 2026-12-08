@@ -1,0 +1,25 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.raw_material_variant__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="raw_material__v" />
+            <vault:field reference="name__v" />
+            <vault:field reference="supplier__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Raw Material Variant Active Substances" name="raw_material_variant_active_substances__c">
+        <vault:relatedObject relationship="raw_material_variant_active_substances__vr" preventRecordCreate="false" modalCreateRecord="false" displayAsSimple="false">
+            <vault:field reference="name__v" width="198px" />
+            <vault:field reference="raw_material_variant__v" width="198px" />
+            <vault:field reference="active_substance__v" width="198px" />
+            <vault:field reference="concentration__v" width="198px" />
+            <vault:field reference="function__v" width="198px" />
+            <vault:field reference="active_substance__vr.name__v" width="198px" />
+            <vault:field reference="active_substance__vr.substance_name_long__v" width="198px" />
+        </vault:relatedObject>
+    </vault:section>
+</vault:page>

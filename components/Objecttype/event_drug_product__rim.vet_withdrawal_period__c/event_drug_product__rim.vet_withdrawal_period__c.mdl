@@ -1,0 +1,77 @@
+RECREATE Objecttype event_drug_product__rim.vet_withdrawal_period__c (
+   label('Event Vet Withdrawal Period'),
+   label_plural('Event Vet Withdrawal Periods'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_product__rim(
+      source('custom'),
+      required(true)
+   ),
+   Typefield event__rim(
+      source('custom'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_detail__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield replacement_pair__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield species__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield withdrawal_period__v(
+      source('custom'),
+      required(false)
+   )
+);

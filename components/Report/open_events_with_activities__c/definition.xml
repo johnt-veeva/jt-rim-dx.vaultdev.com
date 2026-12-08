@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="event_with_activity__c.event__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="event_with_activity__c.event__rim.planned_start_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="event_with_activity__c.event__rim.planned_completion_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="event_with_activity__c.event__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="event_with_activity__c.event__rim.object_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="event_with_activity__c.event__rim.impacted_product__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim.impacted_market__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim.local_disposition__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim.planned_start_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim.actual_start_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim.planned_completion_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim.actual_completion_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___regulatory_objective__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___regulatory_objective__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___regulatory_objective__rim.initial_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___regulatory_objective__rim.expected_ha_response_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___regulatory_objective__rim.target_approval_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___regulatory_objective__rim.actual_approval_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___related_submission__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___related_submission__rim.copy_from_content_plan__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___related_submission__rim.dispatch_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___related_submission__rim.planned_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___related_submission__rim.actual_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___related_submission__rim.archive_status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___related_submission__rim.procedure_type__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="event_with_activity__c.event__rim.state__v" rightValue="In Progress;;;In Regulatory Assessment;;;Regulatory Assessment Complete;;;Planned;;;On Hold" labelValues="In Progress;;;In Regulatory Assessment;;;Regulatory Assessment Complete;;;Planned;;;On Hold" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="event_with_activity__c.event__rim.name__v" groupBySortOn="event_with_activity__c.event__rim.name__v" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="event_with_activity__c.activity__rim___event__rim.state__v" groupBySortOn="event_with_activity__c.activity__rim___event__rim.state__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="event_with_activity__c.event__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

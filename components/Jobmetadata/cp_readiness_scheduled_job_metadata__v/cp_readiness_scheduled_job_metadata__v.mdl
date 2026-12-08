@@ -1,0 +1,14 @@
+RECREATE Jobmetadata cp_readiness_scheduled_job_metadata__v (
+   label('Content Plan Readiness Check - Scheduled'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Daily job to check readiness of all not completed events'' content plans.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissions.contentplanreadinesschecker.jobs.ContentPlanReadinessCheckScheduledJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

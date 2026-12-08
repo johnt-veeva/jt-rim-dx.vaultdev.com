@@ -1,0 +1,27 @@
+RECREATE Vsmpicklist ctd_sections_impacted__v (
+   label('CTD Sections Impacted'),
+   active(true),
+   description('Defines ctd sections impacted classifications used by health_authority_question__rim.ctd_sections_impacted__v, including Module 1 and 2.3 Quality Overall Summary, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.ctd_sections_impacted__v'),
+   target_label('CTD Sections Impacted'),
+   Vsmvalue 23_quality_overall_summary__v(
+      label('2.3 Quality Overall Summary'),
+      active(true),
+      description('Summary document covering general product and manufacturing information which may require update.'),
+      synonyms('quality summary',
+         'QOS'),
+      target('23_quality_overall_summary__v'),
+      target_label('2.3 Quality Overall Summary')
+   ),
+   Vsmvalue module_1__v(
+      label('Module 1'),
+      active(true),
+      description('Regional documentation that might be impacted by a health authority request.'),
+      synonyms('m1',
+         'regional module',
+         'local module'),
+      target('module_1__v'),
+      target_label('Module 1')
+   )
+);

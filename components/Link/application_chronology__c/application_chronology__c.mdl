@@ -1,0 +1,7 @@
+RECREATE Link application_chronology__c (
+   label('Application Chronology'),
+   component('Object'),
+   target('blank'),
+   url('https://${Vault.domain}/ui/#reporting/viewer/0RP00000001Q001?join_ref_1__v.submission__v.application__v%2C%2C%2CEQ=${Object.id}&join_ref_2__v.regulatory_objective__rim.application__rim%2C%2C%2CEQ=${Object.id}&join_ref_3__v.commitment__rim.applications__v%2C%2C%2CEQ=${Object.id}&join_ref_4__v.documents.applications__v%2C%2C%2CEQ=${Object.id}'),
+   send_session_via_post_message(false)
+);

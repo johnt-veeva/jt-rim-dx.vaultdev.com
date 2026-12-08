@@ -1,0 +1,10 @@
+RECREATE Objectvalidation extended_ectd_keyword__v.component_required_fields__v (
+   label('Component required fields'),
+   active(true),
+   expression('If(Not(IsBlank(product__v)) && Not(IsBlank(active_substance__v)) || Not(IsBlank(product__v)) && Not(IsBlank(other_ectd_component__v)) || Not(IsBlank(other_ectd_component__v)) && Not(IsBlank(active_substance__v)), false, true)'),
+   description('Requires either Active Substance, Product, or Other eCTD Component to be populated for components.'),
+   error_message('You can only set one of the following fields: Product, Active Substance, or Other eCTD Component. Please specify only one of these fields to continue.'),
+   error_location('product__v',
+      'active_substance__v',
+      'other_ectd_component__v')
+);

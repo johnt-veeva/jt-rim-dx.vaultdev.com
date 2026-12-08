@@ -1,0 +1,37 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.edl_item_template__v.report_level_plan_nonclinical_study__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="edl_template__v" />
+            <vault:field reference="root_content_plan_template__v" />
+            <vault:field reference="expected_steady_state_count__v" />
+            <vault:field reference="filename__v" />
+            <vault:field reference="source_for_published_document__v" />
+            <vault:field reference="xml_node_type__v" />
+            <vault:field reference="xml_title__v" />
+            <vault:field reference="create_from_document__v" />
+            <vault:field reference="publishing_element__v" />
+            <vault:field reference="external_id__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Matching Fields" name="matching_fields__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="doc_type_details__v" />
+            <vault:field reference="type__v" />
+            <vault:field reference="subtype__v" />
+            <vault:field reference="classification__v" />
+            <vault:field reference="report_component_type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_info__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="status__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

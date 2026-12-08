@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_active_substance__c (
+   label('Registered Active Substance for Impact'),
+   active(true),
+   description('Registered Active Substance for Impact'),
+   primary_object('registered_active_ingredient__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

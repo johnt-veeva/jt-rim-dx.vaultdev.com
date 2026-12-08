@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="date">
+            <value>Object.commitment__rim.submitted_date__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleEntryCriteria.all.validateFormulaEvaluatesToTrue" publicKey="formula_entry_criteria76edcdbd23164cebbafbd52cccb371ec__c">
+            <expression>submitted_date__v &lt;= today()</expression>
+            <errorMessage>Submitted Date cannot be in the future</errorMessage>
+        </action>
+    </actions>
+</rule>

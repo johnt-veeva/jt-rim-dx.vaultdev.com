@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate ad_metadata_export_failure__v (
+   label('Active Dossier Metadata Export Failure'),
+   active(true),
+   description('Message template for use with the unsuccessful completion of the AD metadata hierarchy export.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Export of Active Dossier failed to complete.'),
+   notification('<p>An error occurred while trying to export Active Dossier.</p><p>${Custom.errorMessage}</p>'),
+   email_body('<p>An error occurred while trying to export Active Dossier.</p><p>${Custom.errorMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

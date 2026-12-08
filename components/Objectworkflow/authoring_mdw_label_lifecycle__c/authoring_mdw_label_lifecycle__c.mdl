@@ -1,0 +1,70 @@
+RECREATE Objectworkflow authoring_mdw_label_lifecycle__c (
+   label('Authoring Workflow'),
+   active(true),
+   object_lifecycles('Objectlifecycle.envelope_lifecycle__sys'),
+   document_content_lifecycle('Doclifecycle.label_lifecycle__c'),
+   record_content_lifecycle(),
+   description('Request a new or revised version of a document.'),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Document'),
+   class(),
+   cardinality('OneOrMany'),
+   show_fields(),
+   bound_create_draft(false),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep author_task__c(
+      label('Author Task'),
+      type('contenttask'),
+      next_steps('Objectworkflowstep.change_state_to_draft__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.author_task__c.step_detail.xml),
+      description('Authoring task')
+   ),
+   Objectworkflowstep change_state_to_draft__c(
+      label('Change State to Draft'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.send_notification_to_workflow_owner__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_to_draft__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_state_to_in_authoring__c(
+      label('Change State to In Authoring'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.author_task__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_to_in_authoring__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep send_notification_to_workflow_owner__c(
+      label('Send notification to workflow owner'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.send_notification_to_workflow_owner__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.change_state_to_in_authoring__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   )
+);

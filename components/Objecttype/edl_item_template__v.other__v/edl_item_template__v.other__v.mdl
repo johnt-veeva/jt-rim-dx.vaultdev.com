@@ -1,0 +1,161 @@
+RECREATE Objecttype edl_item_template__v.other__v (
+   label('Other'),
+   label_plural('Others'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield classification__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield continuous_publishing__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield continuous_validation__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield create_as_active__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield doc_type_details__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield edl_template__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield expected_steady_state_count__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield external_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield filename__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield hierarchy_path__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language_for_submission__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lead_market_country__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield publishing_element__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield region__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield root_content_plan_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_for_published_document__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield subtype__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield suppress_weblinks__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield vault_rim_uuid__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_ich_dtd_xsd_version__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_keywords__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_leaf_attribute__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_leaf_attribute_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_node_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_regional_dtd_xsd_version__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_title__v(
+      source('custom'),
+      required(false)
+   )
+);

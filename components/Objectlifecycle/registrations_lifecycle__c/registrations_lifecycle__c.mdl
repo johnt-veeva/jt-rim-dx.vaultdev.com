@@ -1,0 +1,339 @@
+RECREATE Objectlifecycle registrations_lifecycle__c (
+   label('Registrations'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.planned_state1__c'),
+   description('Lifecycle for Registration Object Records'),
+   Objectlifecyclestate approved_state1__c(
+      label('Approved/Authorized'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates this registration is approved or authorized by the relevant health authority.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate cancelled_state__c(
+      label('Cancelled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates Registration was cancelled prior to being submitted to the health authority'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate closed_state__c(
+      label('Closed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Clinical study activity has been completed.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate expired_state__c(
+      label('Expired'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description('Indicates the registration to market this product has lapsed based on the expiration timelines dictated by the health authority.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate on_hold_state__c(
+      label('On Hold'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Clinical study on hold.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate planned_state1__c(
+      label('Planned'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates this is a new registration record that is planned to be filed or waiting for health authority feedback.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate rejected_state__c(
+      label('Rejected'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Registration was rejected by the Health Authority'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate suspended_state__c(
+      label('Suspended'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate transferred_state__c(
+      label('Transferred'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('The registration has been transferred to another procedure or the ownership has changed.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate withdrawn_by_mah__c(
+      label('Withdrawn by MAH'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Registration withdrawn by the sponsor upon request of the health authority'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate withdrawn_state1__c(
+      label('Withdrawn'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates this registration has been withdrawn by either the health authority or registration holder.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentrycriterion suspended_state__c.entrycriteria11__c(
+      rule(@Objectlifecyclestateentrycriterion.suspended_state__c.entrycriteria11__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction approved_state1__c.change_state_to_withdrawn_useraction__c(
+      label('Change State to Withdrawn'),
+      rule(@Objectlifecyclestateuseraction.approved_state1__c.change_state_to_withdrawn_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction approved_state1__c.change_state_to_expired_useraction__c(
+      label('Change State to Expired'),
+      rule(@Objectlifecyclestateuseraction.approved_state1__c.change_state_to_expired_useraction__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction approved_state1__c.change_state_to_planned_useraction3__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.approved_state1__c.change_state_to_planned_useraction3__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction approved_state1__c.change_state_to_suspended_useraction__c(
+      label('Change State to Suspended'),
+      rule(@Objectlifecyclestateuseraction.approved_state1__c.change_state_to_suspended_useraction__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction approved_state1__c.change_state_to_withdrawn_by_mah_userac4__c(
+      label('Change State to Withdrawn by MAH'),
+      rule(@Objectlifecyclestateuseraction.approved_state1__c.change_state_to_withdrawn_by_mah_userac4__c.rule.xml),
+      order(1004)
+   ),
+   Objectlifecyclestateuseraction approved_state1__c.change_state_to_rejected_useraction4__c(
+      label('Change State to Rejected'),
+      rule(@Objectlifecyclestateuseraction.approved_state1__c.change_state_to_rejected_useraction4__c.rule.xml),
+      order(1005)
+   ),
+   Objectlifecyclestateuseraction approved_state1__c.generate_udi_submission_useraction1__c(
+      label('Generate UDI Submission'),
+      rule(@Objectlifecyclestateuseraction.approved_state1__c.generate_udi_submission_useraction1__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction approved_state1__c.export_udi_data_useraction__c(
+      label('Export UDI Data'),
+      rule(@Objectlifecyclestateuseraction.approved_state1__c.export_udi_data_useraction__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction cancelled_state__c.change_state_to_planned_useraction15__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.cancelled_state__c.change_state_to_planned_useraction15__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction planned_state1__c.change_state_to_approved_useraction1__c(
+      label('Change State to Approved'),
+      rule(@Objectlifecyclestateuseraction.planned_state1__c.change_state_to_approved_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction planned_state1__c.change_state_to_withdrawn_useraction1__c(
+      label('Change State to Withdrawn'),
+      rule(@Objectlifecyclestateuseraction.planned_state1__c.change_state_to_withdrawn_useraction1__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction planned_state1__c.change_state_to_cancelled_useraction4__c(
+      label('Change State to Cancelled'),
+      rule(@Objectlifecyclestateuseraction.planned_state1__c.change_state_to_cancelled_useraction4__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction planned_state1__c.change_state_to_revoked_useraction__c(
+      label('Change State to Withdrawn by MAH'),
+      rule(@Objectlifecyclestateuseraction.planned_state1__c.change_state_to_revoked_useraction__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction planned_state1__c.change_state_to_rejected_useraction2__c(
+      label('Change State to Rejected'),
+      rule(@Objectlifecyclestateuseraction.planned_state1__c.change_state_to_rejected_useraction2__c.rule.xml),
+      order(1004)
+   ),
+   Objectlifecyclestateuseraction planned_state1__c.generate_udi_submission_useraction__c(
+      label('Generate UDI Submission'),
+      rule(@Objectlifecyclestateuseraction.planned_state1__c.generate_udi_submission_useraction__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction planned_state1__c.export_udi_data_useraction1__c(
+      label('Export UDI Data'),
+      rule(@Objectlifecyclestateuseraction.planned_state1__c.export_udi_data_useraction1__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction rejected_state__c.change_state_to_planned_useraction16__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.rejected_state__c.change_state_to_planned_useraction16__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction suspended_state__c.change_state_to_planned_useraction2__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.suspended_state__c.change_state_to_planned_useraction2__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction suspended_state__c.change_state_to_approved_useraction3__c(
+      label('Change State to Approved'),
+      rule(@Objectlifecyclestateuseraction.suspended_state__c.change_state_to_approved_useraction3__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction suspended_state__c.change_state_to_withdrawn_by_mah_userac2__c(
+      label('Change State to Withdrawn by MAH'),
+      rule(@Objectlifecyclestateuseraction.suspended_state__c.change_state_to_withdrawn_by_mah_userac2__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction suspended_state__c.change_state_to_rejected_useraction3__c(
+      label('Change State to Rejected'),
+      rule(@Objectlifecyclestateuseraction.suspended_state__c.change_state_to_rejected_useraction3__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction withdrawn_by_mah__c.change_state_to_planned_useraction17__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.withdrawn_by_mah__c.change_state_to_planned_useraction17__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction withdrawn_state1__c.change_state_to_planned_useraction5__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.withdrawn_state1__c.change_state_to_planned_useraction5__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction withdrawn_state1__c.generate_udi_submission_useraction2__c(
+      label('Generate UDI Submission'),
+      rule(@Objectlifecyclestateuseraction.withdrawn_state1__c.generate_udi_submission_useraction2__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction withdrawn_state1__c.export_udi_data_useraction2__c(
+      label('Export UDI Data'),
+      rule(@Objectlifecyclestateuseraction.withdrawn_state1__c.export_udi_data_useraction2__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.approved_state1__c',
+         'Objectlifecyclestate.cancelled_state__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.expired_state__c',
+         'Objectlifecyclestate.on_hold_state__c',
+         'Objectlifecyclestate.planned_state1__c',
+         'Objectlifecyclestate.rejected_state__c',
+         'Objectlifecyclestate.suspended_state__c',
+         'Objectlifecyclestate.transferred_state__c',
+         'Objectlifecyclestate.withdrawn_by_mah__c',
+         'Objectlifecyclestate.withdrawn_state1__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.approved_state1__c',
+         'Objectlifecyclestate.expired_state__c',
+         'Objectlifecyclestate.planned_state1__c',
+         'Objectlifecyclestate.withdrawn_state1__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.approved_state1__c',
+         'Objectlifecyclestate.expired_state__c',
+         'Objectlifecyclestate.planned_state1__c',
+         'Objectlifecyclestate.withdrawn_state1__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.approved_state1__c',
+         'Objectlifecyclestate.cancelled_state__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.expired_state__c',
+         'Objectlifecyclestate.on_hold_state__c',
+         'Objectlifecyclestate.planned_state1__c',
+         'Objectlifecyclestate.rejected_state__c',
+         'Objectlifecyclestate.suspended_state__c',
+         'Objectlifecyclestate.transferred_state__c',
+         'Objectlifecyclestate.withdrawn_by_mah__c',
+         'Objectlifecyclestate.withdrawn_state1__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.approved_state1__c',
+         'Objectlifecyclestate.expired_state__c',
+         'Objectlifecyclestate.planned_state1__c',
+         'Objectlifecyclestate.withdrawn_state1__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.approved_state1__c',
+         'Objectlifecyclestate.expired_state__c',
+         'Objectlifecyclestate.planned_state1__c',
+         'Objectlifecyclestate.withdrawn_state1__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.approved_state1__c',
+         'Objectlifecyclestate.cancelled_state__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.expired_state__c',
+         'Objectlifecyclestate.on_hold_state__c',
+         'Objectlifecyclestate.planned_state1__c',
+         'Objectlifecyclestate.rejected_state__c',
+         'Objectlifecyclestate.suspended_state__c',
+         'Objectlifecyclestate.transferred_state__c',
+         'Objectlifecyclestate.withdrawn_by_mah__c',
+         'Objectlifecyclestate.withdrawn_state1__c'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

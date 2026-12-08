@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype udi_submission_canceled__v (
+   label('UDI Submission Canceled'),
+   active(true),
+   description('This state type is to be used on the UDI Submission object lifecycle state that indicates a UDI Submission has been canceled and will not be submitted to the health authority''s UDI database.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

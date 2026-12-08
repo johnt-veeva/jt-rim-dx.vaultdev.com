@@ -1,0 +1,21 @@
+RECREATE Report global_change_management_tracker__c (
+   label('Global Change Management Tracker'),
+   active(true),
+   description('Report showing the status of all local activities, supporting submissions, and regulatory objectives for a particular set of events'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('MultiPass'),
+   report_type('Reporttype.global_change_management_tracker__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('veeva_provided__c',
+      'registrations__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

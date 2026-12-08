@@ -1,0 +1,15 @@
+RECREATE Layoutrule device_labeling_event__c.hide_labeling_concepts__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('labeling_impact__v!=true'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('labeling_concepts__c'),
+   hide_layout(false),
+   label('Hide Labeling Concepts'),
+   order(300)
+);

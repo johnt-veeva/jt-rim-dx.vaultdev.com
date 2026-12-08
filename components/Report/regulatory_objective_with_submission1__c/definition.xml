@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___regulatory_objective__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.name__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="regulatory_objective__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

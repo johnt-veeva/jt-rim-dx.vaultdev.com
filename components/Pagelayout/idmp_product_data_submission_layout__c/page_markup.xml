@@ -1,0 +1,54 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.idmp_product_data_submission__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="applicable_product_type__v" />
+            <vault:field reference="medicinal_product__v" />
+            <vault:field reference="regulatory_objective__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="name__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Data View" name="data_view__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="idmp_grouping__v" />
+            <vault:field reference="data_view_owner__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="FHIR Message" name="fhir_message__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="operation_type__v" />
+            <vault:field reference="idmp_submission_mode__v" />
+            <vault:field reference="fhir_message_unbound__v" />
+            <vault:field reference="fhir_message__v" />
+            <vault:field reference="fhir_version__v" />
+            <vault:field reference="sender__v" />
+            <vault:field reference="submission_status__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="PDS Medicinal Product Elements" name="idmp_medicinal_product_elements__c">
+        <vault:relatedObject relationship="idmp_medicinal_product_elements__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="191px" />
+            <vault:field reference="mpid__v" width="191px" />
+            <vault:field reference="medicinal_product_type__v" width="191px" />
+            <vault:field reference="legal_status_of_supply__v" width="191px" />
+            <vault:field reference="additional_monitoring__v" width="191px" />
+            <vault:field reference="domain__v" width="191px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="state__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

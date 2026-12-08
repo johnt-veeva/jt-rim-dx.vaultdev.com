@@ -1,0 +1,19 @@
+RECREATE Layoutrule active_dossier_load_detail_layout__c.hide_product_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('Not(IsBlank(product_family__v)) || Not(IsBlank(clinical_study__v)) || Not(IsBlank(active_substance__v)) || Not(IsBlank(nonclinical_study__v))'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('product_variant__v',
+      'product__v',
+      'product_manufacturer__v',
+      'inactive_ingredient_manufacturer__v',
+      'inactive_ingredient__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Product Fields'),
+   order(300)
+);

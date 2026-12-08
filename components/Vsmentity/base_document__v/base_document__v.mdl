@@ -1,0 +1,11 @@
+RECREATE Vsmentity base_document__v (
+   label('Base Document'),
+   active(true),
+   description('Represents the foundational document type classification used within the Regulatory Information Management vault. Base Document serves as the root or parent document type from which more specific regulatory document types are derived or categorized, providing a common structure for document classification hierarchies. It is used by regulatory affairs teams to standardize document taxonomy and ensure consistent classification of regulatory submissions, dossiers, and supporting documentation across the vault.'),
+   synonyms('base doc',
+      'document type',
+      'doctype',
+      'document template'),
+   target('Doctype.base_document__v'),
+   target_label('Base Document')
+);

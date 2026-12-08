@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Three-Columns">
+    <vault:chart name="global_market_penetration__c" label="Global Market Penetration" type="column" featured="true" report="Report.global_registrations_report__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Country" yaxislabel="Record Count (Application)" stacking="normal" />
+        <vault:series metric="RecordCount.registration__rim___application__rim">
+            <vault:grouping key="registration__rim.country__rim" value="" />
+            <vault:grouping key="registration__rim.pharmaceutical_product__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="approved_renewed_registrations__c" label="Approved / Renewed Registrations" type="number" featured="false" report="Report.global_registrations_report__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.registration__rim___application__rim" unitlabel="     ">
+            <vault:grouping key="registration__rim.country__rim" value="AllValues" />
+            <vault:grouping key="registration__rim.pharmaceutical_product__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="open_events__c" label="Open Events" type="pie" featured="false" report="Report.open_events_with_activities__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="event_with_activity__c.activity__rim___event__rim.state__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="open_events_with_activities__c" label="Open Events with Activities" type="column" featured="false" report="Report.open_events_with_activities__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Name" yaxislabel="Record Count" stacking="normal" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="event_with_activity__c.event__rim.name__v" value="" />
+            <vault:grouping key="event_with_activity__c.activity__rim___event__rim.state__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="planned_registrations__c" label="Planned Registrations" type="number" featured="false" report="Report.planned_registrations__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.registration__rim___application__rim" unitlabel="     ">
+            <vault:grouping key="registration__rim.country__rim" value="AllValues" />
+            <vault:grouping key="registration__rim.pharmaceutical_product__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="planned_registrations1__c" label="Planned Registrations" type="column" featured="false" report="Report.planned_registrations__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Country" yaxislabel="Record Count (Application)" stacking="normal" />
+        <vault:series metric="RecordCount.registration__rim___application__rim">
+            <vault:grouping key="registration__rim.country__rim" value="" />
+            <vault:grouping key="registration__rim.pharmaceutical_product__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:spacer />
+    <vault:chart name="expired_withdrawn_registrations__c" label="Expired / Withdrawn Registrations" type="number" featured="false" report="Report.expiredwithdrawn_registrations__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.registration__rim___application__rim" unitlabel="     ">
+            <vault:grouping key="registration__rim.country__rim" value="AllValues" />
+            <vault:grouping key="registration__rim.pharmaceutical_product__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="expired_withdrawn_registrations1__c" label="Expired / Withdrawn Registrations" type="column" featured="false" report="Report.expiredwithdrawn_registrations__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Country" yaxislabel="Record Count (Application)" stacking="normal" />
+        <vault:series metric="RecordCount.registration__rim___application__rim">
+            <vault:grouping key="registration__rim.country__rim" value="" />
+            <vault:grouping key="registration__rim.pharmaceutical_product__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:spacer />
+</vault:dashboard>

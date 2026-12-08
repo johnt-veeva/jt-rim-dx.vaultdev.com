@@ -1,0 +1,141 @@
+RECREATE Objecttype registered_inactive_ingredient__rim.inactive_ingredient_manufacturing_det__v (
+   label('Inactive Ingredient Manufacturing Detail'),
+   label_plural('Inactive Ingredient Manufacturing Detail'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield application__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield confidentiality_indicator__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield effective_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield health_authority__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inactive_ingredient__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield manufacturer_name__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_authorisation_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_site_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_site_role_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_site_role_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reg_autoname_calculation__c(
+      source('custom'),
+      required(false)
+   ),
+   Typefield registered_site_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield regulatory_objective__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_manufacturer__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield site_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield site_registration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_idmp__v(
+      source('standard'),
+      required(false)
+   )
+);

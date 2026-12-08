@@ -1,0 +1,21 @@
+RECREATE Report submission_document_deliverable_owner__c (
+   label('Submission Document Deliverable Owners'),
+   active(true),
+   description(),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('MatchedDocument'),
+   report_type('Reporttype.content_plan_item_with_matched_docume__v'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('submission_content_plan__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

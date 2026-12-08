@@ -1,0 +1,8 @@
+RECREATE Pagelayout manufactured_dosage_form_preferred_term__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Manufactured Dosage Form Preferred Term'),
+   page_markup(@page_markup.xml)
+);

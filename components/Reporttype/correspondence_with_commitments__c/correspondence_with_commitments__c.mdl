@@ -1,0 +1,9 @@
+RECREATE Reporttype correspondence_with_commitments__c (
+   label(' Correspondence with Commitments'),
+   active(true),
+   description(),
+   primary_object('commitment_with_correspondence1__c.commitment__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

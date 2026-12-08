@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="wad" name="start__c">
+        <vwf:label>Start</vwf:label>
+        <vwf:controls>
+            <vwf:control name="please_select_whether_you_would_like_to__c" label="Please select whether you would like to update the Content Plan as Inactive.&#xD;&#xA;If selected, the Index XML, Regional XML, cover letter, STF XML nodes and their ascendant records will still be updated as active while other nodes will be inactive." type="instructions">
+                <vwf:instructions>Please select whether you would like to update the Content Plan as Inactive.&#xD;
+If selected, the Index XML, Regional XML, cover letter, STF XML nodes and their ascendant records will still be updated as active while other nodes will be inactive.</vwf:instructions>
+            </vwf:control>
+            <vwf:control name="variable_336_1__c" type="variable">
+                <vwf:variable reference="create_as_inactive__c" required="true" />
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+</vwf:stepdetails>

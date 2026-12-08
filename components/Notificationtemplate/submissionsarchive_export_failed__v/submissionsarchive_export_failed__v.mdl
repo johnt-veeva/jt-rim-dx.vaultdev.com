@@ -1,0 +1,13 @@
+RECREATE Notificationtemplate submissionsarchive_export_failed__v (
+   label('SubmissionsArchive Export Failed'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Submission ${submission__v} of application ${application__v} export failed.'),
+   notification('<p>An error occurred while trying to prepare your submission ${submission__v} of application ${application__v} for export. Please see notification email for details.</p>'),
+   email_body('<p>An error occurred while trying to prepare your submission ${submission__v} of application ${application__v} for export. Please contact your Vault Administrator.</p>
+<p>${binderExportErrorMessage}</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

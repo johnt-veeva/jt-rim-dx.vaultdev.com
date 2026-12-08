@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate subs_archive_export_complete__v (
+   label('Subs Archive Export Complete'),
+   active(true),
+   description('Submissions Archive export is complete and available for download as a zip from Vault notifications and email.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Submissions Archive Export Complete - ${Custom.appName} - ${Custom.sequenceId} - ${Custom.subName}'),
+   notification('<p>Submission <a href="${Custom.subURL}">${Custom.sequenceId} - ${Custom.subName}</a> from Application <a href="${Custom.appURL}">${Custom.appName}</a> completed export with a total size of <b>${Custom.fileSize}</b> GB and is available for download. Download here: <a href="${Custom.exportDownloadLink}">${Custom.exportDownloadName}</a></p>
+                 <p>For Vault’s Export Summary, Manifest, and any Warnings: <a href="${Custom.exportSummaryDownloadLink}">${Custom.exportSummaryDownloadName}</a></p>
+                 <p>These links will expire on <b>${Custom.expireTime}</b></p>'),
+   email_body('<p>Submission <a href="${Custom.subURL}">${Custom.sequenceId} - ${Custom.subName}</a> from Application <a href="${Custom.appURL}">${Custom.appName}</a> completed export with a total size of <b>${Custom.fileSize}</b> GB and is available for download. Download here: <a href="${Custom.exportDownloadLink}">${Custom.exportDownloadName}</a></p>
+               <p>For Vault’s Export Summary, Manifest, and any Warnings: <a href="${Custom.exportSummaryDownloadLink}">${Custom.exportSummaryDownloadName}</a></p>
+               <p>These links will expire on <b>${Custom.expireTime}</b></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

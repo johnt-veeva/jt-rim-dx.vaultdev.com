@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Three-Columns">
+    <vault:chart name="ongoing_workflows__c" label="Ongoing Workflows" type="column" featured="true" report="Report.active_workflow_report__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Workflow Name" yaxislabel="Record Count" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="workflow.workflow_name__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="availablenot_assigned_tasks__c" label="Available/Not Assigned Tasks" type="number" featured="false" report="Report.availablenot_assigned_tasks__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="   ">
+            <vault:grouping key="workflow.workflow_name__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="create_to_approve1__c" label="Create to Approve" type="gauge" featured="false" report="Report.time_to_approval__c">
+        <vault:format showmetrics="true" showgroupings="true" showvalue="true" min="0.0" max="100.0">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="30.0" max="70.0" />
+            <vault:range color="#B71307" min="70.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="documents.total_days_to_approve__c" unitlabel="   ">
+            <vault:grouping key="documents.type__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="overdue_approvals__c" label="Overdue Approvals" type="number" featured="false" report="Report.overdue_approvals__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="   ">
+            <vault:grouping key="task.task_assignee__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="overdue_tasks__c" label="Overdue Tasks" type="number" featured="false" report="Report.overdue_tasks__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="   ">
+            <vault:grouping key="workflow.workflow_name__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="days_in_approval1__c" label="Days in Approval" type="gauge" featured="false" report="Report.time_to_approval__c">
+        <vault:format showmetrics="true" showgroupings="true" showvalue="true" min="0.0" max="100.0">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="30.0" max="70.0" />
+            <vault:range color="#B71307" min="70.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="documents.days_in_approval__c" unitlabel="   ">
+            <vault:grouping key="documents.type__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="unclassified_documents__c" label="Unclassified Documents" type="column" featured="false" report="Report.unclassified_documents_per_owner__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Created By" yaxislabel="Record Count" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="documents.created_by__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="documents_created_last_7_days__c" label="Documents Created Last 7 Days" type="number" featured="false" report="Report.documents_uploaded_in_the_last_7_days__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="   ">
+            <vault:grouping key="NoGrouping" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="avg_number_of_approval_cycles1__c" label="Avg. Number of Approval Cycles" type="gauge" featured="false" report="Report.time_to_approval__c">
+        <vault:format showmetrics="true" showgroupings="true" showvalue="true" min="0.0" max="100.0">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="30.0" max="70.0" />
+            <vault:range color="#B71307" min="70.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="documents.times_in_approval__c" unitlabel="   ">
+            <vault:grouping key="documents.type__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="overdue_reviews__c" label="Overdue Reviews" type="number" featured="false" report="Report.overdue_reviews__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="   ">
+            <vault:grouping key="task.task_assignee__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+</vault:dashboard>

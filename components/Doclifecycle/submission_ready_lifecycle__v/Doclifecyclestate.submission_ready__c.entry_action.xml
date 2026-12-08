@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetNewMajorVersion" />
+            </action>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetPreviouslyApprovedToSuperseded" />
+            </action>
+            <action type="documentLifecycleEntryAction.rim_v.setBinderContentStateEntryActi">
+                <xml_from_state_type_keys>
+                    <xml_from_state_type_key>base:general:inApproval</xml_from_state_type_key>
+                </xml_from_state_type_keys>
+                <xml_target_state_type_key>base:general:steady</xml_target_state_type_key>
+            </action>
+            <action type="documentLifecycleEntryAction.rim_v.setBinderContentVersionBinding">
+                <xml_target_state_type_key>base:general:steady</xml_target_state_type_key>
+            </action>
+        </actions>
+    </rule>
+</rules>

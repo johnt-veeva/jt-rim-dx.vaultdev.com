@@ -1,0 +1,12 @@
+RECREATE Jobmetadata submission_ingredients_job_metadata__v (
+   label('Generate Submission Ingredients'),
+   active(false),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Generates Submission Ingredients for a Submission based on the Product Variants present'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.regulatoryone.submissioningredients.job.GenerateSubmissionsIngredientsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

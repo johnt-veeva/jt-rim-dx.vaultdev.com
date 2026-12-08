@@ -1,0 +1,12 @@
+RECREATE Jobmetadata create_mp_and_mpreg_sdk_job__v (
+   label('Generate MP and MP-Registration records'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('On registration creation, generate related medicinal products and medicinal product registration records'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.GenerateRelatedSourceRecords.jobs.GenerateMpAndMpRegRecordsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

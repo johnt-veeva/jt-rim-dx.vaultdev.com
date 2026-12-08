@@ -1,0 +1,21 @@
+RECREATE Picklist registered_product_information_scope__v (
+   label('Registered Product Information Scope'),
+   active(true),
+   Picklistentry inactive_ingredient__v(
+      value('Inactive Ingredient'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry manufacturer__v(
+      value('Manufacturer'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry product_variant__v(
+      value('Product Variant'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

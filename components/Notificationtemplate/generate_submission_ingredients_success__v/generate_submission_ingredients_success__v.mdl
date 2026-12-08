@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate generate_submission_ingredients_success__v (
+   label('Generate Submission Ingredients Success'),
+   active(true),
+   description('Number of submission ingredients created'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Generate Submission Ingredients Job has completed successfully'),
+   notification('${Custom.numSubmissionIngredients} ${Custom.SubmissionIngredientPluralLabel} were generated for ${Custom.SubmissionLabel} <a href="${Custom.submissionUrl}">${Custom.submissionName}</a>'),
+   email_body('${Custom.numSubmissionIngredients} ${Custom.SubmissionIngredientPluralLabel} were generated for ${Custom.SubmissionLabel} <a href="${Custom.submissionUrl}">${Custom.submissionName}</a>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

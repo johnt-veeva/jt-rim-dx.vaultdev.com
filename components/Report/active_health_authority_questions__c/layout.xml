@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="PASSTHROUGH" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="health_authority_question__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="health_authority_question__rim___question_source_document__v.name__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="health_authority_question_application__v___application__v.name__v" type="documentProperty" index="2" columnWidth="200" />
+        <vrp:column key="health_authority_question_product_family__v___product_family__v.name__v" type="documentProperty" index="3" columnWidth="200" />
+    </vrp:columns>
+    <vrp:relationshipObjectJoinTypes>
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1730170484298" vobjectJoinType="PASSTHROUGH" />
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1730170484300" vobjectJoinType="PASSTHROUGH" />
+    </vrp:relationshipObjectJoinTypes>
+</vrp:reportFormat>

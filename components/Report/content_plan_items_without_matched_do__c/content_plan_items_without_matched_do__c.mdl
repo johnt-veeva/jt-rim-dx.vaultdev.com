@@ -1,0 +1,23 @@
+RECREATE Report content_plan_items_without_matched_do__c (
+   label('Content Plan Items without Matched Documents'),
+   active(true),
+   description('Submission Content Plan Items that expect at least 1 document, but don''t have any matched'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('MatchedDocument'),
+   report_type('Reporttype.content_plan_item_with_application_an__c'),
+   editors('Group.business_administrators__v'),
+   viewers('Group.all_internal_users__v',
+      'Group.business_administrators__v'),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('dashboard__c',
+      'submission_content_plan__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

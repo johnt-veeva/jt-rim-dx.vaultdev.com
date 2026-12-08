@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="workflow.workflow_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="workflow.workflow_initiator__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="workflow.workflow_status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="workflow.workflow_startDate__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="task.task_assignee__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="task.task_dueDate__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="task.task_instructions__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="task.task_completionDate__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="task.task_verdict__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="task.task_document_verdict_comment__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="task.task_document_verdict_reason__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="workflow.REPORT_ACTION_COLUMN" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="workflow.workflow_status__v" rightValue="active" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="task.task_status__v" rightValue="available" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="workflow.workflow_name__v" groupBySortOn="workflow.workflow_name__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="workflow.workflow_name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

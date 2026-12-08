@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="date">
+            <value>Object.submission__v.actual_submission_date__rim</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.submission_regulatory_objective__v.regulatory_objective__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.regulatory_objective_lifecycle__rim.in_progress_state__c</targetLifecycle>
+            <direction>JOIN</direction>
+            <relatedRecordCriteriaSection>
+                <relatedRecordCriteriaOperator>include</relatedRecordCriteriaOperator>
+                <relatedRecordLifecycleStates>
+                    <value>regulatory_objective_lifecycle__rim.planned_state__c</value>
+                </relatedRecordLifecycleStates>
+            </relatedRecordCriteriaSection>
+        </action>
+    </actions>
+</rule>

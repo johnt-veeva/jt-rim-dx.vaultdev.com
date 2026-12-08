@@ -1,0 +1,21 @@
+RECREATE Picklist meeting_format__v (
+   label('Format'),
+   active(true),
+   Picklistentry in_person__c(
+      value('In Person'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry virtual__c(
+      value('Virtual'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry written_response__c(
+      value('Written Response'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

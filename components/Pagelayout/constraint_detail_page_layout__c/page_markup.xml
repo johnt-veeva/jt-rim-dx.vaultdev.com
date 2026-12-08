@@ -1,0 +1,29 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.constraint__rim.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="region__rim" />
+            <vault:field reference="country__rim" />
+            <vault:field reference="constraint_scope__v" />
+            <vault:field reference="applicable_product_type__v" />
+            <vault:field reference="cv_1__rim" />
+            <vault:field reference="cv_2__rim" />
+            <vault:field reference="cv_3__rim" />
+            <vault:field reference="cv_4__rim" />
+            <vault:field reference="domain__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:spacer />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

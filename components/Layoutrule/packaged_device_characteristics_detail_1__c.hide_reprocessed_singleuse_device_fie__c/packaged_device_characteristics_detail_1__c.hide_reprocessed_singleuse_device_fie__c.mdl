@@ -1,0 +1,15 @@
+RECREATE Layoutrule packaged_device_characteristics_detail_1__c.hide_reprocessed_singleuse_device_fie__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('characteristic_type__vr.name__v != ''EU Packaged Medical Device Characteristics'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('reprocessed_singleuse_device__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Reprocessed Single-Use Device Field'),
+   order(100)
+);

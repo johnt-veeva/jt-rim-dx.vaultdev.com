@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_pack_pack_cont_cont_multipass__c (
+   label('eAF -  Pack - Pack Container with Container - Multipass'),
+   active(false),
+   description('Packaging with Packaging Containers (Child) and Container'),
+   primary_object('packaging__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

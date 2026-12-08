@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:nextstate>Objectlifecyclestate.content_plan_item_lifecycle_lifecycle__c.activate_parent_state__c</vwf:nextstate>
+</vwf:stepdetails>

@@ -1,0 +1,46 @@
+RECREATE Vsmpicklist safety_category__v (
+   label('Safety Category'),
+   active(true),
+   description('Defines safety category values used by activity__rim.safety_category__v, including Class I, Class II, Class III, and Class IV, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.safety_category__v'),
+   target_label('Safety Category'),
+   Vsmvalue class_i__v(
+      label('Class I'),
+      active(true),
+      description('This risk class is assigned for safety updates which are critical and time-sensitive. This is the strictest safety category.'),
+      synonyms('critical safety',
+         'safety accelerated',
+         'high safety risk'),
+      target('class_i__v'),
+      target_label('Class I')
+   ),
+   Vsmvalue class_ii__v(
+      label('Class II'),
+      active(true),
+      description('This risk class is assigned for more routine, standard safety updates.'),
+      synonyms('routine safety',
+         'standard safety impact'),
+      target('class_ii__v'),
+      target_label('Class II')
+   ),
+   Vsmvalue class_iii__v(
+      label('Class III'),
+      active(true),
+      description('This risk class is assigned for administrative or safety updates which are not time sensitive.'),
+      synonyms('alternate timing',
+         'administrative',
+         'administrative updates'),
+      target('class_iii__v'),
+      target_label('Class III')
+   ),
+   Vsmvalue class_iv__v(
+      label('Class IV'),
+      active(true),
+      description('This risk class is the least strict and is reserved for minor updates which do not have a direct safety impact.'),
+      synonyms('minor impact',
+         'non-safety'),
+      target('class_iv__v'),
+      target_label('Class IV')
+   )
+);

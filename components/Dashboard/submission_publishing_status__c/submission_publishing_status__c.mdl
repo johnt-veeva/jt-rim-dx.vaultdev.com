@@ -1,0 +1,10 @@
+RECREATE Dashboard submission_publishing_status__c (
+   active(true),
+   label('Submission Publishing Status'),
+   description(),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

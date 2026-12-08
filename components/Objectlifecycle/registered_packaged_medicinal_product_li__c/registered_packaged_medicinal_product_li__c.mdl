@@ -1,0 +1,241 @@
+RECREATE Objectlifecycle registered_packaged_medicinal_product_li__c (
+   label('Registered Packaged Medicinal Product'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.planned_state__c'),
+   description(),
+   Objectlifecyclestate active_state__c(
+      label('Active (Deprecated)'),
+      active(false),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate approved_state__c(
+      label('Approved'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate canceled_state__c(
+      label('Canceled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the marketing authorization holder has canceled plans to gain approval for the registered package product.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate divested_state__c(
+      label('Divested (Deprecated)'),
+      active(false),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_sell_down_state__c(
+      label('In Sell-down'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_use_state__c(
+      label('In Use'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__c(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate pending_approval_state__c(
+      label('Pending Approval'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate pending_withdrawal_state__c(
+      label('Pending Withdrawal'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the marketing authorisation holder has informed the health authority they plan to withdraw the data related to this registered detail.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate planned_state__c(
+      label('Planned'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate rejected_state__c(
+      label('Rejected'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate transferred_state__c(
+      label('Transferred'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate withdrawn_by_ha_state__c(
+      label('Withdrawn by HA'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate withdrawn_by_mah_state__c(
+      label('Withdrawn by MAH'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.approved_state__c',
+         'Objectlifecyclestate.canceled_state__c',
+         'Objectlifecyclestate.divested_state__c',
+         'Objectlifecyclestate.in_sell_down_state__c',
+         'Objectlifecyclestate.in_use_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.pending_approval_state__c',
+         'Objectlifecyclestate.pending_withdrawal_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.rejected_state__c',
+         'Objectlifecyclestate.transferred_state__c',
+         'Objectlifecyclestate.withdrawn_by_ha_state__c',
+         'Objectlifecyclestate.withdrawn_by_mah_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.approved_state__c',
+         'Objectlifecyclestate.canceled_state__c',
+         'Objectlifecyclestate.divested_state__c',
+         'Objectlifecyclestate.in_sell_down_state__c',
+         'Objectlifecyclestate.in_use_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.pending_approval_state__c',
+         'Objectlifecyclestate.pending_withdrawal_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.rejected_state__c',
+         'Objectlifecyclestate.transferred_state__c',
+         'Objectlifecyclestate.withdrawn_by_ha_state__c',
+         'Objectlifecyclestate.withdrawn_by_mah_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.approved_state__c',
+         'Objectlifecyclestate.canceled_state__c',
+         'Objectlifecyclestate.divested_state__c',
+         'Objectlifecyclestate.in_sell_down_state__c',
+         'Objectlifecyclestate.in_use_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.pending_approval_state__c',
+         'Objectlifecyclestate.pending_withdrawal_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.rejected_state__c',
+         'Objectlifecyclestate.transferred_state__c',
+         'Objectlifecyclestate.withdrawn_by_ha_state__c',
+         'Objectlifecyclestate.withdrawn_by_mah_state__c'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

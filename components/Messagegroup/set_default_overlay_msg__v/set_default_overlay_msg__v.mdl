@@ -1,0 +1,28 @@
+RECREATE Messagegroup set_default_overlay_msg__v (
+   label('Set Default Overlay Message'),
+   active(true),
+   Message dialog_action__v(
+      label(),
+      active(true),
+      default_value('Set Default Overlay'),
+      system_managed(true)
+   ),
+   Message dialog_confirmation__v(
+      label(),
+      active(true),
+      default_value('Are you sure you wish to update the default overlay? This action will impact all published content and may take a while to complete.'),
+      system_managed(true)
+   ),
+   Message dialog_empty_option__v(
+      label(),
+      active(true),
+      default_value('(None)'),
+      system_managed(true)
+   ),
+   Message dialog_field_label__v(
+      label(),
+      active(true),
+      default_value('Select Default Overlay:'),
+      system_managed(true)
+   )
+);

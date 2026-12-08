@@ -1,0 +1,14 @@
+RECREATE Jobmetadata central_data_sync__v (
+   label('Central RIM Standard Reference Data Sync'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Syncs reference data to match a centrally-managed repository.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.centraldatasync.CentralDataSyncJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration(1380)
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_application__c (
+   label('Registration with Application'),
+   active(true),
+   description('Registration with Application'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

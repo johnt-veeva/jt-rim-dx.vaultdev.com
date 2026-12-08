@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate submissionsarchive_export_complete__v (
+   label('SubmissionsArchive Export Complete'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Submission ${submission__v} of application ${application__v} completed export and is available for download.'),
+   notification('<p>Submission ${submission__v} of application ${application__v} completed export and is available for download. Click on the link below to download the export file.</p>
+<p>${binderExportDownloadLink}</p>
+<p>This link will expire on ${binderExportExpirationDate}.</p>'),
+   email_body('<p>Submission ${submission__v} of application ${application__v} completed export and is available for download. Click on the link below to download the export file.</p>
+<p>${binderExportDownloadLink}</p>
+<p>This link will expire on ${binderExportExpirationDate}.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

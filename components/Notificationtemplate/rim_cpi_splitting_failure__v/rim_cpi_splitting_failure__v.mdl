@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate rim_cpi_splitting_failure__v (
+   label('Split Content Plan Item - Failure'),
+   active(true),
+   description('Message template for communicating the results after content plan item splitting process has failed to complete.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${actionLabel} action has failed to complete'),
+   notification(' <p>${actionLabel} for ${objectRecordName} has not completed for the following reason(s):</p>
+ <p>${splitContentPlanItemValidation}</p>
+ <p>Correct these errors before initiating the ${actionLabel} action.</p>'),
+   email_body('<p>${actionLabel} for ${objectRecordName} has not completed for the following reason(s):</p>
+<p>${splitContentPlanItemValidation}</p>
+<p>Correct these errors before initiating the ${actionLabel} action.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

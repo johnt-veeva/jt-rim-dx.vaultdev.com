@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="Custom" customActionKey="where_submitted_report__c" label="Where Used in Content Plan Report" publicKey="a1569957756659__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

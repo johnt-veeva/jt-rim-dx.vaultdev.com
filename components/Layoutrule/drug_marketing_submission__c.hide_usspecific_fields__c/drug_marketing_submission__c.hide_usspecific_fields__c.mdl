@@ -1,0 +1,18 @@
+RECREATE Layoutrule drug_marketing_submission__c.hide_usspecific_fields__c (
+   active(true),
+   description('This rule hides US-specific fields and sections when the Country is not the United States.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('application_lead_market__vr.name__v != ''United States'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('template_constraint_type__v',
+      'submission_contains_files__v',
+      'adpromo_scope__v',
+      'supplement_effective_date_type__rim'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide US-specific fields'),
+   order(100)
+);

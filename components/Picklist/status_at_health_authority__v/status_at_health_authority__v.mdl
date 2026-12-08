@@ -1,0 +1,16 @@
+RECREATE Picklist status_at_health_authority__v (
+   label('Status at Health Authority'),
+   active(true),
+   Picklistentry active__v(
+      value('Active'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry suspended__v(
+      value('Suspended'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

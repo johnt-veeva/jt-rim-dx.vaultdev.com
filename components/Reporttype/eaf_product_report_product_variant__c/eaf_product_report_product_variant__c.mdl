@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_product_report_product_variant__c (
+   label('eAF - Product Report - Product Variant'),
+   active(false),
+   description('The eAF product report for manufactured item ingredient data.'),
+   primary_object('eaf_product_variant_to_registered_pro__c.product_detail__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

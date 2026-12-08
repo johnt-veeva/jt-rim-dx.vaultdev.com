@@ -1,0 +1,8 @@
+RECREATE Objectvalidation commitment__rim.commitment_due_date_required__c (
+   label(' Commitment Due Date Required'),
+   active(true),
+   expression('If(deadline_type__v!=''date_specific__v'',true,Not(isBlank(commitment_due_date__rim)))'),
+   description(),
+   error_message('Commitment Due Date is required when Deadline is Date Specific'),
+   error_location('commitment_due_date__rim')
+);

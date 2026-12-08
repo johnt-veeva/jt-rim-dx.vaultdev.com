@@ -1,0 +1,8 @@
+RECREATE Pagelayout app_device_product_variant_characteristi__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Product Variant Characteristics Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

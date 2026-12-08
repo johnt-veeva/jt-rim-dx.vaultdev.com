@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype approved_with_conditions__v (
+   label('Approved with Conditions'),
+   active(true),
+   description('This state type is used to indicate that a regulatory transaction or detail is conditionally approved by the relevant health authority.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(false)
+);

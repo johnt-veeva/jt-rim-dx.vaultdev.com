@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <expression operator="isNotBlank">
+            <expression operator="field" type="string">
+                <value>Document.medicinal_product__v</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.attachment_version_for_submission__v</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.attachment_version_date_for_submission__v</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.ev_code__v</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.idmp_effective_date__v</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.as2_message_id__v</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.mdn_received__v</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.xevmpd_attachment_only_submission_status__v</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.xevprm_message_integrity_check__v</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.level_1_acknowledgement_received__v</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.level_1_acknowledgement_result__v</docAttr>
+            </action>
+        </actions>
+    </rule>
+</rules>

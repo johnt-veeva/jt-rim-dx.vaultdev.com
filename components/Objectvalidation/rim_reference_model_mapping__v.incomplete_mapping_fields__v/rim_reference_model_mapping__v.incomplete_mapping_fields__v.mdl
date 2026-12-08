@@ -1,0 +1,10 @@
+RECREATE Objectvalidation rim_reference_model_mapping__v.incomplete_mapping_fields__v (
+   label('Incomplete Mapping Fields'),
+   active(true),
+   expression('IsBlank(mapping_location__v)=IsBlank(mapping_id__v) && IsBlank(mapping_id__v)=IsBlank(mapping_type__v)'),
+   description(),
+   error_message('Mapping ID, Mapping Type, and Mapping Location must all be populated or blank together. Please set the missing fields, or clear these fields if not applicable.'),
+   error_location('mapping_id__v',
+      'mapping_location__v',
+      'mapping_type__v')
+);

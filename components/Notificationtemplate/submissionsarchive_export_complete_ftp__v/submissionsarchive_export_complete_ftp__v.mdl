@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate submissionsarchive_export_complete_ftp__v (
+   label('SubmissionsArchive Export Completed FSS'),
+   active(true),
+   description('Submissions Archive export is complete and available for download from the user''s Submissions Archive Export folder on File Staging Server (FSS).'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Submission ${submissionName} of Application ${applicationName} completed export to File Staging Server'),
+   notification('<p>Submission Archive export completed. Submissions Archive export successfully exported Application ${applicationName} Submission ${submissionName} to the File Staging Server (FSS) Submissions Archive Export folder.</p>
+<p>Job ID: ${jobId}</p>'),
+   email_body('<p>Submission Archive export completed. Submissions Archive export successfully exported Application ${applicationName} Submission ${submissionName} to the File Staging Server (FSS) Submissions Archive Export folder.</p>
+<p>Job ID: ${jobId}</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

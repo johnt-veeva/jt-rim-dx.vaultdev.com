@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_admin_ingredient_manufacturer_detai__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP Admin Ingredient Manufacturer Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

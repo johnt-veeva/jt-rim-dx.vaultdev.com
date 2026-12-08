@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_registration_packag__c (
+   label('Registration with Registration Packaging'),
+   active(true),
+   description('Registration with Registration Packaging (Child) and Packaging'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

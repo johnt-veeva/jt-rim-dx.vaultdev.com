@@ -1,0 +1,36 @@
+RECREATE Picklist correspondence_scope__v (
+   label('Correspondence Scope'),
+   active(true),
+   Picklistentry administrative__v(
+      value('Administrative'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry application__v(
+      value('Application'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry manufacturer__v(
+      value('Manufacturer'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry product__v(
+      value('Product Family'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry regulatory_objective__v(
+      value('Regulatory Objective'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry submission__v(
+      value('Submission'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

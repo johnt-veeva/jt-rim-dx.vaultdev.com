@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype pending_withdrawal__v (
+   label('Pending Withdrawal'),
+   active(true),
+   description('This state type will be assigned to registrations and registered details that are in the process of being withdrawn but are not yet withdrawn.  The pending withdrawal state type will omit records from inclusion in IDMP data aggregation.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction qms_rim_transaction_log__v.rim_qms_change_log_status__v (
+   label('Change log status'),
+   description('Change log status'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.connectors.rimqms.actions.RimQmsUpdateTransactionLogAction'),
+   active(true),
+   available_all_states(true)
+);

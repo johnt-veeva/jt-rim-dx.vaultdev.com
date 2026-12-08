@@ -1,0 +1,8 @@
+RECREATE Pagelayout medicinal_product_full_name_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Medicinal Product Full Name Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

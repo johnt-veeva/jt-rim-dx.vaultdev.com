@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport" advancedFilterLogic="(1 OR 2) AND 3">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.medicinal_product__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.most_recent_submitted__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.object_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.active_substance1__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.active_substance_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.active_substance_concentration_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_low_range_presentation_value__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_low_range_presentation_unit__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_high_range_presentation_value__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_high_range_presentation_unit__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_low_range_conc_value__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_low_concentration_unit__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_high_amount_strength_value__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_high_amount_strength_unit__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_ingredient1__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_ingredient_concentration_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_presentation_value__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_presentation_unit__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_presentation_value__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_presentation_unit__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_concentration_value__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_concentration_unit__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_concentration_value__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_concentration_unit__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report__v___product_data_submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report__v___product_data_submission__v.administered_pharmaceutical_form1__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report__v___product_data_submission__v.administered_pharmaceutical_form_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorised_dosage_form__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorised_dosage_form_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.registration__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.intensive_monitoring_status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.intensive_monitoring_status_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_country__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_country_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_date_text__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_procedure__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_procedure_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_status_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.eu_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.legal_basis__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.legal_basis_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.mrpdcp_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.orphan_drug_status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.orphan_drug_status_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.withdrawn_date_text__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.comments__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.info_date_text__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.ev_code1__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.previous_ev_code1__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.mah__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.mah_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.mfl__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.mfl_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.qppv__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.qppv_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.enquiry_email__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.enquiry_phone__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.administered_product__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.administration_route__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.administration_route_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.attached_document_reference__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.attachment_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.attachment_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.attachment_version_date_text__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.language_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.atc_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.medicinal_product_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.medicinal_product_type_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.paediatric_use_text__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_company_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_generic_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_short_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_strength_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_form_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_name_text__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_name_1__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.package_description__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.meddra_term_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.meddra_term_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.meddra_version__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="product_data_submission__v.most_recent_submitted__v" rightValue="true" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" filterNumber="1" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="product_data_submission__v.id" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" filterNumber="2" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="product_data_submission__v.medicinal_product__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" filterNumber="3" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="product_data_submission__v.name__v" groupBySortOn="product_data_submission__v.name__v" groupBySortOrder="ASCENDING">
+            <vrp:function>
+                <vrp:selectItem type="FUNCTION" action="LIST" property="LIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.name__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="LIST" property="LIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.state__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="LIST" property="LIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.medicinal_product__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.name__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.object_type__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.active_substance1__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.active_substance_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.active_substance_concentration_type__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_low_range_presentation_value__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_low_range_presentation_unit__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_high_range_presentation_value__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_high_range_presentation_unit__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_low_range_conc_value__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_low_concentration_unit__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_high_amount_strength_value__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.substance_high_amount_strength_unit__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_ingredient1__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_ingredient_concentration_type__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_presentation_value__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_presentation_unit__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_presentation_value__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_presentation_unit__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_concentration_value__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_concentration_unit__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_concentration_value__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_concentration_unit__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report__v___product_data_submission__v.name__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report__v___product_data_submission__v.administered_pharmaceutical_form1__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report__v___product_data_submission__v.administered_pharmaceutical_form_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.name__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorised_dosage_form__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorised_dosage_form_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.registration__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.intensive_monitoring_status__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.intensive_monitoring_status_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_country__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_country_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_date_text__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_number__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_procedure__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_procedure_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_status__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.authorisation_status_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.eu_number__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.legal_basis__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.legal_basis_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.mrpdcp_number__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.orphan_drug_status__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.orphan_drug_status_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.withdrawn_date_text__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.comments__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.info_date_text__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.ev_code1__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.previous_ev_code1__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.mah__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.mah_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.mfl__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.mfl_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.qppv__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.qppv_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.enquiry_email__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.enquiry_phone__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.administered_product__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.administration_route__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.administration_route_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.attached_document_reference__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.attachment_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.attachment_version__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.attachment_version_date_text__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.language_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.atc_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.medicinal_product_type__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.medicinal_product_type_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.paediatric_use_text__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_company_name__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_generic_name__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_short_name__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_strength_name__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_form_name__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.product_name_text__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.package_description__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.meddra_term_code__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.meddra_term_name__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="DISTINCTLIST" property="DISTINCTLIST">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_item__v___product_data_submission__v.meddra_version__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+            </vrp:function>
+        </vrp:groupItem>
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="product_data_submission__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

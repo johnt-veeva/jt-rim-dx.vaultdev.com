@@ -1,0 +1,37 @@
+RECREATE Integrationrule new_change_event__v (
+   label('New Change Event'),
+   active(true),
+   connection('qms_rim_connection__v'),
+   integration_point('new_change_event__v'),
+   primary_query_object(),
+   Fieldrule rim_event_id_impact_assessment__v(
+      label('Impact Assessment on RIM Event ID'),
+      active(true),
+      query_object('change_control_impact_assessment__v'),
+      query_field('id'),
+      target_object('Object.event__rim'),
+      target_object_field('Field.impact_assessment_guid__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   ),
+   Fieldrule rim_event_id_quality_event__v(
+      label('Quality Event on RIM Event ID'),
+      active(false),
+      query_object('change_control_impact_assessment__v'),
+      query_field('quality_event__v'),
+      target_object('Object.event__rim'),
+      target_object_field('Field.change_event_guid__v'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   )
+);

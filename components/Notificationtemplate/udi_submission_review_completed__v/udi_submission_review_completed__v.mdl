@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate udi_submission_review_completed__v (
+   label('UDI Submission Review Completed'),
+   active(true),
+   description('Message template for communicating the completion of a UDI Submission review.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${Custom.udiSubmissionObjectLabel} review completed for ${Custom.udiSubmissionName}'),
+   notification('<p>${Custom.udiSubmissionObjectLabel} review completed</p><ul><li>Review <a href="${Custom.udiSubmissionReviewResultsFileUrl}">results and next steps</a></li><li>${Custom.udiSubmissionObjectLabel} reviewed: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></li><li>${Custom.totalValidationErrors} validation errors</li><li>${Custom.totalComments} comments</li><li>Lifecycle State: ${Custom.udiSubmissionLifecycleStateLabel}</li></ul>'),
+   email_body('<p>${Custom.udiSubmissionObjectLabel} review completed</p><ul><li>Review <a href="${Custom.udiSubmissionReviewResultsFileUrl}">results and next steps</a></li><li>${Custom.udiSubmissionObjectLabel} reviewed: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></li><li>${Custom.totalValidationErrors} validation errors</li><li>${Custom.totalComments} comments</li><li>Lifecycle State: ${Custom.udiSubmissionLifecycleStateLabel}</li></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

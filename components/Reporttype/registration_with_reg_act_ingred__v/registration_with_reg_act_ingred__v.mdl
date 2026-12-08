@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_reg_act_ingred__v (
+   label('Impact Assessment - Active Ingredients'),
+   active(true),
+   description('Registration with Registered Active Ingredients (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

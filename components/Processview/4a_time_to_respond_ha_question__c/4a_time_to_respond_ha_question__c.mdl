@@ -1,0 +1,46 @@
+RECREATE Processview 4a_time_to_respond_ha_question__c (
+   label('4.a. Time to respond HA question'),
+   description('Measures turnaround time from receipt of HA questions to response submission. Use this view to monitor response preparation speed, compare performance across markets and products and pinpoint recurrent question triggers.'),
+   process('Objectlifecycle.health_authority_question_lc_lifecycle__c'),
+   subprocess(),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   settings(@settings.xml),
+   Chart cycle_time_trend__sys(
+      label('Cycle Time Trend'),
+      type('line'),
+      metrics('Processmetric.cycle_time_average__sys,Processmetric.cycle_time_median__sys,Processmetric.cycle_time_1st_quartile__sys,Processmetric.cycle_time_3rd_quartile__sys'),
+      grouping_field('pm_entered_end_date__sys'),
+      sort('asc'),
+      sort_field('grouping.pm_entered_end_date__sys'),
+      order(1)
+   ),
+   Chart cycle_time_distribution__sys(
+      label('Cycle Time Distribution'),
+      type('distribution'),
+      metrics('Processmetric.cycle_time_average__sys,Processmetric.cycle_time_median__sys,Processmetric.cycle_time_1st_quartile__sys,Processmetric.cycle_time_3rd_quartile__sys'),
+      grouping_field('pm_cycle_time__sys'),
+      sort('asc'),
+      sort_field('grouping.pm_cycle_time__sys'),
+      order(2)
+   ),
+   Chart country_distribution__c(
+      label('Cycle time distribution by Country'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('country__v'),
+      sort('asc'),
+      sort_field('grouping.country__v'),
+      order(3)
+   ),
+   Chart primary_product_family_distribution__c(
+      label('Cycle time distribution by Product Family'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('product__v'),
+      sort('asc'),
+      sort_field('grouping.product__v'),
+      order(4)
+   )
+);

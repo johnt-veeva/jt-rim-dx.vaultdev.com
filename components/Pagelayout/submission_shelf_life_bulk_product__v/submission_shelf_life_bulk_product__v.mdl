@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_shelf_life_bulk_product__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Bulk Product Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

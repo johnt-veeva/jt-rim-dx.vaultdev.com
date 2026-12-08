@@ -1,0 +1,8 @@
+RECREATE Objectvalidation excipient__v.inactive_ing_invalid_special_record__c (
+   label('Inactive Ing - Invalid Special Record'),
+   active(true),
+   expression('special_record_classification__v != Picklist.special_record_classification__v.all__v'),
+   description(),
+   error_message('All is not valid for Inactive Ingredient.'),
+   error_location('special_record_classification__v')
+);

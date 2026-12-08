@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_active_substance_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Submission Active Substance Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

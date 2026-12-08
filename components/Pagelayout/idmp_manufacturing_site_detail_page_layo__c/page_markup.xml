@@ -1,0 +1,52 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_manufacturing_site__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_medicinal_product_element__v" />
+            <vault:field reference="medicinal_product__v" />
+            <vault:field reference="registration__v" />
+            <vault:field reference="manufacturer1__v" />
+            <vault:field reference="organization_id__v" />
+            <vault:field reference="organization_id_text__v" />
+            <vault:field reference="manufacturer_code__v" />
+            <vault:field reference="manufacturer_code_text__v" />
+            <vault:field reference="operation_type1__v" />
+            <vault:field reference="operation_type_term__v" />
+            <vault:field reference="operation_type_term_text__v" />
+            <vault:field reference="operation_type_code__v" />
+            <vault:field reference="operation_type_code_text__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="manufacturing_operation_start_date1__v" />
+            <vault:field reference="manufacturing_operation_start_date_text__v" />
+            <vault:field reference="manufacturing_operation_stop_date1__v" />
+            <vault:field reference="manufacturing_operation_stop_date_text__v" />
+            <vault:field reference="confidentiality_indicator1__v" />
+            <vault:field reference="confidentiality_indicator_term__v" />
+            <vault:field reference="confidentiality_indicator_term_text__v" />
+            <vault:field reference="confidentiality_indicator_code__v" />
+            <vault:field reference="confidentiality_indicator_code_text__v" />
+            <vault:field reference="manufacturing_authorisation_number1__v" />
+            <vault:field reference="manufacturing_authorisation_number_text__v" />
+            <vault:field reference="effective_date1__v" />
+            <vault:field reference="effective_date_text__v" />
+            <vault:field reference="health_authority1__v" />
+            <vault:field reference="health_authority_code__v" />
+            <vault:field reference="health_authority_code_text__v" />
+            <vault:field reference="health_authority_organisation_id__v" />
+            <vault:field reference="health_authority_organisation_id_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="applicable_product_type__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_async_query_complete__v (
+   label('RIM Async Query Complete'),
+   active(true),
+   description('Message template used to show user completion result of asynchronous RIM query job.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: RIM Query has completed'),
+   notification('<b>Request Summary:</b><br>${requestedQueryName} <br>${querySuccessHeader} <br><li>CSV File: <a href="${rimQueryFileLink}">${rimQueryFileName}</a></li>'),
+   email_body('<b>Request Summary:</b><br>${requestedQueryName}<br><b>Results:</b><li>CSV File: <a href="${rimQueryFileLink}">${rimQueryFileName}</a></li>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

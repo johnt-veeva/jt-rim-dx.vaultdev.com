@@ -1,0 +1,8 @@
+RECREATE Objectaction regulatory_objective__rim.submission_wizard__v (
+   label('Submission Wizard'),
+   description('Create Submission and Regulatory Objective details'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.RegulatoryObjectiveJoinsWizard'),
+   active(true),
+   available_all_states(true)
+);

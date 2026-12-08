@@ -1,0 +1,38 @@
+RECREATE Vsmpicklist activity_status__v (
+   label('Activity Status'),
+   active(true),
+   description('Defines activity status values used by activity__rim.activity_status__rim, including Planned, In Progress, Completed, and Not Applicable, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.activity_status__rim'),
+   target_label('Activity Status'),
+   Vsmvalue completed__v(
+      label('Completed'),
+      active(true),
+      description('All regulatory actions are closed and a verdict has been issued.'),
+      synonyms('closed',
+         'complete'),
+      target('completed__rim'),
+      target_label('Completed')
+   ),
+   Vsmvalue in_progress__v(
+      label('In Progress'),
+      active(true),
+      description('Regulatory activity has been initiated and is in progress with the health authority.'),
+      synonyms('ongoing',
+         'submitted',
+         'in HA review',
+         'undergoing HA review'),
+      target('in_progress__rim'),
+      target_label('In Progress')
+   ),
+   Vsmvalue planned__v(
+      label('Planned'),
+      active(true),
+      description('Activity is planned, but has not yet been assessed by local affiliates.'),
+      synonyms('pending',
+         'proposed',
+         'not yet assessed'),
+      target('planned__rim'),
+      target_label('Planned')
+   )
+);

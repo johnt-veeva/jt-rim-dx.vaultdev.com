@@ -1,0 +1,1042 @@
+RECREATE Messagegroup submissions_archive_viewer_messages__v (
+   label('Submissions Archive Viewer Messages'),
+   active(true),
+   Message actual_submission_date__v(
+      label(),
+      active(true),
+      default_value('Actual Submission Date'),
+      system_managed(true)
+   ),
+   Message application_chronology__v(
+      label(),
+      active(true),
+      default_value('Application Chronology'),
+      system_managed(true)
+   ),
+   Message application_version__v(
+      label(),
+      active(true),
+      default_value('Application Version'),
+      system_managed(true)
+   ),
+   Message apply_filter_label__v(
+      label(),
+      active(true),
+      default_value('Apply'),
+      system_managed(true)
+   ),
+   Message block_xml_sequence_edit__v(
+      label(),
+      active(true),
+      default_value('You cannot change the ${object_label} because the Submissions Archive uses this value for the submission''s Source File Path.'),
+      system_managed(true)
+   ),
+   Message cannot_edit_sm_error_message__v(
+      label(),
+      active(true),
+      default_value('This operation is not supported. The data is read-only as it is system-managed.'),
+      system_managed(true)
+   ),
+   Message cannot_modify_sa_document__v(
+      label(),
+      active(true),
+      default_value('This operation is not supported. This document is system-managed.'),
+      system_managed(true)
+   ),
+   Message charset__v(
+      label(),
+      active(true),
+      default_value('Character Code'),
+      system_managed(true)
+   ),
+   Message checksum__v(
+      label(),
+      active(true),
+      default_value('Checksum'),
+      system_managed(true)
+   ),
+   Message checksum_type__v(
+      label(),
+      active(true),
+      default_value('Checksum Type'),
+      system_managed(true)
+   ),
+   Message clear_all_filters_label__v(
+      label(),
+      active(true),
+      default_value('Clear all filters'),
+      system_managed(true)
+   ),
+   Message clear_filter_label__v(
+      label(),
+      active(true),
+      default_value('Clear filter'),
+      system_managed(true)
+   ),
+   Message clinical_site__v(
+      label(),
+      active(true),
+      default_value('Site ID'),
+      system_managed(true)
+   ),
+   Message clinical_study__v(
+      label(),
+      active(true),
+      default_value('Clinical Study'),
+      system_managed(true)
+   ),
+   Message collapse__v(
+      label(),
+      active(true),
+      default_value('Collapse'),
+      system_managed(true)
+   ),
+   Message collapse_all__v(
+      label(),
+      active(true),
+      default_value('Collapse All'),
+      system_managed(true)
+   ),
+   Message component__v(
+      label(),
+      active(true),
+      default_value('Component'),
+      system_managed(true)
+   ),
+   Message container__v(
+      label(),
+      active(true),
+      default_value('Container'),
+      system_managed(true)
+   ),
+   Message copy_link_action__v(
+      label(),
+      active(true),
+      default_value('Copy Link'),
+      system_managed(true)
+   ),
+   Message correspondence__v(
+      label(),
+      active(true),
+      default_value('Correspondence'),
+      system_managed(true)
+   ),
+   Message correspondence_filter_applied_warning__v(
+      label(),
+      active(true),
+      default_value('A Correspondence filter has been applied, no Submission sections are displayed. To see the Submission, please remove the filter'),
+      system_managed(true)
+   ),
+   Message country__v(
+      label(),
+      active(true),
+      default_value('Country'),
+      system_managed(true)
+   ),
+   Message cumulative_view__v(
+      label(),
+      active(true),
+      default_value('Cumulative View'),
+      system_managed(true)
+   ),
+   Message data_classification__v(
+      label(),
+      active(true),
+      default_value('Data Classification'),
+      system_managed(true)
+   ),
+   Message descriptor__v(
+      label(),
+      active(true),
+      default_value('Descriptor'),
+      system_managed(true)
+   ),
+   Message display_name__v(
+      label(),
+      active(true),
+      default_value('Display Name'),
+      system_managed(true)
+   ),
+   Message document_description__v(
+      label(),
+      active(true),
+      default_value('XML Document Description'),
+      system_managed(true)
+   ),
+   Message dosage_form__v(
+      label(),
+      active(true),
+      default_value('Dosage Form'),
+      system_managed(true)
+   ),
+   Message download_notes_action__v(
+      label(),
+      active(true),
+      default_value('Download Notes'),
+      system_managed(true)
+   ),
+   Message drug_product__v(
+      label(),
+      active(true),
+      default_value('Drug Product Name'),
+      system_managed(true)
+   ),
+   Message drug_substance__v(
+      label(),
+      active(true),
+      default_value('Substance'),
+      system_managed(true)
+   ),
+   Message duplicate_content_report_label__v(
+      label(),
+      active(true),
+      default_value('Duplicate Content Report'),
+      system_managed(true)
+   ),
+   Message ectd_metadata_update_export_banner__v(
+      label(),
+      active(true),
+      default_value('eCTD Metadata Updates: Preparing export. You will be notified when it is ready.'),
+      system_managed(true)
+   ),
+   Message edit_columns_label__v(
+      label(),
+      active(true),
+      default_value('Edit Columns'),
+      system_managed(true)
+   ),
+   Message empty_submission_warning__v(
+      label(),
+      active(true),
+      default_value('This Submission must be published to select and view in the viewer'),
+      system_managed(true)
+   ),
+   Message excipient__v(
+      label(),
+      active(true),
+      default_value('Excipient'),
+      system_managed(true)
+   ),
+   Message expand__v(
+      label(),
+      active(true),
+      default_value('Expand'),
+      system_managed(true)
+   ),
+   Message expand_all__v(
+      label(),
+      active(true),
+      default_value('Expand All'),
+      system_managed(true)
+   ),
+   Message expand_too_many_results_text__v(
+      label(),
+      active(true),
+      default_value('There are too many results to display in the Viewer grid. Use additional filtering and the Name column search to see more.'),
+      system_managed(true)
+   ),
+   Message export_excel_tree_action__v(
+      label(),
+      active(true),
+      default_value('Excel Tree with all Descendants'),
+      system_managed(true)
+   ),
+   Message export_menu_group_label__v(
+      label(),
+      active(true),
+      default_value('Export'),
+      system_managed(true)
+   ),
+   Message export_metadata_update_action__v(
+      label(),
+      active(true),
+      default_value('eCTD Metadata Updates'),
+      system_managed(true)
+   ),
+   Message facility__v(
+      label(),
+      active(true),
+      default_value('Facility'),
+      system_managed(true)
+   ),
+   Message fc_suspended_context_of_uses_label__v(
+      label(),
+      active(true),
+      default_value('Suspended eCTD 3.2 Items'),
+      system_managed(true)
+   ),
+   Message file_not_found__v(
+      label(),
+      active(true),
+      default_value('File not found'),
+      system_managed(true)
+   ),
+   Message filter_object_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Filter limit reached: ${numberRecords} ${objectLabel} records. Refine your filter criteria to continue'),
+      system_managed(true)
+   ),
+   Message filters_number_title__v(
+      label(),
+      active(true),
+      default_value('Filters'),
+      system_managed(true)
+   ),
+   Message folder_path_view_action__v(
+      label(),
+      active(true),
+      default_value('Folder Path View'),
+      system_managed(true)
+   ),
+   Message folder_path_view_all_sections_collapsed__v(
+      label(),
+      active(true),
+      default_value('All sections are collapsed'),
+      system_managed(true)
+   ),
+   Message folder_path_view_all_sections_expanded__v(
+      label(),
+      active(true),
+      default_value('All sections are expanded'),
+      system_managed(true)
+   ),
+   Message folder_path_view_no_documents__v(
+      label(),
+      active(true),
+      default_value('No documents found'),
+      system_managed(true)
+   ),
+   Message folder_path_view_title__v(
+      label(),
+      active(true),
+      default_value('Folder Path View for {0} > {1}'),
+      system_managed(true)
+   ),
+   Message folder_path_view_view_as_root__v(
+      label(),
+      active(true),
+      default_value('View as Root:'),
+      system_managed(true)
+   ),
+   Message form_type__v(
+      label(),
+      active(true),
+      default_value('Form Type'),
+      system_managed(true)
+   ),
+   Message fpv_page_not_found_description__v(
+      label(),
+      active(true),
+      default_value('Folder Path View cannot display. This can happen for one of the following reasons:'),
+      system_managed(true)
+   ),
+   Message fpv_page_not_found_reason_bad_url__v(
+      label(),
+      active(true),
+      default_value('The URL is incorrect'),
+      system_managed(true)
+   ),
+   Message fpv_page_not_found_reason_not_exist__v(
+      label(),
+      active(true),
+      default_value('The page does not exist in this Vault'),
+      system_managed(true)
+   ),
+   Message fpv_page_not_found_reason_permission__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view this page'),
+      system_managed(true)
+   ),
+   Message fpv_page_not_found_reason_publishing__v(
+      label(),
+      active(true),
+      default_value('The submission is actively publishing and the published output has changed'),
+      system_managed(true)
+   ),
+   Message fpv_page_not_found_reason_removed__v(
+      label(),
+      active(true),
+      default_value('The submission is removed from Submissions Archive'),
+      system_managed(true)
+   ),
+   Message fpv_page_not_found_title__v(
+      label(),
+      active(true),
+      default_value('Page Not Found'),
+      system_managed(true)
+   ),
+   Message fpv_viewer_limit_message__v(
+      label(),
+      active(true),
+      default_value('Launch Folder path from a subsection'),
+      system_managed(true)
+   ),
+   Message fpv_viewer_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Viewer Limit Reached'),
+      system_managed(true)
+   ),
+   Message galenic_form__v(
+      label(),
+      active(true),
+      default_value('Galenic Form'),
+      system_managed(true)
+   ),
+   Message generating_viewable_rendition__v(
+      label(),
+      active(true),
+      default_value('Generating Viewable Rendition'),
+      system_managed(true)
+   ),
+   Message group_title__v(
+      label(),
+      active(true),
+      default_value('Group Title'),
+      system_managed(true)
+   ),
+   Message grouped_submission__v(
+      label(),
+      active(true),
+      default_value('Grouped Submission'),
+      system_managed(true)
+   ),
+   Message hide_application_level__v(
+      label(),
+      active(true),
+      default_value('Hide Application Level'),
+      system_managed(true)
+   ),
+   Message historical_lifecycle_full_help_text__v(
+      label(),
+      active(true),
+      default_value('Show Full Lifecycle'),
+      system_managed(true)
+   ),
+   Message historical_lifecycle_partial_help_text__v(
+      label(),
+      active(true),
+      default_value('Show Partial Lifecycle'),
+      system_managed(true)
+   ),
+   Message historical_lifecycle_title__v(
+      label(),
+      active(true),
+      default_value('Historical Lifecycle of Document'),
+      system_managed(true)
+   ),
+   Message hovercard_app_ref_label__v(
+      label(),
+      active(true),
+      default_value('Application Reference'),
+      system_managed(true)
+   ),
+   Message hovercard_no_contact_label__v(
+      label(),
+      active(true),
+      default_value('No Contacts found for this Submission.'),
+      system_managed(true)
+   ),
+   Message hovercard_no_permission_label__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view Submission Contacts.'),
+      system_managed(true)
+   ),
+   Message hovercard_sequence_number_label__v(
+      label(),
+      active(true),
+      default_value('Sequence Number'),
+      system_managed(true)
+   ),
+   Message hovercard_sub_type_label__v(
+      label(),
+      active(true),
+      default_value('Submission Type'),
+      system_managed(true)
+   ),
+   Message hovercard_title_label__v(
+      label(),
+      active(true),
+      default_value('Title'),
+      system_managed(true)
+   ),
+   Message id__v(
+      label(),
+      active(true),
+      default_value('ID'),
+      system_managed(true)
+   ),
+   Message indication__v(
+      label(),
+      active(true),
+      default_value('Indication'),
+      system_managed(true)
+   ),
+   Message issue_date__v(
+      label(),
+      active(true),
+      default_value('Issue Date'),
+      system_managed(true)
+   ),
+   Message job_id_and_file_name_missing__v(
+      label(),
+      active(true),
+      default_value('jobId and fileName must be provided'),
+      system_managed(true)
+   ),
+   Message keyword_hovercard_cs_help_text__v(
+      label(),
+      active(true),
+      default_value('For Clinical Study, the Keyword Type Definition description is "study id_study title"'),
+      system_managed(true)
+   ),
+   Message keyword_hovercard_info_label__v(
+      label(),
+      active(true),
+      default_value('Keyword Information'),
+      system_managed(true)
+   ),
+   Message keyword_hovercard_ncs_help_text__v(
+      label(),
+      active(true),
+      default_value('For Nonclinical Study, the Keyword Type Definition description is "study id_study title"'),
+      system_managed(true)
+   ),
+   Message keyword_hovercard_no_info_msg__v(
+      label(),
+      active(true),
+      default_value('Application eCTD Keyword not found. Review prior submissions to ensure the correct status is set.'),
+      system_managed(true)
+   ),
+   Message language__v(
+      label(),
+      active(true),
+      default_value('Language'),
+      system_managed(true)
+   ),
+   Message manufactured_product_form__v(
+      label(),
+      active(true),
+      default_value('XML Manufactured Product Form'),
+      system_managed(true)
+   ),
+   Message manufacturer__v(
+      label(),
+      active(true),
+      default_value('Manufacturer'),
+      system_managed(true)
+   ),
+   Message material_id__v(
+      label(),
+      active(true),
+      default_value('Material Id'),
+      system_managed(true)
+   ),
+   Message media_type__v(
+      label(),
+      active(true),
+      default_value('Media Type'),
+      system_managed(true)
+   ),
+   Message modified_file__v(
+      label(),
+      active(true),
+      default_value('Modified File'),
+      system_managed(true)
+   ),
+   Message more_submissions_on_hovercard__v(
+      label(),
+      active(true),
+      default_value('+ ${0} more'),
+      system_managed(true)
+   ),
+   Message no_application_selected__v(
+      label(),
+      active(true),
+      default_value('No Application Selected'),
+      system_managed(true)
+   ),
+   Message no_notes_dialog_message__v(
+      label(),
+      active(true),
+      default_value('There are no notes on this document version.'),
+      system_managed(true)
+   ),
+   Message no_notes_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Download Notes'),
+      system_managed(true)
+   ),
+   Message no_title__v(
+      label(),
+      active(true),
+      default_value('No Title'),
+      system_managed(true)
+   ),
+   Message nonclinical_study__v(
+      label(),
+      active(true),
+      default_value('Nonclinical Study'),
+      system_managed(true)
+   ),
+   Message open_content_plan__v(
+      label(),
+      active(true),
+      default_value('Open Content Plan'),
+      system_managed(true)
+   ),
+   Message open_content_plan_item__v(
+      label(),
+      active(true),
+      default_value('Open Content Plan Item'),
+      system_managed(true)
+   ),
+   Message open_source_document__v(
+      label(),
+      active(true),
+      default_value('Open Source Document'),
+      system_managed(true)
+   ),
+   Message operation__v(
+      label(),
+      active(true),
+      default_value('Operation'),
+      system_managed(true)
+   ),
+   Message orphaned_suspended_context_of_uses_label__v(
+      label(),
+      active(true),
+      default_value('Orphaned Suspended Context of Uses'),
+      system_managed(true)
+   ),
+   Message permalink_copied_error__v(
+      label(),
+      active(true),
+      default_value('Error to generate permalink'),
+      system_managed(true)
+   ),
+   Message permalink_copied_successfully__v(
+      label(),
+      active(true),
+      default_value('Link Copied'),
+      system_managed(true)
+   ),
+   Message permission_denied_view_record__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view this record'),
+      system_managed(true)
+   ),
+   Message pm_audience_type__v(
+      label(),
+      active(true),
+      default_value('Promotional Material Audience Type'),
+      system_managed(true)
+   ),
+   Message pm_type__v(
+      label(),
+      active(true),
+      default_value('Promotional Material Type'),
+      system_managed(true)
+   ),
+   Message primary_submission__v(
+      label(),
+      active(true),
+      default_value('Primary'),
+      system_managed(true)
+   ),
+   Message promotional_material_doc_type__v(
+      label(),
+      active(true),
+      default_value('Promotional Material Document Type'),
+      system_managed(true)
+   ),
+   Message regional_document_type__v(
+      label(),
+      active(true),
+      default_value('Regional Document Type'),
+      system_managed(true)
+   ),
+   Message regulatory_objective__v(
+      label(),
+      active(true),
+      default_value('Regulatory Objective'),
+      system_managed(true)
+   ),
+   Message regulatory_objective_plural__v(
+      label(),
+      active(true),
+      default_value('Regulatory Objectives'),
+      system_managed(true)
+   ),
+   Message rendition_unsupported_error_msg__v(
+      label(),
+      active(true),
+      default_value('Vault could not generate a viewable rendition for the document because the source file is an unsupported file type.'),
+      system_managed(true)
+   ),
+   Message sa_viewer_esi_warning__v(
+      label(),
+      active(true),
+      default_value('Current view is still being calculated to determine empty sections. Some viewing inconsistencies may exist'),
+      system_managed(true)
+   ),
+   Message sa_viewer_rename_view_dialog_help_text__v(
+      label(),
+      active(true),
+      default_value('Update the Name, Description, and/or Icon for the current Submissions Archive View. This will not save any viewer settings that were changed.'),
+      system_managed(true)
+   ),
+   Message sa_viewer_rename_view_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Rename Submissions Archive View'),
+      system_managed(true)
+   ),
+   Message sa_viewer_saved_views_dialog_help_text__v(
+      label(),
+      active(true),
+      default_value('The custom view will include the current filters, columns, and settings.'),
+      system_managed(true)
+   ),
+   Message sa_viewer_saved_views_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Save Submissions Archive View'),
+      system_managed(true)
+   ),
+   Message sa_viewer_share_view_dialog_help_text__v(
+      label(),
+      active(true),
+      default_value('Select users and groups with which to share this view.'),
+      system_managed(true)
+   ),
+   Message sa_viewer_share_view_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Share Submissions Archive View'),
+      system_managed(true)
+   ),
+   Message sa_viewer_submission_grouping__v(
+      label(),
+      active(true),
+      default_value('Submission'),
+      system_managed(true)
+   ),
+   Message sa_viewer_submission_metadata_grouping__v(
+      label(),
+      active(true),
+      default_value('Archive Metadata'),
+      system_managed(true)
+   ),
+   Message sa_viewer_update_manager_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Submissions Archive Views'),
+      system_managed(true)
+   ),
+   Message save_view_as_button_label__v(
+      label(),
+      active(true),
+      default_value('Save View As'),
+      system_managed(true)
+   ),
+   Message save_view_limit_reached__v(
+      label(),
+      active(true),
+      default_value('You have reached the limit for the number of views that you can create. Please delete any unused views and try again.'),
+      system_managed(true)
+   ),
+   Message save_view_limit_reached_title__v(
+      label(),
+      active(true),
+      default_value('View Creation Limit Reached'),
+      system_managed(true)
+   ),
+   Message section_name_component__v(
+      label(),
+      active(true),
+      default_value('Component'),
+      system_managed(true)
+   ),
+   Message section_name_container__v(
+      label(),
+      active(true),
+      default_value('Container'),
+      system_managed(true)
+   ),
+   Message section_name_descriptor__v(
+      label(),
+      active(true),
+      default_value('Descriptor'),
+      system_managed(true)
+   ),
+   Message section_name_dosage__v(
+      label(),
+      active(true),
+      default_value('Dosage'),
+      system_managed(true)
+   ),
+   Message section_name_drug_product__v(
+      label(),
+      active(true),
+      default_value('Drug Product'),
+      system_managed(true)
+   ),
+   Message section_name_drug_substance__v(
+      label(),
+      active(true),
+      default_value('Drug Substance'),
+      system_managed(true)
+   ),
+   Message section_name_facility__v(
+      label(),
+      active(true),
+      default_value('Facility'),
+      system_managed(true)
+   ),
+   Message section_name_group_title__v(
+      label(),
+      active(true),
+      default_value('Group Title'),
+      system_managed(true)
+   ),
+   Message see_more_regulatory_objectives__v(
+      label(),
+      active(true),
+      default_value('See more Regulatory Objectives'),
+      system_managed(true)
+   ),
+   Message select_lifecycle_states__v(
+      label(),
+      active(true),
+      default_value('Select Lifecycle State(s)'),
+      system_managed(true)
+   ),
+   Message select_regulatory_objectives__v(
+      label(),
+      active(true),
+      default_value('Select Regulatory Objective(s)'),
+      system_managed(true)
+   ),
+   Message select_submission__v(
+      label(),
+      active(true),
+      default_value('Select Submission'),
+      system_managed(true)
+   ),
+   Message select_submission_related_object__v(
+      label(),
+      active(true),
+      default_value('Select Submission Related Object'),
+      system_managed(true)
+   ),
+   Message select_submission_related_object_record__v(
+      label(),
+      active(true),
+      default_value('Select Submission Related Object Record'),
+      system_managed(true)
+   ),
+   Message sequence_id__v(
+      label(),
+      active(true),
+      default_value('Sequence ID'),
+      system_managed(true)
+   ),
+   Message sharing_settings_action__v(
+      label(),
+      active(true),
+      default_value('Sharing Settings'),
+      system_managed(true)
+   ),
+   Message show_application_level__v(
+      label(),
+      active(true),
+      default_value('Show Application Level'),
+      system_managed(true)
+   ),
+   Message show_more_label__v(
+      label(),
+      active(true),
+      default_value('Show More'),
+      system_managed(true)
+   ),
+   Message sort_by_default_doc__v(
+      label(),
+      active(true),
+      default_value('Sort by Default'),
+      system_managed(true)
+   ),
+   Message sort_doc__v(
+      label(),
+      active(true),
+      default_value('Sort Descendants A-Z'),
+      system_managed(true)
+   ),
+   Message sort_header__v(
+      label(),
+      active(true),
+      default_value('SORT'),
+      system_managed(true)
+   ),
+   Message source_file__v(
+      label(),
+      active(true),
+      default_value('Source File'),
+      system_managed(true)
+   ),
+   Message stale_document_metadata_message__v(
+      label(),
+      active(true),
+      default_value('Refresh the browser for the latest document changes.'),
+      system_managed(true)
+   ),
+   Message strength__v(
+      label(),
+      active(true),
+      default_value('XML Strength'),
+      system_managed(true)
+   ),
+   Message study_id__v(
+      label(),
+      active(true),
+      default_value('Study ID'),
+      system_managed(true)
+   ),
+   Message submission_ids_reach_limit__v(
+      label(),
+      active(true),
+      default_value('Number of submissions selected (${submissionsCount}) exceeds the URL length limit (${urlLengthLimit} chars)'),
+      system_managed(true)
+   ),
+   Message submission_metadata_fetch_error_warning__v(
+      label(),
+      active(true),
+      default_value('Refresh the browser to see the document metadata updates.'),
+      system_managed(true)
+   ),
+   Message submissions__v(
+      label(),
+      active(true),
+      default_value('Submissions'),
+      system_managed(true)
+   ),
+   Message submissions_archive_content_section__v(
+      label(),
+      active(true),
+      default_value('Folder Path'),
+      system_managed(true)
+   ),
+   Message submissions_archive_viewer_title__v(
+      label(),
+      active(true),
+      default_value('Submissions Archive Viewer'),
+      system_managed(true)
+   ),
+   Message title__v(
+      label(),
+      active(true),
+      default_value('Title'),
+      system_managed(true)
+   ),
+   Message too_many_results__v(
+      label(),
+      active(true),
+      default_value('Too many results, only the first ${0} are displayed. More specific filtering criteria must be applied.'),
+      system_managed(true)
+   ),
+   Message too_many_results_back_end_help_text__v(
+      label(),
+      active(true),
+      default_value('There are too many records for the system to process. Filter the table to see more.'),
+      system_managed(true)
+   ),
+   Message too_many_results_back_end_text__v(
+      label(),
+      active(true),
+      default_value('Too many records to process'),
+      system_managed(true)
+   ),
+   Message too_many_results_help_text__v(
+      label(),
+      active(true),
+      default_value('There are too many results to display. Filter the table to see more.'),
+      system_managed(true)
+   ),
+   Message too_many_results_row_text__v(
+      label(),
+      active(true),
+      default_value('Too many results'),
+      system_managed(true)
+   ),
+   Message too_many_results_with_number_row_text__v(
+      label(),
+      active(true),
+      default_value('There are too many results to display with max (${maxRowLimit}). Filter the table to see more.'),
+      system_managed(true)
+   ),
+   Message truncate_cell_text_label__v(
+      label(),
+      active(true),
+      default_value('Truncate Cell Text'),
+      system_managed(true)
+   ),
+   Message type__v(
+      label(),
+      active(true),
+      default_value('Type'),
+      system_managed(true)
+   ),
+   Message unlicensed_sa_access_error_message__v(
+      label(),
+      active(true),
+      default_value('You are not currently licensed for the Submissions Archive application. Please contact your System Administrator.'),
+      system_managed(true)
+   ),
+   Message unlicensed_sa_access_error_page_title__v(
+      label(),
+      active(true),
+      default_value('Access Denied'),
+      system_managed(true)
+   ),
+   Message vault_request_error_label__v(
+      label(),
+      active(true),
+      default_value('Vault encountered an issue loading the request. Contact Veeva Support.'),
+      system_managed(true)
+   ),
+   Message view_header__v(
+      label(),
+      active(true),
+      default_value('VIEW'),
+      system_managed(true)
+   ),
+   Message viewable_rendition__v(
+      label(),
+      active(true),
+      default_value('Viewable Rendition'),
+      system_managed(true)
+   ),
+   Message wrap_cell_text_label__v(
+      label(),
+      active(true),
+      default_value('Wrap Cell Text'),
+      system_managed(true)
+   ),
+   Message xlink_href__v(
+      label(),
+      active(true),
+      default_value('Xlink Href'),
+      system_managed(true)
+   ),
+   Message xlink_type__v(
+      label(),
+      active(true),
+      default_value('Xlink Type'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,36 @@
+RECREATE Picklist spor_status__v (
+   label('SPOR Status'),
+   active(true),
+   Picklistentry draft__v(
+      value('DRAFT'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry current__v(
+      value('CURRENT'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry non_current__v(
+      value('NON_CURRENT'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry provisional__v(
+      value('PROVISIONAL'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry nullified__v(
+      value('NULLIFIED'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry under_consultation__v(
+      value('UNDER_CONSULTATION'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

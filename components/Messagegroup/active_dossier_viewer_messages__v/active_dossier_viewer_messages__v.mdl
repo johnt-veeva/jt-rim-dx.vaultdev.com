@@ -1,0 +1,16 @@
+RECREATE Messagegroup active_dossier_viewer_messages__v (
+   label('RIM Active Dossier Viewer Message'),
+   active(true),
+   Message limit_reached_warning_message__v(
+      label(),
+      active(true),
+      default_value('Limit reached. Only the first ${count} records are displayed.'),
+      system_managed(true)
+   ),
+   Message limit_reached_warning_title__v(
+      label(),
+      active(true),
+      default_value('Warning'),
+      system_managed(true)
+   )
+);

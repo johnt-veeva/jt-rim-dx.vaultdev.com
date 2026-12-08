@@ -1,0 +1,10 @@
+RECREATE Dashboard content_plan_status_dashboard_for_a_s__c (
+   active(true),
+   label('Content Plan Status Dashboard for a Submission'),
+   description('Shows content plan status and progress for a submission'),
+   editors('Group.business_administrators__v'),
+   viewers('Group.all_internal_users__v'),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

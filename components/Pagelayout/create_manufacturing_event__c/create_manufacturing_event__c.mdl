@@ -1,0 +1,8 @@
+RECREATE Pagelayout create_manufacturing_event__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(true),
+   label('Create (Manufacturing)'),
+   page_markup(@page_markup.xml)
+);

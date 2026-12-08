@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="in" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.edl_item__v.object_type__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Base Content Plan Item</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Clinical (Module 5)</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Device Submission Plan Item</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Nonclinical (Module 4)</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Other</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Quality (Module 3)</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Regional (Module 1)</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Summary (Module 2)</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleUserAction.rim_v.openPubDocUserAction" />
+    </actions>
+</rule>

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation udi_submission_lif_udi_submission_dat__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.udi_submission_lifecycle_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.failed_to_generate_state__c'),
+   state_type('Lifecyclestatetype.udi_submission_data_failed_to_generate__v')
+);

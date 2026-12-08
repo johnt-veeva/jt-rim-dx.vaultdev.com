@@ -1,0 +1,52 @@
+RECREATE Integrationrule rim_product_clinical_study__v (
+   label('02 RIM Product Clinical Study Integration Rule'),
+   active(true),
+   connection('rim_to_clinical_connection__v'),
+   integration_point('prod_study_inbound_integration_point__v'),
+   primary_query_object('study_product__v'),
+   Fieldrule clinical_study__v(
+      label('Product Clinical Study Study'),
+      active(true),
+      query_object('study_product__v'),
+      query_field('study__vr.global_id__sys'),
+      target_object('Object.product_clinical_study__rim'),
+      target_object_field('Field.clinical_study__rim'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   ),
+   Fieldrule product__v(
+      label('Product Clinical Study Product'),
+      active(true),
+      query_object('study_product__v'),
+      query_field('product__vr.link__sys'),
+      target_object('Object.product_clinical_study__rim'),
+      target_object_field('Field.product__rim'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   ),
+   Fieldrule product_clinical_study_link__v(
+      label('Product Clinical Study Link'),
+      active(true),
+      query_object('study_product__v'),
+      query_field('global_id__sys'),
+      target_object('Object.product_clinical_study__rim'),
+      target_object_field('Field.link__sys'),
+      target_docfield(),
+      reference_lookup_type(),
+      reference_lookup(),
+      field_default(),
+      query_field_select(),
+      query_field_type(),
+      target_field_lookup()
+   )
+);

@@ -1,0 +1,36 @@
+RECREATE Picklist active_dossier_reason_for_change__v (
+   label('Active Dossier Update Reason'),
+   active(true),
+   Picklistentry status_changes__v(
+      value('Status Changes'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry incorrect_document_metadata__v(
+      value('Incorrect Document Metadata'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry incorrect_relationships_metadata__v(
+      value('Incorrect Relationships Metadata'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry incorrect_document_type__v(
+      value('Incorrect Document Type'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry missing_registration_data__v(
+      value('Missing Registration Data'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry date_changes__v(
+      value('Date Changes'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

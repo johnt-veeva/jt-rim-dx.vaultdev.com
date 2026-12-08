@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="submission_ready__v" label="Change State to Submission Ready" publicKey="submission_ready__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

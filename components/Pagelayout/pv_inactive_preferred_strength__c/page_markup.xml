@@ -1,0 +1,41 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.product_detail_inactive_ingredient__rim.inactive_ingredient_preferred_value__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="inactive_ingredient__rim" />
+            <vault:field reference="product_detail__rim" />
+            <vault:field reference="pharmaceutical_product_name__rim" />
+            <vault:field reference="preferred_term__v" />
+            <vault:field reference="role__v" />
+            <vault:field reference="composition_grouping_description__v" />
+            <vault:field reference="origin_of_the_substance__v" />
+            <vault:field reference="concentration_type__v" />
+            <vault:field reference="inactive_ingredient_alias__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Concentration Strength" name="concentration_strength__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="concentration_strength_lower_range_value__rim" />
+            <vault:field reference="concentration_strength_lower_range_unit__rim" />
+            <vault:field reference="concentration_strength_upper_range_value__rim" />
+            <vault:field reference="concentration_strength_upper_range_unit__rim" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Presentation Strength" name="presentation_strength__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="presentation_strength_lower_range_value__rim" />
+            <vault:field reference="presentation_strength_lower_range_unit__rim" />
+            <vault:field reference="presentation_strength_upper_range_value__rim" />
+            <vault:field reference="presentation_strength_upper_range_unit__rim" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

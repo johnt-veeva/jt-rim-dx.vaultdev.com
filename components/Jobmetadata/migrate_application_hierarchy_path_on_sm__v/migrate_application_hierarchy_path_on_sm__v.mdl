@@ -1,0 +1,14 @@
+RECREATE Jobmetadata migrate_application_hierarchy_path_on_sm__v (
+   label('Migrate application hierarchy path on submission metadata'),
+   active(true),
+   chunk_size(10),
+   continue_on_error(true),
+   description('This job migrates the application hierarchy path. This is a new field calculated from other fields on the corresponding submission metadata record.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionsarchive.jobs.MigrateAppHierarchyPathOnSMJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

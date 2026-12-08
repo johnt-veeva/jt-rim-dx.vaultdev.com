@@ -1,0 +1,8 @@
+RECREATE Objectaction regulatory_objective__rim.bulk_submit_fhir_messages__c (
+   label('Bulk Submit FHIR Messages'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.idmp.pms.submission.action.BulkSubmitFhirMessagesRecordAction'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate idmp_element_generation_results__v (
+   label('IDMP Element Generation Results'),
+   active(true),
+   description('Results message for IDMP Elements generation'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('IDMP Elements Generation Results'),
+   notification('<p>The ${actionLabel} action for ${idmpProductDataSubmission}   has been completed.</p> <p>Details: <ul> <li> <a href="${idmpResults}">IDMP Elements Generation Result</a></li> </ul></p>'),
+   email_body('<p>The ${actionLabel} action for ${idmpProductDataSubmission} has been completed.</p> <p>Details: <ul> <li> <a href="${idmpResults}">IDMP Elements Generation Result</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,88 @@
+RECREATE Messagegroup cp_readiness_messages__v (
+   label('CP Readiness Message'),
+   active(true),
+   Message no_readiness_issues_found__v(
+      label(),
+      active(true),
+      default_value('No readiness issues found in the specified scope.'),
+      system_managed(true)
+   ),
+   Message no_report_exists__v(
+      label(),
+      active(true),
+      default_value('No readiness results are available for this ${contentPlanObjLabel}. Ask for a readiness check to be run, then request the results again.'),
+      system_managed(true)
+   ),
+   Message severity_critical__v(
+      label(),
+      active(true),
+      default_value('Critical'),
+      system_managed(true)
+   ),
+   Message severity_error__v(
+      label(),
+      active(true),
+      default_value('Error'),
+      system_managed(true)
+   ),
+   Message severity_warning__v(
+      label(),
+      active(true),
+      default_value('Warning'),
+      system_managed(true)
+   ),
+   Message stage_independent__v(
+      label(),
+      active(true),
+      default_value('Independent'),
+      system_managed(true)
+   ),
+   Message stage_match__v(
+      label(),
+      active(true),
+      default_value('Match'),
+      system_managed(true)
+   ),
+   Message stage_populate__v(
+      label(),
+      active(true),
+      default_value('Populate'),
+      system_managed(true)
+   ),
+   Message stage_validate__v(
+      label(),
+      active(true),
+      default_value('Validate'),
+      system_managed(true)
+   ),
+   Message verdict_not_ready__v(
+      label(),
+      active(true),
+      default_value('Not ready'),
+      system_managed(true)
+   ),
+   Message verdict_ready__v(
+      label(),
+      active(true),
+      default_value('Ready'),
+      system_managed(true)
+   ),
+   Message verdict_review_recommended__v(
+      label(),
+      active(true),
+      default_value('Review recommended'),
+      system_managed(true)
+   ),
+   Message withheld_findings_warning__v(
+      label(),
+      active(true),
+      default_value('Some findings are on records you cannot read, so they have been withheld from this result. The readiness status shown reflects those hidden findings as well as the ones listed here. Ask your administrator if you need access to review them.'),
+      system_managed(true)
+   ),
+   Message withheld_findings_warning_short__v(
+      label(),
+      active(true),
+      default_value('Some findings are on records you cannot read, so they have been withheld from this result. Ask your administrator if you need access to review them.'),
+      system_managed(true)
+   )
+);

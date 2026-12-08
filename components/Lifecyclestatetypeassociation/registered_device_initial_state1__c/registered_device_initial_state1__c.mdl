@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation registered_device_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.registered_device_identifier_lifecycle_l__c'),
+   object_lifecycle_state('Objectlifecyclestate.planned_state__c'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

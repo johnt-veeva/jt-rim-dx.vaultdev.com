@@ -1,0 +1,185 @@
+RECREATE Objecttype registered_inactive_ingredient__rim.base__v (
+   label('Base Registered Inactive Ingredient'),
+   label_plural('Base Registered Inactive Ingredients'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield application__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_lower_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_lower_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_upper_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_upper_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield confidentiality_indicator__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield effective_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inactive_ingredient__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield inactive_ingredient_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inactive_ingredient_strength__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturer_name__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_authorisation_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_site_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_site_role_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_site_role_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_lower_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_lower_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_upper_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_upper_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reg_autoname_calculation__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registered_site_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield regulatory_objective__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_manufacturer__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield site_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield site_registration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_idmp__v(
+      source('standard'),
+      required(false)
+   )
+);

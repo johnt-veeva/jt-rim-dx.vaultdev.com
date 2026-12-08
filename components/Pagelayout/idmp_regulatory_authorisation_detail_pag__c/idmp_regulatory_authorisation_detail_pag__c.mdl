@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_regulatory_authorisation_detail_pag__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP Regulatory Authorisation Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

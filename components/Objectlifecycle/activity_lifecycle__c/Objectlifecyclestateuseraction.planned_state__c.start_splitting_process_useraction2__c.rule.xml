@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.activity__rim.start_splitting_process__c">
+            <lcActionLabelXmlIdentifier>Start Splitting Process</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

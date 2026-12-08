@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.regulatory_objective__rim.create_registrations__c">
+            <lcActionLabelXmlIdentifier>Create Registrations</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

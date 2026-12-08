@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate extract_app_relationships_complete__v (
+   label('Extract App Relationships Complete'),
+   active(true),
+   description('Message template for successful extract of Application Relationships in RIM Maintenance'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Application Relationships Extract has completed.'),
+   notification('<p>Extract of Application Relationships has completed:</p>
+<p>${Custom.appRelExtractLink}</p>
+<p><p>Applications extracted: ${Custom.appRelExtractSelection}</p></p>'),
+   email_body('<p>Extract of Application Relationships has completed:</p>
+<p>${Custom.appRelExtractLink}</p>
+<p><p>Applications extracted: ${Custom.appRelExtractSelection}</p></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

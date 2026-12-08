@@ -1,0 +1,34 @@
+RECREATE Rimeventchangedetail device_indications_for_use_details__v (
+   label('Device Indications for Use Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Regulatory Text records with the Device Indications for Use object type.'),
+   detail_object('Object.event_regulatory_text__v'),
+   detail_object_type('Objecttype.event_regulatory_text__v.device_indications_for_use__v'),
+   Rimeventchangedetailfield product__v(
+      label('Product'),
+      active(true),
+      detail_field('Field.product__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_regulatory_text__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield product_variant__v(
+      label('Product Variant'),
+      active(true),
+      detail_field('Field.product_variant__v'),
+      detail_field_is_required(),
+      detail_field_order(2),
+      detail_object('Object.event_regulatory_text__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield regulatory_text__v(
+      label('Regulatory Text'),
+      active(true),
+      detail_field('Field.regulatory_text__v'),
+      detail_field_is_required(true),
+      detail_field_order(3),
+      detail_object('Object.event_regulatory_text__v'),
+      detail_suppress_special_records()
+   )
+);

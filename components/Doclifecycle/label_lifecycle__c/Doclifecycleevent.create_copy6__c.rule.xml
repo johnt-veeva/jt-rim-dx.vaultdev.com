@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <expression operator="isNotBlank">
+            <expression operator="field" type="string">
+                <value>Document.medicinal_product__v</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.level_2_acknowledgement_received__v</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.level_2_acknowledgement_result__v</docAttr>
+            </action>
+        </actions>
+    </rule>
+</rules>

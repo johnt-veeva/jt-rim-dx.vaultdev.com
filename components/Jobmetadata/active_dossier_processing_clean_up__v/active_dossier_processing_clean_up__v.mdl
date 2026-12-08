@@ -1,0 +1,13 @@
+RECREATE Jobmetadata active_dossier_processing_clean_up__v (
+   label('Active Dossier Processing Clean-up'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Delete old active dossier processing and active dossier processing issues records.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.activedossier.task.result.ActiveDossierProcessingCleanUpJob'),
+   queue(),
+   single_instance_states('queued',
+      'running'),
+   timeout_duration()
+);

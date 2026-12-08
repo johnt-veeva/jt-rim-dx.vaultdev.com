@@ -1,0 +1,266 @@
+RECREATE Picklist group__v (
+   label('Group'),
+   active(true),
+   Picklistentry file_checks__v(
+      value('File Checks'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry general__v(
+      value('General'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry m1__v(
+      value('M1'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry pdf__v(
+      value('PDF'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry schema_error__v(
+      value('Schema Error'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry stf__v(
+      value('Study Tagging File'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry ich_dtd__v(
+      value('ICH DTD'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry ich_stylesheet__v(
+      value('ICH Stylesheet'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry m1_dtd__v(
+      value('M1 DTD'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry m1_leaf_mod_file__v(
+      value('M1 Leaf MOD File'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry m1_envelope_mod__v(
+      value('M1 Envelope MOD'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry m1_stylesheet__v(
+      value('M1 Stylesheet'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry index_xml__v(
+      value('Index XML'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry index_md5__v(
+      value('Index MD5'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry regional_xml__v(
+      value('Regional XML'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry structure__v(
+      value('Submission Structure'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry leaf_attributes__v(
+      value('Leaf Attributes'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry ich_attributes__v(
+      value('ICH Attributes'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry node_extensions__v(
+      value('Node Extensions'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry sequence_number__v(
+      value('Sequence Number'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry envelope__v(
+      value('Envelope'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry files_folders__v(
+      value('Files/Folders'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry ich_backbone__v(
+      value('ICH Backbone'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry xml_analysis__v(
+      value('XML Analysis'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry toc__v(
+      value('Table of Contents'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry message_header__v(
+      value('Message Header'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry submission_unit__v(
+      value('Submission Unit'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry priority_number__v(
+      value('Priority Number'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry context_of_use__v(
+      value('Context of Use'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry related_context_of_use__v(
+      value('Related Context of Use'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry document_reference__v(
+      value('Document Reference'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry keywords__v(
+      value('Keywords'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry submission__v(
+      value('Submission'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry review__v(
+      value('Review'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry manufactured_product__v(
+      value('Manufactured Product'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry ingredient_substance__v(
+      value('Ingredient Substance'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry applicant__v(
+      value('Applicant'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry application__v(
+      value('Application'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry product_category__v(
+      value('Product Category'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry application_reference__v(
+      value('Application Reference'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry document__v(
+      value('Document'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry keyword_definition__v(
+      value('Keyword Definition'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry category_event__v(
+      value('Category Event'),
+      order(42),
+      active(true)
+   ),
+   Picklistentry xml_message__v(
+      value('XML Message'),
+      order(43),
+      active(true)
+   ),
+   Picklistentry contact_party__v(
+      value('Contact Party'),
+      order(44),
+      active(true)
+   ),
+   Picklistentry submission_package__v(
+      value('Submission Package'),
+      order(45),
+      active(true)
+   ),
+   Picklistentry study_data__v(
+      value('Study Data'),
+      order(46),
+      active(true)
+   ),
+   Picklistentry promotional_material_submission__v(
+      value('Promotional Material Submission'),
+      order(47),
+      active(true)
+   ),
+   Picklistentry mode__v(
+      value('Mode'),
+      order(48),
+      active(true)
+   ),
+   Picklistentry submission_group__v(
+      value('Submission Group'),
+      order(49),
+      active(true)
+   ),
+   Picklistentry review_procedure__v(
+      value('Review Procedure'),
+      order(50),
+      active(true)
+   ),
+   Picklistentry territorial_governing_authority__v(
+      value('Territorial Governing Authority'),
+      order(51),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

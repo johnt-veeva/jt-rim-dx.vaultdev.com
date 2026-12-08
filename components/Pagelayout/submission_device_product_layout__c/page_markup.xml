@@ -1,0 +1,33 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.submission_pharmaceutical_product__rim.device_product__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="application_source__v" />
+            <vault:field reference="submission__rim" />
+            <vault:field reference="pharmaceutical_product__rim" />
+            <vault:field reference="product_detail__rim" />
+            <vault:field reference="risk_class__v" />
+            <vault:field reference="manufacturer__rim" />
+            <vault:field reference="manufacturing_site_role__v" />
+            <vault:field reference="use_for_content_planning__rim" />
+            <vault:field reference="use_for_udi__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Co-Packaged or Integral Device Details" name="copackaged_or_integral_device_details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="copackaged_or_integral_device__v" />
+            <vault:field reference="device_drug_product__v" />
+            <vault:field reference="device_drug_product_variant__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="application__v" />
+            <vault:field reference="site_product_type__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,12 @@
+RECREATE Tab containers__c (
+   active(true),
+   all_view_label('All Containers'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Containers'),
+   my_view_label('My Containers'),
+   object('container__rim'),
+   order(3800),
+   parent(),
+   recent_view_label('Recent Containers')
+);

@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_pm_compliance_package_in__v (
+   label('RIM to PromoMats Compliance Package Inbound'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Process Compliance Package inbound messages'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionspublishing.rimpromomats.jobs.CompliancePackageInboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

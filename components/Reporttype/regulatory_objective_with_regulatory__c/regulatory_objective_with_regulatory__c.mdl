@@ -1,0 +1,9 @@
+RECREATE Reporttype regulatory_objective_with_regulatory__c (
+   label('Regulatory Objective with Regulatory Objective Product'),
+   active(true),
+   description('Regulatory Objective with Regulatory Objective Products (Child)'),
+   primary_object('regulatory_objective__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

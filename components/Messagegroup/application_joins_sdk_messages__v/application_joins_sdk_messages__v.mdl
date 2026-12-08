@@ -1,0 +1,124 @@
+RECREATE Messagegroup application_joins_sdk_messages__v (
+   label('Application Join SDK Message'),
+   active(true),
+   Message application_join_prevent_deletion__v(
+      label(),
+      active(true),
+      default_value('One or more ${pluralSubmissionObjectName} prevent this record from being deleted.'),
+      system_managed(true)
+   ),
+   Message application_join_prevent_update__v(
+      label(),
+      active(true),
+      default_value('One or more ${pluralSubmissionObjectName} prevent this record from being updated. Please create a new record with the updated details.'),
+      system_managed(true)
+   ),
+   Message cannot_modify_application_source_field__v(
+      label(),
+      active(true),
+      default_value('You cannot edit a field that is controlled by the Application Source. Select the correct Application Source instead.'),
+      system_managed(true)
+   ),
+   Message cannot_save_dependent_record__v(
+      label(),
+      active(true),
+      default_value('A dependent relationship cannot be successfully saved: ${errorReason}.'),
+      system_managed(true)
+   ),
+   Message cannot_update_application_source_field__v(
+      label(),
+      active(true),
+      default_value('You cannot edit a field that is controlled by the ${sourceObjectLabel} record. Please update the controlling ${sourceObjectLabel} record in the ${appSourceFieldLabel} instead.'),
+      system_managed(true)
+   ),
+   Message duplicate_application_join__v(
+      label(),
+      active(true),
+      default_value('This relationship already exists. No duplicate relationships are allowed.'),
+      system_managed(true)
+   ),
+   Message duplicate_inactive_application_join__v(
+      label(),
+      active(true),
+      default_value('This relationship already exists, but is Inactive. Please activate the record'),
+      system_managed(true)
+   ),
+   Message editable_application_detail_error_fields__v(
+      label(),
+      active(true),
+      default_value('Fields with error: [${fieldList}].'),
+      system_managed(true)
+   ),
+   Message editable_application_detail_update_error__v(
+      label(),
+      active(true),
+      default_value('One or more ${pluralReferencedJoinObjectName} prevent the following fields on this record from being updated. Please refrain from editing these fields or create a new record with the updated details.'),
+      system_managed(true)
+   ),
+   Message missing_application_source_fields__v(
+      label(),
+      active(true),
+      default_value('One or more fields on the Application Source record are not defined on the current Object Type or Object.'),
+      system_managed(true)
+   ),
+   Message no_unique_within_app_field_error__v(
+      label(),
+      active(true),
+      default_value('At least 1 field must be configured as ${uniqueWithinAppLabel} to prevent duplicate relationships. Please contact an administrator to review this configuration.'),
+      system_managed(true)
+   ),
+   Message prevent_change_dependent_record__v(
+      label(),
+      active(true),
+      default_value('You cannot change the ${appSourceFieldLabel} because this record is referenced in the ${relatedFieldLabel} field by one or more ${relatedObjectPluralLabel}.'),
+      system_managed(true)
+   ),
+   Message prevent_change_not_exist__v(
+      label(),
+      active(true),
+      default_value('You cannot change the ${appSourceFieldLabel} because the referenced ${relatedObjectLabel} does not exist. Please add the ${relatedObjectLabel} to the ${objectLabel} and try again.'),
+      system_managed(true)
+   ),
+   Message prevent_change_object_type__v(
+      label(),
+      active(true),
+      default_value('You cannot change the object type for a record controlled by the Application Source. Select the correct Application Source Instead.'),
+      system_managed(true)
+   ),
+   Message prevent_change_special_field__v(
+      label(),
+      active(true),
+      default_value('You cannot change the ${fieldLabel} field because this record is referenced by one or more ${subReferencedObjectPluralLabel} and/or ${roReferencedObjectPluralLabel}. Please create a new ${objectLabel} record instead.'),
+      system_managed(true)
+   ),
+   Message prevent_update_dependent_record__v(
+      label(),
+      active(true),
+      default_value('Unable to change Application Source. This record is referenced by a dependent record.'),
+      system_managed(true)
+   ),
+   Message prevent_update_not_exist__v(
+      label(),
+      active(true),
+      default_value('Unable to change Application Source. The referenced relationship does not exist for the ${objectLabel}.'),
+      system_managed(true)
+   ),
+   Message prevent_update_special_field__v(
+      label(),
+      active(true),
+      default_value('Unable to change ${fieldLabel}. This record is referenced by a dependent record.'),
+      system_managed(true)
+   ),
+   Message submission_join_field_prevent_save__v(
+      label(),
+      active(true),
+      default_value('Unable to save because field ${fieldLabel} cannot be set.'),
+      system_managed(true)
+   ),
+   Message submission_missing_object_type__v(
+      label(),
+      active(true),
+      default_value('Unable to save due to missing object type.'),
+      system_managed(true)
+   )
+);

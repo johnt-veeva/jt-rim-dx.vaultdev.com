@@ -1,0 +1,16 @@
+RECREATE Tab product_details__c (
+   active(true),
+   all_view_label('All Product Variants'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Product Variants'),
+   modal_create_record(false),
+   my_view_label('My Product Variants'),
+   object('product_detail__v'),
+   order(2500),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Product Variants'),
+   related_object_ids('drug_substance__v,excipient__v,packaging__rim')
+);

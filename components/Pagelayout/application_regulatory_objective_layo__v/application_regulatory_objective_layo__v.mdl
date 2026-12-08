@@ -1,0 +1,8 @@
+RECREATE Pagelayout application_regulatory_objective_layo__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Application Regulatory Objective Layout'),
+   page_markup(@page_markup.xml)
+);

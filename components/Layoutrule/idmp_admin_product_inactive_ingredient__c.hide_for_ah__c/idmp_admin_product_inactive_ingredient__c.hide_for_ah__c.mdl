@@ -1,0 +1,15 @@
+RECREATE Layoutrule idmp_admin_product_inactive_ingredient__c.hide_for_ah__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('applicable_product_type__v = ''vet_drug__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(true),
+   label('Hide for AH'),
+   order(100)
+);

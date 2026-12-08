@@ -1,0 +1,10 @@
+RECREATE Dashboard registrations__c (
+   active(true),
+   label('Registrations'),
+   description(),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

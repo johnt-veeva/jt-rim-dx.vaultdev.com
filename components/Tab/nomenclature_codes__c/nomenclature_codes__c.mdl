@@ -1,0 +1,15 @@
+RECREATE Tab nomenclature_codes__c (
+   active(false),
+   all_view_label('All Nomenclature Codes'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Nomenclature Codes'),
+   modal_create_record(false),
+   my_view_label('My Nomenclature Codes'),
+   object('classification__v'),
+   order(2700),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Nomenclature Codes')
+);

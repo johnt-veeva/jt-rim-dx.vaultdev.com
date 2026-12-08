@@ -1,0 +1,34 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.constraint__rim.global_to_local_submission_type__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:control reference="help_content_control__sys" name="cv_definition__c" label="CV Definition">
+                <vault:bind property="content" value="&lt;p&gt;&lt;i&gt;These fields determine the valid market-specific submission type and subtype values for each global type values.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;CV_1 = Global Submission Type&lt;/p&gt;&lt;p&gt;CV_2 = Submission Type (Local)&lt;/p&gt;&lt;p&gt;CV_3 = Global Submission Subtype&lt;/p&gt;&lt;p&gt;CV_4 = Submission Subtype (Local)&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;" />
+                <vault:bind property="contentOnly" value="false" />
+            </vault:control>
+            <vault:field reference="cv_1__rim" />
+            <vault:field reference="cv_2__rim" />
+            <vault:field reference="cv_3__rim" />
+            <vault:field reference="cv_4__rim" />
+            <vault:control reference="help_content_control__sys" name="scope_definition__c" label="Scope Definition">
+                <vault:bind property="content" value="&lt;p&gt;&lt;i&gt;The fields in this column determine the conditions or scope that the defined local submission type and subtype are available for. If a scope field is blank, then the types are available for all values for that field.&lt;/i&gt;&lt;/p&gt;" />
+                <vault:bind property="contentOnly" value="false" />
+            </vault:control>
+            <vault:field reference="region__rim" />
+            <vault:field reference="country__rim" />
+            <vault:field reference="applicable_product_type__v" />
+            <vault:field reference="constraint_scope__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:spacer />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

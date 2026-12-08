@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.country_decision_detail__v.regulatory_objective__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.country_decision_details_lifecycle__c.in_progress_state__c</targetLifecycle>
+            <direction>INBOUND</direction>
+            <relatedRecordCriteriaSection>
+                <relatedRecordCriteriaOperator>exclude</relatedRecordCriteriaOperator>
+                <relatedRecordLifecycleStates>
+                    <value>country_decision_details_lifecycle__c.inactive_state__c</value>
+                    <value>country_decision_details_lifecycle__c.withdrawn_state__c</value>
+                </relatedRecordLifecycleStates>
+            </relatedRecordCriteriaSection>
+        </action>
+        <action type="platform.all.updateRelatedRecordAction">
+            <relationshipField>Object.country_decision_detail__v.regulatory_objective__v</relationshipField>
+            <direction>INBOUND</direction>
+            <targetField>Object.country_decision_detail__v.regulatory_objective_status__v</targetField>
+            <updateType>formula_builder</updateType>
+            <expression>'in_progress_state__c'</expression>
+        </action>
+    </actions>
+</rule>

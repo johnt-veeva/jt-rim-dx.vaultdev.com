@@ -1,0 +1,64 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.submission_active_substance__rim.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="application_source__v" />
+            <vault:field reference="submission__rim" />
+            <vault:field reference="active_substance__rim" />
+            <vault:field reference="active_substance_name__v" />
+            <vault:field reference="substance_classification__v" />
+            <vault:field reference="information_classification__v" />
+            <vault:field reference="role__v" />
+            <vault:field reference="manufacturer__rim" />
+            <vault:field reference="use_for_content_planning__rim" />
+            <vault:field reference="use_for_registrations__v" />
+            <vault:field reference="use_for_udi__v" />
+            <vault:field reference="name__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Content Plan &amp; Publishing Details" name="content_plan_publishing_details__c" helpContent="These XML details will be pulled into the XMLs created by Submissions Publishing">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="xml_drug_substance__v" />
+            <vault:field reference="xml_drug_substance_manufacturer__v" />
+            <vault:field reference="output_name__v" />
+            <vault:field reference="drug_substance_display_name__v" />
+            <vault:field reference="substance_manufacturer_display_name__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Manufacturing Details" name="manufacturing_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="manufacturing_site_role__v" />
+            <vault:field reference="manufacturing_authorisation_number__v" />
+            <vault:field reference="authorisation_effective_date__v" />
+            <vault:field reference="manufacturing_operation_start_date__v" />
+            <vault:field reference="manufacturing_operation_stop_date__v" />
+            <vault:field reference="health_authority__v" />
+            <vault:field reference="confidentiality_indicator__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Strength Details" name="strength_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="active_substance_strength__v" />
+            <vault:field reference="presentation_strength_lower_range_value__v" />
+            <vault:field reference="presentation_strength_lower_range_unit__v" />
+            <vault:field reference="presentation_strength_upper_range_value__v" />
+            <vault:field reference="presentation_strength_upper_range_unit__v" />
+            <vault:spacer />
+            <vault:field reference="concentration_strength_lower_range_value__v" />
+            <vault:field reference="concentration_strength_lower_range_unit__v" />
+            <vault:field reference="concentration_strength_upper_range_value__v" />
+            <vault:field reference="concentration_strength_upper_range_unit__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="application__v" />
+            <vault:field reference="site_product_type__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="event_source__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

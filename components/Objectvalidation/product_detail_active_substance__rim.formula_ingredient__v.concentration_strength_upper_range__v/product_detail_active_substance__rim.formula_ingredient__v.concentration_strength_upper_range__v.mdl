@@ -1,0 +1,8 @@
+RECREATE Objectvalidation product_detail_active_substance__rim.formula_ingredient__v.concentration_strength_upper_range__v (
+   label('Concentration Strength Upper Range Value'),
+   active(true),
+   expression('IsNumber(concentration_strength_upper_range_value__rim)'),
+   description(),
+   error_message('The Concentration Strength Upper Range Value must be a number.'),
+   error_location('concentration_strength_upper_range_value__rim')
+);

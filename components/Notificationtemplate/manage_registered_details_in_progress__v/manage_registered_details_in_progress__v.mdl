@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate manage_registered_details_in_progress__v (
+   label('Manage Registered Details In Progress'),
+   active(true),
+   description('Message for conflicting updates of same records'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.regulatory_objective__rim'),
+   subject('Manage Registered Details for ${Object.name__v} Already in Progress'),
+   notification('<p>There is another thread processing an update for ${Object.name__v} and application ${Object.application__rim}. To avoid duplicate data creation, please wait for the other process to finish and verify the update is still required.</p>'),
+   email_body('There is another thread processing an update for ${Object.name__v} and application ${Object.application__rim}. To avoid duplicate data creation, please wait for the other process to finish and verify the update is still required.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

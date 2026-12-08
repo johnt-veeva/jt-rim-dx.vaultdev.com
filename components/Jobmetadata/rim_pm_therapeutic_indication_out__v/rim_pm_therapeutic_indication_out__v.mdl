@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_pm_therapeutic_indication_out__v (
+   label('Therapeutic Indication Outbound Job (RIM to PromoMats)'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Deliver Therapeutic Indication Integration outbound messages'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimpromomats.outbound.jobs.TherapeuticIndicationOutboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

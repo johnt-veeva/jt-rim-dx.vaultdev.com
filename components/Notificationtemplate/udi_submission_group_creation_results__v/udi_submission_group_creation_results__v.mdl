@@ -1,0 +1,28 @@
+RECREATE Notificationtemplate udi_submission_group_creation_results__v (
+   label('UDI Submission Group Generation Results'),
+   active(true),
+   description('Message template for communicating the results of the Generate UDI Data action.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${Custom.totalUdiSubmissionGroupRecordsCreated} ${Custom.udiSubmissionGroupObjectLabel}(s) created with ${Custom.totalUdiWarningsLogged} warnings and ${Custom.totalUdiFailuresLogged} failures'),
+   notification('<p>${Custom.udiSubmissionGroupObjectLabel} generation completed</p>
+<ul>
+  <li>Source ${Custom.registrationObjectLabel}: <a href="${Custom.registrationUrl}">${Custom.registrationName}</a></li>
+  <li>${Custom.totalUdiSubmissionGroupRecordsCreated} ${Custom.udiSubmissionGroupObjectLabel}(s) to review</li>
+    <ul>${Custom.udiSubmissionGroupListItemsWithLinks}</ul>
+  <li>${Custom.totalUdiWarningsLogged} warnings</li>
+  <li>${Custom.totalUdiFailuresLogged} failures</li>
+</ul>
+<p>For details, see <a href="${Custom.fileInfo}">results log</a></p>'),
+   email_body('<p>${Custom.udiSubmissionGroupObjectLabel} generation completed</p>
+<ul>
+  <li>Source ${Custom.registrationObjectLabel}: <a href="${Custom.registrationUrl}">${Custom.registrationName}</a></li>
+  <li>${Custom.totalUdiSubmissionGroupRecordsCreated} ${Custom.udiSubmissionGroupObjectLabel}(s) to review</li>
+    <ul>${Custom.udiSubmissionGroupListItemsWithLinks}</ul>
+  <li>${Custom.totalUdiWarningsLogged} warnings</li>
+  <li>${Custom.totalUdiFailuresLogged} failures</li>
+</ul>
+<p>For details, see <a href="${Custom.fileInfo}">results log</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

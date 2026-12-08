@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="eaf_product_variant_to_registered_pro__c.registered_drug_product__rim___registration__rim.id" joinKey="eaf_registration_to_regulatory_object__c.registration__rim.id" nameRef="join_ref_1__v" joinType="outer" />
+        <vrt:joinRelationship key="eaf_product_variant_to_registered_pro__c.registered_drug_product__rim___registration__rim.id" joinKey="eaf_registration_to_medicinal_product__c.registration__rim.id" nameRef="join_ref_2__v" joinType="outer" />
+        <vrt:joinRelationship key="eaf_product_variant_to_registered_pro__c.product_detail__v.id" joinKey="eaf_product_variant_to_active_substan__c.product_detail__v.id" nameRef="join_ref_3__v" joinType="outer" />
+        <vrt:joinRelationship key="eaf_product_variant_to_registered_pro__c.product_detail__v.id" joinKey="eaf_product_variant_to_inactive_ingre__c.product_detail__v.id" nameRef="join_ref_4__v" joinType="outer" />
+    </vrt:joinRelationships>
+</vrt:reportType>

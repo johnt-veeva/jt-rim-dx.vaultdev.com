@@ -1,0 +1,16 @@
+RECREATE Messagegroup content_plan_readiness_agent_messages__v (
+   label('Content Plan Readiness Agent Messages'),
+   active(true),
+   Message job_trigger_failed__v(
+      label(),
+      active(true),
+      default_value('Readiness job was not queued successfully. ${errorMessage}'),
+      system_managed(true)
+   ),
+   Message job_triggered_successfully__v(
+      label(),
+      active(true),
+      default_value('Readiness job was queued successfully. User will receive a notification upon completion and should return after the job has completed'),
+      system_managed(true)
+   )
+);

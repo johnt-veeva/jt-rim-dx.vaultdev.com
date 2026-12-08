@@ -1,0 +1,8 @@
+RECREATE Pagelayout change_item_active_substance__v (
+   active(false),
+   default_layout(false),
+   description('Active Substance Change Item'),
+   display_lifecycle_stages(false),
+   label('Active Substance Change Layout'),
+   page_markup(@page_markup.xml)
+);

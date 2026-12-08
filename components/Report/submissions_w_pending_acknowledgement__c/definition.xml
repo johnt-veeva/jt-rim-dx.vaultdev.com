@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.application__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.xml_submission_id__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.dossier_status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.pending_acknowledgments__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.planned_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.actual_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.application_region__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.application_lead_market__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___dossier_details__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___dossier_details__v.modified_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___dossier_details__v.file_count__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___dossier_details__v.size_mb__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___dossier_details__v.total_number_of_bookmarks__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___dossier_details__v.total_number_of_hyperlinks__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___dossier_details__v.gateway_correlation_id__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___dossier_details__v.gateway_transmission_id__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="submission__v.dossier_format__v" rightValue="eCTD" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="IN" leftValue="submission__v.dossier_status__v" rightValue="transfer_successful__v;;;transmission_in_progress__v" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="NE" leftValue="submission__v___dossier_details__v.acknowledgment_count__v" rightValue="-1" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="NE" leftValue="submission__v___dossier_details__v.acknowledgment_count__v" rightValue="-2" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="NE" leftValue="submission__v___dossier_details__v.acknowledgment_count__v" rightValue="-3" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="submission__v.application_lead_market__v" rightValue="United States" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="LT" leftValue="submission__v___dossier_details__v.acknowledgment_count__v" rightValue="3" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="submission__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

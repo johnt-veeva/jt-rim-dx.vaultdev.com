@@ -1,0 +1,8 @@
+RECREATE Objectaction edl_item__v.update_priority_numbers__v (
+   label('Update Priority Numbers'),
+   description('Allows a user to update the priority number of a CoU'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissionspublishing.ectd4.prioritynumbers.UpdatePriorityNumbersRecordAction'),
+   active(true),
+   available_all_states(true)
+);

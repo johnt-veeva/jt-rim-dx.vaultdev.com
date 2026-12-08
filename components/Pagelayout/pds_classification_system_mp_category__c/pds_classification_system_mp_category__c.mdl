@@ -1,0 +1,8 @@
+RECREATE Pagelayout pds_classification_system_mp_category__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('PDS Classification System MP Category'),
+   page_markup(@page_markup.xml)
+);

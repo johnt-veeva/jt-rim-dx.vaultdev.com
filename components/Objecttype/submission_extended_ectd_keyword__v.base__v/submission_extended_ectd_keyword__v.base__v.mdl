@@ -1,0 +1,97 @@
+RECREATE Objecttype submission_extended_ectd_keyword__v.base__v (
+   label('Base Submission Extended eCTD Keyword'),
+   label_plural('Base Submission Extended eCTD Keywords'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield application__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield extended_ectd_keyword__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield originating_event_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield output_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_change_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission_active_substance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield submission_product__v(
+      source('standard'),
+      required(false)
+   )
+);

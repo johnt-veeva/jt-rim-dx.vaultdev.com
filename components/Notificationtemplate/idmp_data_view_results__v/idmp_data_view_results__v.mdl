@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate idmp_data_view_results__v (
+   label('IDMP Data View Results'),
+   active(true),
+   description('Results message for IDMP data view generation'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.idmp_grouping__v'),
+   subject('IDMP Data View Results'),
+   notification('<p>The ${Custom.actionLabel} action for ${Custom.idmpGrouping} has been completed ${Custom.taskStatus}, see CSV attached for details.</p> <p>Details: <ul> <li> <a href="${Custom.idmpResults}">IDMP Data View Generation Result</a></li> </ul><ul> <li> <a href="${Custom.idmpViewer}" target="_blank">IDMP Viewer</a></li> </ul></p>'),
+   email_body('<p>The ${Custom.actionLabel} action for ${Custom.idmpGrouping} has been completed ${Custom.taskStatus}, see CSV attached for details.</p> <p>Details: <ul> <li> <a href="${Custom.idmpResults}">IDMP Data View Generation Result</a></li> </ul><ul> <li> <a href="${Custom.idmpViewer}" target="_blank">IDMP Viewer</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

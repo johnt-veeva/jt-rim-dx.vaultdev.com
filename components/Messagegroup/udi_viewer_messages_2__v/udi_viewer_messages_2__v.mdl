@@ -1,0 +1,886 @@
+RECREATE Messagegroup udi_viewer_messages_2__v (
+   label('UDI Viewer Message 2'),
+   active(true),
+   Message accepted_rejected_warning_message__v(
+      label(),
+      active(true),
+      default_value('${acceptedCount} accepted, ${rejectedCount} rejected, ${warningCount} warnings'),
+      system_managed(true)
+   ),
+   Message alternative_identifiers_step_label__v(
+      label(),
+      active(true),
+      default_value('Alternative Identifiers'),
+      system_managed(true)
+   ),
+   Message clinical_sizes_size_type_column__v(
+      label(),
+      active(true),
+      default_value('Size Type'),
+      system_managed(true)
+   ),
+   Message clinical_sizes_size_type_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIClinicalSize} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${LocalSize} with a ${SizeType} that has a valid ${HealthAuthorityCode}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message clinical_sizes_size_type_text_column__v(
+      label(),
+      active(true),
+      default_value('Size Type Text'),
+      system_managed(true)
+   ),
+   Message clinical_sizes_size_type_text_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIClinicalSize} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${LocalSize} with a value for ${SizeDescription}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message clinical_sizes_size_value_column__v(
+      label(),
+      active(true),
+      default_value('Size Value'),
+      system_managed(true)
+   ),
+   Message clinical_sizes_size_value_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIClinicalSize} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${LocalSize} with a value for ${SizeValue}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message clinical_sizes_unit_measure_column__v(
+      label(),
+      active(true),
+      default_value('Size Unit of Measure'),
+      system_managed(true)
+   ),
+   Message clinical_sizes_unit_measure_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIClinicalSize} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${LocalSize} with a ${UnitOfMeasure} that has a valid ${HealthAuthorityCode}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message clinically_relevant_sizes_step_label__v(
+      label(),
+      active(true),
+      default_value('Clinically Relevant Sizes'),
+      system_managed(true)
+   ),
+   Message dev_chars_cellular_based_product_column__v(
+      label(),
+      active(true),
+      default_value('Human Cell, Tissue or Cellular or Tissue-Based Product'),
+      system_managed(true)
+   ),
+   Message dev_chars_cellular_based_product_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with ${ContainsHumanTissuesOrCellsNew}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_combination_product_column__v(
+      label(),
+      active(true),
+      default_value('Combination Product'),
+      system_managed(true)
+   ),
+   Message dev_chars_combination_product_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${DeviceComboProduct}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_device_packaged_sterile_column__v(
+      label(),
+      active(true),
+      default_value('Device Packaged as Sterile'),
+      system_managed(true)
+   ),
+   Message dev_chars_device_packaged_sterile_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${PackagedAsSterileNew}, and ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_direct_marketing_column__v(
+      label(),
+      active(true),
+      default_value('Device Subject to Direct Marking (DM), but Excepted'),
+      system_managed(true)
+   ),
+   Message dev_chars_direct_marketing_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${ExemptDirectMarketing}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_exempt_premarket_column__v(
+      label(),
+      active(true),
+      default_value('Device Exempt from Premarket Submission'),
+      system_managed(true)
+   ),
+   Message dev_chars_exempt_premarket_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${ExemptPremarketSubmission}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_for_single_use_column__v(
+      label(),
+      active(true),
+      default_value('For Single-Use'),
+      system_managed(true)
+   ),
+   Message dev_chars_for_single_use_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${ForSingleUse}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_kit_column__v(
+      label(),
+      active(true),
+      default_value('Kit'),
+      system_managed(true)
+   ),
+   Message dev_chars_kit_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${DeviceKit}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_latex_rubber_column__v(
+      label(),
+      active(true),
+      default_value('Requires Labeling for Natural Latex or Dry Rubber'),
+      system_managed(true)
+   ),
+   Message dev_chars_latex_rubber_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${ContainsLatexNew}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_mri_safety_status_column__v(
+      label(),
+      active(true),
+      default_value('MRI Safety Status'),
+      system_managed(true)
+   ),
+   Message dev_chars_mri_safety_status_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${MRISafetyStatus}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_not_made_natural_latex_column__v(
+      label(),
+      active(true),
+      default_value('Labeled as Not Made With Natural Latex'),
+      system_managed(true)
+   ),
+   Message dev_chars_not_made_natural_latex_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${LabeledNoLatex}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_over_the_counter_column__v(
+      label(),
+      active(true),
+      default_value('Over the Counter (OTC)'),
+      system_managed(true)
+   ),
+   Message dev_chars_over_the_counter_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${OvertheCounter}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_prescription_use_column__v(
+      label(),
+      active(true),
+      default_value('Prescription Use (Rx)'),
+      system_managed(true)
+   ),
+   Message dev_chars_prescription_use_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${PrescriptionUse}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_chars_sterilization_prior_column__v(
+      label(),
+      active(true),
+      default_value('Requires Sterilization Prior to Use'),
+      system_managed(true)
+   ),
+   Message dev_chars_sterilization_prior_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${RequiresSterilizationPrior}, and ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message dev_rec_status_di_rec_pub_date_column__v(
+      label(),
+      active(true),
+      default_value('DI Record Publish Date'),
+      system_managed(true)
+   ),
+   Message dev_rec_status_di_rec_pub_date_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredPackagedProduct} with a ${UDIPublishDate}.'),
+      system_managed(true)
+   ),
+   Message dev_rec_status_sub_set_id_column__v(
+      label(),
+      active(true),
+      default_value('Submission Set ID'),
+      system_managed(true)
+   ),
+   Message dev_rec_status_sub_set_id_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredDI} containing a ${SubmissionSetID}.'),
+      system_managed(true)
+   ),
+   Message dev_rec_status_sub_version_num_column__v(
+      label(),
+      active(true),
+      default_value('Submission Version Number'),
+      system_managed(true)
+   ),
+   Message dev_rec_status_sub_version_num_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredDI} containing a ${LastSubmittedVersion}.'),
+      system_managed(true)
+   ),
+   Message device_characteristics_step_label__v(
+      label(),
+      active(true),
+      default_value('Device Characteristics'),
+      system_managed(true)
+   ),
+   Message device_record_status_step_label__v(
+      label(),
+      active(true),
+      default_value('Device Record Status'),
+      system_managed(true)
+   ),
+   Message di_info_brand_name_column__v(
+      label(),
+      active(true),
+      default_value('Brand Name'),
+      system_managed(true)
+   ),
+   Message di_info_brand_name_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredDeviceTradeName} record for the ${Packaging} with this ${UDIDI} that includes ${UseForUDI} = Yes and a ${RegulatoryText} that has at least one ${RegulatoryTextTranslation} record that includes a ${Text} value.'),
+      system_managed(true)
+   ),
+   Message di_info_catalog_number_column__v(
+      label(),
+      active(true),
+      default_value('Catalog Number'),
+      system_managed(true)
+   ),
+   Message di_info_catalog_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${CatalogOrReferenceNumberNew}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message di_info_commercial_dist_end_date_column__v(
+      label(),
+      active(true),
+      default_value('Commercial Distribution End Date'),
+      system_managed(true)
+   ),
+   Message di_info_commercial_dist_end_date_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RelatedRegistration} that has a ${RegisteredPackagedProduct} record that includes: 1) a ${Packaging} with this ${UDIDI}, ${SmallestSalableUnit} = Yes, and a ${MarketingStopDate}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message di_info_commercial_dist_status_column__v(
+      label(),
+      active(true),
+      default_value('Commercial Distribution Status'),
+      system_managed(true)
+   ),
+   Message di_info_commercial_dist_status_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredPackagedProduct} record that includes: 1) a ${Packaging} with this ${UDIDI}, ${SmallestSalableUnit} = Yes, and a ${MarketingStatus} with a valid ${HealthAuthorityCode}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message di_info_customer_contact_email_column__v(
+      label(),
+      active(true),
+      default_value('Customer Contact Email'),
+      system_managed(true)
+   ),
+   Message di_info_customer_contact_email_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} that has a ${Labeler} and with a value for ${EmailAddress}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message di_info_customer_contact_phone_column__v(
+      label(),
+      active(true),
+      default_value('Customer Contact Phone'),
+      system_managed(true)
+   ),
+   Message di_info_customer_contact_phone_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} that has a ${Labeler} and with a value for ${TelephoneCountryCode} ${TelephoneNumber}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message di_info_device_count_column__v(
+      label(),
+      active(true),
+      default_value('Device Count'),
+      system_managed(true)
+   ),
+   Message di_info_device_description_column__v(
+      label(),
+      active(true),
+      default_value('Device Description'),
+      system_managed(true)
+   ),
+   Message di_info_device_description_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredDeviceDescription} record for the ${Packaging} with this ${UDIDI} that includes ${UseForUDI} = Yes and a ${RegulatoryText} that has at least one ${RegulatoryTextTranslation} record that includes a ${FullText} value.'),
+      system_managed(true)
+   ),
+   Message di_info_labeler_duns_number_column__v(
+      label(),
+      active(true),
+      default_value('Labeler DUNS Number'),
+      system_managed(true)
+   ),
+   Message di_info_labeler_duns_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${LabelerDUNS}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message di_info_primary_di_issuing_agency_column__v(
+      label(),
+      active(true),
+      default_value('Primary DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message di_info_primary_di_issuing_agency_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record that includes: 1) a ${Packaging} with ${SmallestSalableUnit} = Yes and a ${DeviceIdentifier} with an ${IssuingAgency} that has a valid ${GUDIDCode}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message di_info_version_model_column__v(
+      label(),
+      active(true),
+      default_value('Version or Model'),
+      system_managed(true)
+   ),
+   Message di_info_version_model_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${ModelOrVersion}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message di_information_step_label__v(
+      label(),
+      active(true),
+      default_value('DI Information'),
+      system_managed(true)
+   ),
+   Message di_record_details_step_label__v(
+      label(),
+      active(true),
+      default_value('DI Record Details'),
+      system_managed(true)
+   ),
+   Message direct_marking_di_issuing_agency_column__v(
+      label(),
+      active(true),
+      default_value('Direct Marking DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message direct_marking_di_issuing_agency_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${DirectMarkDINew} that has an ${IssuingAgency} with a valid ${GUDIDCode}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message direct_marking_di_number_column__v(
+      label(),
+      active(true),
+      default_value('Direct Marking DI Number'),
+      system_managed(true)
+   ),
+   Message direct_marking_di_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${DirectMarkDINew} that has a valid ${Identifier}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message donation_identification_number_column__v(
+      label(),
+      active(true),
+      default_value('Donation Identification Number'),
+      system_managed(true)
+   ),
+   Message donation_identification_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${ProductionIdentificationMethodNew} of ${DonationIdentificationNumber}, and ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message expiration_date_column__v(
+      label(),
+      active(true),
+      default_value('Expiration Date'),
+      system_managed(true)
+   ),
+   Message expiration_date_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${ProductionIdentificationMethodNew} of ${ExpirationDate}, and ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message fda_listing_number_column__v(
+      label(),
+      active(true),
+      default_value('FDA Listing Number'),
+      system_managed(true)
+   ),
+   Message fda_listing_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${DeviceListing} containing an ${AuthorizationNumber} for the ${Packaging} with: 1) ${SmallestSalableUnit} = Yes, 2) a ${DeviceIdentifier} with a valid ${Identifier}, and 3) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message fda_listings_step_label__v(
+      label(),
+      active(true),
+      default_value('FDA Listings'),
+      system_managed(true)
+   ),
+   Message fda_premarket_submissions_step_label__v(
+      label(),
+      active(true),
+      default_value('FDA Premarket Submissions'),
+      system_managed(true)
+   ),
+   Message fda_primary_di_number_column__v(
+      label(),
+      active(true),
+      default_value('Primary DI Number'),
+      system_managed(true)
+   ),
+   Message fda_product_code_column__v(
+      label(),
+      active(true),
+      default_value('Product Code'),
+      system_managed(true)
+   ),
+   Message fda_product_code_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have one or more ${RegisteredProductClassification} records for the ${Packaging} with this ${UDIDI} or for the ${Product} or ${ProductVariant} from that ${Packaging}, a ${Classification} with a valid ${ClassificationCode}, and ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message fda_product_code_term_column__v(
+      label(),
+      active(true),
+      default_value('Product Code Term'),
+      system_managed(true)
+   ),
+   Message fda_product_code_term_hint__v(
+      label(),
+      active(true),
+      default_value('This is the ${ClassificationTerm} for the ${RegisteredProductClassification}'),
+      system_managed(true)
+   ),
+   Message fda_product_codes_step_label__v(
+      label(),
+      active(true),
+      default_value('FDA Product Codes'),
+      system_managed(true)
+   ),
+   Message gmdn_term_code_column__v(
+      label(),
+      active(true),
+      default_value('GMDN Term Code'),
+      system_managed(true)
+   ),
+   Message gmdn_term_name_column__v(
+      label(),
+      active(true),
+      default_value('GMDN Term Name'),
+      system_managed(true)
+   ),
+   Message gmdn_terms_step_label__v(
+      label(),
+      active(true),
+      default_value('GMDN Terms'),
+      system_managed(true)
+   ),
+   Message high_value_column__v(
+      label(),
+      active(true),
+      default_value('High Value'),
+      system_managed(true)
+   ),
+   Message high_value_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredDeviceStorageAndHandlingCondition} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${ShelfLifeOrCondition} with a ${HighValue}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message lot_or_batch_number_column__v(
+      label(),
+      active(true),
+      default_value('Lot or Batch Number'),
+      system_managed(true)
+   ),
+   Message lot_or_batch_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${ProductionIdentificationMethodNew} of ${BatchLotNumber}, and ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message low_value_column__v(
+      label(),
+      active(true),
+      default_value('Low Value'),
+      system_managed(true)
+   ),
+   Message low_value_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredDeviceStorageAndHandlingCondition} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${ShelfLifeOrCondition} with a ${LowValue}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message manufacturing_date_column__v(
+      label(),
+      active(true),
+      default_value('Manufacturing Date'),
+      system_managed(true)
+   ),
+   Message manufacturing_date_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${ProductionIdentificationMethodNew} of ${ManufacturingDate}, and ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message next_steps_no_permission_submit__v(
+      label(),
+      active(true),
+      default_value('A user with sufficient permission can submit this ${UDISubmission} to ${HealthAuthority}'),
+      system_managed(true)
+   ),
+   Message pack_di_contains_di_pack_column__v(
+      label(),
+      active(true),
+      default_value('Contains DI Package'),
+      system_managed(true)
+   ),
+   Message pack_di_contains_di_pack_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredPackagedProduct} record with ${UseForUDI} = Yes with a ${Packaging} that includes: 1) ${SmallestSalableUnit} = No, and 2) a ${PackagingContainedWithin} whose ${DeviceIdentifier} is this ${UDIDI} and has a valid ${Identifier}.'),
+      system_managed(true)
+   ),
+   Message pack_di_issuing_agency_column__v(
+      label(),
+      active(true),
+      default_value('Package DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message pack_di_issuing_agency_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredPackagedProduct} record with ${UseForUDI} = Yes with a ${Packaging} that includes: 1) ${SmallestSalableUnit} = No, 2) a ${PackagingContainedWithin} that has this ${UDIDI}, and 3) a ${DeviceIdentifier} with an ${IssuingAgency} that has a valid ${GUDIDCode}.'),
+      system_managed(true)
+   ),
+   Message pack_di_num_column__v(
+      label(),
+      active(true),
+      default_value('Package DI Number'),
+      system_managed(true)
+   ),
+   Message pack_di_num_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredPackagedProduct} record with ${UseForUDI} = Yes with a ${Packaging} that includes: 1) ${SmallestSalableUnit} = No, 2) a ${PackagingContainedWithin} that has this ${UDIDI} and 3) a ${DeviceIdentifier} with a valid ${Identifier}.'),
+      system_managed(true)
+   ),
+   Message pack_di_pack_discont_date_column__v(
+      label(),
+      active(true),
+      default_value('Package Discontinue Date'),
+      system_managed(true)
+   ),
+   Message pack_di_pack_discont_date_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredPackagedProduct} record that includes: 1) a ${Packaging} with ${SmallestSalableUnit} = No and a ${PackagingContainedWithin} that has this ${UDIDI}, 2) a ${MarketingStopDate} and 3) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message pack_di_pack_type_column__v(
+      label(),
+      active(true),
+      default_value('Package Type'),
+      system_managed(true)
+   ),
+   Message pack_di_pack_type_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredPackagedProduct} record that includes: 1) a ${Packaging} with ${SmallestSalableUnit} = No and a ${PackagingContainedWithin} that has this ${UDIDI}, 2) a ${PackageType} and 3) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message pack_di_quant_per_pack_column__v(
+      label(),
+      active(true),
+      default_value('Quantity per Package'),
+      system_managed(true)
+   ),
+   Message pack_di_quant_per_pack_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredPackagedProduct} record with ${UseForUDI} = Yes with a ${Packaging} that includes: 1) ${SmallestSalableUnit} = No, 2) a ${PackagingContainedWithin} that has this ${UDIDI}, and 3) a ${PackagingQuantity}.'),
+      system_managed(true)
+   ),
+   Message package_di_details_step_label__v(
+      label(),
+      active(true),
+      default_value('Package DI Details'),
+      system_managed(true)
+   ),
+   Message previous_di_issuing_agency_column__v(
+      label(),
+      active(true),
+      default_value('Previous DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message previous_di_issuing_agency_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${PreviousDI} that has an ${IssuingAgency} with a valid ${GUDIDCode}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message previous_di_number_column__v(
+      label(),
+      active(true),
+      default_value('Previous DI Number'),
+      system_managed(true)
+   ),
+   Message previous_di_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${PreviousDI} that has a valid ${Identifier}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message primary_di_number_column__v(
+      label(),
+      active(true),
+      default_value('Primary DI Number'),
+      system_managed(true)
+   ),
+   Message production_identifiers_step_label__v(
+      label(),
+      active(true),
+      default_value('Production Identifiers in UDI'),
+      system_managed(true)
+   ),
+   Message rdis_lc_state_update_error__v(
+      label(),
+      active(true),
+      default_value('The lifecycle state of one or more ${RDIObjectName} records could not be updated'),
+      system_managed(true)
+   ),
+   Message secondary_di_issuing_agency_column__v(
+      label(),
+      active(true),
+      default_value('Secondary DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message secondary_di_issuing_agency_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${SecondaryDINew} that has an ${IssuingAgency} with a valid ${GUDIDCode}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message secondary_di_number_column__v(
+      label(),
+      active(true),
+      default_value('Secondary DI Number'),
+      system_managed(true)
+   ),
+   Message secondary_di_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${SecondaryDINew} that has a valid ${Identifier}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message serial_number_column__v(
+      label(),
+      active(true),
+      default_value('Serial Number'),
+      system_managed(true)
+   ),
+   Message serial_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${ProductionIdentificationMethodNew} of ${SerialNumber}, and ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message special_storage_conditions_column__v(
+      label(),
+      active(true),
+      default_value('Special Storage Conditions'),
+      system_managed(true)
+   ),
+   Message special_storage_conditions_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredDeviceStorageAndHandlingCondition} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${ShelfLifeOrCondition} with a ${StorageHandlingSpecialConditions}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message sterilization_method_column__v(
+      label(),
+      active(true),
+      default_value('Sterilization Method'),
+      system_managed(true)
+   ),
+   Message sterilization_method_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${RegisteredPackagingCharacteristics} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a value for ${SterilizationMethod}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message sterilization_methods_step_label__v(
+      label(),
+      active(true),
+      default_value('Sterilization Methods'),
+      system_managed(true)
+   ),
+   Message storage_and_handling_type_column__v(
+      label(),
+      active(true),
+      default_value('Storage and Handling Type'),
+      system_managed(true)
+   ),
+   Message storage_and_handling_type_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredDeviceStorageAndHandlingCondition} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${ShelfLifeOrCondition} with a ${ConditionType} that has a valid ${HealthAuthorityCode}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message submission_number_column__v(
+      label(),
+      active(true),
+      default_value('Submission Number'),
+      system_managed(true)
+   ),
+   Message submission_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${DevicePreMarketSubmission} containing an ${AuthorizationNumber} for the ${Packaging} with 1) ${SmallestSalableUnit} = Yes, 2) a ${DeviceIdentifier} with a valid ${Identifier}, and 3) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message supplement_number_column__v(
+      label(),
+      active(true),
+      default_value('Supplement Number'),
+      system_managed(true)
+   ),
+   Message supplement_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${DevicePreMarketSubmission} containing an ${SupplementNumber} for the ${Packaging} with: 1) ${SmallestSalableUnit} = Yes, 2) a ${DeviceIdentifier} with a valid ${Identifier}, and 3) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message type_of_premarket_submission_column__v(
+      label(),
+      active(true),
+      default_value('Type of Premarket Submission'),
+      system_managed(true)
+   ),
+   Message type_of_premarket_submission_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} record to have a ${DevicePreMarketSubmission} for the ${Packaging} with a ${RegulatoryAuthorizationType} that has a valid ${HealthAuthorityCode} and:  1) ${SmallestSalableUnit} = Yes, 2) a ${DeviceIdentifier} with a valid ${Identifier}, and 3) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message udi_submission_gl_lc_state_update_error__v(
+      label(),
+      active(true),
+      default_value('The lifecycle state of one or more ${UDISubmissionGlobalObjectTypeName} records could not be updated'),
+      system_managed(true)
+   ),
+   Message udi_submission_gp_lc_state_update_error__v(
+      label(),
+      active(true),
+      default_value('The lifecycle state of the ${UDISubmissionGroupObjectTypeName} could not be updated'),
+      system_managed(true)
+   ),
+   Message unit_of_measure_column__v(
+      label(),
+      active(true),
+      default_value('Unit of Measure'),
+      system_managed(true)
+   ),
+   Message unit_of_measure_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredDeviceStorageAndHandlingCondition} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${ShelfLifeOrCondition} with a ${StorageHandlingUnitOfMeasure} that has a valid ${HealthAuthorityCode}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message unit_of_use_di_issuing_agency_column__v(
+      label(),
+      active(true),
+      default_value('Unit of Use DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message unit_of_use_di_issuing_agency_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${UnitOfUseDINew} that has an ${IssuingAgency} with a valid ${GUDIDCode}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message unit_of_use_di_number_column__v(
+      label(),
+      active(true),
+      default_value('Unit of Use DI Number'),
+      system_managed(true)
+   ),
+   Message unit_of_use_di_number_hint__v(
+      label(),
+      active(true),
+      default_value('This attribute requires the source ${Registration} to have a ${RegisteredUDIAttributes} record for the ${Packaging} with this ${UDIDI} that includes: 1) a ${UDIAttributeSet} with a ${UnitOfUseDINew} that has a valid ${Identifier}, and 2) ${UseForUDI} = Yes.'),
+      system_managed(true)
+   ),
+   Message warning_details_are_tracked_message__v(
+      label(),
+      active(true),
+      default_value('Warning details are tracked in ${UDISubmissionErrorObjectLabel} records.'),
+      system_managed(true)
+   ),
+   Message xmls_lc_state_update_error__v(
+      label(),
+      active(true),
+      default_value('The lifecycle state of one or more XML files could not be updated'),
+      system_managed(true)
+   )
+);

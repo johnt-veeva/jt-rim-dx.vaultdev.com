@@ -1,0 +1,185 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.registration__rim.marketed_device_product_registration__v">
+    <vault:page label="Registration Details" name="registration_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="country__rim" />
+                <vault:field reference="region__v" />
+                <vault:field reference="health_authority__rim" />
+                <vault:field reference="certification_body__v" />
+                <vault:field reference="registration_holder__rim" />
+                <vault:field reference="registration_number__rim" />
+                <vault:field reference="product_family__v" />
+                <vault:field reference="application__rim" />
+                <vault:field reference="regulatory_objective__rim" />
+                <vault:field reference="submission__rim" />
+                <vault:field reference="renewal_required__v" />
+                <vault:field reference="packaging__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Marketing Details" name="marketing_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="registration_status_date__rim" />
+                <vault:field reference="registration_start_date__rim" />
+                <vault:field reference="registration_end_date__rim" />
+                <vault:field reference="date_suspension_lifted__v" />
+                <vault:field reference="marketing_status__rim" />
+                <vault:field reference="marketing_start_date__rim" />
+                <vault:field reference="marketing_end_date__rim" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Renewal Details" name="renewal_details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="expiration_date__v" />
+                <vault:field reference="renewal_due_date__v" />
+                <vault:field reference="eu_renewal_date__rim" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Transactions" name="related_transactions__c">
+        <vault:section title="Regulatory Objectives" name="regulatory_objectives__c">
+            <vault:relatedObject relationship="registration_regulatory_objectives__rimr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="regulatory_objective__rimr.name__v" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.actual_approval_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.application__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.description_of_change__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.expected_ha_response_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.initial_submission_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.target_approval_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.regulatory_objective_type__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Activities" name="activities__c">
+            <vault:relatedObject relationship="activity_registrations__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="activity__rimr.name__v" width="200px" />
+                <vault:field reference="activity__rimr.impacted_market__rim" width="200px" />
+                <vault:field reference="activity__rimr.impacted_product__rim" width="200px" />
+                <vault:field reference="activity__rimr.impacted_presentation__rim" width="200px" />
+                <vault:field reference="activity__rimr.related_application__rim" width="200px" />
+                <vault:field reference="activity__rimr.related_submission__rim" width="200px" />
+                <vault:field reference="activity__rimr.local_disposition__rim" width="200px" />
+                <vault:field reference="activity__rimr.regulatory_objective__rim" width="200px" />
+                <vault:field reference="activity__rimr.state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Related Registrations" name="related_registrations__c">
+            <vault:relatedObject relationship="related_registrations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'marketed_device_product_registration__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="related_registration__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Registered Device Details" name="registered_device_details__c">
+        <vault:section title="Products" name="products__c">
+            <vault:relatedObject relationship="registered_drug_products__rimr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v CONTAINS ('device_product__v')" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="drug_product__rim" width="200px" />
+                <vault:field reference="product_detail__rim" width="200px" />
+                <vault:field reference="risk_class__v" width="200px" />
+                <vault:field reference="manufacturer__rim" width="200px" />
+                <vault:field reference="manufacturing_site_role__v" width="200px" />
+                <vault:field reference="application__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rim" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Packaging" name="packaging__c">
+            <vault:relatedObject relationship="registration_packages__rimr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v CONTAINS ('packaged_device_product__v')" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="packaging__rim" width="200px" />
+                <vault:field reference="packaging_site__rim" width="200px" />
+                <vault:field reference="manufacturing_site_role__v" width="200px" />
+                <vault:field reference="drug_product__rim" width="200px" />
+                <vault:field reference="product_detail__rim" width="200px" />
+                <vault:field reference="finished_product_manufacturer__rim" width="200px" />
+                <vault:field reference="application__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rim" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Packaged Product Marketing Statuses" name="packaged_product_marketing_statuses__c">
+            <vault:relatedObject relationship="registered_packaged_medicinal_products__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'packaged_device_product__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="packaging__v" width="200px" />
+                <vault:field reference="packaging__vr.device_identifier__v" width="200px" />
+                <vault:field reference="smallest_salable_unit__v" width="200px" />
+                <vault:field reference="marketing_status__v" width="200px" />
+                <vault:field reference="marketing_start_date__v" width="200px" />
+                <vault:field reference="marketing_stop_date__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Nomenclature Codes" name="nomenclature_codes__c">
+            <vault:relatedObject relationship="registered_product_classifications__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="packaging__v" width="200px" />
+                <vault:field reference="classification__v" width="200px" />
+                <vault:field reference="regulatory_objective__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Trade Names" name="trade_names__c">
+            <vault:relatedObject relationship="registered_regulatory_text__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'device_trade_name__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="packaging__v" width="200px" />
+                <vault:field reference="regulatory_text__v" width="200px" />
+                <vault:field reference="regulatory_text__vr.text__v" width="200px" />
+                <vault:field reference="regulatory_objective__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Device Descriptions" name="device_descriptions__c">
+            <vault:relatedObject relationship="registered_regulatory_text__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'device_description__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="packaging__v" width="200px" />
+                <vault:field reference="regulatory_text__v" width="200px" />
+                <vault:field reference="regulatory_text__vr.full_text__v" width="200px" />
+                <vault:field reference="regulatory_objective__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Intended Uses" name="intended_uses__c">
+            <vault:relatedObject relationship="registered_regulatory_text__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v CONTAINS ('device_intended_use__v')" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="packaging__v" width="200px" />
+                <vault:field reference="object_type__v" width="200px" />
+                <vault:field reference="regulatory_text__v" width="200px" />
+                <vault:field reference="regulatory_text__vr.full_text__v" width="200px" />
+                <vault:field reference="regulatory_objective__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Shelf Life" name="shelf_life__c">
+            <vault:relatedObject relationship="registered_shelf_life_and_storage__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'device__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="packaging__v" width="200px" />
+                <vault:field reference="shelf_life__v" width="200px" />
+                <vault:field reference="shelf_life__vr.shelf_life_type__rim" width="200px" />
+                <vault:field reference="shelf_life__vr.shelf_life_period__rim" width="200px" />
+                <vault:field reference="shelf_life__vr.shelf_life_unit_of_measurement__v" width="200px" />
+                <vault:field reference="regulatory_objective__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="name__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

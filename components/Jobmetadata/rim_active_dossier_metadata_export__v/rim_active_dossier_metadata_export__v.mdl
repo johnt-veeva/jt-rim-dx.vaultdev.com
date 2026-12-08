@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_active_dossier_metadata_export__v (
+   label('RIM Active Dossier Metadata Export'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('RIM Active Dossier Metadata Export job'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.activedossier.export.metadata.ActiveDossierMetadataExportJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout automated_linking_rule_destination_type__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Automated Linking Rule Destination Type Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

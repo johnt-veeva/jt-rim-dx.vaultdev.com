@@ -1,0 +1,33 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.idmp_regulatory_authorisation__v.orphan_designation__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_medicinal_product_element__v" />
+            <vault:field reference="regulatory_authorisation__v" />
+            <vault:field reference="regulatory_authorisation_type__v" />
+            <vault:field reference="regulatory_authorisation_type_term__v" />
+            <vault:field reference="regulatory_authorisation_type_term_text__v" />
+            <vault:field reference="regulatory_authorisation_type_code__v" />
+            <vault:field reference="regulatory_authorisation_type_code_text__v" />
+            <vault:field reference="orphan_designation_number__v" />
+            <vault:field reference="orphan_designation_number_text__v" />
+            <vault:field reference="orphan_designation_status__v" />
+            <vault:field reference="orphan_designation_status_term__v" />
+            <vault:field reference="orphan_designation_status_term_text__v" />
+            <vault:field reference="orphan_designation_status_code__v" />
+            <vault:field reference="orphan_designation_status_code_text__v" />
+            <vault:field reference="orphan_designation_status_date__v" />
+            <vault:field reference="orphan_designation_status_date_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,90 @@
+RECREATE Messagegroup rim_validation_messages__v (
+   label('RIM Rule Validation Related Message'),
+   active(true),
+   Message rim104_details__v(
+      label(),
+      active(true),
+      default_value('The file (${src_file_path}) is password protected.'),
+      system_managed(true)
+   ),
+   Message rim114_edl_has_no_pol_details__v(
+      label(),
+      active(true),
+      default_value('The Published Output Location for Content Plan Item (${title}) is not populated'),
+      system_managed(true)
+   ),
+   Message rim114_invalid_relative_pol_details__v(
+      label(),
+      active(true),
+      default_value('The Content Plan Item (${title}) has a Published Output Location that is a relative path (${xlink_href}) and the Node Type is not Reference Leaf. Ensure the relative path is correct, or change the node type'),
+      system_managed(true)
+   ),
+   Message rim114_matched_doc_not_rfp_details__v(
+      label(),
+      active(true),
+      default_value('Content Plan Item (${title}) has a matched document with Ready for Publishing field not set to Yes (${xlink_href})'),
+      system_managed(true)
+   ),
+   Message rim114_no_modified_files_details__v(
+      label(),
+      active(true),
+      default_value('A "delete" XML operation was selected without an eCTD4 Modified file path, generating an invalid empty COU block in the XML. To resolve, provide a valid eCTD4 Modified file path to identify the content being deleted, or change the XML operation.'),
+      system_managed(true)
+   ),
+   Message rim114_no_modified_files_replace__v(
+      label(),
+      active(true),
+      default_value('A "replace" XML operation was selected without an eCTD4 Modified file path, generating an invalid empty COU block in the XML. To resolve, provide a valid eCTD4 Modified file path to identify the content being replaced, or change the XML operation.'),
+      system_managed(true)
+   ),
+   Message rim114_no_related_sub_id_details__v(
+      label(),
+      active(true),
+      default_value('Related Submission ID for Related Submission (${submission_id}) is not populated'),
+      system_managed(true)
+   ),
+   Message rim114_no_rendition_details__v(
+      label(),
+      active(true),
+      default_value('The Source for Published Document (${sopd_label}) does not exist as a valid Rendition Type, or the matched document does not contain a (${sopd_label}) rendition for Content Plan Item (${title}), (${xlink_href})'),
+      system_managed(true)
+   ),
+   Message rim114_no_xml_operation__v(
+      label(),
+      active(true),
+      default_value('XML Operation is invalid for the following CPI: (${title}). Please select a valid XML Operation.'),
+      system_managed(true)
+   ),
+   Message rim114_number_of_matched_details__v(
+      label(),
+      active(true),
+      default_value('The number of matched documents for Content Plan Item (${title}) is less than the Expected Steady State Count, please ensure they match'),
+      system_managed(true)
+   ),
+   Message rim114_placeholder_details__v(
+      label(),
+      active(true),
+      default_value('The published document for Content Plan Item (${title}) is a placeholder (${xlink_href})'),
+      system_managed(true)
+   ),
+   Message rim114_sopd_not_populated_details__v(
+      label(),
+      active(true),
+      default_value('The Source For Published Document is not populated for Content Plan Item (${title}), (${xlink_href})'),
+      system_managed(true)
+   ),
+   Message rim120_contact_type_mismatch__v(
+      label(),
+      active(true),
+      default_value('Contact ${contact_name} with UUID ${uuid} has already been defined for this regulatory activity with a different Contact Type ${contact_type_old}. Contact Type for this contact is currently ${contact_type_new}.
+
+This contact was not put in the XML. To correct this, update the Contact Type of the submission contact record or create a new Contact with a different UUID than the one that has been submitted.'),
+      system_managed(true)
+   ),
+   Message rim130_missing_stylesheet_for_define_xml__v(
+      label(),
+      active(true),
+      default_value('Missing stylesheet for ${src_file_path}'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.root_marketing_authorisation_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.idmp_procedure_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.registration_holder__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.country__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___application__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="medicinal_product_registration__v___registration__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="medicinal_product_registration__v___medicinal_product__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="medicinal_product_registration__v___medicinal_product__v.pms_id__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="medicinal_product_registration__v___medicinal_product__v.mpid__rim" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="registration__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

@@ -1,0 +1,14 @@
+RECREATE Page rim_edl_comparison_viewer__v (
+   label('EDL Comparison Viewer'),
+   active(true),
+   client_distribution(),
+   default_client_code('rim_edl_comparison_viewer__v'),
+   description('Shows differences between a source Global Content Plan and a target Content Plan.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.submissions.synchronizecontentplan.comparisonviewer.EdlComparisonViewerPageController'),
+   url_path_name('rim-edl-comparison')
+);

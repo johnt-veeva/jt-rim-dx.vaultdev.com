@@ -1,0 +1,52 @@
+RECREATE Rimeventchangedetail indication_details__v (
+   label('Indication Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Indication records.'),
+   detail_object('Object.event_indication__rim'),
+   detail_object_type(),
+   Rimeventchangedetailfield full_indication_text__v(
+      label('Full Indication Text'),
+      active(true),
+      detail_field('Field.full_indication_text__v'),
+      detail_field_is_required(),
+      detail_field_order(3),
+      detail_object('Object.event_indication__rim'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield indication__v(
+      label('Indication'),
+      active(true),
+      detail_field('Field.indication__rim'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_indication__rim'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield orphan_designation__v(
+      label('Orphan Designation'),
+      active(true),
+      detail_field('Field.orphan_designation__v'),
+      detail_field_is_required(),
+      detail_field_order(2),
+      detail_object('Object.event_indication__rim'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield use_for_content_planning__v(
+      label('Use for Content Planning'),
+      active(true),
+      detail_field('Field.use_for_content_planning__v'),
+      detail_field_is_required(),
+      detail_field_order(4),
+      detail_object('Object.event_indication__rim'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield use_for_registrations__v(
+      label('Use for Registrations'),
+      active(true),
+      detail_field('Field.use_for_registrations__v'),
+      detail_field_is_required(),
+      detail_field_order(5),
+      detail_object('Object.event_indication__rim'),
+      detail_suppress_special_records()
+   )
+);

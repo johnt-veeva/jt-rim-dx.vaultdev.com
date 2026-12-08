@@ -1,0 +1,8 @@
+RECREATE Objectvalidation application_inactive_ingredient__v.application_product_requiredness__c (
+   label('Application Product Requiredness'),
+   active(true),
+   expression('If(use_for_content_planning__v != true,true, Not(IsBlank(application_pharmaceutical_product__v)))'),
+   description('Application Product is required if the record is used for content planning'),
+   error_message('Application Product is required if the record is used for content planning'),
+   error_location('application_pharmaceutical_product__v')
+);

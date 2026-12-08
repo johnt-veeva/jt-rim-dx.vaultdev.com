@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate labeling_dependency_max_depth_exceeded__v (
+   label('Labeling Dependency Max Depth Exceeded'),
+   active(true),
+   description('This message will be sent when Country Dependency relationships exceed the max depth of 10 levels.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.labeling_deviation__v'),
+   subject('Notification: Labeling Dependency Max Depth Exceeded for ${Custom.labelingdeviationRecordName}'),
+   notification('<p>${Custom.labelingdeviationRecordName} has over 10 levels of dependencies, which is preventing the trigger from automatically creating corresponding Labeling Deviation records across Dependent Activities.</p><p>Please update the related Country Dependency records to ensure they do not exceed a maximum of 10 levels within the dependency hierarchy between countries.</p>'),
+   email_body('<p>${Custom.labelingdeviationRecordName} has over 10 levels of dependencies, which is preventing the trigger from automatically creating corresponding Labeling Deviation records across Dependent Activities.</p><p>Please update the related Country Dependency records to ensure they do not exceed a maximum of 10 levels within the dependency hierarchy between countries.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

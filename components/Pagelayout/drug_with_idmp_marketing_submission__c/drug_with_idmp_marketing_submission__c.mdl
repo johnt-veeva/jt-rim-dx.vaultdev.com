@@ -1,0 +1,8 @@
+RECREATE Pagelayout drug_with_idmp_marketing_submission__c (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(true),
+   label('Drug with IDMP (Marketing)'),
+   page_markup(@page_markup.xml)
+);

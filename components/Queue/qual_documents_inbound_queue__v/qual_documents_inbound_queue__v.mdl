@@ -1,0 +1,19 @@
+RECREATE Queue qual_documents_inbound_queue__v (
+   label('Quality Documents Inbound Queue'),
+   active(true),
+   description('Processes Messages from Quality Documents Inbound Queue'),
+   message_delivery_event_handler(),
+   message_delivery_event_handler_user(),
+   message_processor('Messageprocessor.com.veeva.vault.app.regulatory.connectors.rimqms.processors.RimQualityDocumentMessageProcessor'),
+   message_processor_user('User.vault_app_owner'),
+   rollback_on_error(true),
+   sequential(false),
+   type('inbound'),
+   Queueconnection rim_qual_document_connection__v(
+      label('RIM to Quality Document Connection'),
+      active(true),
+      connection_name('qms_rim_connection__v'),
+      connection_type('vault_to_vault__sys'),
+      deliver_to_queue()
+   )
+);

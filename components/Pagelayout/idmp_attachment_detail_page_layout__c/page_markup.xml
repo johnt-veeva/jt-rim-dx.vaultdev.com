@@ -1,0 +1,71 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_attachment__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_medicinal_product_element__v" />
+            <vault:field reference="attached_document__v" />
+            <vault:field reference="pms_id__v" />
+            <vault:field reference="pms_id_text__v" />
+            <vault:field reference="pms_url__v" />
+            <vault:field reference="pms_url_text__v" />
+            <vault:field reference="alternate_id__v" />
+            <vault:field reference="alternate_id_text__v" />
+            <vault:field reference="identifier_system__v" />
+            <vault:field reference="identifier_system_term__v" />
+            <vault:field reference="identifier_system_term_text__v" />
+            <vault:field reference="identifier_system_code__v" />
+            <vault:field reference="identifier_system_code_text__v" />
+            <vault:field reference="alternate_id_system__v" />
+            <vault:field reference="alternate_id_system_term__v" />
+            <vault:field reference="alternate_id_system_term_text__v" />
+            <vault:field reference="alternate_id_system_code__v" />
+            <vault:field reference="alternate_id_system_code_text__v" />
+            <vault:field reference="document_type__v" />
+            <vault:field reference="document_type_term__v" />
+            <vault:field reference="document_type_term_text__v" />
+            <vault:field reference="document_type_code__v" />
+            <vault:field reference="document_type_code_text__v" />
+            <vault:field reference="effective_date__v" />
+            <vault:field reference="effective_date_text__v" />
+            <vault:field reference="upd_identifier__v" />
+            <vault:field reference="upd_identifier_text__v" />
+            <vault:field reference="upd_status__v" />
+            <vault:field reference="upd_status_text__v" />
+            <vault:field reference="country__v" />
+            <vault:field reference="country_term__v" />
+            <vault:field reference="country_term_text__v" />
+            <vault:field reference="country_code__v" />
+            <vault:field reference="country_code_text__v" />
+            <vault:field reference="region__v" />
+            <vault:field reference="region_term__v" />
+            <vault:field reference="region_term_text__v" />
+            <vault:field reference="region_code__v" />
+            <vault:field reference="region_code_text__v" />
+            <vault:field reference="title__v" />
+            <vault:field reference="title_text__v" />
+            <vault:field reference="permanent_id__v" />
+            <vault:field reference="permanent_id_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="PDS Attachment Languages" name="idmp_attachment_languages__c">
+        <vault:relatedObject relationship="idmp_attachment_languages__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="attached_document__v" width="200px" />
+            <vault:field reference="language__v" width="200px" />
+            <vault:field reference="language_term__v" width="200px" />
+            <vault:field reference="language_term_text__v" width="200px" />
+            <vault:field reference="language_code__v" width="200px" />
+            <vault:field reference="language_code_text__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

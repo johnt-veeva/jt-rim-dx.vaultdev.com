@@ -1,0 +1,8 @@
+RECREATE Objectaction regulatory_objective__rim.edit_active_dossier__v (
+   label('Edit Active Dossier'),
+   description('Edit Active Dossier'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.RegulatoryObjectiveEditActiveDossier'),
+   active(true),
+   available_all_states(true)
+);

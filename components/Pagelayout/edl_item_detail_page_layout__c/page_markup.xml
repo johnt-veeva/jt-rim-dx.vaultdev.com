@@ -1,0 +1,123 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.edl_item__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="edl__v" />
+            <vault:field reference="doc_type_details__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="deliverable_owner__rim" />
+            <vault:field reference="planned_complete_date__rim" />
+            <vault:field reference="baseline_complete_date__rim" />
+            <vault:field reference="actual_complete_date__rim" />
+            <vault:control reference="publishing_status_edl_item__v" name="publishing_status_edl_item__c" />
+            <vault:field reference="eaeu_reg_file_indicator__v" />
+            <vault:field reference="ich_document_type__v" />
+            <vault:field reference="abbreviated_name__v" />
+            <vault:field reference="ectd4_modified_files__v" />
+            <vault:field reference="character_code__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Publishing Details" name="publishing_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="xml_title__v" />
+            <vault:field reference="xml_xlinkhref__v" />
+            <vault:field reference="xml_operation__v" />
+            <vault:field reference="xml_modifiedfile__v" />
+            <vault:field reference="source_for_published_document__v" />
+            <vault:field reference="continuous_publishing__v" />
+            <vault:spacer />
+            <vault:field reference="open_validation_results__v" />
+            <vault:field reference="xml_leaf_attribute_type__v" />
+            <vault:field reference="xml_leaf_attribute__v" />
+            <vault:field reference="xml_leaf_id__v" />
+            <vault:field reference="xml_node_type__v" />
+            <vault:field reference="published_document__v" />
+            <vault:field reference="promotional_material_audience_type__v" />
+            <vault:field reference="promotional_material_document_type__v" />
+            <vault:field reference="promotional_material_type__v" />
+            <vault:field reference="publishing_element__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Open Validation Results" name="open_validation_results__c">
+        <vault:relatedObject relationship="inline_validation_result__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:vqlFilterCriteria query="occurrences__v &gt; '0'" applyOnCreate="false" />
+            <vault:field reference="name__v" width="197px" />
+            <vault:field reference="occurrences__v" width="197px" />
+            <vault:field reference="severity__v" width="197px" />
+            <vault:field reference="description__v" width="197px" />
+            <vault:field reference="problem__v" width="197px" />
+            <vault:field reference="corrective_action__v" width="197px" />
+            <vault:field reference="validation_result_status__v" width="197px" />
+            <vault:field reference="modified_date__v" width="197px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="All Validation Results" name="all_validation_results__c">
+        <vault:relatedObject relationship="inline_validation_result__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="197px" />
+            <vault:field reference="occurrences__v" width="197px" />
+            <vault:field reference="severity__v" width="197px" />
+            <vault:field reference="description__v" width="197px" />
+            <vault:field reference="problem__v" width="197px" />
+            <vault:field reference="corrective_action__v" width="197px" />
+            <vault:field reference="validation_result_status__v" width="197px" />
+            <vault:field reference="modified_date__v" width="197px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Matching Fields" name="matching_fields__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="matching_fields__v" />
+            <vault:field reference="type__v" />
+            <vault:field reference="subtype__v" />
+            <vault:field reference="classification__v" />
+            <vault:field reference="product__v" />
+            <vault:field reference="drug_product__rim" />
+            <vault:field reference="product_detail__rim" />
+            <vault:field reference="drug_substance__rim" />
+            <vault:field reference="excipient__rim" />
+            <vault:field reference="therapeutic_indication__rim" />
+            <vault:field reference="clinical_study__rim" />
+            <vault:field reference="nonclinical_study__rim" />
+            <vault:field reference="country__rim" />
+            <vault:field reference="language__rim" />
+            <vault:field reference="manufacturer__rim" />
+            <vault:field reference="expected_steady_state_count__v" />
+            <vault:field reference="steady_state_doc_count__v" />
+            <vault:field reference="all_doc_count__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Matched Documents" name="matched_documents__v">
+        <vault:edlItemMatchedDocuments>
+            <vault:field reference="name__v" width="192px" />
+            <vault:field reference="type__v" width="192px" />
+            <vault:field reference="subtype__v" width="192px" />
+            <vault:field reference="classification__v" width="192px" />
+            <vault:field reference="status__v" width="192px" />
+            <vault:field reference="edl_item_doc_locked" width="192px" />
+            <vault:field reference="edl_item_doc_source" width="192px" />
+        </vault:edlItemMatchedDocuments>
+    </vault:section>
+    <vault:section title="Item Details" name="item_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="applications__v" />
+            <vault:field reference="submissions__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Fields" name="content_plan_item_system_fields__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="source_edl_template__v" />
+            <vault:field reference="source_edl_item_template__v" />
+            <vault:field reference="batch_update__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="submission_metadata_id__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

@@ -1,0 +1,144 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.activity__rim">
+    <vault:page label="Activity Details" name="activity_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="event__rim" />
+                <vault:field reference="impacted_market__rim" />
+                <vault:field reference="local_disposition__rim" />
+                <vault:field reference="impacted_product__rim" />
+                <vault:field reference="impacted_presentation__rim" />
+                <vault:field reference="planned_start_date__rim" />
+                <vault:field reference="actual_start_date__rim" />
+                <vault:field reference="related_application__rim" />
+                <vault:field reference="related_submission__rim" />
+                <vault:field reference="planned_completion_date__rim" />
+                <vault:field reference="actual_completion_date__rim" />
+                <vault:field reference="regulatory_objective__rim" />
+                <vault:field reference="regulatory_objective_approval_date__rim" />
+                <vault:field reference="labeling_impact__v" />
+                <vault:field reference="resulting_local_label__v" />
+                <vault:field reference="impacts_artwork__v" />
+                <vault:field reference="safety_category__v" />
+                <vault:field reference="lead_reference_market_due_date__v" />
+                <vault:field reference="due_date__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Registrations" name="registrations__c">
+            <vault:relatedObject relationship="activity_registrations__rimr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="registration__rimr.name__v" width="195px" />
+                <vault:field reference="registration__rimr.country__rim" width="195px" />
+                <vault:field reference="registration__rimr.invented_name__rim" width="195px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Document Sets" name="document_sets__c">
+            <vault:relatedObject relationship="document_set_activities__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="document_set__v" width="200px" />
+                <vault:field reference="status__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Dispatch Messages" name="dispatch_messages__c" helpContent="Automatically created by the system to track the status of Global Content Plan dispatches for this Activity.">
+            <vault:relatedObject relationship="dispatch_messages__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="activity__v" width="200px" />
+                <vault:field reference="dispatch_status__v" width="200px" />
+                <vault:field reference="dispatched_by__v" width="200px" />
+                <vault:field reference="sections_dispatched__v" width="200px" />
+                <vault:field reference="reviewed_by__v" width="200px" />
+                <vault:field reference="number_of_excluded_changes__v" width="200px" />
+                <vault:field reference="dispatch_reason_for_rejection__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Change Items" name="page3__c">
+        <vault:section title="Change Item Groups" name="change_item_groups__c" helpContent="Change Item groups for this Activity.">
+            <vault:relatedObject relationship="activity_change_items__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'change_item__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="change_item__v" width="200px" />
+                <vault:field reference="related_change_type__v" width="200px" />
+                <vault:field reference="change_summary__v" width="200px" />
+                <vault:field reference="authorization_effective_date__v" width="200px" />
+                <vault:field reference="local_disposition__v" width="200px" />
+                <vault:field reference="change_item__vr.assess_for_artwork_impact__v" width="200px" />
+                <vault:field reference="change_item__vr.assess_for_cmc_impact__v" width="200px" />
+                <vault:field reference="change_item__vr.assess_for_labeling_impact__v" width="200px" />
+                <vault:field reference="change_item__vr.assess_for_other_impact__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Change Item Details" name="change_item_details__c" helpContent="Product or Packaging level Change Item details for this Activity.">
+            <vault:relatedObject relationship="activity_change_items__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v != 'change_item__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="activity_change_item__v" width="200px" />
+                <vault:field reference="change_item__v" width="200px" />
+                <vault:field reference="related_change_type__v" width="200px" />
+                <vault:field reference="change_summary__v" width="200px" />
+                <vault:field reference="authorization_effective_date__v" width="200px" />
+                <vault:field reference="local_disposition__v" width="200px" />
+                <vault:field reference="change_item__vr.assess_for_artwork_impact__v" width="200px" />
+                <vault:field reference="change_item__vr.assess_for_cmc_impact__v" width="200px" />
+                <vault:field reference="change_item__vr.assess_for_labeling_impact__v" width="200px" />
+                <vault:field reference="change_item__vr.assess_for_other_impact__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Activity Dependencies" name="page1__c">
+        <vault:section title="Reference Activities" name="activity_dependencies__c" helpContent="Reference Activity for which this Activity is dependent on (e.g. Waiting for Approval of Activity)">
+            <vault:relatedObject relationship="activity_dependencies1__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="reference_country__v" width="200px" />
+                <vault:field reference="reference_activity__v" width="200px" />
+                <vault:field reference="lead_dependency__v" width="200px" />
+                <vault:field reference="dependency_action__v" width="200px" />
+                <vault:field reference="dependency_rule__v" width="200px" />
+                <vault:field reference="dependency_comments__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Dependent Activities" name="activity_dependencies1__c" helpContent="Activities which are depending of this Activity (e.g. Activities which are waiting for Approval of this activity)">
+            <vault:relatedObject relationship="activity_dependencies__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="dependent_country__v" width="200px" />
+                <vault:field reference="dependent_activity__v" width="200px" />
+                <vault:field reference="dependency_action__v" width="200px" />
+                <vault:field reference="dependency_rule__v" width="200px" />
+                <vault:field reference="dependency_comments__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Labeling Information" name="page2__c">
+        <vault:section title="Activity Labeling Concepts" name="activity_labeling_concepts__c">
+            <vault:relatedObject relationship="activity_labeling_concepts__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="event__v" width="200px" />
+                <vault:field reference="labeling_concept__v" width="200px" />
+                <vault:field reference="local_concept_disposition__v" width="200px" />
+                <vault:field reference="activity__v" width="200px" />
+                <vault:field reference="status__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Labeling Deviations" name="labeling_deviations__c">
+            <vault:relatedObject relationship="activity_labeling_deviations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="labeling_deviation__vr.name__v" width="200px" />
+                <vault:field reference="labeling_deviation__vr.event__v" width="200px" />
+                <vault:field reference="labeling_deviation__vr.ccds_section__v" width="200px" />
+                <vault:field reference="labeling_deviation__vr.deviation_description__v" width="200px" />
+                <vault:field reference="labeling_deviation__vr.reason_for_deviation__v" width="200px" />
+                <vault:field reference="labeling_deviation__vr.reason_for_inactivation__v" width="200px" />
+                <vault:field reference="labeling_deviation__vr.activity__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="page__c">
+        <vault:section title="System Information" name="details1__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

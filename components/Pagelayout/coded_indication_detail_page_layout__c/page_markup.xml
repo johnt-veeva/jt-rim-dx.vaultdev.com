@@ -1,0 +1,35 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.coded_indication__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="term_code__rim" />
+            <vault:field reference="term_code_status__rim" />
+            <vault:field reference="term_code_version__rim" />
+            <vault:field reference="current_versions__v" />
+            <vault:field reference="noncurrent_versions__v" />
+            <vault:spacer />
+            <vault:field reference="modification_type__v" />
+            <vault:field reference="version_modified__v" />
+            <vault:field reference="previous_term_name__v" />
+            <vault:field reference="version_added__v" />
+            <vault:spacer />
+            <vault:field reference="preferred_term_code__v" />
+            <vault:field reference="preferred_term_name__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Therapeutic Indications" name="therapeutic_indications__c">
+        <vault:relatedObject relationship="therapeutic_coded_indications__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="therapeutic_indications__rimr.name__v" width="199px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="id" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

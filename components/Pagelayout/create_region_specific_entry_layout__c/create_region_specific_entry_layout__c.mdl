@@ -1,0 +1,8 @@
+RECREATE Pagelayout create_region_specific_entry_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Create'),
+   page_markup(@page_markup.xml)
+);

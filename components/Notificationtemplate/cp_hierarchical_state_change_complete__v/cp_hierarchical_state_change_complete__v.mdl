@@ -1,0 +1,28 @@
+RECREATE Notificationtemplate cp_hierarchical_state_change_complete__v (
+   label('Content Plan State Change Complete'),
+   active(true),
+   description('Message Template for Content Plan Hierarchical State Change Completion'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.edl__v'),
+   subject('Notification: ${edlObjectLabel} State Change Complete'),
+   notification('<p>The ${edlObjectLabel} hierarchical state change has completed for ${edlObjectLabel}: ${edlNameHierarchyLink}.</p>
+    <p>Details:</p>
+    <ul>
+    <li><b>Next state:</b> ${nextState}</li>
+    <li>${numSucesses} Successes. The success log file is available for 90 days.</li>
+    <li>${numFailures} Failures</li>
+    <li>Start Time: ${startTime}</li>
+    <li>Duration: ${stateChangeDuration}</li>
+    </ul>'),
+   email_body('<p>The ${edlObjectLabel} hierarchical state change has completed for ${edlObjectLabel}: ${edlNameHierarchyLink}.</p>
+    <p>Details:</p>
+    <ul>
+    <li><b>Next state:</b> ${nextState}</li>
+    <li>${numSucesses} Successes. The success log file is available for 90 days.</li>
+    <li>${numFailures} Failures</li>
+    <li>Start Time: ${startTime}</li>
+    <li>Duration: ${stateChangeDuration}</li>
+    </ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

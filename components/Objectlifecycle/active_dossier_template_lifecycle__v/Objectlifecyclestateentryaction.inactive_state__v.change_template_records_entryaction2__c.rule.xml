@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.active_dossier_template__v.parent__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.active_dossier_template_lifecycle__v.inactive_state__v</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+    </actions>
+</rule>

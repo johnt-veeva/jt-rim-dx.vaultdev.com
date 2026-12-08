@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.idmp_product_data_submission__v.object_type__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Transaction</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="Objectaction.idmp_product_data_submission__v.update_submission_status__c">
+            <lcActionLabelXmlIdentifier>Update Submission Status</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

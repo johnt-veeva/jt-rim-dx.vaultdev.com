@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_create_related_records_errors__v (
+   label('Create Related Records Results - Errors'),
+   active(true),
+   description('Message template for communicating the results of Create Related Records when errors occur.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Create Related Records for ${eventName} Completed with Errors'),
+   notification('<p>Create Related Records has completed for event <b>${eventName}</b> with one or more errors.</p><p>See results file for details: <a href="${fileInfo}">Results</a></p>'),
+   email_body('<p>Create Related Records has completed for event <b>${eventName}</b> with one or more errors.</p><p>See results file for details: <a href="${fileInfo}">Results</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

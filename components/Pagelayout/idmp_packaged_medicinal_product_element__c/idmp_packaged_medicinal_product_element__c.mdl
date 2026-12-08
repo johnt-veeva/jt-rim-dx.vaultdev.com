@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_packaged_medicinal_product_element__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP - Packaged Medicinal Product Element'),
+   page_markup(@page_markup.xml)
+);

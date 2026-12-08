@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.submission__v.content_plan__rim</value>
+            </expression>
+        </expression>
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="boolean">
+                <value>Object.submission__v.enable_continuous_publishing__v</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>false</value>
+            </expression>
+        </expression>
+        <expression operator="ne" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.submission__v.object_type__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Global Submission</value>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_RUN_WORKFLOW_ACTION" objectWorkflow="Objectworkflow.enable_continuous_publishing__c" displayInAllActionsMenu="true" actionIcon="update__sys" />
+    </actions>
+</rule>

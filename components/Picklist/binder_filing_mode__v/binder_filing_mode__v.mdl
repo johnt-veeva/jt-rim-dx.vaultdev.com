@@ -1,0 +1,16 @@
+RECREATE Picklist binder_filing_mode__v (
+   label('Filing Mode'),
+   active(true),
+   Picklistentry full__v(
+      value('Full'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry incremental__v(
+      value('Incremental'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

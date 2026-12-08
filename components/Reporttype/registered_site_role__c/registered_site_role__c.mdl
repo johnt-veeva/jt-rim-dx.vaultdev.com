@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_site_role__c (
+   label('Registered Site Role for Impact'),
+   active(true),
+   description('Registered Site Role for Impact'),
+   primary_object('registered_site_role__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

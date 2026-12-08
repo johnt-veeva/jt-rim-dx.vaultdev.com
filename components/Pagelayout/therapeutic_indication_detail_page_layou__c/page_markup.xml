@@ -1,0 +1,35 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.therapeutic_indication__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="ectd_4_display_name_thin__v" />
+            <vault:field reference="ectd_4_code_name_thin__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Coded Indications" name="coded_indications__c">
+        <vault:relatedObject relationship="therapeutic_coded_indications__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="coded_indications__rimr.name__v" width="200px" />
+            <vault:field reference="coded_indications__rimr.term_code__rim" width="200px" />
+            <vault:field reference="coded_indications__rimr.term_code_status__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Applications" name="applications__c">
+        <vault:relatedObject relationship="application_indications__rimr" preventRecordCreate="false" modalCreateRecord="false" displayAsSimple="false">
+            <vault:field reference="application__rimr.name__v" width="197px" />
+            <vault:field reference="application__rimr.region__v" width="197px" />
+            <vault:field reference="application__rimr.application_procedure__rim" width="197px" />
+            <vault:field reference="application__rimr.application_type__rim" width="197px" />
+            <vault:field reference="application__rimr.lead_market__rim" width="197px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="systeminfo__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

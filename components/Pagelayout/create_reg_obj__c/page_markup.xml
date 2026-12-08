@@ -1,0 +1,61 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.regulatory_objective__rim.regulatory_objective__v">
+    <vault:page label="Regulatory Objective Details" name="reg_objective_details__c">
+        <vault:section title="Regulatory Objective Details" name="reg_objective_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="applicable_product_type__v" />
+                <vault:field reference="product_family__v" />
+                <vault:field reference="risk_class__v" />
+                <vault:field reference="application__rim" />
+                <vault:field reference="global_regulatory_objective_type__v" />
+                <vault:field reference="regulatory_objective_type__rim" />
+                <vault:field reference="types_of_changes__v" />
+                <vault:field reference="variation_scope__v" />
+                <vault:field reference="description_of_change__rim" />
+                <vault:field reference="application_procedure_type__v" />
+                <vault:field reference="procedure_tracking_number__rim" />
+                <vault:field reference="application_lead_market__v" />
+                <vault:field reference="application_region__v" />
+                <vault:field reference="labeling_impact__v" />
+                <vault:field reference="corresponding_ccds__v" />
+                <vault:field reference="corresponding_ccds_unbound__v" />
+                <vault:field reference="safety_category__v" />
+                <vault:field reference="eu_ctr_part__v" />
+                <vault:field reference="worksharing__v" />
+                <vault:field reference="worksharing_tracking_number__v" />
+                <vault:field reference="reviewing_country__v" />
+                <vault:field reference="xevmpd_submission_needed__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Important Dates" name="important_dates__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="initial_submission_date__rim" />
+                <vault:field reference="target_approval_date__rim" />
+                <vault:field reference="expected_ha_response_date__rim" />
+                <vault:field reference="procedure_start_date__v" />
+                <vault:field reference="procedure_end_date__v" />
+                <vault:field reference="trigger_date__v" />
+                <vault:field reference="due_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="object_type__v" />
+                <vault:field reference="type_of_application__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="external_id__v" />
+                <vault:field reference="reporting_date__v" />
+                <vault:field reference="country_decision_detail_count__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+    </vault:page>
+</vault:pages>

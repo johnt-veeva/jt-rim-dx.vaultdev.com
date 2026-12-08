@@ -1,0 +1,36 @@
+RECREATE Notificationtemplate rlcp_copy_content_plan_complete__v (
+   label('Report Level Content Plan Copy Complete'),
+   active(true),
+   description('Message Template for Report Level Content Plan Copy completion'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.report_level_content_plan__v'),
+   subject('Notification: Copy of ${hierarchyRootName} has completed.'),
+   notification('<p>Copy of ${edlObjectLabel} ${edlNameHierarchyLink} from ${copiedHierarchyRootLink} has completed for ${objectLabel}: ${rlcpLink}.</p>
+    <ul><li>Plan Sections:</li><ul>
+        <li>${numCopyFromPlans} Successful</li>
+        <li>${numFailedCopyFromPlans} Failed</li></ul></ul>
+    <ul><li>Plan Items:</li><ul>
+        <li>${numCopyFromPlanItems} Successful</li>
+        <li>${numFailedCopyFromPlanItems} Failed</li></ul></ul>
+    <ul><li>${objectLabel} Join Records:</li><ul>
+        <li>${numCopyJoinRecords} Successful</li>
+        <li>${numFailedCopyJoinedRecords} Failed</li></ul></ul>
+    <ul><li>Matched Documents:</li><ul>
+        <li>${numCopyMatchedPlanItemDocs} Successful</li>
+        <li>${numFailedCopyMatchedPlanItemDocs} Failed</li></ul></ul>'),
+   email_body('<p>Copy of ${edlObjectLabel} ${edlNameHierarchyLink} from ${copiedHierarchyRootLink} has completed for ${objectLabel}: ${rlcpLink}.</p>
+    <ul><li>Plan Sections:</li><ul>
+        <li>${numCopyFromPlans} Successful</li>
+        <li>${numFailedCopyFromPlans} Failed</li></ul></ul>
+    <ul><li>Plan Items:</li><ul>
+        <li>${numCopyFromPlanItems} Successful</li>
+        <li>${numFailedCopyFromPlanItems} Failed</li></ul></ul>
+    <ul><li>Report Level Plan Join Records:</li><ul>
+        <li>${numCopyJoinRecords} Successful</li>
+        <li>${numFailedCopyJoinedRecords} Failed</li></ul></ul>
+    <ul><li>Matched Documents:</li><ul>
+        <li>${numCopyMatchedPlanItemDocs} Successful</li>
+        <li>${numFailedCopyMatchedPlanItemDocs} Failed</li></ul></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

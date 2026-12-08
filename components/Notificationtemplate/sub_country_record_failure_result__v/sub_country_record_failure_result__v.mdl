@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate sub_country_record_failure_result__v (
+   label('Unable to create Submission Country'),
+   active(true),
+   description('Notification used in Submission and Country join records creation failure.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Unable to create ${Custom.submissionCountry} record'),
+   notification('<p>Unable to create ${Custom.submissionCountry} record for <a href="${uiBaseExtUrl}/${Custom.submissionUrl}">${Custom.submissionName}</a> due to errors:</p><p>${Custom.errorMessage}</p>'),
+   email_body('<p>Unable to create ${Custom.submissionCountry} record for <a href="${uiBaseExtUrl}/${Custom.submissionUrl}">${Custom.submissionName}</a> due to errors:</p><p>${Custom.errorMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

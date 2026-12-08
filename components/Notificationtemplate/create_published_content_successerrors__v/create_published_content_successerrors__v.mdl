@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate create_published_content_successerrors__v (
+   label('Create Published Content - SuccessErrors'),
+   active(true),
+   description('Success with errors message when publishing matched documents for a report level content plan and creating submission ready binder.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${publishDocsActionLabel} job completed with errors'),
+   notification('<p>Your Binder, <b>${docName}</b>, and published documents created from ${edlObjectLabel} <b>${edlNameHierarchyLink}</b> are now available in Vault.</p>
+<p>To see errors encountered during the publishing process, please review ${ValidationObjectLabel} for the ${edlNameHierarchyLink}. </p>'),
+   email_body('<p>Your Binder, <b>${docName}</b>, and published documents created from ${edlObjectLabel} <b>${edlNameHierarchyLink}</b> are now available in Vault.</p>
+<p>To see errors encountered during the publishing process, please review ${ValidationObjectLabel} for the ${edlNameHierarchyLink}. </p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

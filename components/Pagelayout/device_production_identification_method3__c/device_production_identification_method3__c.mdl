@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_production_identification_method3__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Production Identification Method Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

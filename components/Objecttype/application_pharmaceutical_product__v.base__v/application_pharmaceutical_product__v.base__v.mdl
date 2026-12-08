@@ -1,0 +1,193 @@
+RECREATE Objecttype application_pharmaceutical_product__v.base__v (
+   label('Base Application Product'),
+   label_plural('Base Application Products'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield application__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield authorisation_effective_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield confidentiality_indicator__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield container__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield copackaged_or_integral_device__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_drug_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_drug_product_variant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_product_display_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_authorisation_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_operation_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_operation_stop_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_site_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medical_device_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield originating_event_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield output_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pharmaceutical_product__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield product_detail__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_dosageform_display_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_information_url__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_manufacturer_display_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registered_site_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_class__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield site_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield site_registration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield species__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_content_planning__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield use_for_registrations__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield use_for_udi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield withdrawal_period__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_drug_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_drug_product_dosageform__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_drug_product_manufacturer__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,13 @@
+RECREATE Jobmetadata sa_esi__v (
+   label('Submissions Archive Empty Section Indicator'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Determines empty sections in Submissions Archive'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionsarchive.esi.jobs.EsiJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

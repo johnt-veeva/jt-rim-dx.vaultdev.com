@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation report_level_conte_complete_state__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.report_level_content_plan_lifecycle_life__c'),
+   object_lifecycle_state(),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

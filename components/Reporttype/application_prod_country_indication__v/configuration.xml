@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:downRelationships>
+        <vrt:downRelationship key="application_country__rim.application__rim">
+            <vrt:upRelationships>
+                <vrt:upRelationship key="application_country__rim.country__rim" />
+            </vrt:upRelationships>
+        </vrt:downRelationship>
+        <vrt:downRelationship key="product_application__rim.application__rim">
+            <vrt:upRelationships>
+                <vrt:upRelationship key="product_application__rim.product__rim" />
+            </vrt:upRelationships>
+        </vrt:downRelationship>
+        <vrt:downRelationship key="application_indication__rim.application__rim">
+            <vrt:upRelationships>
+                <vrt:upRelationship key="application_indication__rim.therapeutic_indication__rim" />
+            </vrt:upRelationships>
+        </vrt:downRelationship>
+    </vrt:downRelationships>
+</vrt:reportType>

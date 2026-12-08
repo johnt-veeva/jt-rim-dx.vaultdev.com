@@ -1,0 +1,131 @@
+RECREATE Picklist report_tags__sys (
+   label('Report Tags'),
+   active(true),
+   Picklistentry active_dossier__c(
+      value('Active Dossier'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry binder__c(
+      value('Binder'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry commitments__c(
+      value('Commitments'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry dashboard__c(
+      value('Dashboard'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry document__c(
+      value('Document'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry health_authority_interaction__c(
+      value('Health Authority Interaction'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry labeling__c(
+      value('Labeling'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry marketing__c(
+      value('Marketing'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry performance_stats__c(
+      value('Performance Stats'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry publishing__c(
+      value('Publishing'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry registered_details__c(
+      value('Registered Details'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry registrations__c(
+      value('Registrations'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry registrations_impact_assessment__v(
+      value('Registrations Impact Assessment'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry regulatory_objective__c(
+      value('Regulatory Objective'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry report_level_content_plan__c(
+      value('Report Level Content Plan'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry submission__c(
+      value('Submission'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry submission_content_plan__c(
+      value('Submission Content Plan'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry user__c(
+      value('User'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry vault_to_vault_connection__c(
+      value('Vault to Vault Connection'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry veeva__sys(
+      value('Veeva'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry veeva_provided__c(
+      value('Veeva Provided'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry workflow__c(
+      value('Workflow'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry xevmpd__c(
+      value('XEVMPD'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry udi__c(
+      value('UDI'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry vault_ai__sys(
+      value('Vault AI'),
+      order(24),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

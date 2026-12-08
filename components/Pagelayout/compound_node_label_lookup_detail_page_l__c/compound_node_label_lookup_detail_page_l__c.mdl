@@ -1,0 +1,8 @@
+RECREATE Pagelayout compound_node_label_lookup_detail_page_l__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Compound Node Label Lookup Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

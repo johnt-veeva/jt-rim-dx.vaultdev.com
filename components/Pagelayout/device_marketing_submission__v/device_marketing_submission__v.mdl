@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_marketing_submission__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device (Marketing)'),
+   page_markup(@page_markup.xml)
+);

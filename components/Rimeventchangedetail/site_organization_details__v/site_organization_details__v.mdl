@@ -1,0 +1,43 @@
+RECREATE Rimeventchangedetail site_organization_details__v (
+   label('Site Organization Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Organization records with the Site Organization object type.'),
+   detail_object('Object.event_site_organization__v'),
+   detail_object_type('Objecttype.event_site_organization__v.site_organization__v'),
+   Rimeventchangedetailfield manufacturer__v(
+      label('Manufacturer'),
+      active(true),
+      detail_field('Field.manufacturing_site__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_site_organization__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield organization__v(
+      label('Organization'),
+      active(true),
+      detail_field('Field.organization__v'),
+      detail_field_is_required(true),
+      detail_field_order(2),
+      detail_object('Object.event_site_organization__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield organization_role__v(
+      label('Organization Role'),
+      active(true),
+      detail_field('Field.organization_role__v'),
+      detail_field_is_required(),
+      detail_field_order(4),
+      detail_object('Object.event_site_organization__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield site_product_type__v(
+      label('Site Product Type'),
+      active(true),
+      detail_field('Field.site_product_type__v'),
+      detail_field_is_required(),
+      detail_field_order(3),
+      detail_object('Object.event_site_organization__v'),
+      detail_suppress_special_records()
+   )
+);

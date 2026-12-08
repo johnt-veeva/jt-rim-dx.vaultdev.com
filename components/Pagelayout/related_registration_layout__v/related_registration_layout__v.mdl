@@ -1,0 +1,8 @@
+RECREATE Pagelayout related_registration_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Related Registration Layout'),
+   page_markup(@page_markup.xml)
+);

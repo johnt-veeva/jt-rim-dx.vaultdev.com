@@ -1,0 +1,38 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.active_dossier_processing__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="initiating_record_id__v" />
+            <vault:field reference="processing_type__v" />
+            <vault:field reference="processing_status__v" />
+            <vault:field reference="issue_count__v" />
+            <vault:spacer />
+            <vault:field reference="application__v" />
+            <vault:field reference="submission__v" />
+            <vault:field reference="regulatory_objective__v" />
+            <vault:field reference="event__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Processing Issues" name="active_dossier_processing_issues__c">
+        <vault:relatedObject relationship="active_dossier_processing_issues__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="110px" />
+            <vault:field reference="created_date__v" width="171px" />
+            <vault:field reference="active_dossier_hierarchy__v" width="161px" />
+            <vault:field reference="action_type__v" width="106px" />
+            <vault:field reference="issue_type__v" width="125px" />
+            <vault:field reference="issue_details__v" width="318px" />
+            <vault:field reference="document__v" width="156px" />
+            <vault:field reference="active_dossier_item_detail__v" width="151px" />
+            <vault:field reference="acknowledged__v" width="99px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="job_id__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

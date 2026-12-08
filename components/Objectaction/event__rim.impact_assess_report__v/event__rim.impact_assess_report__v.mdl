@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.impact_assess_report__v (
+   label('Impact Assessment Report'),
+   description('Runs the Impact Assessment Report View for the event record'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.RunImpactAssessmentReportAction'),
+   active(true),
+   available_all_states(true)
+);

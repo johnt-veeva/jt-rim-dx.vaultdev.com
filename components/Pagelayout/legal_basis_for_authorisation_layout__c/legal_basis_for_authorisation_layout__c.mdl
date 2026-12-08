@@ -1,0 +1,8 @@
+RECREATE Pagelayout legal_basis_for_authorisation_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Legal Basis for Authorisation Layout'),
+   page_markup(@page_markup.xml)
+);

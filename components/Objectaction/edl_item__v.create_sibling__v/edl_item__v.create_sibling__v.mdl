@@ -1,0 +1,8 @@
+RECREATE Objectaction edl_item__v.create_sibling__v (
+   label('Create Sibling'),
+   description('Create Sibling Content Plan or Content Plan Item record in the hierarchy viewer'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.EdlCreateSibling'),
+   active(true),
+   available_all_states(true)
+);

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="registration_for_impact_assessment__c.registration__rim.id" joinKey="registered_product_for_impact_assessm__c.registered_drug_product__rim.registration__rim" nameRef="join_ref_1__v" joinType="inner" />
+        <vrt:joinRelationship key="registration_for_impact_assessment__c.registration__rim.id" joinKey="registered_packaging_for_impact_asses__c.registration_packaging__rim.registration__rim" nameRef="join_ref_2__v" joinType="inner" />
+        <vrt:joinRelationship key="registration_for_impact_assessment__c.registration__rim.id" joinKey="registered_product_characteristic_for__c.registered_product_characteristic__v.registration__v" nameRef="join_ref_3__v" joinType="inner" />
+        <vrt:joinRelationship key="registration_for_impact_assessment__c.registration__rim.id" joinKey="registered_product_classification_for__c.registered_product_classification__v.registration__v" nameRef="join_ref_4__v" joinType="inner" />
+    </vrt:joinRelationships>
+</vrt:reportType>

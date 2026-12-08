@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate new_createupdate_global_content_plan__v (
+   label('New Create/Update Global Content Plan'),
+   active(true),
+   description('Message template for new Global Content Plan Creation or Update action'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${createOrUpdate} ${globalCP} ${createGCPresult} for ${object} ${recordName}.'),
+   notification('<p>${createOrUpdate} ${globalCP} for ${object}: ${eventLink} ${createGCPresult}.</p><p><b>Details:</b></p><p>${createGCPdetails}</p>'),
+   email_body('<p>${createOrUpdate} ${globalCP} for ${object}: ${eventLink} ${createGCPresult}.</p><p><b>Details:</b></p><p>${createGCPdetails}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

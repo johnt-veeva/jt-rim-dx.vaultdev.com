@@ -1,0 +1,135 @@
+RECREATE Objecttype event_inactive_ingredient__rim.inactive_ingredient_strength_name_det__v (
+   label('Inactive Ingredient Strength Name Detail'),
+   label_plural('Inactive Ingredient Strength Name Detail'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield concentration_strength_lower_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_lower_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_upper_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_upper_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield event_autoname_calculation__c(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inactive_ingredient__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield inactive_ingredient_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inactive_ingredient_strength__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield last_sent_to_impacted_markets__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_lower_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_lower_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_upper_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_upper_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_change_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield replacement_pair__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield site_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_content_planning__v(
+      source('standard'),
+      required(false),
+      default_value('FALSE')
+   ),
+   Typefield use_for_registrations__v(
+      source('standard'),
+      required(false),
+      default_value('TRUE')
+   )
+);

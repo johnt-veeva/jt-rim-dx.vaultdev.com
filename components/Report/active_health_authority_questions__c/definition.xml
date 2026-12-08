@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim___question_source_document__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question_application__v___application__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question_product_family__v___product_family__v.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="health_authority_question__rim.state__v" rightValue="Ongoing;;;Open" labelValues="Ongoing;;;Open" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="IN" leftValue="health_authority_question_application__v___application__v.name__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" optional="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="health_authority_question__rim.drug_product__rim" groupBySortOn="health_authority_question__rim.drug_product__rim" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="health_authority_question__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

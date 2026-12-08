@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_marketing_reg_obj__c (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(true),
+   label('Device (Marketing)'),
+   page_markup(@page_markup.xml)
+);

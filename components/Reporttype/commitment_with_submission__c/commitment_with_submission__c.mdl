@@ -1,0 +1,9 @@
+RECREATE Reporttype commitment_with_submission__c (
+   label('Commitment with Submission'),
+   active(true),
+   description('Commitment with Submission'),
+   primary_object('commitment__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

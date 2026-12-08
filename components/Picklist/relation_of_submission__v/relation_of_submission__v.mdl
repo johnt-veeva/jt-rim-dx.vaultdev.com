@@ -1,0 +1,16 @@
+RECREATE Picklist relation_of_submission__v (
+   label('Relation of Submission'),
+   active(true),
+   Picklistentry originating__v(
+      value('Originating'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry response__v(
+      value('Response'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype regulatory_objective_with_submission__v (
+   label('Reg Objective Submission for MultiPass'),
+   active(true),
+   description('Regulatory Objective with Submission'),
+   primary_object('regulatory_objective__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

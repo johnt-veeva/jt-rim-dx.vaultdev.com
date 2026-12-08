@@ -1,0 +1,8 @@
+RECREATE Pagelayout reg_objective_extended_ectd_keyword_deta__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Reg Objective Extended eCTD Keyword Layout'),
+   page_markup(@page_markup.xml)
+);

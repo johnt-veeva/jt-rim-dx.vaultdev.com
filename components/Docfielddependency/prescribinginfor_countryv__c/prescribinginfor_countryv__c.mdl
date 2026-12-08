@@ -1,0 +1,13 @@
+RECREATE Docfielddependency prescribinginfor_countryv__c (
+   doctype('Doctype.labeling__c.prescribing_information__c'),
+   docfield(),
+   docfield_multi_value(),
+   docfield_value(),
+   deprule_docfield('Docfield.country__v'),
+   deprule_docfield_action('isRequired'),
+   deprule_docfield_multi_values(),
+   deprule_docfield_values(),
+   lifecycle(),
+   state(),
+   role()
+);

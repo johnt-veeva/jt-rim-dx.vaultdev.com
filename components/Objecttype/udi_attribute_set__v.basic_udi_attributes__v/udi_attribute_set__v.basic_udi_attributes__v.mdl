@@ -1,0 +1,166 @@
+RECREATE Objecttype udi_attribute_set__v.basic_udi_attributes__v (
+   label('Basic UDI Attributes'),
+   label_plural('Basic UDI Attributes'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield active_device__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield administers_or_removes_medicinal_product__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield applicable_legislation__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield authorised_representative__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield autoname_calculation__v(
+      source('custom'),
+      required(false),
+      default_value('''BUDI''')
+   ),
+   Typefield companion_diagnostic__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield contains_animal_tissue_or_cells__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield contains_human_tissues_or_cells__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield contains_humanderived_medicinal_product__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield contains_medicinal_product_substances__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield contains_substances_of_microbial_origin__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_model__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_name__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield for_nearpatient_testing__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield for_patient_selftesting__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield for_professional_testing__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield implantable_device__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield implantable_iib_exception__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield ivd_instrument__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield ivd_kit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield ivd_reagent__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield legal_manufacturer_or_producer__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield measuring_device__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reusable_surgical_instrument__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield risk_class__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield special_device_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

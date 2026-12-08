@@ -1,0 +1,28 @@
+RECREATE Messagegroup rim_reference_model_messages__v (
+   label('RIM Reference Model Message'),
+   active(true),
+   Message cannot_delete_mapping_records__v(
+      label(),
+      active(true),
+      default_value('You may not delete Vault-provisioned RIM Reference Model Mapping records.'),
+      system_managed(true)
+   ),
+   Message cannot_update_mapping_records__v(
+      label(),
+      active(true),
+      default_value('You may only update the Status or RIM Document Type for Vault-provisioned RIM Reference Model Mapping records.'),
+      system_managed(true)
+   ),
+   Message more_than_one_applicable_mapping__v(
+      label(),
+      active(true),
+      default_value('Unable to determine document type due to more than 1 applicable reference model mapping.'),
+      system_managed(true)
+   ),
+   Message no_valid_reference_or_mapping__v(
+      label(),
+      active(true),
+      default_value('Unable to determine document type due to no valid reference lookup or reference model mapping.'),
+      system_managed(true)
+   )
+);

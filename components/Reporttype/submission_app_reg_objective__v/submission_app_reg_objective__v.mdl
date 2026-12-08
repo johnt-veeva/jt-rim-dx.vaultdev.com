@@ -1,0 +1,9 @@
+RECREATE Reporttype submission_app_reg_objective__v (
+   label('Submission Application Regulatory Objective'),
+   active(true),
+   description('Report type connecting Submission with Application and Regulatory Objective. Users with Submissions Archive Bulk Export permission using reports of this type will have the option to bulk export Submissions Archive submissions.'),
+   primary_object('submission__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

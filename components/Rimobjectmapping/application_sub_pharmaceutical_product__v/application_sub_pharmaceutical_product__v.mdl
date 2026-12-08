@@ -1,0 +1,294 @@
+RECREATE Rimobjectmapping application_sub_pharmaceutical_product__v (
+   label(),
+   active(true),
+   source_object('Object.application_pharmaceutical_product__v'),
+   target_object('Object.submission_pharmaceutical_product__rim'),
+   Rimfieldmapping authorisation_effective_date__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.authorisation_effective_date__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.authorisation_effective_date__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping confidentiality_indicator__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.confidentiality_indicator__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.confidentiality_indicator__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping container__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.container__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.container__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping copackaged_or_integral_device__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.copackaged_or_integral_device__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.copackaged_or_integral_device__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping device_drug_product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.device_drug_product__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.device_drug_product__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping device_drug_product_variant__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.device_drug_product_variant__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.device_drug_product_variant__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping drug_product_display_name__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.drug_product_display_name__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.drug_product_display_name__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping health_authority__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.health_authority__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.health_authority__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping manufacturer__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturer__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.manufacturer__rim'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping manufacturing_authorisation_number__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_authorisation_number__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.manufacturing_authorisation_number__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping manufacturing_operation_start_date__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_operation_start_date__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.manufacturing_operation_start_date__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping manufacturing_operation_stop_date__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_operation_stop_date__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.manufacturing_operation_stop_date__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping manufacturing_site_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_site_role__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.manufacturing_site_role__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping medical_device_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.medical_device_type__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.medical_device_type__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping output_name__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.output_name__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.output_name__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping pharmaceutical_product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.pharmaceutical_product__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.pharmaceutical_product__rim'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping product_detail__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_detail__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.product_detail__rim'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping product_dosageform_display_name__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_dosageform_display_name__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.product_dosageform_display_name__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping product_information_url__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_information_url__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.product_information_url__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping product_manufacturer_display_name__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_manufacturer_display_name__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.product_manufacturer_display_name__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping registered_site_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.registered_site_role__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.registered_site_role__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping risk_class__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.risk_class__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.risk_class__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping site_product_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_product_type__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.site_product_type__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping site_registration__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_registration__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.site_registration__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping species__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.species__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.species__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping use_for_content_planning__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.use_for_content_planning__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.use_for_content_planning__rim'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping use_for_registrations__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.use_for_registrations__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.use_for_registrations__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping use_for_udi__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.use_for_udi__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.use_for_udi__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping withdrawal_period__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.withdrawal_period__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.withdrawal_period__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping xml_drug_product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.xml_drug_product__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.xml_drug_product__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping xml_drug_product_dosageform__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.xml_drug_product_dosageform__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.xml_drug_product_dosageform__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   ),
+   Rimfieldmapping xml_drug_product_manufacturer__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.xml_drug_product_manufacturer__v'),
+      source_object('Object.application_pharmaceutical_product__v'),
+      target_field('Field.xml_drug_product_manufacturer__v'),
+      target_object('Object.submission_pharmaceutical_product__rim')
+   )
+);

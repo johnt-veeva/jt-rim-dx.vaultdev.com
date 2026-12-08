@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype planned__v (
+   label('Planned'),
+   active(true),
+   description('This state type is used to indicate a new regulatory transaction or detail that is planned to be filed or waiting for feedback.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

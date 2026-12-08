@@ -1,0 +1,103 @@
+RECREATE Messagegroup rim_update_priority_numbers_messages__v (
+   label('Update Priority Numbers Dialog Message'),
+   active(true),
+   Message cous_in_cg_display_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('Results exceed 50 items, please refine search'),
+      system_managed(true)
+   ),
+   Message current_bottom_of_group__v(
+      label(),
+      active(true),
+      default_value('Current Bottom of Group:'),
+      system_managed(true)
+   ),
+   Message current_top_of_group__v(
+      label(),
+      active(true),
+      default_value('Current Top of Group:'),
+      system_managed(true)
+   ),
+   Message dialog_title__v(
+      label(),
+      active(true),
+      default_value('Choose Location for '),
+      system_managed(true)
+   ),
+   Message filename_a_z__v(
+      label(),
+      active(true),
+      default_value('Filename A - Z'),
+      system_managed(true)
+   ),
+   Message filename_z_a__v(
+      label(),
+      active(true),
+      default_value('Filename Z - A'),
+      system_managed(true)
+   ),
+   Message get_cous_error_message__v(
+      label(),
+      active(true),
+      default_value('Error encountered, please try searching for Context of Uses again'),
+      system_managed(true)
+   ),
+   Message move_below__v(
+      label(),
+      active(true),
+      default_value('Move Below'),
+      system_managed(true)
+   ),
+   Message move_to_bottom__v(
+      label(),
+      active(true),
+      default_value('Move to Bottom'),
+      system_managed(true)
+   ),
+   Message move_to_top__v(
+      label(),
+      active(true),
+      default_value('Move to Top'),
+      system_managed(true)
+   ),
+   Message sort_alphabetically__v(
+      label(),
+      active(true),
+      default_value('Sort Alphabetically'),
+      system_managed(true)
+   ),
+   Message title_a_z__v(
+      label(),
+      active(true),
+      default_value('Title A - Z'),
+      system_managed(true)
+   ),
+   Message title_z_a__v(
+      label(),
+      active(true),
+      default_value('Title Z - A'),
+      system_managed(true)
+   ),
+   Message update_cous_error_message__v(
+      label(),
+      active(true),
+      default_value('Error encountered, please try saving the Update Priority Action again.'),
+      system_managed(true)
+   ),
+   Message update_cous_success_message__v(
+      label(),
+      active(true),
+      default_value('Successfully queued Priority Number updates'),
+      system_managed(true)
+   ),
+   Message update_priority_number_dialog_tooltip__v(
+      label(),
+      active(true),
+      default_value('Sort Alphabetically: Sort all CoUs in the Context Group by Title
+        Move to Bottom: Move to bottom of all CoUs in the Context Group
+        Move Below: Move below a specified CoU in the Context Group (search)
+        Move to Top: Move to top of all CoUs in the Context Group'),
+      system_managed(true)
+   )
+);

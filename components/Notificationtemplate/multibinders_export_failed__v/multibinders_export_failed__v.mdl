@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate multibinders_export_failed__v (
+   label('Multibinders Export Failed'),
+   active(true),
+   description('RIM Multibinders Export job failed notification template'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Submissions Archive bulk export failed.'),
+   notification('<p>An error occurred while executing Submissions Archive bulk export. Please see notification email for details.</p>
+<p>Job id: ${jobId}</p>'),
+   email_body('<p>An error occurred while executing Submissions Archive bulk export.</p>
+<p>Job id: ${jobId}</p>
+<p>${multiBindersExportErrorMessage}</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

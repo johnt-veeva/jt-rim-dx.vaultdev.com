@@ -1,0 +1,14 @@
+RECREATE Page split_activity_page__v (
+   label('Split Activity Wizard'),
+   active(true),
+   client_distribution(),
+   default_client_code('split_activity_page__v'),
+   description('Split activity wizard'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.registrations.splitactivity.SplitActivityWizardPage'),
+   url_path_name('split-activity')
+);

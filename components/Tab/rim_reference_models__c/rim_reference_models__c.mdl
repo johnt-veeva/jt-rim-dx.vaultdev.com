@@ -1,0 +1,15 @@
+RECREATE Tab rim_reference_models__c (
+   active(true),
+   all_view_label('All RIM Reference Models'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('RIM Reference Models'),
+   modal_create_record(false),
+   my_view_label('My RIM Reference Models'),
+   object('rim_reference_model__v'),
+   order(6300),
+   parent(),
+   prevent_create(true),
+   recent_view_label('Recent RIM Reference Models')
+);

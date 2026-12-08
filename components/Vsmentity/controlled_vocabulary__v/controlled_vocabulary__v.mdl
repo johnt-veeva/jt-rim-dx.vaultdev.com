@@ -1,0 +1,8 @@
+RECREATE Vsmentity controlled_vocabulary__v (
+   label('Controlled Vocabulary'),
+   active(true),
+   description('One row represents one controlled-vocabulary value used by RIM picklists and reference fields. Use this object when the question requires discovering or validating exact controlled terms rather than guessing them.'),
+   synonyms('controlled term'),
+   target('Object.controlled_vocabulary__rim'),
+   target_label('Controlled Vocabulary')
+);

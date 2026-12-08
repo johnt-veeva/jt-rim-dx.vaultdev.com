@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.submission__v.enable_continuous_publishing__v</targetField>
+            <updateType>yes_no_field</updateType>
+            <value>false</value>
+        </action>
+    </actions>
+</rule>

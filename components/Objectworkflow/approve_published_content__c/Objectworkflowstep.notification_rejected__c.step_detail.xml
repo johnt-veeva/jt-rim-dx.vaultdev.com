@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:template>Notificationtemplate.multidocument_workflow_rejection__c</vwf:template>
+    <vwf:recipient>workflow_initiator__v</vwf:recipient>
+    <vwf:referencedtasks>
+        <vwf:task>approval_task__c</vwf:task>
+    </vwf:referencedtasks>
+</vwf:stepdetails>

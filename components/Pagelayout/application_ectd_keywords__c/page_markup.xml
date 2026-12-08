@@ -1,0 +1,23 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.application_ectd_keywords__v">
+    <vault:section title="Application eCTD Keyword Details" name="application_ectd_keyword_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="application__v" />
+            <vault:field reference="submission__v" />
+            <vault:field reference="keyword_code__v" />
+            <vault:field reference="keyword_display_name__v" />
+            <vault:spacer />
+            <vault:field reference="is_updated__v" />
+            <vault:field reference="codesystem_oid__v" />
+            <vault:field reference="keyword_definition_type_code__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

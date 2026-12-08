@@ -1,0 +1,8 @@
+RECREATE Aicontexttype cp_readiness_check_catalog__v (
+   label('CP Readiness Check Catalog'),
+   active(true),
+   admin_configurable(false),
+   configuration_code('Aicontexttypeconfigurationcode.com.veeva.vault.app.regulatory.ai.contentplanassistant.context.cpreadinesscheckcatalog.CPReadinessCheckCatalogContextTypeConfigurationHandler'),
+   configuration_layout(),
+   runtime_code('Aicontexttyperuntimecode.com.veeva.vault.app.regulatory.ai.contentplanassistant.context.cpreadinesscheckcatalog.CPReadinessCheckCatalogContextTypeRuntimeHandler')
+);

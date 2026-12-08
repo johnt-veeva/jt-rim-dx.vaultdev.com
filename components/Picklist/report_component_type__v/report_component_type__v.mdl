@@ -1,0 +1,141 @@
+RECREATE Picklist report_component_type__v (
+   label('Report Component Type'),
+   active(true),
+   Picklistentry adverse_event_listings__c(
+      value('Adverse Event Listings'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry audit_certificates_report__c(
+      value('Audit Certificates Report'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry case_report_forms__c(
+      value('Case Report Forms'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry compliance_and_drug_concentration_data__c(
+      value('Compliance and Drug Concentration Data'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry complete_patient_list__c(
+      value('Complete Patient List'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry demographic_data__c(
+      value('Demographic Data'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry discontinued_patients__c(
+      value('Discontinued Patients'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry iec_irb_consent_form_list__c(
+      value('IEC IRB Consent Form List'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry individual_efficacy_response_data__c(
+      value('Individual Efficacy Response Data'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry interlaboratory_standardisation_methods__c(
+      value('Inter-Laboratory Standardisation Methods Quality Assurance'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry legacy_study_report__c(
+      value('Legacy Study Report'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry list_description_investigator_site__c(
+      value('List Description Investigator Site'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry list_patients_with_batches__c(
+      value('List Patients With Batches'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry listing_individual_laboratory_measuremen__c(
+      value('Listing Individual Laboratory Measurements by Patient'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry none__c(
+      value('None'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry patients_excluded_from_efficacy_analysis__c(
+      value('Patients Excluded from Efficacy Analysis'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry protocol_deviations__c(
+      value('Protocol Deviations'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry protocol_or_amendment__c(
+      value('Protocol or Amendment'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry publications_based_on_study__c(
+      value('Publications Based on Study'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry publications_referenced_in_report__c(
+      value('Publications Referenced in Report'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry randomisation_scheme__c(
+      value('Randomisation Scheme'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry sample_case_report_form__c(
+      value('Sample Case Report Form'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry signatures_investigators__c(
+      value('Signatures Investigators'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry statistical_methods_interim_analysis_pla__c(
+      value('Statistical Methods Interim Analysis Plan'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry study_report_body__c(
+      value('Study Report Body'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry synopsis__c(
+      value('Synopsis'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry abnormal_lab_values_patient_list__c(
+      value('Abnormal Lab Values Patient List'),
+      order(26),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

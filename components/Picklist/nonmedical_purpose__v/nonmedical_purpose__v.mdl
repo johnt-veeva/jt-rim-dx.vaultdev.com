@@ -1,0 +1,46 @@
+RECREATE Picklist nonmedical_purpose__v (
+   label('Non-Medical Purpose'),
+   active(true),
+   Picklistentry brain_electrostimulation__v(
+      value('Brain Electrostimulation'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry contact_lenses__v(
+      value('Contact Lenses'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry highintensity_electromagnetic_radiation__v(
+      value('High-Intensity Electromagnetic Radiation (EMR)'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry filling_by_injection__v(
+      value('Filling By Injection'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry product_in_body__v(
+      value('Product In Body'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry equipment_for_adipose_tissue__v(
+      value('Equipment for Adipose Tissue'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry yes_master_udidi__v(
+      value('Yes (Master UDI-DI)'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry no_master_udidi__v(
+      value('No (Master UDI-DI)'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

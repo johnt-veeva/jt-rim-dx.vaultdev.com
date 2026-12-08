@@ -1,0 +1,70 @@
+RECREATE Messagegroup rimdoctypeconfig_messages__v (
+   label('RIM Document Type Configuration UI Message'),
+   active(true),
+   Message rdc_doctype__v(
+      label(),
+      active(true),
+      default_value('Document Type'),
+      system_managed(false)
+   ),
+   Message rdc_duplicate_document_type__v(
+      label(),
+      active(true),
+      default_value('Another ${object_label} already exists for this document type.'),
+      system_managed(false)
+   ),
+   Message rdc_enable_commitment_extraction__v(
+      label(),
+      active(true),
+      default_value('Enable Commitment Extraction'),
+      system_managed(true)
+   ),
+   Message rdc_enable_haq_extraction__v(
+      label(),
+      active(true),
+      default_value('Enable HAQ Extraction'),
+      system_managed(true)
+   ),
+   Message rdc_enable_haq_panel__v(
+      label(),
+      active(true),
+      default_value('Enable HAQ Panel'),
+      system_managed(false)
+   ),
+   Message rdc_help_content__v(
+      label(),
+      active(true),
+      default_value('Use this page to create, view, and manage RIM Document Type Configurations.'),
+      system_managed(false)
+   ),
+   Message rdc_invalid_document_type__v(
+      label(),
+      active(true),
+      default_value('You may not create a ${object_label} for this document type.'),
+      system_managed(false)
+   ),
+   Message rdc_invalid_response_document_type__v(
+      label(),
+      active(true),
+      default_value('The selected document type/subtype/classification is invalid for selection as a Response Document Type. Response Document Types can only be configured for a leaf type/subtype/classification.'),
+      system_managed(true)
+   ),
+   Message rdc_label__v(
+      label(),
+      active(true),
+      default_value('RIM Document Type Configuration'),
+      system_managed(false)
+   ),
+   Message rdc_plural_label__v(
+      label(),
+      active(true),
+      default_value('RIM Document Type Configurations'),
+      system_managed(false)
+   ),
+   Message rdc_response_document_type__v(
+      label(),
+      active(true),
+      default_value('Response Document Type'),
+      system_managed(true)
+   )
+);

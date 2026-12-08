@@ -1,0 +1,9 @@
+RECREATE Objectvalidation reg_objective_extended_ectd_keyword__v.active_substance_or_product_only__v (
+   label('Active Substance or Product only'),
+   active(true),
+   expression('If(Not(IsBlank(regulatory_objective_active_substance__v)) && Not(IsBlank(regulatory_objective_product__v)), false, true)'),
+   description('Regulatory Objective Active Substance and Regulatory Objective Product cannot both be populated.'),
+   error_message('Regulatory Objective Active Substance and Regulatory ObjectiveProduct cannot both be populated.'),
+   error_location('regulatory_objective_product__v',
+      'regulatory_objective_active_substance__v')
+);

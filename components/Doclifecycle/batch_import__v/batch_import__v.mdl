@@ -1,0 +1,98 @@
+RECREATE Doclifecycle batch_import__v (
+   label('Batch Import'),
+   active(true),
+   description('Lifecycle for documents such as CRFs and datasets uploaded using Batch Import'),
+   state_labels('base:general:steady',
+      'base:general:starting',
+      'rim:submission:inbound_doc_state_type_label',
+      'base:general:planned'),
+   labeled_states('Doclifecyclestate.approved__v',
+      'Doclifecyclestate.approved__v',
+      'Doclifecyclestate.approved__v',
+      'Doclifecyclestate.planned__v'),
+   expiration(),
+   signature_pages(),
+   overlays(),
+   Doclifecyclerole approver__v(
+      label('Approver'),
+      active(true),
+      description('System Provided Role'),
+      application_role('approver__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.approver__v.security_options.xml)
+   ),
+   Doclifecyclerole consumer__v(
+      label('Consumer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('consumer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.consumer__v.security_options.xml)
+   ),
+   Doclifecyclerole coordinator__v(
+      label('Coordinator'),
+      active(true),
+      description('System Provided Role'),
+      application_role('coordinator__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.coordinator__v.security_options.xml)
+   ),
+   Doclifecyclerole editor__v(
+      label('Editor'),
+      active(true),
+      description('System Provided Role'),
+      application_role('editor__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.editor__v.security_options.xml)
+   ),
+   Doclifecyclerole owner__v(
+      label('Owner'),
+      active(true),
+      description('System Provided Role'),
+      application_role('owner__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.owner__v.security_options.xml)
+   ),
+   Doclifecyclerole reviewer__v(
+      label('Reviewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('reviewer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.reviewer__v.security_options.xml)
+   ),
+   Doclifecyclerole viewer__v(
+      label('Viewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('viewer__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.viewer__v.security_options.xml)
+   ),
+   Doclifecyclestate approved__v(
+      label('Approved'),
+      active(true),
+      description('Final and only state for documents imported with Batch Import'),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings(@Doclifecyclestate.approved__v.security_settings.xml)
+   ),
+   Doclifecyclestate planned__v(
+      label('Planned'),
+      active(false),
+      description(''),
+      order(100),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings()
+   )
+);

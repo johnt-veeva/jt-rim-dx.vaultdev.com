@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.product_data_submission__v.medicinal_product__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.medicinal_product_lifecycle__c.submission_ongoing_state__c</targetLifecycle>
+            <direction>OUTBOUND</direction>
+        </action>
+    </actions>
+</rule>

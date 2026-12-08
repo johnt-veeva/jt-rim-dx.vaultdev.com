@@ -1,0 +1,16 @@
+RECREATE Picklist source_of_pub_overlay__v (
+   label('Source of Published Overlay'),
+   active(true),
+   Picklistentry source__v(
+      value('Source Document'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry publish__v(
+      value('Published Document'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

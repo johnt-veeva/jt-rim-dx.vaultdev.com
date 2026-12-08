@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate acknowledgement_received__v (
+   label('Gateway Acknowledgement Received'),
+   active(true),
+   description('Notifies users when an acknowledgement has been received.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.submission__v'),
+   subject('An Acknowledgement has been received for Submission ${submissionName}'),
+   notification('<p>An acknowledgement has been received for <b>${submissionLink}</b>, <b>${applicationName}</b>, it can be viewed under the attachments section of the submission.</p>'),
+   email_body('<p>An acknowledgement has been received for <b>${submissionLink}</b>, <b>${applicationName}</b>, it can be viewed under the attachments section of the submission.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

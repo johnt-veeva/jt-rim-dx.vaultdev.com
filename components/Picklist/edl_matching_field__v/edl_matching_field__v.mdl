@@ -1,0 +1,206 @@
+RECREATE Picklist edl_matching_field__v (
+   label('Content Plan Matching Field'),
+   active(true),
+   Picklistentry doc_type_details__c(
+      value('Type,Subtype,Classification'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry name__c(
+      value('Name'),
+      order(1),
+      active(false)
+   ),
+   Picklistentry drug_substance__v(
+      value('Drug Substance'),
+      order(2),
+      active(false)
+   ),
+   Picklistentry doc_type_details__v(
+      value('Type,Subtype,Classification'),
+      order(3),
+      active(false)
+   ),
+   Picklistentry drug_product__v(
+      value('Product'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry product_detail__v(
+      value('Product Variant'),
+      order(5),
+      active(false)
+   ),
+   Picklistentry clinical_study__v(
+      value('Clinical Study'),
+      order(6),
+      active(false)
+   ),
+   Picklistentry drug_substance__c(
+      value('Drug Substance'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry nonclinical_study__v(
+      value('Nonclinical Study'),
+      order(8),
+      active(false)
+   ),
+   Picklistentry applications__v(
+      value('Applications'),
+      order(9),
+      active(false)
+   ),
+   Picklistentry drug_product__c(
+      value('Product'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry submissions__v(
+      value('Submissions'),
+      order(11),
+      active(false)
+   ),
+   Picklistentry manufacturer__v(
+      value('Manufacturer'),
+      order(12),
+      active(false)
+   ),
+   Picklistentry product_detail__c(
+      value('Product Variant'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry excipient__v(
+      value('Excipient'),
+      order(14),
+      active(false)
+   ),
+   Picklistentry promotional_material_type__v(
+      value('Promotional Material Type'),
+      order(15),
+      active(false)
+   ),
+   Picklistentry clinical_study__c(
+      value('Clinical Study'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry promotional_material_audience_type__v(
+      value('Promotional Material Audience Type'),
+      order(17),
+      active(false)
+   ),
+   Picklistentry promotional_material_document_type__v(
+      value('Promotional Material Document Type'),
+      order(18),
+      active(false)
+   ),
+   Picklistentry nonclinical_study__c(
+      value('Nonclinical Study'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry product__v(
+      value('Primary Product Family'),
+      order(20),
+      active(false)
+   ),
+   Picklistentry country__v(
+      value('Country'),
+      order(21),
+      active(false)
+   ),
+   Picklistentry applications__c(
+      value('Applications'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry therapeutic_indication__v(
+      value('Therapeutic Indication'),
+      order(23),
+      active(false)
+   ),
+   Picklistentry ready_for_matching__v(
+      value('Ready for Matching'),
+      order(24),
+      active(false)
+   ),
+   Picklistentry container__v(
+      value('Container'),
+      order(25),
+      active(false)
+   ),
+   Picklistentry submissions__c(
+      value('Submissions'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry language_for_submission__v(
+      value('Language for Submission'),
+      order(27),
+      active(false)
+   ),
+   Picklistentry report_level_content_plan__v(
+      value('Report Level Content Plan'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry manufacturer__c(
+      value('Manufacturer'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry excipient__c(
+      value('Excipient'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry promotional_material_type__c(
+      value('Promotional Material Type'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry promotional_material_audience_type__c(
+      value('Promotional Material Audience Type'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry promotional_material_document_type__c(
+      value('Promotional Material Document Type'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry product__c(
+      value('Primary Product Family'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry country__c(
+      value('Country'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry therapeutic_indication__c(
+      value('Therapeutic Indication'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry ready_for_matching__c(
+      value('Ready for Matching'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry language_for_submission__c(
+      value('Language for Submission'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry report_component_type__c(
+      value('Report Component Type'),
+      order(39),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

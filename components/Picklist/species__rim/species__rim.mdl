@@ -1,0 +1,51 @@
+RECREATE Picklist species__rim (
+   label('Species'),
+   active(true),
+   Picklistentry mouse__rim(
+      value('Mouse'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry rat__rim(
+      value('Rat'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry hamster__rim(
+      value('Hamster'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry other_rodent__rim(
+      value('Other Rodent'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry rabbit__rim(
+      value('Rabbit'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry dog__rim(
+      value('Dog'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry non_human_primate__rim(
+      value('Non-Human Primate'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry other_non_rodent_mammal__rim(
+      value('Other Non-Rodent Mammal'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry non_mammals__rim(
+      value('Non-Mammals'),
+      order(8),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

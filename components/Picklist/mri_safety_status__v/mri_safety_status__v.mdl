@@ -1,0 +1,31 @@
+RECREATE Picklist mri_safety_status__v (
+   label('MRI Safety Status'),
+   active(true),
+   Picklistentry mri_safe__v(
+      value('MRI Safe'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry conditionally_mri_safe__v(
+      value('Conditionally MRI Safe'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry not_mri_safe__v(
+      value('Not MRI Safe'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry not_applicable__v(
+      value('Not Applicable'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry not_evaluated__v(
+      value('Not Evaluated'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

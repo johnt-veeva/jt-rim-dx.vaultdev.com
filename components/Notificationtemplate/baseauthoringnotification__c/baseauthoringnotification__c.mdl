@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate baseauthoringnotification__c (
+   label('BASE-Authoring-Notification'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Task: "${docNameNoLink}" is authored'),
+   notification('"<b>${docName}</b>" is authored. Review the new version and determine next steps.'),
+   email_body('<p>${notificationMessage}</p> '),
+   entity_type('document'),
+   notification_category('none__sys')
+);

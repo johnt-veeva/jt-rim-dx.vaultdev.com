@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation registered_site_ro_complete_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.registered_site_role_lifecycle__c'),
+   object_lifecycle_state(),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

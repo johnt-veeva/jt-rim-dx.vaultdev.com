@@ -1,0 +1,28 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.health_authority_message__v.as4_message__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="message_id__v" />
+            <vault:field reference="message_type__v" />
+            <vault:field reference="correlation_id__v" />
+            <vault:field reference="submitted_by__v" />
+            <vault:field reference="from_id__v" />
+            <vault:field reference="to_id__v" />
+            <vault:field reference="remote_address__v" />
+            <vault:field reference="remote_host__v" />
+            <vault:field reference="remote_port__v" />
+            <vault:field reference="outgoing_message_url__v" />
+            <vault:field reference="incoming_message_url__v" />
+            <vault:field reference="log_url__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="created_by__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

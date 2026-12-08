@@ -1,0 +1,38 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.submission_validation_result__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="publishing_validation_criteria__v" />
+            <vault:field reference="problem__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="corrective_action__v" />
+            <vault:field reference="validation_result_status__v" />
+            <vault:field reference="severity__v" />
+            <vault:field reference="occurrences__v" />
+            <vault:field reference="severity_icon__v" />
+            <vault:field reference="content_plan_item_title__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Detailed Publishing Results" name="uiwidget__c">
+        <vault:uiwidget name="submission_validation_result_section__v" />
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="application__v" />
+            <vault:field reference="submission__v" />
+            <vault:field reference="report_level_content_plan__v" />
+            <vault:field reference="edl__v" />
+            <vault:field reference="edl_item__v" />
+            <vault:field reference="validation_result_type__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:spacer />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+</vault:page>

@@ -1,0 +1,41 @@
+RECREATE Picklist platform_type__c (
+   label('Platform Type'),
+   active(true),
+   Picklistentry mobile_os__c(
+      value('Mobile OS'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry watch_os__c(
+      value('Watch OS'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry computer_os__c(
+      value('Computer OS'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry phone__c(
+      value('Phone'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry tablet__c(
+      value('Tablet'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry watch__c(
+      value('Watch'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry computer__c(
+      value('Computer'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

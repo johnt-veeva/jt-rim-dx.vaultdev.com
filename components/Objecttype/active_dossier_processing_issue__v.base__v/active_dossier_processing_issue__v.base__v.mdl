@@ -1,0 +1,133 @@
+RECREATE Objecttype active_dossier_processing_issue__v.base__v (
+   label('Base Active Dossier Processing Issue'),
+   label_plural('Base Active Dossier Processing Issues'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield acknowledged__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield acknowledged_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield action_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield active_dossier_hierarchy__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield active_dossier_item__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield active_dossier_item_detail__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield active_dossier_processing__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield active_dossier_processing_validation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield activity__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_decision_detail__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_name_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield issue_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield issue_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield job_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield processing_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_objective__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission__v(
+      source('standard'),
+      required(false)
+   )
+);

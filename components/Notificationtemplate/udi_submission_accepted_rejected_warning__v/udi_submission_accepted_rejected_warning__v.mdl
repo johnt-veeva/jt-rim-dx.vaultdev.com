@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate udi_submission_accepted_rejected_warning__v (
+   label('UDI Submission Accept/Reject - Warning'),
+   active(true),
+   description('Message template for communicating the results of the Accepted by HA and Rejected by HA actions for UDI Submissions when warnings occurred.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${Custom.udiSubmissionAcceptedRejectedActionName} completed with warnings'),
+   notification('<p>${Custom.udiSubmissionAcceptedRejectedActionName} completed with warnings</p><p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p><p>The following warnings occurred:</p><ul> ${Custom.udiSubAcceptRejectWarningListItems}</ul>'),
+   email_body('<p>${Custom.udiSubmissionAcceptedRejectedActionName} completed with warnings</p><p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p><p>The following warnings occurred:</p><ul> ${Custom.udiSubAcceptRejectWarningListItems}</ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

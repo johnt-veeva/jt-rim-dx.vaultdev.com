@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate submissionsarchive_delete_error__v (
+   label('SubmissionsArchive Removal Error'),
+   active(true),
+   description('Notification template notifying user the removal of submission archive failed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Error: Removal of archive submission failed.'),
+   notification('<p>Removal of archive submission ${submission__v} failed. Please refer to your email for error details.</p>'),
+   email_body('<p>Removal of archive submission ${submission__v} failed.</p><p><BLOCKQUOTE>${dynamicMessage}</BLOCKQUOTE></p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,13 @@
+RECREATE Tab nonclinical_studies__c (
+   active(true),
+   all_view_label('All Nonclinical Studies'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Nonclinical Studies'),
+   my_view_label('My Nonclinical Studies'),
+   object('nonclinical_study__v'),
+   order(1700),
+   parent(),
+   recent_view_label('Recent Nonclinical Studies'),
+   related_object_ids('product__v,submission__v,regulatory_objective__rim,event__rim')
+);

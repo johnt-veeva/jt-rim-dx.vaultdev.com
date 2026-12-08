@@ -1,0 +1,94 @@
+RECREATE Objecttype packaging__rim.device_packaging__v (
+   label('Device Packaging'),
+   label_plural('Device Packaging'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield catalog_or_reference_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_identifier__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([identifier_type__v = 'udi_di__v'])
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield package_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield packaging_contained_within__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield primary_product_family__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_variant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield smallest_salable_unit__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

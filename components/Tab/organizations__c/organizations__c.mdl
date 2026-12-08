@@ -1,0 +1,15 @@
+RECREATE Tab organizations__c (
+   active(true),
+   all_view_label('All Organizations'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Organizations'),
+   modal_create_record(false),
+   my_view_label('My Organizations'),
+   object('organization__rim'),
+   order(3300),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Organizations')
+);

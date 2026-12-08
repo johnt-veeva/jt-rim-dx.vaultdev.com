@@ -1,0 +1,65 @@
+RECREATE Vsmpicklist local_disposition__v (
+   label('Local Disposition'),
+   active(true),
+   description('Defines the need and level of regulatory action required for a specific activity at a local or country level within the RIM process.'),
+   synonyms('local disposition',
+      'local submission decision',
+      'affiliate disposition'),
+   target('Picklist.local_disposition__rim'),
+   target_label('Local Disposition'),
+   Vsmvalue implement_then_file__v(
+      label('Implement then file'),
+      active(true),
+      description('Use when a change may be implemented immediately but must be reported or filed with the local health authority within a defined period after implementation.'),
+      synonyms('implement then notify',
+         'post-implementation filing',
+         'file after implementation',
+         'do then tell'),
+      target('implement_then_file__rim'),
+      target_label('Implement then file')
+   ),
+   Vsmvalue no_action__v(
+      label('No Regulatory Action Required to Implement'),
+      active(true),
+      description('Use when a change or variation does not require any regulatory submission or notification to the local health authority before or after implementation.'),
+      synonyms('no submission needed',
+         'no filing required',
+         'no regulatory action'),
+      target('no_action__rim'),
+      target_label('No Regulatory Action Required to Implement')
+   ),
+   Vsmvalue not_applicable__v(
+      label('Not applicable'),
+      active(true),
+      description('Use when a local disposition classification is not relevant or required for the submission activity in the applicable market.'),
+      synonyms('N/A',
+         'does not apply',
+         'not relevant'),
+      target('not_applicable__rim'),
+      target_label('Not applicable')
+   ),
+   Vsmvalue previously_implemented__v(
+      label('Previously implemented'),
+      active(true),
+      description('Use when the change has already been implemented in the market prior to the current regulatory submission or documentation activity.'),
+      synonyms('already implemented',
+         'previously actioned'),
+      target('previously_implemented__rim'),
+      target_label('Previously implemented')
+   ),
+   Vsmvalue prior_approval_required__v(
+      label('Prior Approval Required to Implement'),
+      active(true),
+      description('Use when the local health authority guidance requires submission and approval (this may be explicit or implicit) before a change can be implemented in the applicable market.'),
+      synonyms('prior approval',
+         'pre-approval required',
+         'PAR',
+         'approval before implementation',
+         'PAS',
+         'Prior Approval Supplement',
+         'CBE-0',
+         'CBE-30'),
+      target('prior_approval_required__rim'),
+      target_label('Prior Approval Required to Implement')
+   )
+);

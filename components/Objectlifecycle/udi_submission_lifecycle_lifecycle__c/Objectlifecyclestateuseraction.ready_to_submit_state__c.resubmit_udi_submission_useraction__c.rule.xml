@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.udi_submission__v.resubmit_udi_submission__c">
+            <lcActionLabelXmlIdentifier>Resubmit UDI Submission</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

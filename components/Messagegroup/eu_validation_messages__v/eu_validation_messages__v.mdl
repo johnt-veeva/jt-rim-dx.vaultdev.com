@@ -1,0 +1,190 @@
+RECREATE Messagegroup eu_validation_messages__v (
+   label('EU Validation Related Message'),
+   active(true),
+   Message rule_001_details__v(
+      label(),
+      active(true),
+      default_value('Ensure that the submission identifier that correctly references a regulatory activity is used in a subsequent submissions to that regulatory activity.'),
+      system_managed(true)
+   ),
+   Message rule_002_details__v(
+      label(),
+      active(true),
+      default_value('Invalid application submission type selected for the Regulatory Activity subject to a Worksharing Agreement
+
+The only valid submission types are:"var-type1b", or "var-type2";'),
+      system_managed(true)
+   ),
+   Message rule_003_details__v(
+      label(),
+      active(true),
+      default_value(' Invalid application submission type selected for the Regulatory Activity subject to a Worksharing Agreement
+        
+The only valid submission types are:"var-type1b", or "var-type2"; '),
+      system_managed(true)
+   ),
+   Message rule_007_details__v(
+      label(),
+      active(true),
+      default_value('If a name is provided for the contact, both the part@value and part@type attributes must be provided for each name.'),
+      system_managed(true)
+   ),
+   Message rule_008_details__v(
+      label(),
+      active(true),
+      default_value('For the contact, please populate the contact information (Telephone number and email).
+
+If the telephone number(s) is added, ensure it is denoted as either WP (workplace) or MC(mobile contact)'),
+      system_managed(true)
+   ),
+   Message rule_009_details__v(
+      label(),
+      active(true),
+      default_value('Please populate the organization. Once a contact is added to a submission, the organization is mandatory'),
+      system_managed(true)
+   ),
+   Message rule_010_details__v(
+      label(),
+      active(true),
+      default_value('For the initial sequence of a MAA, a Review is required. Please populate the mandatory attributes required for a review.'),
+      system_managed(true)
+   ),
+   Message rule_013_details__v(
+      label(),
+      active(true),
+      default_value('The Manufactured Product is a mandatory element, please populate the Manufactured Dosage Form for the Drug Product.'),
+      system_managed(true)
+   ),
+   Message rule_017_details__v(
+      label(),
+      active(true),
+      default_value('Please populate the Active substance Name and code.'),
+      system_managed(true)
+   ),
+   Message rule_019_details__v(
+      label(),
+      active(true),
+      default_value('When an active ingredient is present, please populate the Medicinal Product Category'),
+      system_managed(true)
+   ),
+   Message rule_022_details__v(
+      label(),
+      active(true),
+      default_value('The application.id.item@root ${uuid} was used in another application. Provide a new unique UUID in the Application UUID.'),
+      system_managed(true)
+   ),
+   Message rule_022_mismatch_details__v(
+      label(),
+      active(true),
+      default_value('application.id.item@root ${uuid0} does not match the value provided initially for this application ${uuid1}'),
+      system_managed(true)
+   ),
+   Message rule_022_missing_sub1_details__v(
+      label(),
+      active(true),
+      default_value('Unable to locate Submission 1 to properly perform validation. Ensure there is a submission with an Actual Submission Date set and a sequence ID of 1 within the application.'),
+      system_managed(true)
+   ),
+   Message rule_023_details__v(
+      label(),
+      active(true),
+      default_value('Invalid Territorial Authority, please select European Medicines Agency as the Primary Health Authority'),
+      system_managed(true)
+   ),
+   Message rule_024_details__v(
+      label(),
+      active(true),
+      default_value('Invalid Territorial Authority, please select a valid Health Authority'),
+      system_managed(true)
+   ),
+   Message rule_025_details__v(
+      label(),
+      active(true),
+      default_value('Invalid Territorial Authority, please select a valid Health Authority'),
+      system_managed(true)
+   ),
+   Message rule_026_details__v(
+      label(),
+      active(true),
+      default_value('Invalid Territorial Authority, please select European Directorate for the Quality of Medicines & HealthCare as the Primary Health Authority'),
+      system_managed(true)
+   ),
+   Message rule_027_details__v(
+      label(),
+      active(true),
+      default_value('Invalid Territorial Authority, please select either European Medicine Agency or European Directorate for the Quality of Medicines & HealthCare as the Primary Health Authority'),
+      system_managed(true)
+   ),
+   Message rule_028_details__v(
+      label(),
+      active(true),
+      default_value('Please populate the Manufactured Dosage Form for the Drug Product'),
+      system_managed(true)
+   ),
+   Message rule_029_details__v(
+      label(),
+      active(true),
+      default_value('Please select a procedure type other than Centralised Procedure'),
+      system_managed(true)
+   ),
+   Message rule_031_details__v(
+      label(),
+      active(true),
+      default_value('Please populate the Applicant field at the application level.'),
+      system_managed(true)
+   ),
+   Message rule_032_details__v(
+      label(),
+      active(true),
+      default_value('Please ensure the eCTD 4 OID field and SPOR Location ID are populated'),
+      system_managed(true)
+   ),
+   Message rule_033_details__v(
+      label(),
+      active(true),
+      default_value('Please populate the Name field for the Applicant.'),
+      system_managed(true)
+   ),
+   Message rule_040_details__v(
+      label(),
+      active(true),
+      default_value('Invalid Application Reference: Senders must include <applicationReference> exactly three times for generic applications to reference (1) the expiry of data protection, (2) the nationally marketed product, and (3) the bioequivalence reference product. Please add the related application to Submission ${submission_id} to ensure all three mandatory originator references are populated and republish.'),
+      system_managed(true)
+   ),
+   Message rule_046_details__v(
+      label(),
+      active(true),
+      default_value('Invalid PDF Version on "${title}". The document provided is PDF version 1.3 or earlier. Please replace the file on Content Plan Item "${title}" with an updated PDF of version 1.4, 1.5, 1.6 or 1.7 and republish.'),
+      system_managed(true)
+   ),
+   Message rule_047_details__v(
+      label(),
+      active(true),
+      default_value('Senders are prohibited from applying open passwords, certificate security, or policy server restrictions to individual files. Please decrypt, unlock, or re-render the PDF document and republish.'),
+      system_managed(true)
+   ),
+   Message rule_049_details__v(
+      label(),
+      active(true),
+      default_value('Invalid Security Settings on Administrative File "${title}": Files under Context of Use M1.0 (Cover Letter/Tracking Table) and M1.2 (Application Form) are prohibited from restricting administrative operations (such as Document Assembly, Page Extraction, Commenting, or Changing the Document). Please adjust the security permissions for Content Plan Item "${title}" to ensure these functions are allowed, and republish.'),
+      system_managed(true)
+   ),
+   Message rule_053_details__v(
+      label(),
+      active(true),
+      default_value('Document ${src_file_path} contains an invalid hyperlink or bookmark. Hyperlinks and bookmarks must resolve to a valid, existing destination and must not point to the Cover Letter. Please correct, redefine, or remove the hyperlinks or bookmark in the source document, then republish.'),
+      system_managed(true)
+   ),
+   Message rule_065_details__v(
+      label(),
+      active(true),
+      default_value('Resubmit your submission unit ensuring that the sequence number used in your submissionunit.xml file matches the sequence number folder name in the physical folder directory sent in the submission package'),
+      system_managed(true)
+   ),
+   Message rule_069_details__v(
+      label(),
+      active(true),
+      default_value('Missing Mandatory Tracking Table: All EU submissions (except those sent to EDQM) must include a physical tracking table document referenced under Context of Use M1.0 (Cover Letter and Tracking Table).'),
+      system_managed(true)
+   )
+);

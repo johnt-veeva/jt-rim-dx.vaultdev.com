@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate sp_pp_download_complete__v (
+   label('Publishing Progress Download Complete'),
+   active(true),
+   description('Publishing Progress details are available for download'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Submissions Publishing Progress Download Complete'),
+   notification('The Publishing Progress details are now available for download. Click on the link below to download the file. ${Custom.PublishingProgressDownloadLink} This link will expire on ${Custom.PublishingProgressExpirationDate}.'),
+   email_body('The Publishing Progress details are now available for download. Click on the link below to download the file. ${Custom.PublishingProgressDownloadLink} This link will expire on ${Custom.PublishingProgressExpirationDate}.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

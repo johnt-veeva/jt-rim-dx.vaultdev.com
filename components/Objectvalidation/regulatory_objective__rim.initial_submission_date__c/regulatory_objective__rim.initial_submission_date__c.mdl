@@ -1,0 +1,8 @@
+RECREATE Objectvalidation regulatory_objective__rim.initial_submission_date__c (
+   label('Initial Submission Date'),
+   active(true),
+   expression('if(isNull(initial_submission_date__rim), true, dateDiff(dateAdd(today("user"), days(1)), initial_submission_date__rim) >= 0)'),
+   description(),
+   error_message('Initial Submission Date must be today or in the past'),
+   error_location('initial_submission_date__rim')
+);

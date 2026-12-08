@@ -1,0 +1,95 @@
+RECREATE Objecttype submission_product_characteristic__v.basic_udi_attributes__v (
+   label('Basic UDI Attributes'),
+   label_plural('Basic UDI Attributes'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield application_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation__v(
+      source('custom'),
+      required(false),
+      default_value('Concat( Left(product__vr.name__v,97), "-", Left(characteristic_type__vr.name__v,30) )')
+   ),
+   Typefield basic_udi_attribute_set__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield basic_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield characteristic_type__v(
+      source('standard'),
+      required(true),
+      relationship_criteria([controlled_vocabulary_type__rim = 'product_characteristic_type__v' AND vault_rim_uuid__v = '984ce0af-5060-48f9-87ef-205f6abd1895'])
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield originating_event_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield related_change_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_udi__v(
+      source('standard'),
+      required(false)
+   )
+);

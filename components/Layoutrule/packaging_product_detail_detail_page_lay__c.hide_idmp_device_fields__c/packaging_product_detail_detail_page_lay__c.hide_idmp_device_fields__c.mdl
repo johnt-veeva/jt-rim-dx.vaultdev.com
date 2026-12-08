@@ -1,0 +1,17 @@
+RECREATE Layoutrule packaging_product_detail_detail_page_lay__c.hide_idmp_device_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('product_variant_type__vr.name__v != ''Device Product Variant'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('type_of_combination__v',
+      'device_type__v',
+      'device_identifier__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide IDMP Device Fields'),
+   order(100)
+);

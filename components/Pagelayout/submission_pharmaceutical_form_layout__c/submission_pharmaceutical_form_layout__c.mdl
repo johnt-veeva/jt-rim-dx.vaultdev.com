@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_pharmaceutical_form_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Submission Pharmaceutical Form Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

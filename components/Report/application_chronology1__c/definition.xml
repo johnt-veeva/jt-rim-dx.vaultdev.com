@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="date__c.date__sys.date__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission__v.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.regulatory_objective__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.regulatory_objective__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.commitment__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.commitment__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_4__v.documents.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_4__v.documents.status__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="GT" leftValue="date__c.date__sys.date__sys" rightValue="1950-01-01" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="join_ref_1__v.submission__v.application__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="join_ref_2__v.regulatory_objective__rim.application__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="join_ref_3__v.commitment__rim.applications__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="join_ref_4__v.documents.applications__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="date__c.date__sys.date__sys" period="YEAR" groupBySortOn="date__c.date__sys.date__sys" groupBySortOrder="DESCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="date__c.date__sys.date__sys" sortDirection="DESCENDING" />
+    </vrp:order>
+</vrp:query>

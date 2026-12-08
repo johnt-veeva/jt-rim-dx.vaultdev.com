@@ -1,0 +1,76 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.active_dossier_structure__v">
+    <vault:page label="Active Dossier Structure Details" name="active_dossier_structure_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="display_name__v" />
+                <vault:field reference="parent__v" />
+                <vault:field reference="template__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Study Details" name="study_details__c" helpContent="Populated for study related sections only">
+            <vault:detailform type="One-Column">
+                <vault:field reference="clinical_study__v" />
+                <vault:field reference="indication__v" />
+                <vault:field reference="nonclinical_study__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Active Dossier Records" name="related_active_dossier_records__c">
+        <vault:section title="Active Dossier Sections" name="active_dossier_sections__c" helpContent="Active Dossier child sections within this section.">
+            <vault:relatedObject relationship="active_dossier_structure__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="name__v" width="199px" />
+                <vault:field reference="display_name__v" width="199px" />
+                <vault:field reference="template__v" width="199px" />
+                <vault:field reference="status__v" width="199px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Active Dossier Items" name="active_dossier_items__c" helpContent="Active Dossier Items within this section. ">
+            <vault:relatedObject relationship="active_dossier_items1__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="name__v" width="199px" />
+                <vault:field reference="active_substance__v" width="199px" />
+                <vault:field reference="active_substance_manufacturer__v" width="199px" />
+                <vault:field reference="product__v" width="199px" />
+                <vault:field reference="product_manufacturer__v" width="199px" />
+                <vault:field reference="product_variant__v" width="199px" />
+                <vault:field reference="inactive_ingredient__v" width="199px" />
+                <vault:field reference="inactive_ingredient_manufacturer__v" width="199px" />
+                <vault:field reference="clinical_study__v" width="199px" />
+                <vault:field reference="indication__v" width="199px" />
+                <vault:field reference="nonclinical_study__v" width="199px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Active Dossier Item Details" name="active_dossier_item_details__c" helpContent="Active Dossier Item Details within this section. ">
+            <vault:relatedObject relationship="active_dossier_item_details__vr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="name__v" width="199px" />
+                <vault:field reference="active_dossier_item__v" width="199px" />
+                <vault:field reference="country__v" width="199px" />
+                <vault:field reference="document__v" width="199px" />
+                <vault:field reference="active_dossier_status__v" width="199px" />
+                <vault:field reference="approval_type__v" width="199px" />
+                <vault:field reference="application__v" width="199px" />
+                <vault:field reference="regulatory_objective__v" width="199px" />
+                <vault:field reference="submission__v" width="199px" />
+                <vault:field reference="event__v" width="199px" />
+                <vault:field reference="activity__v" width="199px" />
+                <vault:field reference="dispatch_date__v" width="199px" />
+                <vault:field reference="submitted_date__v" width="199px" />
+                <vault:field reference="approval_date__v" width="199px" />
+                <vault:field reference="end_date__v" width="199px" />
+                <vault:field reference="latest_for_authoring__v" width="199px" />
+                <vault:field reference="needs_submission__v" width="199px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="id" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="status__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

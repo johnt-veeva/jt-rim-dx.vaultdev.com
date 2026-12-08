@@ -1,0 +1,15 @@
+RECREATE Layoutrule drug_with_idmp_marketing_submission__c.hide_publishing_status__c (
+   active(true),
+   description('This rule hides the Publishing Status control field when the Dossier Status is not "Publishing Inactive", "Publishing Active", or "Merge in Progress"'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('(dossier_status__v != ''publishing_inactive__v'') && (dossier_status__v != ''publishing_active__v'') && (dossier_status__v != ''merge_in_progress__v'')'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls('publishing_status_submission__c'),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Publishing Status'),
+   order(900)
+);

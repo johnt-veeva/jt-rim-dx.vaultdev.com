@@ -1,0 +1,56 @@
+<local_disposition__vs>
+    <value_overrides>
+        <value_override>
+            <name>not_applicable__rim</name>
+            <label>Not applicable</label>
+            <description>Indicates that an activity is not needed for this change.</description>
+            <synonyms>
+                <synonym>n/a</synonym>
+                <synonym>not needed</synonym>
+                <synonym>not relevant</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>no_action__rim</name>
+            <label>No Regulatory Action Required to Implement</label>
+            <description>Indicates that a change can be implemented without a regulatory filing.</description>
+            <synonyms>
+                <synonym>no action required</synonym>
+                <synonym>no submission needed</synonym>
+                <synonym>no filing needed</synonym>
+                <synonym>ready to implement</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>prior_approval_required__rim</name>
+            <label>Prior Approval Required to Implement</label>
+            <description>Indicates that Health Authority approval is required before a change may be implemented.</description>
+            <synonyms>
+                <synonym>PAS</synonym>
+                <synonym>prior approval supplement</synonym>
+                <synonym>major variation</synonym>
+                <synonym>HA Approval required</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>implement_then_file__rim</name>
+            <label>Implement then file</label>
+            <description>Indicates that the change can be implemented prior to filing a submission with the health authority.</description>
+            <synonyms>
+                <synonym>ready to implement</synonym>
+                <synonym>annual reportable</synonym>
+                <synonym>minor variation</synonym>
+                <synonym>variation ia</synonym>
+                <synonym>do then tell</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>previously_implemented__rim</name>
+            <label>Previously implemented</label>
+            <description>Indicates that a change has already been implemented in a given market.</description>
+            <synonyms>
+                <synonym>already implemented</synonym>
+            </synonyms>
+        </value_override>
+    </value_overrides>
+</local_disposition__vs>

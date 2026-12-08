@@ -1,0 +1,11 @@
+RECREATE Tab active_dossier__v (
+   active(true),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Active Dossier'),
+   modal_create_record(false),
+   order(2000),
+   parent(),
+   prevent_create(false),
+   vault_target('active_dossier__v')
+);

@@ -1,0 +1,21 @@
+RECREATE Report xevmpd_bulk_submission_report__c (
+   label('XEVMPD Bulk Submission Report'),
+   active(true),
+   description('This report allows for bulk submission monitoring. You can track when submissions are sent, validation issues, and receipt of acknowledgements.)'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.pds_with_mp__v'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('xevmpd__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

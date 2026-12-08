@@ -1,0 +1,42 @@
+RECREATE Rimobjectmapping evt_app_product_classification__v (
+   label(),
+   active(true),
+   source_object('Object.event_product_classification__v'),
+   target_object('Object.application_product_classification__v'),
+   Rimfieldmapping classification__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.classification__v'),
+      source_object('Object.event_product_classification__v'),
+      target_field('Field.classification__v'),
+      target_object('Object.application_product_classification__v')
+   ),
+   Rimfieldmapping packaging__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.packaging__v'),
+      source_object('Object.event_product_classification__v'),
+      target_field('Field.packaging__v'),
+      target_object('Object.application_product_classification__v')
+   ),
+   Rimfieldmapping product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product__v'),
+      source_object('Object.event_product_classification__v'),
+      target_field('Field.product__v'),
+      target_object('Object.application_product_classification__v')
+   ),
+   Rimfieldmapping product_variant__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_variant__v'),
+      source_object('Object.event_product_classification__v'),
+      target_field('Field.product_variant__v'),
+      target_object('Object.application_product_classification__v')
+   )
+);

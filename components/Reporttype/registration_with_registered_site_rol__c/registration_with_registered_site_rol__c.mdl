@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_registered_site_rol__c (
+   label('Registration with Registered Site Role'),
+   active(true),
+   description('Registration with Registered Site Roles (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

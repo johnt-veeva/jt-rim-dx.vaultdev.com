@@ -1,0 +1,8 @@
+RECREATE Pagelayout distribution_across_species_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Distribution Across Species Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

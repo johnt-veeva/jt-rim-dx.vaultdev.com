@@ -1,0 +1,7 @@
+RECREATE Link where_submitted_report__c (
+   label('Where Used in Content Plan Report'),
+   component('Document'),
+   target('blank'),
+   url('https://${Vault.domain}/ui/#reporting/viewer/0RP000000000210=&document_number__v,,,EQ=${Document.document_number__v}'),
+   send_session_via_post_message(false)
+);

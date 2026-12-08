@@ -1,0 +1,9 @@
+RECREATE Reporttype impact_assessment_ingredients_across__c (
+   label('Impact Assessment - Ingredients Across Registered Details'),
+   active(true),
+   description('Impact Assessment - Ingredients Across Registered Details'),
+   primary_object('registration_for_impact_assessment__c.registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

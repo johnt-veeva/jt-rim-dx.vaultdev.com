@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate scp_created_comparison_failure__v (
+   label('SCP Created & Comparison Failure'),
+   active(true),
+   description('Message sent to the initiating user & submission owner after running the Compare & Merge action on a Submission record where an SCP was created for the first time, but comparison generation failed.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.submission__v'),
+   subject('${edlObjectLabel} created and comparison to ${submissionLabel} ${submissionName} failed to generate.'),
+   notification('<p>${edlObjectLabel} created from ${actionLabel} to target ${submissionLabel}: ${submissionLink} and comparison failed to generate.</p> <p><b>Details:</b></p> <p>${comparisonDetails}</p> <p>${comparisonError}</p> <p>Please review the error and determine next steps.</p>${submissionOwnerMessage}'),
+   email_body('<p>${edlObjectLabel} created from ${actionLabel} to target ${submissionLabel}: ${submissionLink} and comparison failed to generate.</p> <p><b>Details:</b></p> <p>${comparisonDetails}</p> <p>${comparisonError}</p> <p>Please review the error and determine next steps.</p>${submissionOwnerMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

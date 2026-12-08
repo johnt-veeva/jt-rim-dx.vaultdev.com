@@ -1,0 +1,53 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.product_data_message__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="product_data_submission__v" />
+            <vault:field reference="ev_code__v" />
+            <vault:field reference="message_number__v" />
+            <vault:field reference="message_date__v" />
+            <vault:field reference="message_date_format__v" />
+            <vault:field reference="message_dispatch__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Acknowledgement Status" name="details2__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="as2_message_id__v" />
+            <vault:field reference="level_1_acknowledgement_received__v" />
+            <vault:field reference="level_1_result__v" />
+            <vault:field reference="level_2_acknowledgement_received__v" />
+            <vault:field reference="level_2_result__v" />
+            <vault:field reference="mdn_received__v" />
+            <vault:field reference="xevprm_submission_status__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="XEVMPD Acknowledgements" name="xevmpd_acknowledgements__c">
+        <vault:relatedObject relationship="xevmpd_acknowledgements__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="acknowledgement_received__v" width="200px" />
+            <vault:field reference="object_type__v" width="200px" />
+            <vault:field reference="level_1_result__v" width="200px" />
+            <vault:field reference="level_2_result__v" width="200px" />
+            <vault:field reference="level_3_result__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

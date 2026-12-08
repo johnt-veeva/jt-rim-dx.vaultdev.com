@@ -1,0 +1,52 @@
+RECREATE Vsmpicklist master_file_information_classification__v (
+   label('Master File Information Classification'),
+   active(true),
+   description('Classifies the type or category of information contained within a regulatory master file, such as a Drug Master File (DMF) or similar dossier, to support regulatory submission management and tracking.'),
+   synonyms('master file type',
+      'dossier information category',
+      'regulatory master file category',
+      'submission file classification',
+      'master file content type'),
+   target('Picklist.master_file_information_classification__v'),
+   target_label('Master File Information Classification'),
+   Vsmvalue apimf_open_part__v(
+      label('APIMF Open Part'),
+      active(true),
+      description('Identifies documents belonging to the open (non-confidential) part of an Active Pharmaceutical Ingredient Master File, accessible to the drug product applicant and included in regulatory submissions.'),
+      synonyms('API Master File open part',
+         'APIMF applicant part',
+         'non-confidential APIMF'),
+      target('apimf_open_part__v'),
+      target_label('APIMF Open Part')
+   ),
+   Vsmvalue apimf_restricted_part__v(
+      label('APIMF Restricted Part'),
+      active(true),
+      description('Identifies documents belonging to the restricted (confidential) part of an Active Pharmaceutical Ingredient Master File, submitted directly to regulatory authorities and withheld from the drug product applicant.'),
+      synonyms('API Master File confidential part',
+         'APIMF closed part',
+         'confidential APIMF'),
+      target('apimf_restricted_part__v'),
+      target_label('APIMF Restricted Part')
+   ),
+   Vsmvalue asmf_applicant_part__v(
+      label('ASMF Applicant Part'),
+      active(true),
+      description('Identifies documents belonging to the applicant (open) part of an Active Substance Master File, which is shared with the marketing authorisation applicant and submitted to regulatory authorities.'),
+      synonyms('ASMF open part',
+         'Active Substance Master File applicant section',
+         'non-confidential ASMF'),
+      target('asmf_applicant_part__v'),
+      target_label('ASMF Applicant Part')
+   ),
+   Vsmvalue asmf_restricted_part__v(
+      label('ASMF Restricted Part'),
+      active(true),
+      description('Identifies documents belonging to the restricted (confidential) part of an Active Substance Master File, submitted directly to regulatory authorities and not disclosed to the marketing authorisation applicant.'),
+      synonyms('ASMF confidential part',
+         'Active Substance Master File restricted section',
+         'confidential ASMF'),
+      target('asmf_restricted_part__v'),
+      target_label('ASMF Restricted Part')
+   )
+);

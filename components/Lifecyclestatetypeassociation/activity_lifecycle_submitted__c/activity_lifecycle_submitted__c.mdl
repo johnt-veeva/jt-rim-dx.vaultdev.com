@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation activity_lifecycle_submitted__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.activity_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.in_progress_state__c'),
+   state_type('Lifecyclestatetype.submitted__v')
+);

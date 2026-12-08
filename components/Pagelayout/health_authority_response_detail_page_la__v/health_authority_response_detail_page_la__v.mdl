@@ -1,0 +1,8 @@
+RECREATE Pagelayout health_authority_response_detail_page_la__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(true),
+   label('Health Authority Response Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

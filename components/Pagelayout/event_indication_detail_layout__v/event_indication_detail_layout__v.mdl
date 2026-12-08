@@ -1,0 +1,8 @@
+RECREATE Pagelayout event_indication_detail_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Event Indication'),
+   page_markup(@page_markup.xml)
+);

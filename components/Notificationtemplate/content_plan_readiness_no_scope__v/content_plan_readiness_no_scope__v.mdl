@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate content_plan_readiness_no_scope__v (
+   label('Content Plan Readiness With No Scope'),
+   active(true),
+   description('Message sent to the requesting user after a content plan readiness check finds no content plan items in scope.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Readiness check complete: nothing to check on ${Custom.contentPlanRecordLink}'),
+   notification('The readiness check you asked for on ${Custom.contentPlanRecordLink} has finished, but no content plan items were in scope, so nothing was checked. The states an item has to be in are set in CPI States, under Enable Content Plan Readiness in Application Settings. Ask your Vault Administrator if that needs to change.'),
+   email_body('The readiness check you asked for on ${Custom.contentPlanRecordLink} has finished, but no content plan items were in scope, so nothing was checked. The states an item has to be in are set in CPI States, under Enable Content Plan Readiness in Application Settings. Ask your Vault Administrator if that needs to change.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

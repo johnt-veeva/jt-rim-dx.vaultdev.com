@@ -1,0 +1,12 @@
+RECREATE Tab shelf_life__c (
+   active(true),
+   all_view_label('All Shelf Life'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Shelf Life'),
+   my_view_label('My Shelf Life'),
+   object('shelf_life__rim'),
+   order(4000),
+   parent(),
+   recent_view_label('Recent Shelf Life')
+);

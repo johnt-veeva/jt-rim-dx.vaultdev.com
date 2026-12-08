@@ -1,0 +1,90 @@
+RECREATE Agent content_plan_readiness_assistant__v (
+   label('Content Plan Readiness Assistant'),
+   active(false),
+   agent_user('[agent]content_plan_readiness_assistant__v'),
+   class('Agentclass.com.veeva.vault.system.agent.BaseObjectAgent'),
+   description('This agent is responsible for supporting tasks related to content plan readiness. For Global Content Plans (GCPs), this covers readiness for dispatch to local submission content plans (SCPs). For SCPs, this covers readiness for submission publishing.'),
+   document_type(),
+   model_level('ADVANCED'),
+   object('Object.edl__v'),
+   object_type(),
+   objective(),
+   supplemental_objective(),
+   Agentaction review_content_plan_readiness__v(
+      label('Review Content Plan Readiness'),
+      active(false),
+      api_access(true),
+      description('This action summarizes the readiness of a content plan for global content plan dispatch or submission publishing. It provides details about the readiness issues and how to fix those issues. It answers questions and provides clarifications about specific readiness issues. It also initiates a content plan readiness job when readiness data is stale or outdated.'),
+      hide_in_chat(),
+      instructions(),
+      supplemental_instructions(),
+      support_chat(true),
+      tool_evaluation('AUTO'),
+      tool_evaluation_required_tool()
+   ),
+   Agentactioncontext cp_readiness_check_catalog_cp_read__v(
+      label('CP Readiness Check Catalog - CP Readiness'),
+      active(false),
+      action('Agentaction.review_content_plan_readiness__v'),
+      agent('Agent.content_plan_readiness_assistant__v'),
+      context('Agentcontext.cp_readiness_check_catalog__v')
+   ),
+   Agentactioncontext cp_record_data_cp_read__v(
+      label('CP Record Data'),
+      active(false),
+      action('Agentaction.review_content_plan_readiness__v'),
+      agent('Agent.content_plan_readiness_assistant__v'),
+      context('Agentcontext.cp_record_data__v')
+   ),
+   Agentactiontool ask_user_review_global_content_plan_read__v(
+      label('Ask User - CP Readiness'),
+      active(false),
+      action('Agentaction.review_content_plan_readiness__v'),
+      agent('Agent.content_plan_readiness_assistant__v'),
+      tool('Aitool.ask_user__sys')
+   ),
+   Agentactiontool resolve_readiness_scope_params_cp_read__v(
+      label('Resolve Readiness Scope Parameters - CP Readiness'),
+      active(false),
+      action('Agentaction.review_content_plan_readiness__v'),
+      agent('Agent.content_plan_readiness_assistant__v'),
+      tool('Aitool.resolve_readiness_scope_parameters__v')
+   ),
+   Agentactiontool retrieve_cp_readiness_detail_gcp_read__v(
+      label('Retrieve CP Readiness Detail - CP Readiness'),
+      active(false),
+      action('Agentaction.review_content_plan_readiness__v'),
+      agent('Agent.content_plan_readiness_assistant__v'),
+      tool('Aitool.retrieve_cp_readiness_detailed_issue__v')
+   ),
+   Agentactiontool retrieve_cp_readiness_status_cp_read__v(
+      label('Retrieve CP Readiness Status - CP Readiness'),
+      active(false),
+      action('Agentaction.review_content_plan_readiness__v'),
+      agent('Agent.content_plan_readiness_assistant__v'),
+      tool('Aitool.retrieve_cp_readiness_status__v')
+   ),
+   Agentactiontool trigger_cp_readiness_job_cp_read__v(
+      label('Trigger CP Readiness Job - CP Readiness'),
+      active(false),
+      action('Agentaction.review_content_plan_readiness__v'),
+      agent('Agent.content_plan_readiness_assistant__v'),
+      tool('Aitool.trigger_cp_readiness_job__v')
+   ),
+   Agentcontext cp_readiness_check_catalog__v(
+      label('CP Readiness Check Catalog'),
+      active(false),
+      always_include(false),
+      context_configuration(),
+      context_type('Aicontexttype.cp_readiness_check_catalog__v'),
+      description('Catalog of the available Content Plan readiness checks along with their user facing name, identifier, and other details. This context shall be used for mapping the appropriate readiness check that a user asks a question about.')
+   ),
+   Agentcontext cp_record_data__v(
+      label('CP Record Data'),
+      active(false),
+      always_include(false),
+      context_configuration(@Agentcontext.cp_record_data__v.context_configuration.xml),
+      context_type('Aicontexttype.object_data__sys'),
+      description('Relevant Content Plan fields & data')
+   )
+);

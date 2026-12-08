@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_qual_rci_packaging_legacy_in_job__v (
+   label('RCI for Legacy Packaging Inbound Job (RIM-Quality)'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('A job that transfers Regulatory Change Items data from Quality to RIM (Legacy CCs for Packaging).'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimqms.enhancedchangecontrol.RimQualityLegacyRegulatoryChangeItemPackagingWorkerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

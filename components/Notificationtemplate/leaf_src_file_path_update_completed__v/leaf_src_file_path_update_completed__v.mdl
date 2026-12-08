@@ -1,0 +1,32 @@
+RECREATE Notificationtemplate leaf_src_file_path_update_completed__v (
+   label('SA Source File Path Update Results'),
+   active(true),
+   description('Message template for communicating the submission leaf source file path update completion and results.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Submissions Archive leaf source file path updates completed. Results available for download.'),
+   notification('<p>Submissions Archive leaf source file path updates completed. Results available for download.</p>
+   <p>Submissions Archive completed leaf source file path updates for the following Applications:</p>
+   <p> ${Custom.appList}</p>
+   <p>
+   <ul>
+   <li> ${Custom.numSuccessful} Application(s) Successful </li>
+   <li> ${Custom.numFailed} Application(s) Failed </li>
+   <li> ${Custom.numSkipped} Application(s) Skipped </li>
+   </ul>
+   </p>
+   <p><a href="${Custom.updateResultUrl}">Download report</a> </p>'),
+   email_body('<p> Submissions Archive leaf source file path updates completed. Results available for download.</p>
+   <p>Submissions Archive completed leaf source file path updates for the following Applications:</p>
+   <p> ${Custom.appList}</p>
+   <p>
+   <ul>
+   <li> ${Custom.numSuccessful} Application(s) Successful </li>
+   <li> ${Custom.numFailed} Application(s) Failed </li>
+   <li> ${Custom.numSkipped} Application(s) Skipped </li>
+   </ul>
+   </p>
+   <p> <a href="${Custom.updateResultUrl}">Download report</a> </p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

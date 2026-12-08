@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_pack_with_pack_size_multipass__c (
+   label('eAF - Packaging with Pack Size - Multipass'),
+   active(false),
+   description('Packaging with Pack Sizes'),
+   primary_object('packaging__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

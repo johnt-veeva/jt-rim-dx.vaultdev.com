@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="exception_message__sys.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="exception_message__sys.integration__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="exception_message__sys.integration_point__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="exception_message__sys.message_body_json__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="exception_message__sys.created_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="exception_message__sys___integration__sys.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="exception_message__sys___integration__sys.connection__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="exception_item__sys___exception_message__sys.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="exception_item__sys___exception_message__sys.error_type__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="exception_item__sys___exception_message__sys.exception_message__sys" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group>
+        <vrp:groupItem index="0" name="exception_message__sys___integration__sys.connection__sys" groupBySortOn="exception_message__sys___integration__sys.connection__sys" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="exception_message__sys.integration__sys" groupBySortOn="exception_message__sys.integration__sys" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="exception_message__sys.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

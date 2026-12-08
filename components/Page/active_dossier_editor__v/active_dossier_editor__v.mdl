@@ -1,0 +1,14 @@
+RECREATE Page active_dossier_editor__v (
+   label('Active Dossier Editor'),
+   active(true),
+   client_distribution(),
+   default_client_code('active_dossier_editor__v'),
+   description('Active Dossier Editor'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.activedossier.editor.controls.ActiveDossierEditorPageController'),
+   url_path_name('active-dossier-editor')
+);

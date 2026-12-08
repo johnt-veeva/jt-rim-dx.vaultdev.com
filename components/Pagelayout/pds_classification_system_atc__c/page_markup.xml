@@ -1,0 +1,30 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.idmp_classification_system__v.anatomical_therapeutic_classification__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_medicinal_product_element__v" />
+            <vault:field reference="medicinal_product__v" />
+            <vault:field reference="classification_system__v" />
+            <vault:field reference="object_type__v" />
+            <vault:spacer />
+            <vault:field reference="atc__v" />
+            <vault:field reference="atc_term__v" />
+            <vault:field reference="atc_term_text__v" />
+            <vault:field reference="atc_code__v" />
+            <vault:field reference="atc_code_text__v" />
+            <vault:field reference="atc_flag__v" />
+            <vault:field reference="atc_flag_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="applicable_product_type__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

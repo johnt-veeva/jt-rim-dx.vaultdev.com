@@ -1,0 +1,14 @@
+RECREATE Page event_change_type_admin_page__v (
+   label('Event Change Type Configuration'),
+   active(true),
+   client_distribution(),
+   default_client_code('event_change_type_admin_page__v'),
+   description('Event Change Type Configuration'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.registrations.eventviewer.EventChangeTypeAdminPage'),
+   url_path_name('event-change-type')
+);

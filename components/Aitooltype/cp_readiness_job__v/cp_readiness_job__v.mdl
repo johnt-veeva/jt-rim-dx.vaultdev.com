@@ -1,0 +1,9 @@
+RECREATE Aitooltype cp_readiness_job__v (
+   label('CP Readiness Job'),
+   active(true),
+   admin_configurable(false),
+   configuration_code('Aitooltypeconfigurationcode.com.veeva.vault.app.regulatory.ai.contentplanassistant.tool.cpreadinessjob.CPReadinessJobToolTypeConfigurationHandler'),
+   configuration_layout(),
+   runtime_code('Aitooltyperuntimecode.com.veeva.vault.app.regulatory.ai.contentplanassistant.tool.cpreadinessjob.CPReadinessJobToolTypeRuntimeHandler'),
+   support_custom_action(false)
+);

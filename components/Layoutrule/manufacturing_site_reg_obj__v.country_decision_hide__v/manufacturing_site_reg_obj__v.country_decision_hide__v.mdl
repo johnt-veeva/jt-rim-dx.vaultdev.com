@@ -1,0 +1,15 @@
+RECREATE Layoutrule manufacturing_site_reg_obj__v.country_decision_hide__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('country_decision_detail_count__v = 1'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('country_decision_details__c'),
+   hide_layout(false),
+   label('Country Decision Hide'),
+   order(100)
+);

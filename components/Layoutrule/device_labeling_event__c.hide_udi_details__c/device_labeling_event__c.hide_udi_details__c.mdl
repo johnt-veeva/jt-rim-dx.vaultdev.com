@@ -1,0 +1,16 @@
+RECREATE Layoutrule device_labeling_event__c.hide_udi_details__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('1=1'),
+   focus_on_layout(false),
+   hidden_pages('budi_details__c',
+      'additional_udi_details__c'),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide UDI Details'),
+   order(500)
+);

@@ -1,0 +1,62 @@
+RECREATE Vsmentity document_set_activity__v (
+   label('Document Set Activity'),
+   active(true),
+   description('Represents the relationship between a Document Set and its assigned target Activity. This user-driven assignment ensures that a grouped set of content is dispatched to the market specified by the target Activity. Create a record for each unique pairing to support many-to-many assignments.'),
+   synonyms('doc set activity',
+      'set activity',
+      'document bundle activity'),
+   target('Object.document_set_activity__v'),
+   target_label('Document Set Activity'),
+   Vsmfield activity__v(
+      label('Activity'),
+      active(true),
+      description('Reference to the regulatory activity associated with this document set activity record. Use to link document set back to a specific regulatory task or submission activity.'),
+      example_values(),
+      synonyms('task',
+         'regulatory activity',
+         'submission activity'),
+      target('activity__v'),
+      target_label('Activity'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield country__v(
+      label('Country'),
+      active(true),
+      description('Reference to the country or market for which this document set activity applies.'),
+      example_values(),
+      synonyms('market',
+         'region'),
+      target('country__v'),
+      target_label('Country'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield document_set__v(
+      label('Document Set'),
+      active(true),
+      description('Reference to the document set associated with this activity record. Identifies which collection of regulatory documents is being tracked or submitted as part of this activity.'),
+      example_values(),
+      synonyms('doc set',
+         'dossier',
+         'submission package',
+         'document package'),
+      target('document_set__v'),
+      target_label('Document Set'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield event__v(
+      label('Event'),
+      active(true),
+      description('Reference to the Event that this document set activity is linked to.'),
+      example_values(),
+      synonyms('regulatory event',
+         'submission event',
+         'milestone'),
+      target('event__v'),
+      target_label('Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

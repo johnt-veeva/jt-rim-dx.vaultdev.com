@@ -1,0 +1,36 @@
+RECREATE Vsmentity activity_registration__v (
+   label('Activity Registration'),
+   active(true),
+   description('Represents the association of the relevant registrations for a given regulatory activity. Central to tracking the lifecycle and history of registrations updates with their associated regulatory activities across regions. Used to manage and query the status of Activities tied to specific product registrations.'),
+   synonyms('activity registration',
+      'regulatory activity registration',
+      'registration'),
+   target('Object.activity_registration__rim'),
+   target_label('Activity Registration'),
+   Vsmfield activity__v(
+      label('Activity'),
+      active(true),
+      description('Reference to the regulatory activity associated with this registration record. Use to identify which regulatory activity record this registration entry is linked to.'),
+      example_values(),
+      synonyms('linked activity',
+         'regulatory activity',
+         'associated activity'),
+      target('activity__rim'),
+      target_label('Activity'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield registration__v(
+      label('Registration'),
+      active(true),
+      description('Reference to the registration record associated with this activity registration. Establishes the relationship between a regulatory activity and a specific product registration, enabling traceability across the RIM data model.'),
+      example_values(),
+      synonyms('linked registration',
+         'associated registration',
+         'product registration'),
+      target('registration__rim'),
+      target_label('Registration'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

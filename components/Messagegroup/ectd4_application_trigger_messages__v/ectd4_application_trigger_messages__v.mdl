@@ -1,0 +1,10 @@
+RECREATE Messagegroup ectd4_application_trigger_messages__v (
+   label('RIM eCTD 4 SDK application trigger messages'),
+   active(true),
+   Message code_system_change_not_allowed__v(
+      label(),
+      active(true),
+      default_value('One or more Submissions in this Application have been published with an actual submission date containing this Code System'),
+      system_managed(true)
+   )
+);

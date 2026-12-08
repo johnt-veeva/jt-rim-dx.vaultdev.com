@@ -1,0 +1,87 @@
+RECREATE Rimobjectmapping activity_activity_change_item__v (
+   label(),
+   active(true),
+   source_object('Object.activity_change_item__v'),
+   target_object('Object.activity_change_item__v'),
+   Rimfieldmapping artwork_impact__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.artwork_impact__v'),
+      source_object('Object.activity_change_item__v'),
+      target_field('Field.artwork_impact__v'),
+      target_object('Object.activity_change_item__v')
+   ),
+   Rimfieldmapping authorization_effective_date__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.authorization_effective_date__v'),
+      source_object('Object.activity_change_item__v'),
+      target_field('Field.authorization_effective_date__v'),
+      target_object('Object.activity_change_item__v')
+   ),
+   Rimfieldmapping change_item__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.change_item__v'),
+      source_object('Object.activity_change_item__v'),
+      target_field('Field.change_item__v'),
+      target_object('Object.activity_change_item__v')
+   ),
+   Rimfieldmapping cmc_impact__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.cmc_impact__v'),
+      source_object('Object.activity_change_item__v'),
+      target_field('Field.cmc_impact__v'),
+      target_object('Object.activity_change_item__v')
+   ),
+   Rimfieldmapping due_date__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.due_date__v'),
+      source_object('Object.activity_change_item__v'),
+      target_field('Field.due_date__v'),
+      target_object('Object.activity_change_item__v')
+   ),
+   Rimfieldmapping labeling_impact__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.labeling_impact__v'),
+      source_object('Object.activity_change_item__v'),
+      target_field('Field.labeling_impact__v'),
+      target_object('Object.activity_change_item__v')
+   ),
+   Rimfieldmapping local_disposition__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.local_disposition__v'),
+      source_object('Object.activity_change_item__v'),
+      target_field('Field.local_disposition__v'),
+      target_object('Object.activity_change_item__v')
+   ),
+   Rimfieldmapping other_impact__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.other_impact__v'),
+      source_object('Object.activity_change_item__v'),
+      target_field('Field.other_impact__v'),
+      target_object('Object.activity_change_item__v')
+   ),
+   Rimfieldmapping related_change_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.related_change_type__v'),
+      source_object('Object.activity_change_item__v'),
+      target_field('Field.related_change_type__v'),
+      target_object('Object.activity_change_item__v')
+   )
+);

@@ -1,0 +1,40 @@
+RECREATE Messagegroup active_dossier_reg_tracking_messages__v (
+   label('RIM Active Dossier Registration Tracking Message'),
+   active(true),
+   Message add_or_remove_other_error__v(
+      label(),
+      active(true),
+      default_value('Unable to ${action_name} record ${record_name}: ${error_message}.'),
+      system_managed(true)
+   ),
+   Message adid_join_record_user_edit_error__v(
+      label(),
+      active(true),
+      default_value('${field_name} cannot be edited after record creation. Please delete record and create with new ${field_name}.'),
+      system_managed(true)
+   ),
+   Message application_id__v(
+      label(),
+      active(true),
+      default_value('Application ID'),
+      system_managed(true)
+   ),
+   Message application_name__v(
+      label(),
+      active(true),
+      default_value('Application Name'),
+      system_managed(true)
+   ),
+   Message extraction_zip_name__v(
+      label(),
+      active(true),
+      default_value('Proposed_Active_Dossier_Item_Detail_Relationships_${vault_id}_${date}.zip'),
+      system_managed(true)
+   ),
+   Message remove_non_exist_record_error__v(
+      label(),
+      active(true),
+      default_value('Unable to remove record ${record_name}: this record does not exist.'),
+      system_managed(true)
+   )
+);

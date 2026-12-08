@@ -1,0 +1,8 @@
+RECREATE Pagelayout registered_product_organization_layou__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Registered Product Organization Layout'),
+   page_markup(@page_markup.xml)
+);

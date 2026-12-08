@@ -1,0 +1,8 @@
+RECREATE Objectaction edl__v.edl_expand_action__v (
+   label('Expand'),
+   description('Expand'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.EdlExpandAction'),
+   active(true),
+   available_all_states(true)
+);

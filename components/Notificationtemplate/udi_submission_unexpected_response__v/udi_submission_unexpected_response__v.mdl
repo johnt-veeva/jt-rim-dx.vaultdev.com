@@ -1,0 +1,18 @@
+RECREATE Notificationtemplate udi_submission_unexpected_response__v (
+   label('UDI Submission Unexpected Response'),
+   active(true),
+   description('Message template for communicating UDI Submissions that were sent to a Health Authority and for which an unexpected response was received.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${Custom.udiSubmissionObjectLabel} Unexpected Response'),
+   notification('<p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p>
+<p>This ${Custom.udiSubmissionObjectLabel} was sent to the ${Custom.healthAuthorityObjectLabel}, ${Custom.healthAuthorityName}, but an unexpected or partial response was received.</p>
+<p>Verify the status of the ${Custom.udiSubmissionObjectLabel} with the ${Custom.healthAuthorityName} UDI database. After investigating with the ${Custom.healthAuthorityObjectLabel}, use the ${Custom.setUdiSubmissiontoAcceptedActionLabel}, ${Custom.setUdiSubmissiontoRejectedActionLabel}, or ${Custom.resubmitUdiSubmissionActionLabel} action as appropriate.</p>
+<p>${Custom.lifecycleStateChangeWarnings}</p>'),
+   email_body('<p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p>
+<p>This ${Custom.udiSubmissionObjectLabel} was sent to the ${Custom.healthAuthorityObjectLabel}, ${Custom.healthAuthorityName}, but an unexpected or partial response was received.</p>
+<p>Verify the status of the ${Custom.udiSubmissionObjectLabel} with the ${Custom.healthAuthorityName} UDI database. After investigating with the ${Custom.healthAuthorityObjectLabel}, use the ${Custom.setUdiSubmissiontoAcceptedActionLabel}, ${Custom.setUdiSubmissiontoRejectedActionLabel}, or ${Custom.resubmitUdiSubmissionActionLabel} action as appropriate.</p>
+<p>${Custom.lifecycleStateChangeWarnings}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate contentplandocversionlockcomplete__v (
+   label('ContentPlanDocVersionLockComplete'),
+   active(true),
+   description('Notification template for Content Plan Cascade Document Version Locking Completion'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${documentVersionLockingAction__rim} has completed on ${edlVersionLockingAction__rim}.'),
+   notification('<p>${documentVersionLockingAction__rim} has completed for ${edlVersionLockingAction__rim}.</p><p>Document Status:</p><ul><li>${numDocLockChanged} Successes</li><li>${numDocLockUnchanged} Unchanged</li><li>${numDocVersionLockErrors} Errors</li></ul><p>${summaryLink}</p>'),
+   email_body('<p>${documentVersionLockingAction__rim} has completed for ${edlVersionLockingAction__rim}.</p><p>Document Status:</p><ul><li>${numDocLockChanged} Successes</li><li>${numDocLockUnchanged} Unchanged</li><li>${numDocVersionLockErrors} Errors</li></ul><p>${summaryLink}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

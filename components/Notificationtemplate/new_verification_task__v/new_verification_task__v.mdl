@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate new_verification_task__v (
+   label('New Verification Task'),
+   active(true),
+   description('Notification to verification users of a new registration data verification workflow.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.registration__rim'),
+   subject('Task: Please review and verify proposed changes to ${Object.name__v}.'),
+   notification('You have been assigned a registrations verification task. Please review and verify proposed changes to ${Object.name__v}.'),
+   email_body('You have been assigned a registrations verification task. Please review and verify proposed changes to ${Object.name__v}.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

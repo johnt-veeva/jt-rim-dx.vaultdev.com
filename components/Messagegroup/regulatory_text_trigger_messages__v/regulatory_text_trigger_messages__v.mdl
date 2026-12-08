@@ -1,0 +1,10 @@
+RECREATE Messagegroup regulatory_text_trigger_messages__v (
+   label('Regulatory Text trigger messages'),
+   active(true),
+   Message invalid_text_length__v(
+      label(),
+      active(true),
+      default_value('${field_name} length must be at most ${max_length} characters when object type is ${object_label} (length: ${current_length})'),
+      system_managed(true)
+   )
+);

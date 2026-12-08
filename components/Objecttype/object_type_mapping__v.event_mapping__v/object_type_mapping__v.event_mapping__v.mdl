@@ -1,0 +1,77 @@
+RECREATE Objecttype object_type_mapping__v.event_mapping__v (
+   label('Event Mapping'),
+   label_plural('Event Mappings'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_object_name__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield source_object_type_name__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield target_object_name__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield target_object_type_name__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield vault_rim_uuid__v(
+      source('custom'),
+      required(false)
+   )
+);

@@ -1,0 +1,27 @@
+RECREATE Docatomicsecurity label_lifecycle_current_inuse__c (
+   label('Label Lifecycle-Current In-Use'),
+   active(true),
+   document_lifecycle('Doclifecycle.label_lifecycle__c'),
+   state('Doclifecyclestate.current_inuse__c'),
+   Docactionsecurity default_hide__c(
+      label('DEFAULT-Hide'),
+      active(true),
+      role('Doclifecyclerole.DEFAULT'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.current_inuse__c.change_state_to_historical__c')
+   ),
+   Docactionsecurity editor_hide__c(
+      label('Editor-Hide'),
+      active(true),
+      role('Doclifecyclerole.editor__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.current_inuse__c.change_state_to_historical__c')
+   ),
+   Docactionsecurity owner_execute__c(
+      label('Owner-Execute'),
+      active(true),
+      role('Doclifecyclerole.owner__v'),
+      type('execute__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.current_inuse__c.change_state_to_historical__c')
+   )
+);

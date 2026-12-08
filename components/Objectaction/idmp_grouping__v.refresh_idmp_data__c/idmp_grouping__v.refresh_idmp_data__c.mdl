@@ -1,0 +1,8 @@
+RECREATE Objectaction idmp_grouping__v.refresh_idmp_data__c (
+   label('Refresh IDMP Data'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.action.RefreshIdmpDataUserAction'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout registered_di_country_detail_page_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Registered DI Country Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

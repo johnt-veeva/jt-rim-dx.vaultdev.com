@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_regulatory_text_device_intend__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Intended Use Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

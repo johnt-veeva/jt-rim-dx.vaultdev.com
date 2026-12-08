@@ -1,0 +1,21 @@
+RECREATE Report active_dossier_template_with_documen1__c (
+   label('Active Dossier Template with Document Type details'),
+   active(true),
+   description('Active Dossier Template with Document Type, RIM Reference Model and Mapping with associated Detailed on Document Type. This report will list the Final Document types. When exporting with Excel it is recommending to Remove Duplicates.'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('MultiPass'),
+   report_type('Reporttype.active_dossier_template_with_documen1__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('active_dossier__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

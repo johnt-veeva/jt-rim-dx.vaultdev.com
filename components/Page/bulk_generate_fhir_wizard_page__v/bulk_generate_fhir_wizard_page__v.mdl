@@ -1,0 +1,14 @@
+RECREATE Page bulk_generate_fhir_wizard_page__v (
+   label('Bulk Generate FHIR Messages'),
+   active(true),
+   client_distribution(),
+   default_client_code('bulk_generate_fhir_wizard_page__v'),
+   description('Bulk Generate FHIR Messages Page'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.registrations.idmp.fhirmessagegeneration.BulkGenerateFhirMessagesWizardPage'),
+   url_path_name('bulk-generate-fhir')
+);

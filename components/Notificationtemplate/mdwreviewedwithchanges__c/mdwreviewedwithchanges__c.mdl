@@ -1,0 +1,13 @@
+RECREATE Notificationtemplate mdwreviewedwithchanges__c (
+   label('MDW-ReviewedWithChanges'),
+   active(true),
+   description('MDW Reviewed with Changes notification'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.envelope__sys'),
+   subject('${Object.name__v}: Review is complete, changes required'),
+   notification('<b>${Object.name__v}</b> has completed. Changes are required on at least one document. Please review the documents and determine next steps:
+<p>${multiDocDocumentsList}</p> <p>${taskVerdicts}</p> <p>${taskComments}</p>'),
+   email_body('<p>${notificationMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

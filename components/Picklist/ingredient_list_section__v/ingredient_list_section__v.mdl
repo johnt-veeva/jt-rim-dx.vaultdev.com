@@ -1,0 +1,21 @@
+RECREATE Picklist ingredient_list_section__v (
+   label('Ingredient List Section'),
+   active(true),
+   Picklistentry default__v(
+      value('Default'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry allergen__v(
+      value('Allergen'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry may_contains__v(
+      value('May Contains'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

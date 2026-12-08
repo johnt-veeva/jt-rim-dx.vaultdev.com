@@ -1,0 +1,20 @@
+RECREATE Notificationtemplate assess_local_activities_save_success__v (
+   label('Assess Local Activities Success'),
+   active(true),
+   description('Assess Local Activities save successful notification'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.event__rim'),
+   subject('Your Assess Local Activities updates originating from ${Custom.sourceObjectLabel} ${Custom.sourceRecordName} have been saved'),
+   notification('<p>Your Assess Local Activities updates originating from ${Custom.sourceObjectLabel} <a href="${Custom.sourceRecordUrl}">${Custom.sourceRecordName}</a> have been saved.</p>
+<ul>
+    <li>${Custom.numSuccess} successes</li>
+</ul>
+<p>See results file for details, including any warnings: <a href="${Custom.fileInfo}">Results</a></p>'),
+   email_body('<p>Your Assess Local Activities updates originating from ${Custom.sourceObjectLabel} <a href="${Custom.sourceRecordUrl}">${Custom.sourceRecordName}</a> have been saved.</p>
+<ul>
+    <li>${Custom.numSuccess} successes</li>
+</ul>
+<p>See results file for details, including any warnings: <a href="${Custom.fileInfo}">Results</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

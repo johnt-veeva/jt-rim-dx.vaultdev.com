@@ -1,0 +1,21 @@
+RECREATE Picklist approval_type__v (
+   label('Approval Type'),
+   active(true),
+   Picklistentry explicit_approval__v(
+      value('Explicit Approval'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry implicit_approval__v(
+      value('Implicit Approval'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry partial_approval__v(
+      value('Partial Approval'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

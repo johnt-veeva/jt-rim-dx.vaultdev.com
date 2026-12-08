@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration_regulatory_objective__rim___regulatory_objective__rim.id" joinKey="c4f01f0f_ef6a_48e8_a031_9bff6f9f2d93__c.regulatory_objective__rim.id" nameRef="join_ref_1__v" joinType="outer">
+            <vrt:joinRelationships>
+                <vrt:joinRelationship key="c4f01f0f_ef6a_48e8_a031_9bff6f9f2d93__c.submission_regulatory_objective__v___submission__v.id" joinKey="441b831a_587d_4310_b206_324f240120a1__c.edl_item__v.submissions__v" nameRef="join_ref_2__v" joinType="outer" />
+            </vrt:joinRelationships>
+        </vrt:joinRelationship>
+    </vrt:joinRelationships>
+</vrt:reportType>

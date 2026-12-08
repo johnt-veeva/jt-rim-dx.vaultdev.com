@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype implicit_approval__v (
+   label('Implicit Approval'),
+   active(true),
+   description('This state type will be used to indicate that an Activity record''s proposed change is implicitly approved, either with or without a submission.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

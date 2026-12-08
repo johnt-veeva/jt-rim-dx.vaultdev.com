@@ -1,0 +1,38 @@
+RECREATE Vsmentity related_registration__v (
+   label('Related Registration'),
+   active(true),
+   description('Used to indicate other registrations to which a registration is related. Needed for the Generate UDI Data action to determine the marketing status of a UDI in specific EU member states.'),
+   synonyms('related reg',
+      'linked registration',
+      'associated registration',
+      'registration link'),
+   target('Object.related_registration__v'),
+   target_label('Related Registration'),
+   Vsmfield registration__v(
+      label('Registration'),
+      active(true),
+      description('Reference to the primary registration record in this relationship. This field identifies the ''parent'' or originating registration when linking two registrations together, such as when a registration is derived from, references, or is otherwise associated with another.'),
+      example_values(),
+      synonyms('primary registration',
+         'source registration',
+         'base registration'),
+      target('registration__v'),
+      target_label('Registration'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield related_registration__v(
+      label('Related Registration'),
+      active(true),
+      description('Reference to the secondary or associated registration record linked to the primary registration. Use this field to identify cross-country, cross-product, or otherwise related regulatory approvals that share a relationship with the primary registration.'),
+      example_values(),
+      synonyms('linked registration',
+         'associated registration',
+         'secondary registration',
+         'connected registration'),
+      target('related_registration__v'),
+      target_label('Related Registration'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

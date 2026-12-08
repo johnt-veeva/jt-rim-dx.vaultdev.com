@@ -1,0 +1,15 @@
+RECREATE Layoutrule dossier_substance_app__c.hide_ectd_4_fields_and_sections__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('content_plan_template__vr.name__v != ''eCTD 4 Content Plan Template'' || IsBlank(content_plan_template__v)'),
+   focus_on_layout(false),
+   hidden_pages('extended_ectd_keywords__c'),
+   hide_controls(),
+   hide_fields('sender_codesystem__v'),
+   hide_sections('application_ectd_keywords__c'),
+   hide_layout(false),
+   label('Hide eCTD 4 fields and sections'),
+   order(300)
+);

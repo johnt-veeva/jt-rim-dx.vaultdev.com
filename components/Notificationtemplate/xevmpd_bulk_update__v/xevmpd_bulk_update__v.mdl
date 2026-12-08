@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate xevmpd_bulk_update__v (
+   label('XEVMPD Bulk Update Results'),
+   active(true),
+   description('Results message for XEVMPD Bulk Update results.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('XEVMPD Bulk Update Results'),
+   notification('<p>The ${actionLabel} for ${bulkActionId} has been completed.</p> <p>Details: <ul> <li> <a href="${bulkXEVMPDresults}">Bulk XEVMPD Update Result</a></li> </ul></p>'),
+   email_body('<p>The ${actionLabel} for ${bulkActionId} has been completed.</p> <p>Details: <ul> <li> <a href="${bulkXEVMPDresults}">Bulk XEVMPD Update Result</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

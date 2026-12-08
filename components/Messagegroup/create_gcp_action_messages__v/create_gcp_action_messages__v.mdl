@@ -1,0 +1,160 @@
+RECREATE Messagegroup create_gcp_action_messages__v (
+   label('Create Global Content Plan Action Message'),
+   active(true),
+   Message active_dossier__v(
+      label(),
+      active(true),
+      default_value('Active Dossier'),
+      system_managed(true)
+   ),
+   Message banner_message__v(
+      label(),
+      active(true),
+      default_value('Processing ${createGlobalContentPlanActionLabel} action. This action may take a while to complete.'),
+      system_managed(true)
+   ),
+   Message baseline_from_application__v(
+      label(),
+      active(true),
+      default_value('Baseline from ${applicationObjectLabel}'),
+      system_managed(true)
+   ),
+   Message baseline_from_application_help_text__v(
+      label(),
+      active(true),
+      default_value('Documents from the selected reference ${applicationObjectLabel} are matched as the baseline for this ${globalContentPlanFieldLabel}.'),
+      system_managed(true)
+   ),
+   Message content_plan_template_hover_text__v(
+      label(),
+      active(true),
+      default_value('Select the ${contentPlanTemplateObjectLabel} from which to create this ${globalContentPlanFieldLabel} structure'),
+      system_managed(true)
+   ),
+   Message create_structure_from__v(
+      label(),
+      active(true),
+      default_value('Create Structure From'),
+      system_managed(true)
+   ),
+   Message create_structure_from_help_text__v(
+      label(),
+      active(true),
+      default_value('Select the ${contentPlanObjectLabel} structure creation options to make available for users.'),
+      system_managed(true)
+   ),
+   Message create_structure_from_hover_text__v(
+      label(),
+      active(true),
+      default_value('Select an option for refining the nodes to create and activate vs. inactivate within the structure'),
+      system_managed(true)
+   ),
+   Message current_hover_text__v(
+      label(),
+      active(true),
+      default_value('Use document versions with ${activeDossierStatusFieldLabel} of ${currentStatusLabel}. This may include documents that have been formally approved, implicitly approved for inclusion in a future submission, or that don’t require a submission.'),
+      system_managed(true)
+   ),
+   Message document_versions__v(
+      label(),
+      active(true),
+      default_value('Document Versions'),
+      system_managed(true)
+   ),
+   Message document_versions_hover_text__v(
+      label(),
+      active(true),
+      default_value('Select the type of document versions to use as the starting point for authoring this ${globalContentPlanFieldLabel}'),
+      system_managed(true)
+   ),
+   Message from_active_dossier_help_text__v(
+      label(),
+      active(true),
+      default_value('Documents are compared and matched from Active Dossier based on the following options.'),
+      system_managed(true)
+   ),
+   Message from_active_dossier_key__v(
+      label(),
+      active(true),
+      default_value('From Active Dossier'),
+      system_managed(true)
+   ),
+   Message from_template_as_active_key__v(
+      label(),
+      active(true),
+      default_value('From Template as Active'),
+      system_managed(true)
+   ),
+   Message global_application_hover_text__v(
+      label(),
+      active(true),
+      default_value('Select the ${globalApplicationObjectTypeLabel} under which to create this ${globalContentPlanFieldLabel}'),
+      system_managed(true)
+   ),
+   Message match_docs_from_hover_text__v(
+      label(),
+      active(true),
+      default_value('Select whether to match documents from a source structure'),
+      system_managed(true)
+   ),
+   Message match_documents_from__v(
+      label(),
+      active(true),
+      default_value('Match Documents From'),
+      system_managed(true)
+   ),
+   Message match_documents_from_help_text__v(
+      label(),
+      active(true),
+      default_value('Select the options to make available for end users to re-use documents from a source dossier. By default, users will be able to select an option of ‘None’ to only create structure. If no options are configured, the action will only support structure creation.'),
+      system_managed(true)
+   ),
+   Message none__v(
+      label(),
+      active(true),
+      default_value('None'),
+      system_managed(true)
+   ),
+   Message none_help_text__v(
+      label(),
+      active(true),
+      default_value('No documents are matched upon structure creation.'),
+      system_managed(true)
+   ),
+   Message reference_application_hover_text__v(
+      label(),
+      active(true),
+      default_value('Select the reference ${applicationObjectLabel} you wish to baseline from'),
+      system_managed(true)
+   ),
+   Message reference_country_hover_text__v(
+      label(),
+      active(true),
+      default_value('Optionally select a reference ${countryObjectLabel} to filter the list of ${applicationObjectLabelPlural} to choose from'),
+      system_managed(true)
+   ),
+   Message template_as_active__v(
+      label(),
+      active(true),
+      default_value('Template as Active'),
+      system_managed(true)
+   ),
+   Message template_as_active_help_text__v(
+      label(),
+      active(true),
+      default_value('Structure is created as active with select nodes inactivated or excluded based on ${cptConstraintPluralObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message type__v(
+      label(),
+      active(true),
+      default_value('Type'),
+      system_managed(true)
+   ),
+   Message type_hover_text__v(
+      label(),
+      active(true),
+      default_value('Select an option to determine how Active Dossier documents will be re-used'),
+      system_managed(true)
+   )
+);

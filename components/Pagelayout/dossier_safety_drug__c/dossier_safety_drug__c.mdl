@@ -1,0 +1,8 @@
+RECREATE Pagelayout dossier_safety_drug__c (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(true),
+   label('Dossier (Safety Drug)'),
+   page_markup(@page_markup.xml)
+);

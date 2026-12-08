@@ -1,0 +1,8 @@
+RECREATE Pagelayout authorised_dosage_form_detail_page_layou__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Authorised Dosage Form Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

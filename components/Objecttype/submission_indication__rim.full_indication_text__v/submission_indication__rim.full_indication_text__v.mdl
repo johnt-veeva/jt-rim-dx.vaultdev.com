@@ -1,0 +1,102 @@
+RECREATE Objecttype submission_indication__rim.full_indication_text__v (
+   label('Submission Full Indication Text'),
+   label_plural('Submission Full Indication Texts'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield application__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation_sub__c(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield full_indication_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield indication__rim(
+      source('standard'),
+      required(true),
+      relationship_criteria([name__v = 'Full Indication Text'])
+   ),
+   Typefield indication_display_name__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield indication_translation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield originating_event_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_change_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_registrations__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,17 @@
+RECREATE Docfieldlayout other_fields__c (
+   label('Other Fields'),
+   active(true),
+   icon('UNDEFINED'),
+   order(25),
+   fields('Docfield.rendition_profile__v',
+      'Docfield.export_filename__v',
+      'Docfield.merge_fields__v',
+      'Docfield.global_id__sys',
+      'Docfield.global_version_id__sys',
+      'Docfield.link__sys',
+      'Docfield.version_link__sys',
+      'Docfield.state_stage_id__sys',
+      'Docfield.created_from_email__v',
+      'Docfield.published_by_rlcp__v'),
+   panel('Documentpanel.doc_info_information__sys')
+);

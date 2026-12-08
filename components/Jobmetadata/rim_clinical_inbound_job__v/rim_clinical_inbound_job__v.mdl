@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_clinical_inbound_job__v (
+   label('Clinical/RIM Inbound'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Processes inbound data from the connected Clinical Vault'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissions.rimclinical.jobs.ClinicalInboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

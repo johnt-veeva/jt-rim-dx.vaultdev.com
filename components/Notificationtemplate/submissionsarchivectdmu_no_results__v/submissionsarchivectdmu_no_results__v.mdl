@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate submissionsarchivectdmu_no_results__v (
+   label('eCTD Metadata Updates No Results'),
+   active(true),
+   description('Notifies the initiating user of zero results for an eCTD Metadata Updates export from the Submissions Archive Viewer.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: No results to export for eCTD Metadata Updates request for ${Custom.applicationName}'),
+   notification('<p>The eCTD Metadata Updates export for ${Custom.applicationName} (requested ${Custom.requestDateTime}) returned no results.</p><p>This could be because all updates are already visible in the Submissions Archive Viewer with the current Submission filters applied, or there are no new updates.</p>'),
+   email_body('<p>The eCTD Metadata Updates export for ${Custom.applicationName} (requested ${Custom.requestDateTime}) returned no results.</p><p>This could be because all updates are already visible in the Submissions Archive Viewer with the current Submission filters applied, or there are no new updates.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

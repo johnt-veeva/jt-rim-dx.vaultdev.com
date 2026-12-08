@@ -1,0 +1,27 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.application_country__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="country__rim" />
+            <vault:field reference="application__rim" />
+            <vault:field reference="role__v" />
+            <vault:field reference="use_for_content_planning__v" />
+            <vault:field reference="entry_date__v" />
+            <vault:field reference="withdrawn_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Content Plan &amp; Publishing Details" name="content_plan_publishing_deatils__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="xml_country_code__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

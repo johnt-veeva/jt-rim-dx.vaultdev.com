@@ -1,0 +1,81 @@
+RECREATE Objecttype strength_unit__rim.base__v (
+   label('Base Strength Unit and Denominator'),
+   label_plural('Base Strength Units and Denominators'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield autoname_calculation__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield denominator_unit__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield denominator_value__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield numerator_unit__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield xevmpd_denominator_prefix__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xevmpd_denominator_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xevmpd_numerator_prefix__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xevmpd_numerator_unit__v(
+      source('standard'),
+      required(false)
+   )
+);

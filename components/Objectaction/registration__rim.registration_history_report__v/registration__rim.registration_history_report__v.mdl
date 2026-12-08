@@ -1,0 +1,8 @@
+RECREATE Objectaction registration__rim.registration_history_report__v (
+   label('Generate Registration History'),
+   description('Generate registration history report.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.RimRegistrationHistoryReportObjectAction'),
+   active(true),
+   available_all_states(true)
+);

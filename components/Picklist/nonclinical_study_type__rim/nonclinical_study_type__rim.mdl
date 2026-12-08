@@ -1,0 +1,21 @@
+RECREATE Picklist nonclinical_study_type__rim (
+   label('Nonclinical Study Type (Deprecated)'),
+   active(true),
+   Picklistentry pharmacology__v(
+      value('Pharmacology'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry pharmacokinetics__v(
+      value('Pharmacokinetics'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry toxicology__v(
+      value('Toxicology'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

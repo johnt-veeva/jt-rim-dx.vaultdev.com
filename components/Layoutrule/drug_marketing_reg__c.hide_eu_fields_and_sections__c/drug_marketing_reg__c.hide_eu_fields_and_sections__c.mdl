@@ -1,0 +1,15 @@
+RECREATE Layoutrule drug_marketing_reg__c.hide_eu_fields_and_sections__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('region__vr.name__v != ''European Union'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('in_xevmpd_scope__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide EU Fields and Sections'),
+   order(100)
+);

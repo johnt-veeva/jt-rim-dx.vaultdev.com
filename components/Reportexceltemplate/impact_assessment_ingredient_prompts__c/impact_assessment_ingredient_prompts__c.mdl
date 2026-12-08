@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impact_assessment_ingredient_prompts__c (
+   label(),
+   active(true),
+   filename('Impact Assessment - Ingredient Prompts.xlsx'),
+   template_file('766d652ff80b10223da8b95237adcb71')
+);

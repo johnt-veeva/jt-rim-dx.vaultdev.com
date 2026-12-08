@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation report_level_conte_initial_state__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.report_level_content_plan_lifecycle_life__c'),
+   object_lifecycle_state('Objectlifecyclestate.active_state__c'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

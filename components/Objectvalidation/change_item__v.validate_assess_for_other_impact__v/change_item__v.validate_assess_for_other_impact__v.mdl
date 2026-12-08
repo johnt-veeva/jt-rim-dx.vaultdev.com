@@ -1,0 +1,8 @@
+RECREATE Objectvalidation change_item__v.validate_assess_for_other_impact__v (
+   label('Assess for Other Impact (Deprecated)'),
+   active(false),
+   expression('If(object_type__vr.api_name__v != ''change_item__v'', assess_for_other_impact__v = change_item__vr.assess_for_other_impact__v, true)'),
+   description(),
+   error_message('Value must match the value of this field on this detail''s Change Item.'),
+   error_location('assess_for_other_impact__v')
+);

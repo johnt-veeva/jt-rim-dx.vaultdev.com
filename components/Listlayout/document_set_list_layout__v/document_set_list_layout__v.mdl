@@ -1,0 +1,18 @@
+RECREATE Listlayout document_set_list_layout__v (
+   label('Event Document Set Layout'),
+   active(true),
+   description(),
+   object('document_set__v'),
+   Listlayoutitem related_activities_column__v(
+      label(),
+      active(true),
+      control_label('Activities'),
+      field_key(),
+      is_available(true),
+      is_editable(true),
+      layout_item_type('Control'),
+      object_control('Objectcontrol.related_activities_column_control__v'),
+      object_control_properties(@Listlayoutitem.related_activities_column__v.object_control_properties.xml),
+      omit_header_label()
+   )
+);

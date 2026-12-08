@@ -1,0 +1,9 @@
+RECREATE Reporttype regulatory_objective__c (
+   label('Regulatory Objective'),
+   active(true),
+   description('Regulatory Objective'),
+   primary_object('regulatory_objective__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

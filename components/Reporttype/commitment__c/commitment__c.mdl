@@ -1,0 +1,9 @@
+RECREATE Reporttype commitment__c (
+   label('Commitment'),
+   active(true),
+   description('Commitment'),
+   primary_object('commitment__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

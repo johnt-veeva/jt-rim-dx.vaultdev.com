@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate extract_proposed_adid_records_success__v (
+   label('Extract Active Dossier Records Success'),
+   active(true),
+   description('Notification template to notify user that extraction was successful and provide download link to CSV file.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.active_dossier_item_detail__v'),
+   subject('Extract Proposed Active Dossier Item Detail Records Complete'),
+   notification('<p>Extraction of Proposed Active Dossier Item Detail Relationships has completed: <a target="_blank" href="${Custom.urlDownloadAdidZip}">${Custom.zipFileName}</a> Click on the link to download the file.</p>'),
+   email_body('<p>Extraction of Proposed Active Dossier Item Detail Relationships has completed: <a target="_blank" href="${Custom.urlDownloadAdidZip}">${Custom.zipFileName}</a> Click on the link to download the file.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

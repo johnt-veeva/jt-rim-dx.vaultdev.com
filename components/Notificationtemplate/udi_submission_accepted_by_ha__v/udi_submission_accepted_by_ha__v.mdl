@@ -1,0 +1,18 @@
+RECREATE Notificationtemplate udi_submission_accepted_by_ha__v (
+   label('UDI Submission Accepted by HA'),
+   active(true),
+   description('Message template for communicating the successful acceptance of a UDI Submission by a Health Authority.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${Custom.udiSubmissionObjectLabel} Accepted'),
+   notification('<p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p>
+<p>This ${Custom.udiSubmissionObjectLabel} has been successfully accepted by the ${Custom.healthAuthorityObjectLabel}, ${Custom.healthAuthorityName}.</p>
+<p>The lifecycle states of this ${Custom.udiSubmissionObjectLabel} as well as its data file and any associated ${Custom.registeredDeviceIdentifierObjectLabel} records have been updated, unless any warnings are indicated below.</p>
+<p>${Custom.lifecycleStateChangeWarnings}</p>'),
+   email_body('<p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p>
+<p>This ${Custom.udiSubmissionObjectLabel} has been successfully accepted by the ${Custom.healthAuthorityObjectLabel}, ${Custom.healthAuthorityName}.</p>
+<p>The lifecycle states of this ${Custom.udiSubmissionObjectLabel} as well as its data file and any associated ${Custom.registeredDeviceIdentifierObjectLabel} records have been updated, unless any warnings are indicated below.</p>
+<p>${Custom.lifecycleStateChangeWarnings}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

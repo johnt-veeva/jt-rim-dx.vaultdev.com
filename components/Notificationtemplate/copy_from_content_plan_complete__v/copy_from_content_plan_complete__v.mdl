@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate copy_from_content_plan_complete__v (
+   label('Copy from Content Plan Complete'),
+   active(false),
+   description('Message template for use with the successful completion of copying content plan from another content plan.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Copy of ${hierarchyRootName} has completed.'),
+   notification('<p>Copy of ${edlObjectLabel} ${hierarchyRootName} has completed for Application ${applicationName} Submission ${submissionName}.</p> <p>Plan Name: ${edlNameHierarchyLink}</p> <ul><li>Plan Sections:</li><ul><li>${numCopyFromPlans} Successful</li><li>${numFailedCopyFromPlans} Failed</li></ul></ul><ul><li>Plan Items:</li><ul><li>${numCopyFromPlanItems} Successful</li><li>${numFailedCopyFromPlanItems} Failed</li></ul></ul><ul><li>Submission Join Records:</li><ul><li>${numCopyJoinRecords} Successful</li><li>${numFailedCopyJoinedRecords} Failed</li></ul></ul><ul><li>Matched Documents:</li><ul><li>${numCopyMatchedPlanItemDocs} Successful</li><li>${numFailedCopyMatchedPlanItemDocs} Failed</li></ul></ul><p>The success log files are available for 90 days</p>'),
+   email_body('<p>Copy of ${edlObjectLabel} ${hierarchyRootName} has completed for Application ${applicationName} Submission ${submissionName}.</p> <p>Plan Name: ${edlNameHierarchyLink}</p> <ul><li>Plan Sections:</li><ul><li>${numCopyFromPlans} Successful</li><li>${numFailedCopyFromPlans} Failed</li></ul></ul><ul><li>Plan Items:</li><ul><li>${numCopyFromPlanItems} Successful</li><li>${numFailedCopyFromPlanItems} Failed</li></ul></ul><ul><li>Submission Join Records:</li><ul><li>${numCopyJoinRecords} Successful</li><li>${numFailedCopyJoinedRecords} Failed</li></ul></ul><ul><li>Matched Documents:</li><ul><li>${numCopyMatchedPlanItemDocs} Successful</li><li>${numFailedCopyMatchedPlanItemDocs} Failed</li></ul></ul><p>The success log files are available for 90 days</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

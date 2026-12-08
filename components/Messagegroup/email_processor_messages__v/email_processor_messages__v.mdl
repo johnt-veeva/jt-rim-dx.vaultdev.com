@@ -1,0 +1,94 @@
+RECREATE Messagegroup email_processor_messages__v (
+   label('Email Processor message'),
+   active(true),
+   Message attachment_exist_in_vault_message__v(
+      label(),
+      active(true),
+      default_value('Email attachment already exists in vault: ${duplicateDocumentList}'),
+      system_managed(true)
+   ),
+   Message blocklist_attachment_message__v(
+      label(),
+      active(true),
+      default_value('The attachment [${fileName}] is in a block-list'),
+      system_managed(true)
+   ),
+   Message doc_type_update_error_message__v(
+      label(),
+      active(true),
+      default_value('Unable to assign [${record_name}] document type. Please try again. If the issue persists, contact your Vault Admin.'),
+      system_managed(true)
+   ),
+   Message duplicated_attachment_message__v(
+      label(),
+      active(true),
+      default_value('The attachment [${fileName}] is duplicated'),
+      system_managed(true)
+   ),
+   Message insufficient_permission_message__v(
+      label(),
+      active(true),
+      default_value('User [${userId}] with the email address [${emailAddress}] does not have sufficient permission to create documents with type [${fullDocumentType}]'),
+      system_managed(true)
+   ),
+   Message lifecycle_role_update_error_message__v(
+      label(),
+      active(true),
+      default_value('Error occurred while adding the [${field_name}] Document Lifecycle Role(s) to the document. Please try again. If the issue persists, contact your Vault Admin.'),
+      system_managed(true)
+   ),
+   Message max_attachments_error_message__v(
+      label(),
+      active(true),
+      default_value('Rejected email because it has more than ${thresholdValue} attachments, found ${numAttachments}'),
+      system_managed(true)
+   ),
+   Message rel_creation_failure_error_message__v(
+      label(),
+      active(true),
+      default_value('Unexpected error occurred while attempting to create document relationship [${record_name}] on the extracted document(s). Please try again. If the issue persists, contact your Vault Admin.'),
+      system_managed(true)
+   ),
+   Message rel_creation_unexpected_error_message__v(
+      label(),
+      active(true),
+      default_value('Unexpected error occurred while attempting to create document relationships [${sourceRelationship}] and [${relatedEmailDocRelationship}] on the extracted document(s). Please try again. If the issue persists, contact your Vault Admin.'),
+      system_managed(true)
+   ),
+   Message unable_to_find_doctype_message__v(
+      label(),
+      active(true),
+      default_value('Unable to find document type related to inbound email address [${inboundEmailAddress}]'),
+      system_managed(true)
+   ),
+   Message unable_to_find_group_message__v(
+      label(),
+      active(true),
+      default_value('Failed to find the user group configured for the RIM Email Document Role [${record_name}] configured for the Correspondence Email Processor using Inbound Email Address ${record_id}.'),
+      system_managed(true)
+   ),
+   Message unable_to_find_lifecycle_role_message__v(
+      label(),
+      active(true),
+      default_value('Failed to find the RIM Email Document Role [${record_name}] configured for the Correspondence Email Processor using Inbound Email Address ${record_id}.'),
+      system_managed(true)
+   ),
+   Message unexpected_error_message__v(
+      label(),
+      active(true),
+      default_value('Internal error while creating a document for the email or attachment: ${fileName}'),
+      system_managed(true)
+   ),
+   Message workflow_init_failure_message__v(
+      label(),
+      active(true),
+      default_value('Failed to initiate workflow [${record_name}]. Please try again. If the issue persists, contact your Vault Admin.'),
+      system_managed(true)
+   ),
+   Message workflow_init_unexpected_message__v(
+      label(),
+      active(true),
+      default_value('Unexpected error occurred while initiating workflow [${record_name}]. Please try again. If the issue persists, contact your Vault Admin.'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_generate_rsr_loader_success__v (
+   label('Rim Generate RSR loader success'),
+   active(true),
+   description('Success notification for Rim Registered Site Role loader file generation job'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Registered Site Role Loader File Generation has completed.'),
+   notification('<p>Rim Registered Site Role loader file generation results: <ul><li>${Custom.registeredActiveSubstanceCsvInfo}</li><li>${Custom.registeredInactiveSubstanceCsvInfo}</li><li>${Custom.registeredProductCsvInfo}</li><li>${Custom.registeredPackagingCsvInfo}</li><li>${Custom.summaryCsvInfo}</li></ul>For more information see <a href="${Custom.helpLink}" target="_blank">Vault help</a></p>'),
+   email_body('<p>Rim Registered Site Role loader file generation results: <ul><li>${Custom.registeredActiveSubstanceCsvInfo}</li><li>${Custom.registeredInactiveSubstanceCsvInfo}</li><li>${Custom.registeredProductCsvInfo}</li><li>${Custom.registeredPackagingCsvInfo}</li><li>${Custom.summaryCsvInfo}</li></ul>For more information see <a href="${Custom.helpLink}" target="_blank">Vault help</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,15 @@
+RECREATE Layoutrule application_nonclinical_study_layout__v.hide_xml_route_of_admin__v (
+   active(true),
+   description('Hides the XML Route of Administration field if the nonclinical study subtype is not set to Single Dose Toxicity or Repeat Dose Toxicity'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('nonclinical_study_subtype__vr.name__v != ''Single Dose Toxicity'' && nonclinical_study_subtype__vr.name__v != ''Repeat Dose Toxicity'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('xml_route_of_administration__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide XML Route of Admin'),
+   order(200)
+);

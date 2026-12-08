@@ -1,0 +1,113 @@
+RECREATE Tabcollection rim_medtech__c (
+   label('RIM - MedTech'),
+   active(false),
+   help_content(),
+   Tabcollectionitem admin_configuration1__c(
+      label('Admin Configuration'),
+      active(false),
+      tabs('Tab.constraints__c',
+         'Tab.content_plan_templates__c',
+         'Tab.content_plan_template_constraints__c',
+         'Tab.controlled_vocabularies__c',
+         'Tab.vault_loader__v',
+         'Tab.publishing_validation_criteria__c',
+         'Tab.rim_loader__v',
+         'Tab.users__c'),
+      order(0),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem affiliate_home__c(
+      label(),
+      active(false),
+      tabs(),
+      order(1),
+      tab('Tab.affiliate_home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem applications1__c(
+      label('Applications'),
+      active(false),
+      tabs('Tab.medtech_submissions__c',
+         'Tab.medtech_regulatory_objectives__c',
+         'Tab.clinical_studies__c',
+         'Tab.nonclinical_studies__c',
+         'Tab.content_plans__c',
+         'Tab.content_plan_items__c'),
+      order(2),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem ha_interactions__c(
+      label('HA Interactions'),
+      active(false),
+      tabs('Tab.commitments__c',
+         'Tab.correspondence__c',
+         'Tab.health_authority_questions__c',
+         'Tab.health_authority_meetings__c',
+         'Tab.health_authority_responses__c'),
+      order(3),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem home__c(
+      label(),
+      active(false),
+      tabs(),
+      order(4),
+      tab('Tab.home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem library__c(
+      label(),
+      active(false),
+      tabs(),
+      order(5),
+      tab('Tab.library__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem products1__c(
+      label('Products'),
+      active(false),
+      tabs('Tab.medtech_product_families__c',
+         'Tab.medtech_products__c',
+         'Tab.medtech_product_variants__c',
+         'Tab.medtech_packaging__c',
+         'Tab.nomenclature_codes__c',
+         'Tab.substances__c',
+         'Tab.manufacturers__c',
+         'Tab.organizations__c'),
+      order(6),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem registrations__c(
+      label('Registrations'),
+      active(false),
+      tabs('Tab.registrations__c',
+         'Tab.events__c',
+         'Tab.activities__c',
+         'Tab.change_items__c'),
+      order(7),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem udi1__c(
+      label('UDI'),
+      active(false),
+      tabs('Tab.udi_submissions_in_progress__c',
+         'Tab.udi_submissions_completed__c',
+         'Tab.registered_device_identifiers__c'),
+      order(8),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem viewer__c(
+      label(),
+      active(false),
+      tabs(),
+      order(9),
+      tab('Tab.submissions_archive_viewer_tab__v'),
+      type('Tab')
+   )
+);

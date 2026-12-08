@@ -1,0 +1,20 @@
+RECREATE Report rlcp_content_plan_status__c (
+   label('RLCP Content Plan Status'),
+   active(true),
+   description('Dashboard RLCP'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('MatchedDocument'),
+   report_type('Reporttype.content_plan_item_with_application_an__c'),
+   editors(),
+   viewers('Group.rlcp_authors__c'),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

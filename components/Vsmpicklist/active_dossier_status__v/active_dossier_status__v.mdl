@@ -1,0 +1,112 @@
+RECREATE Vsmpicklist active_dossier_status__v (
+   label('Active Dossier Status'),
+   active(true),
+   description('Defines active dossier status values used by active_dossier_item__v.country_ad__v, including Current, Pending Current, Pending Superseded, and Superseded, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.active_dossier_status__v'),
+   target_label('Active Dossier Status'),
+   Vsmvalue current__v(
+      label('Current'),
+      active(true),
+      description('The version of the dossier that is officially approved and currently in effect in that country.'),
+      synonyms(),
+      target('current__v'),
+      target_label('Current')
+   ),
+   Vsmvalue deprecated__v(
+      label('Deprecated'),
+      active(true),
+      description('The item is no longer recommended for use and is in the final stage before being fully retired.'),
+      synonyms(),
+      target('deprecated__v'),
+      target_label('Deprecated')
+   ),
+   Vsmvalue dispatched__v(
+      label('Dispatched'),
+      active(true),
+      description('The global/core document package has been successfully pushed (dispatched) from the central Event/GCP to the local Country/Submission.'),
+      synonyms(),
+      target('dispatched__v'),
+      target_label('Dispatched')
+   ),
+   Vsmvalue dispatched_not_submitted__v(
+      label('Dispatched, Not Submitted'),
+      active(true),
+      description('A specific tracking state used when a dispatch has occurred, but the local filing milestone has not been met.'),
+      synonyms(),
+      target('dispatched_not_submitted__v'),
+      target_label('Dispatched, Not Submitted')
+   ),
+   Vsmvalue no_decision__v(
+      label('No Decision'),
+      active(true),
+      description('The review process ended without a formal approval or rejection (rare, usually due to administrative closure).'),
+      synonyms(),
+      target('no_decision__v'),
+      target_label('No Decision')
+   ),
+   Vsmvalue pending_current__v(
+      label('Pending Current'),
+      active(true),
+      description('A version that has been approved by the local health authority but has not yet reached its "Effective Date" (often used during a grace period for implementation).'),
+      synonyms(),
+      target('pending_current__v'),
+      target_label('Pending Current')
+   ),
+   Vsmvalue pending_deprecation__v(
+      label('Pending Deprecation'),
+      active(true),
+      description('A warning state indicating that this item is scheduled to be phased out or removed soon.'),
+      synonyms(),
+      target('pending_deprecation__v'),
+      target_label('Pending Deprecation')
+   ),
+   Vsmvalue pending_superseded__v(
+      label('Pending Superseded'),
+      active(true),
+      description('The version is currently "Current," but a newer version has been approved and will take its place shortly.'),
+      synonyms(),
+      target('pending_superseded__v'),
+      target_label('Pending Superseded')
+   ),
+   Vsmvalue rejected__v(
+      label('Rejected'),
+      active(true),
+      description('The Health Authority has denied the submission. This version will never become "Current."'),
+      synonyms(),
+      target('rejected__v'),
+      target_label('Rejected')
+   ),
+   Vsmvalue replaced__v(
+      label('Replaced'),
+      active(true),
+      description('This specific record was swapped out for another (often due to data entry errors or a change in submission strategy) before it ever became active.'),
+      synonyms(),
+      target('replaced__v'),
+      target_label('Replaced')
+   ),
+   Vsmvalue submitted__v(
+      label('Submitted'),
+      active(true),
+      description('The dossier has been formally provided to the Health Authority and is currently under review.'),
+      synonyms(),
+      target('submitted__v'),
+      target_label('Submitted')
+   ),
+   Vsmvalue superseded__v(
+      label('Superseded'),
+      active(true),
+      description('This version was once "Current" but has been replaced by a newer approved version.'),
+      synonyms(),
+      target('superseded__v'),
+      target_label('Superseded')
+   ),
+   Vsmvalue withdrawn__v(
+      label('Withdrawn'),
+      active(true),
+      description('The company decided to pull the submission from the Health Authority\''s review process before a decision was made.'),
+      synonyms(),
+      target('withdrawn__v'),
+      target_label('Withdrawn')
+   )
+);

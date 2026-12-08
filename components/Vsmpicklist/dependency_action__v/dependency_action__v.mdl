@@ -1,0 +1,34 @@
+RECREATE Vsmpicklist dependency_action__v (
+   label('Dependency Action'),
+   active(true),
+   description('Defines the action to take on dependent records or fields when a parent dependency condition is met, controlling how changes propagate across related items in a regulatory submission workflow.'),
+   synonyms('dependency behavior',
+      'cascade action',
+      'related record action',
+      'linked item action',
+      'conditional action'),
+   target('Picklist.dependency_action__v'),
+   target_label('Dependency Action'),
+   Vsmvalue on_approval__v(
+      label('On Approval'),
+      active(true),
+      description('Triggers the dependency action when a document or record is approved, applying any configured rules or constraints at the point of approval.'),
+      synonyms('at approval',
+         'when approved',
+         'approval trigger',
+         'upon approve'),
+      target('on_approval__v'),
+      target_label('On Approval')
+   ),
+   Vsmvalue on_submission__v(
+      label('On Submission'),
+      active(true),
+      description('Triggers the dependency action when a document or record is submitted, applying any configured rules or constraints at the point of submission.'),
+      synonyms('at submission',
+         'when submitted',
+         'submission trigger',
+         'upon submit'),
+      target('on_submission__v'),
+      target_label('On Submission')
+   )
+);

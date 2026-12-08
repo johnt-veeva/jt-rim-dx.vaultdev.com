@@ -1,0 +1,81 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.idmp_container_reference_item__v.device_reference__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="idmp_container_parent__v" />
+            <vault:field reference="registration__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="packaging_product_variant__v" />
+            <vault:field reference="registered_product__v" />
+            <vault:field reference="product_variant__v" />
+            <vault:field reference="product__v" />
+            <vault:field reference="device_reference__v" />
+            <vault:field reference="quantity_operator__v" />
+            <vault:field reference="quantity_operator_term__v" />
+            <vault:field reference="quantity_operator_term_text__v" />
+            <vault:field reference="quantity_operator_code__v" />
+            <vault:field reference="quantity_operator_code_text__v" />
+            <vault:field reference="quantity_value__v" />
+            <vault:field reference="quantity_value_text__v" />
+            <vault:field reference="quantity_unit__v" />
+            <vault:field reference="quantity_unit_term__v" />
+            <vault:field reference="quantity_unit_term_text__v" />
+            <vault:field reference="quantity_unit_code__v" />
+            <vault:field reference="quantity_unit_code_text__v" />
+            <vault:field reference="type_of_combination1__v" />
+            <vault:field reference="type_of_combination_term__v" />
+            <vault:field reference="type_of_combination_term_text__v" />
+            <vault:field reference="type_of_combination_code__v" />
+            <vault:field reference="type_of_combination_code_text__v" />
+            <vault:field reference="device_type1__v" />
+            <vault:field reference="device_type_term__v" />
+            <vault:field reference="device_type_term_text__v" />
+            <vault:field reference="device_type_code__v" />
+            <vault:field reference="device_type_code_text__v" />
+            <vault:field reference="device_identifier2__v" />
+            <vault:field reference="device_identifier_text__v" />
+            <vault:field reference="device_trade_name_text__v" />
+            <vault:field reference="device_classification__v" />
+            <vault:field reference="device_classification_term__v" />
+            <vault:field reference="device_classification_term_text__v" />
+            <vault:field reference="device_classification_code__v" />
+            <vault:field reference="device_classification_code_text__v" />
+            <vault:spacer />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="IDMP Device Descriptions" name="idmp_device_descriptions__c">
+        <vault:relatedObject relationship="idmp_device_descriptions__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__v = 'device_description__v'" applyOnCreate="true" />
+            <vault:field reference="name__v" width="199px" />
+            <vault:field reference="device_description__v" width="199px" />
+            <vault:field reference="language__v" width="199px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="PDS Device Intended Use" name="idmp_device_intended_use__c">
+        <vault:relatedObject relationship="idmp_device_descriptions__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="199px" />
+            <vault:field reference="intended_purpose1__v" width="199px" />
+            <vault:field reference="language__v" width="199px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="IDMP Device Manufacturers" name="idmp_device_manufacturers__c">
+        <vault:relatedObject relationship="idmp_device_manufacturers__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="199px" />
+            <vault:field reference="manufacturer__v" width="199px" />
+            <vault:field reference="organization__v" width="199px" />
+            <vault:field reference="location_id__v" width="199px" />
+            <vault:field reference="organization_id__v" width="199px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

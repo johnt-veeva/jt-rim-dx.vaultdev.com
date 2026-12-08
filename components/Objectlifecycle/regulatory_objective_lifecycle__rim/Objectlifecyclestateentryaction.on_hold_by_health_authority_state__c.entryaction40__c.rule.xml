@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="platform.all.updateRelatedRecordAction">
+            <relationshipField>Object.country_decision_detail__v.regulatory_objective__v</relationshipField>
+            <direction>INBOUND</direction>
+            <targetField>Object.country_decision_detail__v.regulatory_objective_status__v</targetField>
+            <updateType>formula_builder</updateType>
+            <expression>Picklist.regulatory_objective_status__v.on_hold_by_health_authority_state__c</expression>
+        </action>
+        <action type="Recordaction.com.veeva.vault.app.regulatory.activedossier.status.actions.RoStatusCalculationsLifecycleEntryAction">
+            <configParameters>
+                <configParameter valueType="Picklist" name="decisionStatus">
+                    <configParameterValue><![CDATA[no_decision__v]]></configParameterValue>
+                </configParameter>
+            </configParameters>
+        </action>
+    </actions>
+</rule>

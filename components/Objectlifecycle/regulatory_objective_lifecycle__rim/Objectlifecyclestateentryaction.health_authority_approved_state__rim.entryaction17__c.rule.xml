@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="number">
+                <value>Object.regulatory_objective__rim.country_decision_detail_count__v</value>
+            </expression>
+            <expression operator="value" type="number">
+                <value>1</value>
+            </expression>
+        </expression>
+        <expression operator="ne" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.regulatory_objective__rim.application_procedure_type__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Clinical Trial Regulation (CTR)</value>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="platform.all.updateRelatedRecordAction">
+            <relationshipField>Object.country_decision_detail__v.regulatory_objective__v</relationshipField>
+            <direction>INBOUND</direction>
+            <targetField>Object.country_decision_detail__v.country_decision_date__v</targetField>
+            <updateType>formula_builder</updateType>
+            <expression>actual_approval_date__rim</expression>
+        </action>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.country_decision_detail__v.regulatory_objective__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.country_decision_details_lifecycle__c.health_authority_approved_state__c</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+    </actions>
+</rule>

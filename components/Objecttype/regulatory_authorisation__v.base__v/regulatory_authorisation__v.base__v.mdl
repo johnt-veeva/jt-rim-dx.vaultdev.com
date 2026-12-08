@@ -1,0 +1,109 @@
+RECREATE Objecttype regulatory_authorisation__v.base__v (
+   label('Base Regulatory Authorisation'),
+   label_plural('Base Regulatory Authorisations'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield authorization_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield certificate_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield expiry_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield market__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield notified_body__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield orphan_designation_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield orphan_designation_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield orphan_designation_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield orphan_designation_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield orphan_designation_status_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_authorisation_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield revision_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield supplement_number__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate submission_wizard_failed__v (
+   label('Submission Wizard Failed'),
+   active(true),
+   description('Message template for failed completion of the Submission Wizard'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Submission Wizard has failed for ${Custom.object} ${Custom.recordName}.'),
+   notification('<p>The Submission Wizard has failed to complete for ${Custom.object} ${Custom.recordLink}.</p>
+<p><b>Errors:</b></p>
+<blockquote>${Custom.subWizErrors}</blockquote>'),
+   email_body('<p>The Submission Wizard has failed to complete for ${Custom.object} ${Custom.recordLink}.</p>
+<p><b>Errors:</b></p>
+<blockquote>${Custom.subWizErrors}</blockquote>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

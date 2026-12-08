@@ -1,0 +1,42 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.classification__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="device_classification_system__v" />
+            <vault:field reference="classification_code__v" />
+            <vault:field reference="classification_term__v" />
+            <vault:field reference="classification_definition__v" />
+            <vault:field reference="lowest_level__v" />
+            <vault:field reference="parent__v" />
+            <vault:field reference="classification_status__v" />
+            <vault:field reference="superseded_by__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Child Codes" name="child_codes__c">
+        <vault:relatedObject relationship="classifications2__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="classification_code__v" width="200px" />
+            <vault:field reference="classification_term__v" width="200px" />
+            <vault:field reference="classification_status__v" width="200px" />
+            <vault:field reference="lowest_level__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Products" name="product_classifications__c">
+        <vault:relatedObject relationship="product_classifications__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="product__vr.product__v" width="200px" />
+            <vault:field reference="product__v" width="200px" />
+            <vault:field reference="product_variant__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

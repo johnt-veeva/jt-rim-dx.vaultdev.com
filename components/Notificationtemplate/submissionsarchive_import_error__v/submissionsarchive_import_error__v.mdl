@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate submissionsarchive_import_error__v (
+   label('SubmissionsArchive Import Error'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Error: SubmissionsArchive import did not complete'),
+   notification('Errors occurred during the import of ${submission__v}. Please refer to your email for error details.'),
+   email_body('<p>The import of Submission ${submission__v} for Application ${application__v} did not complete because of the following errors:</p>
+<p><BLOCKQUOTE>${dynamicMessage}</BLOCKQUOTE></p>
+<p>Please correct the errors noted and re-import the submission.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

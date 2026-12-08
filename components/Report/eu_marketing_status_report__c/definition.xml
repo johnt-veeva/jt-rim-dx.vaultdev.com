@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.country__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.presentation__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.pharmaceutical_product__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.registration_number__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.marketing_status__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.marketing_start_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.marketing_end_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_packaging__rim___registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_packaging__rim___registration__rim.object_count__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_packaging__rim___registration__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_packaging__rim___registration__rim.packaging_status_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_packaging__rim___packaging__rim.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="registration__rim.country__rim" rightValue="Austria;;;Belgium;;;Bulgaria;;;Croatia;;;Cyprus;;;Czechia;;;Denmark;;;Estonia;;;Finland;;;France;;;Germany;;;Greece;;;Hungary;;;Iceland;;;Ireland;;;Italy;;;Latvia;;;Liechtenstein;;;Lithuania;;;Luxembourg;;;Malta;;;Netherlands (the);;;Norway;;;Poland;;;Portugal;;;Romania;;;Slovakia;;;Slovenia;;;Spain;;;Sweden;;;United Kingdom" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="registration__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

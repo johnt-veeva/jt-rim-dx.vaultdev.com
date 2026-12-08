@@ -1,0 +1,8 @@
+RECREATE Pagelayout dossier_regulatory_drug__c (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(true),
+   label('Dossier (Regulatory Drug)'),
+   page_markup(@page_markup.xml)
+);

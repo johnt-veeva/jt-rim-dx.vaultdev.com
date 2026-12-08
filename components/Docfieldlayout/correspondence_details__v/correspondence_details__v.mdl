@@ -1,0 +1,17 @@
+RECREATE Docfieldlayout correspondence_details__v (
+   label('Correspondence Details'),
+   active(true),
+   icon('UNDEFINED'),
+   order(2),
+   fields('Docfield.issued_start_date__v',
+      'Docfield.date_received__v',
+      'Docfield.method_of_communication__v',
+      'Docfield.correspondence_scope__v',
+      'Docfield.health_authority_response__v',
+      'Docfield.health_authority_question__v',
+      'Docfield.commitment__v',
+      'Docfield.health_authority__v'),
+   show_in_edit_mode(true),
+   allow_field_assignment(true),
+   panel('Documentpanel.doc_info_information__sys')
+);

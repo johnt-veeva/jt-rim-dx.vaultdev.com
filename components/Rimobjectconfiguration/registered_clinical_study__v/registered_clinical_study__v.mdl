@@ -1,0 +1,61 @@
+RECREATE Rimobjectconfiguration registered_clinical_study__v (
+   label(),
+   active(true),
+   object('Object.registered_clinical_study__v'),
+   Rimfieldconfig clinical_study__v(
+      label(),
+      active(true),
+      create_display_order(1),
+      editable_application_detail(),
+      editable_registered_detail(false),
+      field('Field.clinical_study__v'),
+      object('Object.registered_clinical_study__v'),
+      unique_across_applications(),
+      unique_across_events(),
+      unique_within_application(),
+      update_display_order(2),
+      use_in_comparison()
+   ),
+   Rimfieldconfig name__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(false),
+      field('Field.name__v'),
+      object('Object.registered_clinical_study__v'),
+      unique_across_applications(),
+      unique_across_events(),
+      unique_within_application(),
+      update_display_order(1),
+      use_in_comparison()
+   ),
+   Rimfieldconfig site__v(
+      label(),
+      active(true),
+      create_display_order(2),
+      editable_application_detail(),
+      editable_registered_detail(false),
+      field('Field.site__v'),
+      object('Object.registered_clinical_study__v'),
+      unique_across_applications(),
+      unique_across_events(),
+      unique_within_application(),
+      update_display_order(3),
+      use_in_comparison()
+   ),
+   Rimfieldconfig use_for_udi__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(true),
+      field('Field.use_for_udi__v'),
+      object('Object.registered_clinical_study__v'),
+      unique_across_applications(),
+      unique_across_events(),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   )
+);

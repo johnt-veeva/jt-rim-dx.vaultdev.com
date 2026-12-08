@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>false</expression>
+                <docAttr>Document.ready_for_publishing__v</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>today()</expression>
+                <docAttr>Document.initial_minor_version_date__c</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>'master__c'</expression>
+                <docAttr>Document.labeling_category__c</docAttr>
+            </action>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.approved_date__c</docAttr>
+            </action>
+        </actions>
+    </rule>
+</rules>

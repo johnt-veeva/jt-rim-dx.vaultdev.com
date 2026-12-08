@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="impact_assessment_registration_with_a__c.registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="impact_assessment_registration_with_a__c.registration__rim.application__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="impact_assessment_registration_with_a__c.registration__rim.pharmaceutical_product__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="impact_assessment_registration_with_a__c.registration__rim.product_family__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="impact_assessment_registration_with_a__c.registration__rim.presentation__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="impact_assessment_registration_with_a__c.registration__rim.country__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.product_family__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.impacted_product__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.impacted_market__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.event__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___event__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___event__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___event__rim.local_disposition__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.event__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___event__rim.regulatory_objective__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.activity__rim___event__rim.related_submission__rim" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.state__v" rightValue="Impact Identified" labelValues="Impact Identified" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="ISNULL" leftValue="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.regulatory_objective__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="ISNULL" leftValue="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.related_submission__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="IN" leftValue="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.event__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="IN" leftValue="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.local_disposition__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" optional="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.related_application__rim" groupBySortOn="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.related_application__rim" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="impact_assessment_registration_with_a__c.registration__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

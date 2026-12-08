@@ -1,0 +1,55 @@
+RECREATE Vsmpicklist manufacturer_type__v (
+   label('Manufacturer Type'),
+   active(true),
+   description('Defines manufacturer type categories used by manufacturer__v.manufacturer_type__v, including Adjuvant, Excipient, Investigational Product, and Medical Device, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.manufacturer_type__rim'),
+   target_label('Manufacturer Type'),
+   Vsmvalue adjuvant__v(
+      label('Adjuvant'),
+      active(true),
+      description('Manufactures adjuvant material for vaccines.'),
+      synonyms('immune-response enhancer'),
+      target('adjuvant__v'),
+      target_label('Adjuvant')
+   ),
+   Vsmvalue excipient__v(
+      label('Excipient'),
+      active(true),
+      description('Manufactures inactive ingredients.'),
+      synonyms('inactive ingredient',
+         'II'),
+      target('excipient__v'),
+      target_label('Excipient')
+   ),
+   Vsmvalue investigational_product__v(
+      label('Investigational Product'),
+      active(true),
+      description('Manufactures product used in clinical trials.'),
+      synonyms('clinical supply',
+         'clinical trial drug',
+         'study drug',
+         'study product',
+         'study device'),
+      target('investigational_product__v'),
+      target_label('Investigational Product')
+   ),
+   Vsmvalue medical_device__v(
+      label('Medical Device'),
+      active(true),
+      description('Manufactures a medical device.'),
+      synonyms('med tech',
+         'device',
+         'diagnostic'),
+      target('medical_device__v'),
+      target_label('Medical Device')
+   ),
+   Vsmvalue pharmaceutical_product__v(
+      label('Medicinal Product'),
+      active(true),
+      description('Manufactures drug product.'),
+      synonyms('drug product'),
+      target('pharmaceutical_product__v'),
+      target_label('Medicinal Product')
+   )
+);

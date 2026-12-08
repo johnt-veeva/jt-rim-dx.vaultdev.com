@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.ha_meeting__v.meeting_format__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>written_response__c</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_ENTRY_CRITERIA_FIELD">
+            <expression operator="isNotBlank">
+                <expression operator="field" type="date">
+                    <value>Object.ha_meeting__v.response_date__v</value>
+                </expression>
+            </expression>
+        </action>
+    </actions>
+</rule>

@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_registered_product1__c (
+   label('Impact Assessment - Registered Product and Manufacturer '),
+   active(true),
+   description(),
+   primary_object('registration_for_impact_assessment__c.registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

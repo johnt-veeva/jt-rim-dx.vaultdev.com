@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Two-Columns">
+    <vault:chart name="active_user_count3__c" label="Active User Count" type="line" featured="false" report="Report.vault_usage_performance_statistics_a__c">
+        <vault:format showlegend="false" showvalue="true" xaxislabel="Year-Month" yaxislabel="Active User Count (Average)" />
+        <vault:series metric="perf_stats__v.active_user_count__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="average_time_search2__c" label="Average Time Search" type="line" featured="false" report="Report.vault_usage_performance_1618220341073__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Avg Time Search (in seconds)" />
+        <vault:series metric="perf_stats__v.avg_time_search__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="document_count5__c" label="Document Count" type="line" featured="false" report="Report.vault_usage_performance_statistics_d__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Document Count (Max)" />
+        <vault:series metric="perf_stats__v.doc_count__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="custom_view_count1__c" label="Custom View Count" type="line" featured="false" report="Report.vault_usage_performance_statistics_c3__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Custom View Count (Average)" />
+        <vault:series metric="perf_stats__v.custom_view_count__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="open_task_count__c" label="Open Task Count" type="line" featured="false" report="Report.vault_usage_performance_statistics_t__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Task Count (Average)" />
+        <vault:series metric="perf_stats__v.task_count__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="new_workflows3__c" label="New Workflows" type="line" featured="false" report="Report.vault_usage_performance_statistics_n__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="New Workflows (Sum)" />
+        <vault:series metric="perf_stats__v.new_workflows__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="new_snap_document_count2__c" label="New Snap Document Count" type="line" featured="false" report="Report.vault_usage_performance_statistics_n2__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Snap Document Count (Sum)" />
+        <vault:series metric="perf_stats__v.snap_doc_count__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="new_api_calls1__c" label="New API Calls" type="line" featured="false" report="Report.vault_usage_performance_statistics_n1__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="New API Calls (Sum)" />
+        <vault:series metric="perf_stats__v.new_api_calls__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="average_time_login2__c" label="Average Time Login" type="line" featured="false" report="Report.vault_usage_performance_statistics_a7__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Avg Time Login (in seconds)" />
+        <vault:series metric="perf_stats__v.avg_time_login__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="average_time_edit_document2__c" label="Average Time Edit Document" type="line" featured="false" report="Report.vault_usage_performance_statistics_a5__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Avg Time Edit Doc (in seconds)" />
+        <vault:series metric="perf_stats__v.avg_time_edit_doc__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="document_upload_count4__c" label="Document Upload Count" type="line" featured="false" report="Report.vault_usage_performance_statistics_d1__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Document Upload Count (Sum)" />
+        <vault:series metric="perf_stats__v.doc_upload_count__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="search_count1__c" label="Search Count" type="line" featured="false" report="Report.vault_usage_performance_statistics_s__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Search Count (Sum)" />
+        <vault:series metric="perf_stats__v.search_count__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="created_reports1__c" label="Created Reports" type="line" featured="false" report="Report.vault_usage_performance_statistics_c__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Created Reports (Max)" />
+        <vault:series metric="perf_stats__v.created_reports__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="unique_login_count5__c" label="Unique Login Count" type="line" featured="false" report="Report.vault_usage_performance_statistics_u__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Unique Login Count (Average)" />
+        <vault:series metric="perf_stats__v.unique_login_count__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="snap_document_total2__c" label="Snap Document Total" type="line" featured="false" report="Report.vault_usage_performance_statistics_s1__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Year-Month" yaxislabel="Snap Document Total (Max)" />
+        <vault:series metric="perf_stats__v.snap_doc_total__v">
+            <vault:grouping key="perf_stats__v.FF_yearmonth__c" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:spacer />
+</vault:dashboard>

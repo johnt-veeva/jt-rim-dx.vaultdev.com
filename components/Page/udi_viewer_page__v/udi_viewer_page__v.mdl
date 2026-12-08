@@ -1,0 +1,14 @@
+RECREATE Page udi_viewer_page__v (
+   label('UDI Viewer'),
+   active(true),
+   client_distribution(),
+   default_client_code('udi_viewer_page__v'),
+   description('UDI Viewer'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.registrations.udi.udiviewer.UdiViewerPage'),
+   url_path_name('udi-viewer')
+);

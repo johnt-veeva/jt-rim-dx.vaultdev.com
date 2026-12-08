@@ -1,0 +1,319 @@
+RECREATE Objecttype submission__v.investigational_device_submission__v (
+   label('Investigational Device Submission'),
+   label_plural('Investigational Device Submissions'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields('application__v',
+      'xml_submission_id__v',
+      'submission_type__rim',
+      'dossier_format__v',
+      'planned_submission_date__rim',
+      'actual_submission_date__rim'),
+   Typefield actual_submission_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield applicant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application__v(
+      source('standard'),
+      required(true),
+      relationship_criteria([object_type__vr.api_name__v = 'investigational_device_application__v'])
+   ),
+   Typefield application_lead_market__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_region__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield archive_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield category_event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield company_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield content_plan__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield copy_from_content_plan__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield create_node_extension__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield default_overlay__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dispatch_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dossier_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dossier_format__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([id IN (SELECT cv_1__rim FROM constraints__rimr WHERE ( constraint_scope__v = 'dossier_format__v' OR constraint_scope__v = NULL ) AND ( applicable_product_type__v = {{this.application__vr.applicable_product_type__v}} OR applicable_product_type__v = NULL ) AND status__v != 'inactive__v') AND controlled_vocabulary_type__rim = 'dossier_format__v' AND status__v != 'inactive__v'])
+   ),
+   Typefield dossier_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield enable_continuous_publishing__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_dispatch_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield merged_pdf_document_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pending_acknowledgments__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield plan_template__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield planned_submission_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield primary_risk_class__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_number__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_tracking_number__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_subtype__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield published_content_owner__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_activity_lead__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reporting_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission_contains_files__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield submission_format__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield submission_subtype__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield submission_type__rim(
+      source('standard'),
+      required(true),
+      relationship_criteria([id IN (SELECT cv_2__rim FROM constraints1__rimr WHERE applicable_product_type__v = {{this.application__vr.applicable_product_type__v}} AND ( cv_1__rim = {{this.application__vr.application_type__rim}} OR cv_1__rim = NULL ) AND region__rim = {{this.application__vr.region__v}} AND ( country__rim = {{this.application__vr.lead_market__rim}} OR country__rim = NULL ) AND ( constraint_scope__v = 'investigational__v' OR constraint_scope__v = NULL ) AND status__v != 'inactive__v') AND controlled_vocabulary_type__rim = 'submission_type__rim' AND status__v != 'inactive__v'])
+   ),
+   Typefield submission_unit_uuid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield submission_uuid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield upload_package_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield validation_criteria_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_ich_dtd_xsd_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_reg_dtd_xsd_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_stf_dtd_xsd_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_submission_description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_submission_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction bulk_export_from_submissions_archive__v(
+      action('submission__v.bulk_export_from_submissions_archive__v')
+   ),
+   Typeaction cancel_import__v(
+      action('submission__v.cancel_import__v')
+   ),
+   Typeaction cancel_removal__v(
+      action('submission__v.cancel_removal__v')
+   ),
+   Typeaction cancel_upload__v(
+      action('submission__v.cancel_upload__v')
+   ),
+   Typeaction compare_and_merge_content_plans__v(
+      action('submission__v.compare_and_merge_content_plans__v')
+   ),
+   Typeaction edit_active_dossier__v(
+      action('submission__v.edit_active_dossier__v')
+   ),
+   Typeaction export__v(
+      action('submission__v.export__v')
+   ),
+   Typeaction generate_warnings_xml__v(
+      action('submission__v.generate_warnings_xml__v')
+   ),
+   Typeaction import__v(
+      action('submission__v.import__v')
+   ),
+   Typeaction reimport__v(
+      action('submission__v.reimport__v')
+   ),
+   Typeaction remove__v(
+      action('submission__v.remove__v')
+   ),
+   Typeaction review_comparison__v(
+      action('submission__v.review_comparison__v')
+   ),
+   Typeaction rim_set_default_overlay__v(
+      action('submission__v.rim_set_default_overlay__v')
+   ),
+   Typeaction submission_wizard__v(
+      action('submission__v.submission_wizard__v')
+   ),
+   Typeaction update_admininfo__v(
+      action('submission__v.update_admininfo__v')
+   ),
+   Typeaction view__v(
+      action('submission__v.view__v')
+   ),
+   Typeaction view_active_dossier__v(
+      action('submission__v.view_active_dossier__v')
+   ),
+   Typeaction view_content_plan__v(
+      action('submission__v.view_content_plan__v')
+   )
+);

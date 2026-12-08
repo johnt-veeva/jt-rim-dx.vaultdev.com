@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.edl__v.batch_update__v</targetField>
+            <expression>false</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.edl__v.actual_complete_date__rim</targetField>
+            <expression>Today()</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.edl__v.exclude_from_automatching__v</targetField>
+            <expression>true</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+    </actions>
+</rule>

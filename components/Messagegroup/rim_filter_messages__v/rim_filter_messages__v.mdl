@@ -1,0 +1,238 @@
+RECREATE Messagegroup rim_filter_messages__v (
+   label('RIM Filter Message'),
+   active(true),
+   Message add_additional_filter_tooltip__v(
+      label(),
+      active(true),
+      default_value('Add an additional filter.'),
+      system_managed(true)
+   ),
+   Message add_filter__v(
+      label(),
+      active(true),
+      default_value('Add Filter'),
+      system_managed(true)
+   ),
+   Message clear_all_filters_label__v(
+      label(),
+      active(true),
+      default_value('Clear all filters'),
+      system_managed(true)
+   ),
+   Message clear_applied_filter__v(
+      label(),
+      active(true),
+      default_value('Clear Applied Filter'),
+      system_managed(true)
+   ),
+   Message current_user__v(
+      label(),
+      active(true),
+      default_value('Current User'),
+      system_managed(true)
+   ),
+   Message default_filter_selection_error__v(
+      label(),
+      active(true),
+      default_value('The default value cannot be removed'),
+      system_managed(true)
+   ),
+   Message filter__v(
+      label(),
+      active(true),
+      default_value('filter'),
+      system_managed(true)
+   ),
+   Message filter_audit_start_date_before_end__v(
+      label(),
+      active(true),
+      default_value('Start date must be before end date'),
+      system_managed(true)
+   ),
+   Message filter_column__v(
+      label(),
+      active(true),
+      default_value('Filter column'),
+      system_managed(true)
+   ),
+   Message filter_condition_equal__v(
+      label(),
+      active(true),
+      default_value('equals'),
+      system_managed(true)
+   ),
+   Message filter_condition_greater_than__v(
+      label(),
+      active(true),
+      default_value('is greater than'),
+      system_managed(true)
+   ),
+   Message filter_condition_greater_than_equal__v(
+      label(),
+      active(true),
+      default_value('is greater than or equal to'),
+      system_managed(true)
+   ),
+   Message filter_condition_in__v(
+      label(),
+      active(true),
+      default_value('in'),
+      system_managed(true)
+   ),
+   Message filter_condition_in_range__v(
+      label(),
+      active(true),
+      default_value('is in the range'),
+      system_managed(true)
+   ),
+   Message filter_condition_includes__v(
+      label(),
+      active(true),
+      default_value('includes'),
+      system_managed(true)
+   ),
+   Message filter_condition_is_after__v(
+      label(),
+      active(true),
+      default_value('is after'),
+      system_managed(true)
+   ),
+   Message filter_condition_is_before__v(
+      label(),
+      active(true),
+      default_value('is before'),
+      system_managed(true)
+   ),
+   Message filter_condition_is_blank__v(
+      label(),
+      active(true),
+      default_value('is blank'),
+      system_managed(true)
+   ),
+   Message filter_condition_is_not_blank__v(
+      label(),
+      active(true),
+      default_value('is not blank'),
+      system_managed(true)
+   ),
+   Message filter_condition_less_than__v(
+      label(),
+      active(true),
+      default_value('is less than'),
+      system_managed(true)
+   ),
+   Message filter_condition_less_than_equal__v(
+      label(),
+      active(true),
+      default_value('is less than or equal to'),
+      system_managed(true)
+   ),
+   Message filter_condition_not_equal__v(
+      label(),
+      active(true),
+      default_value('is not equal to'),
+      system_managed(true)
+   ),
+   Message filter_conflicting_existing_text_filter__v(
+      label(),
+      active(true),
+      default_value('The filter on text field ${0} must be cleared before this field can be filtered'),
+      system_managed(true)
+   ),
+   Message filter_conflicting_name_field__v(
+      label(),
+      active(true),
+      default_value('The filter on field Name must be cleared before this field can be filtered'),
+      system_managed(true)
+   ),
+   Message filter_invalid_date_value__v(
+      label(),
+      active(true),
+      default_value('Please enter a valid date - ${0}'),
+      system_managed(true)
+   ),
+   Message filter_range_to__v(
+      label(),
+      active(true),
+      default_value('to'),
+      system_managed(true)
+   ),
+   Message filter_search_name__v(
+      label(),
+      active(true),
+      default_value('Search for a name'),
+      system_managed(true)
+   ),
+   Message filter_search_number__v(
+      label(),
+      active(true),
+      default_value('Enter a number'),
+      system_managed(true)
+   ),
+   Message filter_search_yes_no__v(
+      label(),
+      active(true),
+      default_value('Select yes/no or undefined (for blank)'),
+      system_managed(true)
+   ),
+   Message filters__v(
+      label(),
+      active(true),
+      default_value('filters'),
+      system_managed(true)
+   ),
+   Message filters_number_title__v(
+      label(),
+      active(true),
+      default_value('Filters'),
+      system_managed(true)
+   ),
+   Message loading__v(
+      label(),
+      active(true),
+      default_value('Loading results...'),
+      system_managed(true)
+   ),
+   Message multi_select_filter_limit_reached__v(
+      label(),
+      active(true),
+      default_value('You have exceeded the maximum number of values allowed {${recordLimit}}'),
+      system_managed(true)
+   ),
+   Message no_items_available__v(
+      label(),
+      active(true),
+      default_value('No items available.'),
+      system_managed(true)
+   ),
+   Message no_matches_found__v(
+      label(),
+      active(true),
+      default_value('No matches found.'),
+      system_managed(true)
+   ),
+   Message no_remaining_options__v(
+      label(),
+      active(true),
+      default_value('No remaining options.'),
+      system_managed(true)
+   ),
+   Message open_close_global_filter_section__v(
+      label(),
+      active(true),
+      default_value('Open or close global filter section'),
+      system_managed(true)
+   ),
+   Message remove_filter_tooltip__v(
+      label(),
+      active(true),
+      default_value('Remove this filter.'),
+      system_managed(true)
+   ),
+   Message select_filter_placeholder__v(
+      label(),
+      active(true),
+      default_value('Select Filter'),
+      system_managed(true)
+   )
+);

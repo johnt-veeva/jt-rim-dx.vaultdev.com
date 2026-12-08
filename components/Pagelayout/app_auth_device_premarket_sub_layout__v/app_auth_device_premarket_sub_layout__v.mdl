@@ -1,0 +1,8 @@
+RECREATE Pagelayout app_auth_device_premarket_sub_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Application Authorization Device Premarket Submission'),
+   page_markup(@page_markup.xml)
+);

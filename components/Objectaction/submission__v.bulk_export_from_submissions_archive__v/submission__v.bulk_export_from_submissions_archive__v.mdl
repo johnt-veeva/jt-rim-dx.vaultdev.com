@@ -1,0 +1,8 @@
+RECREATE Objectaction submission__v.bulk_export_from_submissions_archive__v (
+   label('Bulk Export from Submissions Archive'),
+   description('Starts the process of Bulk Export from Submissions Archive'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissionsarchive.viewer.export.SubmissionBulkExportAction'),
+   active(true),
+   available_all_states(true)
+);

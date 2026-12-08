@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate mail_attachments_doc_creation_summary__v (
+   label('Email to Vault: Document Summary'),
+   active(true),
+   description('Email Ingestion Document Creation Summary Notification.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Email to Vault RIM Summary'),
+   notification('<p>The following document(s) were successfully created from email:</p> </br> ${Custom.successInfo} </br> <p>The following document(s) were not successfully created from email:</p> </br> ${Custom.docNameWithErrorDetail}'),
+   email_body('<p>The following document(s) were successfully created from email:</p> </br> ${Custom.successInfo} </br> <p>The following document(s) were not successfully created from email:</p> </br> ${Custom.docNameWithErrorDetail}'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,48 @@
+RECREATE Docatomicsecurity submission_ready_lif_reviewed__c (
+   label('Submission Ready L-Reviewed'),
+   active(true),
+   document_lifecycle('Doclifecycle.submission_ready_lifecycle__v'),
+   state('Doclifecyclestate.reviewed__c'),
+   Docactionsecurity approver_hide__c(
+      label('Approver-Hide'),
+      active(true),
+      role('Doclifecyclerole.approver__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.reviewed__c.start_cascade_approval_workflow__c')
+   ),
+   Docactionsecurity consumer_hide__c(
+      label('Consumer-Hide'),
+      active(true),
+      role('Doclifecyclerole.consumer__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.reviewed__c.start_cascade_approval_workflow__c')
+   ),
+   Docactionsecurity coordinator_hide__c(
+      label('Coordinator-Hide'),
+      active(true),
+      role('Doclifecyclerole.coordinator__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.reviewed__c.start_cascade_approval_workflow__c')
+   ),
+   Docactionsecurity editor_hide__c(
+      label('Editor-Hide'),
+      active(true),
+      role('Doclifecyclerole.editor__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.reviewed__c.start_cascade_approval_workflow__c')
+   ),
+   Docactionsecurity reviewer_hide__c(
+      label('Reviewer-Hide'),
+      active(true),
+      role('Doclifecyclerole.reviewer__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.reviewed__c.start_cascade_approval_workflow__c')
+   ),
+   Docactionsecurity viewer_hide__c(
+      label('Viewer-Hide'),
+      active(true),
+      role('Doclifecyclerole.viewer__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.reviewed__c.start_cascade_approval_workflow__c')
+   )
+);

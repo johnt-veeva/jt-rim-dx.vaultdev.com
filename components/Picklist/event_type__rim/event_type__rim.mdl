@@ -1,0 +1,31 @@
+RECREATE Picklist event_type__rim (
+   label('Event Type'),
+   active(true),
+   Picklistentry safety_change__rim(
+      value('Safety Change'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry regulatory_change__rim(
+      value('Regulatory Change'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry other_event__rim(
+      value('Other Event'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry manufacturing_change__rim(
+      value('Manufacturing Change'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry investigational_change__rim(
+      value('Investigational Change'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

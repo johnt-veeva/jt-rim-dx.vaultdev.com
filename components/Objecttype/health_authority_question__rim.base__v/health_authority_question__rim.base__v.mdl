@@ -1,0 +1,180 @@
+RECREATE Objecttype health_authority_question__rim.base__v (
+   label('Base Health Authority Question'),
+   label_plural('Base Health Authority Questions'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield applications__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield assigned_department__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comments__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield criticality__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ctd_sections_impacted__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_received__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield draft_response__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_product__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield full_question__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield full_response__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield full_text_local_lang__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority_response__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_annotation_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_id__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_source_document__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_source_document_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_source_document_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_summary__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield question_topic__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield response__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield response_document__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield response_document_order__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield response_document_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typeaction initiate_response__v(
+      action('health_authority_question__rim.initiate_response__v')
+   )
+);

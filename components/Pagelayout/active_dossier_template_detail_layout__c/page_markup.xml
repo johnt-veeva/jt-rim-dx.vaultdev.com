@@ -1,0 +1,48 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.active_dossier_template__v">
+    <vault:page label="Active Dossier Template Details" name="active_dossier_template_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="display_name__v" />
+                <vault:field reference="parent__v" />
+                <vault:field reference="document_type__v" />
+                <vault:field reference="reference_model__v" />
+                <vault:field reference="registered_product_information_scope__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Study Details" name="study_details__c" helpContent="Populated for study related template sections only.">
+            <vault:detailform type="One-Column">
+                <vault:field reference="clinical_study_type__v" />
+                <vault:field reference="clinical_study_subtype__v" />
+                <vault:field reference="nonclinical_study_type__v" />
+                <vault:field reference="nonclinical_study_subtype__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Active Dossier Template" name="related_active_dossier_templates__c">
+        <vault:section title="Active Dossier Templates" name="active_dossier_templates__c" helpContent="Child Active Dossier Template sections within this section.">
+            <vault:relatedObject relationship="active_dossier_templates__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="display_name__v" width="200px" />
+                <vault:field reference="reference_model__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="id" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="vault_rim_uuid__v" />
+                <vault:field reference="status__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="root_template__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+    </vault:page>
+</vault:pages>

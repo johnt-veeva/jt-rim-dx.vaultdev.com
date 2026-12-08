@@ -1,0 +1,21 @@
+RECREATE Picklist target_vault__v (
+   label('Target Vault'),
+   active(true),
+   Picklistentry promomats__v(
+      value('PromoMats'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry quality__v(
+      value('Quality'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry medical__v(
+      value('Medical'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

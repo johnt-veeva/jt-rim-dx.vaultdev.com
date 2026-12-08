@@ -1,0 +1,111 @@
+RECREATE Picklist dossier_status__v (
+   label('Dossier Status'),
+   active(true),
+   Picklistentry empty__v(
+      value('Empty'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry error__v(
+      value('Error'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry import_in_queue__v(
+      value('Import In Queue'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry import_in_progress__v(
+      value('Import In Progress'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry transfer_in_queue__v(
+      value('Transmission in Queue'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry import_successful__v(
+      value('Import Successful'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry transfer_in_progress__v(
+      value('Transmission in Progress'),
+      order(6),
+      active(false)
+   ),
+   Picklistentry removal_in_queue__v(
+      value('Removal In Queue'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry transfer_failed__v(
+      value('Transmission Failed'),
+      order(8),
+      active(false)
+   ),
+   Picklistentry removal_in_progress__v(
+      value('Removal In Progress'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry transfer_successful__v(
+      value('Transmission Successful'),
+      order(10),
+      active(false)
+   ),
+   Picklistentry removal_successful__v(
+      value('Removal Successful'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry publishing_inactive__v(
+      value('Publishing Inactive'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry publishing_active__v(
+      value('Publishing Active'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry transmission_in_queue__v(
+      value('Transmission In Queue'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry transmission_in_progress__v(
+      value('Transmission In Progress'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry transmission_failed__v(
+      value('Transmission Failed'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry transmission_successful__v(
+      value('Transmission Successful'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry upload_error__v(
+      value('Upload Error'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry transfer_initiated__v(
+      value('Transfer Initiated'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry merge_in_progress__v(
+      value('Merge In Progress'),
+      order(20),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

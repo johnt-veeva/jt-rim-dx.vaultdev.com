@@ -1,0 +1,13 @@
+RECREATE Docfielddependency summariesc_clinicalstudyv__c (
+   doctype('Doctype.clinical__c.summaries__c'),
+   docfield(),
+   docfield_multi_value(),
+   docfield_value(),
+   deprule_docfield('Docfield.clinical_study__v'),
+   deprule_docfield_action('isHidden'),
+   deprule_docfield_multi_values(),
+   deprule_docfield_values(),
+   lifecycle(),
+   state(),
+   role()
+);

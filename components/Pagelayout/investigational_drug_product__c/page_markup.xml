@@ -1,0 +1,112 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.medicinal_product__rim">
+    <vault:page label="Medicinal Product Details" name="medicinal_product_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="product__rim" />
+                <vault:field reference="product__v" />
+                <vault:field reference="product_variant__v" />
+                <vault:field reference="application__v" />
+                <vault:field reference="combined_dosage_form__rim" />
+                <vault:field reference="xevmpd_combined_dosage_form__v" />
+                <vault:field reference="master_file_location__v" />
+                <vault:field reference="qualified_person_for_pharmacoviglance__v" />
+                <vault:field reference="additional_monitoring__rim" />
+                <vault:field reference="orphan_designation__rim" />
+                <vault:field reference="medical_device_type__v" />
+                <vault:field reference="message_type__v" />
+                <vault:field reference="authorisation_type__v" />
+                <vault:field reference="country__v" />
+                <vault:field reference="applicable_product_type__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Administered Products" name="administered_products__c">
+            <vault:relatedObject relationship="medicinal_product_administered_products__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="administered_product__rimr.name__v" width="200px" />
+                <vault:field reference="administered_product__rimr.object_type__v" width="200px" />
+                <vault:field reference="administered_product__rimr.administrable_dosage_form__rim" width="200px" />
+                <vault:field reference="administered_product__rimr.administrable_dosage_form_lu__rim" width="200px" />
+                <vault:field reference="administered_product__rimr.reference_drug_product__rim" width="200px" />
+                <vault:field reference="administered_product__rimr.reference_product_detail__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Authorised Pharmaceutical Forms" name="authorised_pharmaceutical_forms__c">
+            <vault:relatedObject relationship="authorised_pharmaceutical_forms__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="authorised_pharmaceutical_form__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Classification Systems" name="classification_systems__c">
+            <vault:relatedObject relationship="classification_systems__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="object_type__v" width="200px" />
+                <vault:field reference="classification_value__rim" width="200px" />
+                <vault:field reference="atc__v" width="200px" />
+                <vault:field reference="gmo__v" width="200px" />
+                <vault:field reference="legal_basis__v" width="200px" />
+                <vault:field reference="medicinal_product_type__v" width="200px" />
+                <vault:field reference="medicinal_product_category__v" width="200px" />
+                <vault:field reference="paediatric_use__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Medicinal Product Full Names" name="medicinal_product_full_names1__c">
+            <vault:relatedObject relationship="medicinal_product_full_names__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'investigational_medicinal_product__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="medicinal_product_full_name__v" width="200px" />
+                <vault:field reference="alias__v" width="200px" />
+                <vault:field reference="country__rim" width="200px" />
+                <vault:field reference="language__rim" width="200px" />
+                <vault:field reference="product_code__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Medicinal Product Registration" name="medicinal_product_registration__c">
+            <vault:relatedObject relationship="medicinal_product_registration__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="registration__v" width="200px" />
+                <vault:field reference="country__v" width="200px" />
+                <vault:field reference="language__v" width="200px" />
+                <vault:field reference="medicinal_product_full_name__v" width="200px" />
+                <vault:field reference="ev_code__v" width="200px" />
+                <vault:field reference="previous_ev_codes__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Documents" name="documents__c">
+            <vault:relatedDocument referenceField="medicinal_product__v" preventDocumentAdd="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="document_number__v" width="200px" />
+                <vault:field reference="type__v" width="200px" />
+                <vault:field reference="subtype__v" width="200px" />
+                <vault:field reference="classification__v" width="200px" />
+                <vault:field reference="status__v" width="200px" />
+            </vault:relatedDocument>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Product Data Reporting" name="product_data_reporting__c">
+        <vault:section title="XEVMPD Product Data Submissions" name="product_data_submissions__c">
+            <vault:relatedObject relationship="product_data_submissions__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="message_version__v" width="200px" />
+                <vault:field reference="operation_type__v" width="200px" />
+                <vault:field reference="product_report__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+                <vault:field reference="authorisation_type__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_informantion__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+                <vault:field reference="state__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+    </vault:page>
+</vault:pages>

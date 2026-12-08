@@ -1,0 +1,15 @@
+RECREATE Layoutrule manufacturing_site_application__c.hide_certification_body__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('applicable_product_type__v != ''medical_device__v'' || (region__vr.name__v != ''European Union'' && lead_market__rimr.name__v != "United Kingdom" && lead_market__rimr.name__v != "United States" && lead_market__rimr.name__v != "Japan" && lead_market__rimr.name__v != "Switzerland" && lead_market__rimr.name__v != "Hong Kong")'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('notified_body__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Certification Body'),
+   order(200)
+);

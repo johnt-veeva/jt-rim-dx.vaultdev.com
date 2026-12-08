@@ -1,0 +1,51 @@
+RECREATE Vsmentity document_set_content_plan_item__v (
+   label('Document Set Content Plan Item'),
+   active(true),
+   description('Represents the relationship between a Content Plan Item and its assigned Document Set. These user-driven assignments are a key step in Global Content Plan management, ensuring that Content Plan Item and the documents matched to the item are included when the Document Set is dispatched.'),
+   synonyms('content plan item',
+      'doc set content item',
+      'content plan entry',
+      'docset content item'),
+   target('Object.document_set_content_plan_item__v'),
+   target_label('Document Set Content Plan Item'),
+   Vsmfield content_plan_item__v(
+      label('Content Plan Item'),
+      active(true),
+      description('Reference to the Content Plan Item associated with a Document Set. Links a specific planned content deliverable (document placeholder) to the document set, enabling traceability between regulatory content planning and the actual document set grouping.'),
+      example_values(),
+      synonyms('CPI',
+         'plan item',
+         'content item',
+         'planned content'),
+      target('content_plan_item__v'),
+      target_label('Content Plan Item'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield document_set__v(
+      label('Document Set'),
+      active(true),
+      description('Reference to the Document Set that this content plan item belongs to. Use this field to identify which regulatory submission document set a given content plan item is grouped under, or to retrieve all content plan items within a specific document set.'),
+      example_values(),
+      synonyms('doc set',
+         'document group',
+         'dossier set',
+         'docset'),
+      target('document_set__v'),
+      target_label('Document Set'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield event__v(
+      label('Event'),
+      active(true),
+      description('Reference to the Event (global change) associated with this document set content plan item.'),
+      example_values(),
+      synonyms('filing event',
+         'global change'),
+      target('event__v'),
+      target_label('Event'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

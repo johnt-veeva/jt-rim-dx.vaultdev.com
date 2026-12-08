@@ -1,0 +1,8 @@
+RECREATE Objectaction dossier_detail__v.rim_prepare_resubmission__v (
+   label('Prepare Resubmission'),
+   description('For Dossier Details in the Transmission Successful state, updates the Dossier Detail Status to allow for correction and resubmission to the gateway'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissionspublishing.gateway.PrepareResubmissionUserAction'),
+   active(true),
+   available_all_states(true)
+);

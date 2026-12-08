@@ -1,0 +1,9 @@
+RECREATE Aitooltype cp_readiness_status_retrieval__v (
+   label('CP Readiness Status Retrieval'),
+   active(true),
+   admin_configurable(false),
+   configuration_code('Aitooltypeconfigurationcode.com.veeva.vault.app.regulatory.ai.contentplanassistant.tool.cpreadinessstatusretrieval.CPReadinessStatusRetrievalToolTypeConfigurationHandler'),
+   configuration_layout(),
+   runtime_code('Aitooltyperuntimecode.com.veeva.vault.app.regulatory.ai.contentplanassistant.tool.cpreadinessstatusretrieval.CPReadinessStatusRetrievalToolTypeRuntimeHandler'),
+   support_custom_action(false)
+);

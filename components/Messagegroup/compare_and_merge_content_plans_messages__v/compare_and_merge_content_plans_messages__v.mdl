@@ -1,0 +1,118 @@
+RECREATE Messagegroup compare_and_merge_content_plans_messages__v (
+   label('Compare And Merge Content Plans Message'),
+   active(true),
+   Message banner_message__v(
+      label(),
+      active(true),
+      default_value('Processing ${compareAndMergeActionLabel} action. This action may take a while to complete.'),
+      system_managed(true)
+   ),
+   Message copy_relationships__v(
+      label(),
+      active(true),
+      default_value('Copy Relationships'),
+      system_managed(true)
+   ),
+   Message copy_relationships_help_text__v(
+      label(),
+      active(true),
+      default_value('When enabled, the compare & merge will copy relationships which are used for content planning from the source ${submissionObjectLabel} to the target ${submissionObjectLabel}. When disabled, the compare & merge will copy only the ${contentPlanObjectLabel} records that match the target ${submissionObjectLabel}’s relationships.'),
+      system_managed(true)
+   ),
+   Message different_content_plan_templates_text__v(
+      label(),
+      active(true),
+      default_value('Source and target ${contentPlanTemplateFieldLabel} do not match. Only matched documents will be included in ${compareAndMergeActionLabel}.'),
+      system_managed(true)
+   ),
+   Message directions_label__v(
+      label(),
+      active(true),
+      default_value('This action will compare the selected source ${submissionObjectLabel}’s ${contentPlanObjectLabel} to this target ${submissionObjectLabel}. Please make the following selections:'),
+      system_managed(true)
+   ),
+   Message exclude_matched_documents_help_text__v(
+      label(),
+      active(true),
+      default_value('Selecting this checkbox will exclude matched documents in the source ${contentPlanObjectLabel} when comparing & merging.'),
+      system_managed(true)
+   ),
+   Message exclude_matched_documents_label__v(
+      label(),
+      active(true),
+      default_value('Exclude Matched Documents'),
+      system_managed(true)
+   ),
+   Message ignore_constraints_help_text__v(
+      label(),
+      active(true),
+      default_value('${contentPlanObjectLabel} is copied without enforcing content plan template constraints, while preserving records in the Inactive Status.'),
+      system_managed(true)
+   ),
+   Message ignore_content_plan_template_constraints__v(
+      label(),
+      active(true),
+      default_value('Ignore Content Plan Template Constraints'),
+      system_managed(true)
+   ),
+   Message section_help_text__v(
+      label(),
+      active(true),
+      default_value('Select one or more sections to Compare & Merge if not sending the entire ${contentPlanObjectLabel}. You can select up to 5 sections.'),
+      system_managed(true)
+   ),
+   Message section_label__v(
+      label(),
+      active(true),
+      default_value('Section'),
+      system_managed(true)
+   ),
+   Message select_all_checkbox_help_text__v(
+      label(),
+      active(true),
+      default_value('Include all sections of the ${contentPlanObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message source_application_help_text__v(
+      label(),
+      active(true),
+      default_value('This ${applicationObjectLabel} will be used to constrain the list of source ${submissionObjectPluralLabel} available for selection.'),
+      system_managed(true)
+   ),
+   Message source_application_label__v(
+      label(),
+      active(true),
+      default_value('Source ${applicationObjectLabel}'),
+      system_managed(true)
+   ),
+   Message source_submission_help_text__v(
+      label(),
+      active(true),
+      default_value('This ${submissionObjectLabel} will be the source for comparing & merging content into this target. The source ${submissionObjectLabel}’s ${contentPlanObjectLabel} will be unmodified upon completion of the action.'),
+      system_managed(true)
+   ),
+   Message source_submission_label__v(
+      label(),
+      active(true),
+      default_value('Source ${submissionObjectLabel}'),
+      system_managed(true)
+   ),
+   Message start_label__v(
+      label(),
+      active(true),
+      default_value('Start'),
+      system_managed(true)
+   ),
+   Message target_submission_help_text__v(
+      label(),
+      active(true),
+      default_value('The ${submissionObjectLabel} from which the action was initiated & that will be the target for comparing & merging content into from the source. If changes are accepted, this ${submissionObjectLabel}’s ${contentPlanObjectLabel} will be modified upon completion of the action.'),
+      system_managed(true)
+   ),
+   Message target_submission_label__v(
+      label(),
+      active(true),
+      default_value('Target ${submissionObjectLabel}'),
+      system_managed(true)
+   )
+);

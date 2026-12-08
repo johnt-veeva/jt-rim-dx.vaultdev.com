@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate initiate_response_results__v (
+   label('Initiate Response Results'),
+   active(true),
+   description('Results of the Initiate Response job.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Response initiation ${Custom.initiateResponseResult} for ${Custom.haResponse}.'),
+   notification('<p>Response initiation ${Custom.initiateResponseResult} for ${Custom.haResponseLink}.</p>
+<p><b>Response Details:</b>${Custom.responseDetails}</p>'),
+   email_body('<p>Response initiation ${Custom.initiateResponseResult} for ${Custom.haResponseLink}.</p>
+<p><b>Response Details:</b>${Custom.responseDetails}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

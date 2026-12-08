@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_investigational_submission__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(true),
+   label('Device (Investigational)'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,16 @@
+RECREATE Vsmpicklist related_object_type__v (
+   label('Related Object Type'),
+   active(true),
+   description('Defines related object type categories used by edl__v.related_object_type__v, including grouped_submission__v, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.related_object_type__v'),
+   target_label('Related Object Type'),
+   Vsmvalue grouped_submission__v(
+      label('grouped_submission__v'),
+      active(true),
+      description('Used to identify a grouped submission type.'),
+      synonyms('worksharing submission'),
+      target('grouped_submission__v'),
+      target_label('grouped_submission__v')
+   )
+);

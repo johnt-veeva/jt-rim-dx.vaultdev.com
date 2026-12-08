@@ -1,0 +1,15 @@
+RECREATE Layoutrule create_reg_obj__v.hide_device_fields__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('type_of_application__vr.name__v != "Investigational Device Application" && type_of_application__vr.name__v != "Marketing Device Application"'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('risk_class__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Device Fields'),
+   order(200)
+);

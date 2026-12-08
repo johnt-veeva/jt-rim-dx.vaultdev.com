@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impact_assessment_prompt_for_indicati__c (
+   label(),
+   active(true),
+   filename('Impact Assessment - Prompt for Indication - Investigational, Marketing and Substance Level Registrations.xlsx'),
+   template_file('28a1789f4e639a101c80606ca57f53be')
+);

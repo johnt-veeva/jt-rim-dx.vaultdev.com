@@ -1,0 +1,10 @@
+RECREATE Dashboard regulatory_overview__c (
+   active(true),
+   label('Regulatory Overview'),
+   description(),
+   editors(),
+   viewers('Group.submission_managers__c'),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

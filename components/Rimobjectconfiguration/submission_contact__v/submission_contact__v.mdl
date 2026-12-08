@@ -1,0 +1,33 @@
+RECREATE Rimobjectconfiguration submission_contact__v (
+   label(),
+   active(true),
+   object('Object.submission_contact__rim'),
+   Rimfieldconfig contact__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.contact__rim'),
+      object('Object.submission_contact__rim'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig submission__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.submission__rim'),
+      object('Object.submission_contact__rim'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   )
+);

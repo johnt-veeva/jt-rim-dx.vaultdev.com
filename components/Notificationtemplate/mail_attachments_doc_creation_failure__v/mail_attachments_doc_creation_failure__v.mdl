@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate mail_attachments_doc_creation_failure__v (
+   label('Email to Vault: Unable to Process Email'),
+   active(true),
+   description('Email Ingestion Document Creation Failure Notification.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Failed to process email'),
+   notification('<p>There was an error processing your email, documents from attachments were not created from email with subject ${Custom.emailSubject}.</p> </br> <ul> <li> To see details of the error, check the Email Log. </li> </ul>'),
+   email_body('<p>There was an error processing your email, documents from attachments were not created from email with subject ${Custom.emailSubject}.</p> </br> <ul> <li> To see details of the error, check the Email Log. </li> </ul>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

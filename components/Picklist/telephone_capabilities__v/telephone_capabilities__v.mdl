@@ -1,0 +1,16 @@
+RECREATE Picklist telephone_capabilities__v (
+   label('Telephone Capabilities'),
+   active(true),
+   Picklistentry voice__v(
+      value('voice'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry fax__v(
+      value('fax'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

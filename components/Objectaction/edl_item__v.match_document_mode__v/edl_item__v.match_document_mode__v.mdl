@@ -1,0 +1,8 @@
+RECREATE Objectaction edl_item__v.match_document_mode__v (
+   label('Match Document Mode'),
+   description('Invokes the Match Document Mode interface for suggested matching of documents in the Content Plan Viewer.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissions.matchdocumentmode.MatchDocumentModeAction'),
+   active(true),
+   available_all_states(false)
+);

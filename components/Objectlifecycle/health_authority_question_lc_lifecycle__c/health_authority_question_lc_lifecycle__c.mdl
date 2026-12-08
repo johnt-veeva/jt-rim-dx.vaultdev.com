@@ -1,0 +1,170 @@
+RECREATE Objectlifecycle health_authority_question_lc_lifecycle__c (
+   label('Health Authority Question LC'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.open_state__c'),
+   description('State change lifecycle for health authority questions'),
+   Objectlifecyclestate active_state__c(
+      label('Active'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate closed_state__c(
+      label('Closed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Complete state indicating the question is fulfilled or withdrawn.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__c(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate ongoing_state__c(
+      label('Ongoing'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('State indicating question is in-progress.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate open_state__c(
+      label('Open'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Initial state indicating that the question is open.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentrycriterion ongoing_state__c.entrycriteria20__c(
+      rule(@Objectlifecyclestateentrycriterion.ongoing_state__c.entrycriteria20__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction closed_state__c.change_state_to_open_useraction1__c(
+      label('Change State to Open'),
+      rule(@Objectlifecyclestateuseraction.closed_state__c.change_state_to_open_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction ongoing_state__c.change_state_to_closed_useraction2__c(
+      label('Change State to Closed'),
+      rule(@Objectlifecyclestateuseraction.ongoing_state__c.change_state_to_closed_useraction2__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction ongoing_state__c.initiate_response_useraction1__c(
+      label('Initiate Response'),
+      rule(@Objectlifecyclestateuseraction.ongoing_state__c.initiate_response_useraction1__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction open_state__c.change_state_to_ongoing_useraction1__c(
+      label('Change State to Ongoing'),
+      rule(@Objectlifecyclestateuseraction.open_state__c.change_state_to_ongoing_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction open_state__c.change_state_to_closed_useraction3__c(
+      label('Change State to Closed'),
+      rule(@Objectlifecyclestateuseraction.open_state__c.change_state_to_closed_useraction3__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction open_state__c.initiate_response_useraction__c(
+      label('Initiate Response'),
+      rule(@Objectlifecyclestateuseraction.open_state__c.initiate_response_useraction__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.open_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.open_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.open_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.open_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.open_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.open_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.ongoing_state__c',
+         'Objectlifecyclestate.open_state__c'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

@@ -1,0 +1,81 @@
+RECREATE Objecttype registered_di_container_package__v.base__v (
+   label('Base Registered DI Container Package'),
+   label_plural('Base Registered DI Container Packages'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield autoname_calculation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield container_package_di__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_identifier__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield packaging__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield packaging_contained_within__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registered_device_identifier__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

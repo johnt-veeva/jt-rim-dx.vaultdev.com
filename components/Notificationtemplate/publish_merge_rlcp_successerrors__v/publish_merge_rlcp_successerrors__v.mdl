@@ -1,0 +1,18 @@
+RECREATE Notificationtemplate publish_merge_rlcp_successerrors__v (
+   label('RLCP Publish and Merge - SuccessErrors'),
+   active(true),
+   description('Success with errors message sent when publishing and merging matched documents for a report level content plan and creating submission ready binder.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${publishAndMergeDocsActionLabel} job completed with errors'),
+   notification('<p>Your binder, <b>${docName}</b>, and published documents created from ${edlObjectLabel} <b>${edlNameHierarchyLink}</b> are now available in Vault.</p>
+<p>To see errors encountered during the publishing validation process, please review ${ValidationObjectLabel} for the ${edlNameHierarchyLink}.</p>
+<p>PDF merge process encountered ${mergePDFValidationMessage}.</p>
+<p>You can view details on documents sent for merge in the results file: ${mergePublishedDocsResultsFile}.</p>'),
+   email_body('<p>Your binder, <b>${docName}</b>, and published documents created from ${edlObjectLabel} <b>${edlNameHierarchyLink}</b> are now available in Vault.</p>
+<p>To see errors encountered during the publishing validation process, please review ${ValidationObjectLabel} for the ${edlNameHierarchyLink}.</p>
+<p>PDF merge process encountered ${mergePDFValidationMessage}.</p>
+<p>You can view details on documents sent for merge in the results file: ${mergePublishedDocsResultsFile}.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

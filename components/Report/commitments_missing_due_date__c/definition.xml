@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment__rim___applications__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___commitment__v.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="ISNULL" leftValue="commitment__rim.commitment_due_date__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="IN" leftValue="commitment__rim___applications__v.name__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" optional="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="commitment__rim.commitment_owner__rim" groupBySortOn="commitment__rim.commitment_owner__rim" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="commitment__rim.product__v" groupBySortOn="commitment__rim.product__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="commitment__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

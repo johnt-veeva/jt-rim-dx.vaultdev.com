@@ -1,0 +1,38 @@
+RECREATE Vsmpicklist deadline_type__v (
+   label('Deadline Type'),
+   active(true),
+   description('Defines deadline type categories used by commitment__rim.deadline_type__v, including Date Specific, Conditional, and Open-Ended, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.deadline_type__v'),
+   target_label('Deadline Type'),
+   Vsmvalue conditional__v(
+      label('Conditional'),
+      active(true),
+      description('Indicates that a commitment\''s due date is dependent upon some other factor like the completion of a given activity, or a duration of time past a given point. For example, a Clinical Study report may be due within 6 months of study completion.'),
+      synonyms('dependent',
+         'reliant'),
+      target('conditional__v'),
+      target_label('Conditional')
+   ),
+   Vsmvalue date_specific__v(
+      label('Date Specific'),
+      active(true),
+      description('Indicates that the commitment has a specific due date that was included at the time the commitment was issued or updated.'),
+      synonyms('specified',
+         'due date'),
+      target('date_specific__v'),
+      target_label('Date Specific')
+   ),
+   Vsmvalue openended__v(
+      label('Open-Ended'),
+      active(true),
+      description('No specific due date is given, but the commitment may be required to maintain a license or status over time.'),
+      synonyms('infinite',
+         'unending',
+         'perpetual',
+         'no discrete due date',
+         'no specified due date'),
+      target('openended__v'),
+      target_label('Open-Ended')
+   )
+);

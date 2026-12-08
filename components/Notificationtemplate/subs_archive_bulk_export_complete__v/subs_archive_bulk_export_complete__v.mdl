@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate subs_archive_bulk_export_complete__v (
+   label('Subs Archive Bulk Export Complete'),
+   active(true),
+   description('Submissions Archive export is complete and available for download from the user’s Submissions Archive Export folder on File Staging Server (FSS). '),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Submissions Archive Bulk Export Complete - Export ID: ${Custom.exportId}'),
+   notification('Submissions Archive Bulk Export <b>${Custom.exportId}</b> is ready for download from the Vault File Staging Server (<b>${Custom.numFiles} files, ${Custom.fileSize} GB</b>), in the following location: <b>${Custom.fssLocation}</b>'),
+   email_body('Submissions Archive Bulk Export <b>${Custom.exportId}</b> is ready for download from the Vault File Staging Server (<b>${Custom.numFiles} files, ${Custom.fileSize} GB</b>), in the following location: <b>${Custom.fssLocation}</b>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

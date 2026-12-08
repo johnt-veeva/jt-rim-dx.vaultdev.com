@@ -1,0 +1,12 @@
+RECREATE Jobmetadata udi_general_data_export_job__v (
+   label('UDI General Data Export'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Exports UDI data for a Registration into a general Excel format.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.udi.jobs.UdiGeneralDataExportJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

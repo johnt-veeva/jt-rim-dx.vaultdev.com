@@ -1,0 +1,8 @@
+RECREATE Pagelayout change_item_packaging__c (
+   active(true),
+   default_layout(true),
+   description('Packaging Change Item'),
+   display_lifecycle_stages(true),
+   label('Packaging Change Layout'),
+   page_markup(@page_markup.xml)
+);

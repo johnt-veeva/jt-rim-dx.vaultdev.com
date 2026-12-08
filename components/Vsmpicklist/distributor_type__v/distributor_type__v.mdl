@@ -1,0 +1,32 @@
+RECREATE Vsmpicklist distributor_type__v (
+   label('Distributor Type'),
+   active(true),
+   description('The type of distributor for the parallel traded veterinary product.'),
+   synonyms('distribution channel type',
+      'distributor category',
+      'distribution partner kind'),
+   target('Picklist.distributor_type__v'),
+   target_label('Distributor Type'),
+   Vsmvalue destination__v(
+      label('Destination'),
+      active(true),
+      description('Identifies the distributor as the receiving or end-point party to which a product is shipped or transferred in a distribution transaction.'),
+      synonyms('receiving distributor',
+         'target site',
+         'ship-to party',
+         'end distributor'),
+      target('destination__v'),
+      target_label('Destination')
+   ),
+   Vsmvalue source__v(
+      label('Source'),
+      active(true),
+      description('Identifies the distributor as the originating or supplying party from which a product is shipped or transferred in a distribution transaction.'),
+      synonyms('origin distributor',
+         'sending site',
+         'supplying distributor',
+         'ship-from party'),
+      target('source__v'),
+      target_label('Source')
+   )
+);

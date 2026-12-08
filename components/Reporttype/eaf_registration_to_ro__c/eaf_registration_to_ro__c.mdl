@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_registration_to_ro__c (
+   label('eAF - Registration to RO - Multi-Pass'),
+   active(true),
+   description('For use in the eAF human variation report for product data.'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction exception_message__sys.rerun_integration_rim_clinical_action__v (
+   label('Rerun Integration'),
+   description('Action to rerun a RIM-Clinical integration.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissions.rimclinical.actions.RerunIntegrationAction'),
+   active(true),
+   available_all_states(true)
+);

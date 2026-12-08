@@ -1,0 +1,96 @@
+RECREATE Objecttype registered_regulatory_text__v.device_indications_for_use__v (
+   label('Device Indications for Use'),
+   label_plural('Device Indications for Use'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([id IN (SELECT id FROM registered_drug_products__rimr WHERE registration__rim = {{this.registration__v}})])
+   ),
+   Typefield product_variant__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([id IN (SELECT id FROM registered_drug_products__rimr WHERE registration__rim = {{this.registration__v}})])
+   ),
+   Typefield registration__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield regulatory_objective__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_text__v(
+      source('standard'),
+      required(true),
+      relationship_criteria([id IN (SELECT id FROM product_regulatory_text__vr WHERE product__v = {{this.product__v}}) AND object_type__vr.api_name__v = 'device_indications_for_use__v'])
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_udi__v(
+      source('standard'),
+      required(false)
+   )
+);

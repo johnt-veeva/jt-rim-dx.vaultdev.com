@@ -1,0 +1,8 @@
+RECREATE Pagelayout product_udi_attribute_set_detail_page_la__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Product UDI Attribute Set Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

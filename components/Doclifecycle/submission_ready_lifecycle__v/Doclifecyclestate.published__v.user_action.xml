@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <expression operator="eq">
+            <expression operator="field" type="boolean">
+                <value>Document.binder__v</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>true</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="review_published_content__c" flowType="object" label="Review Published Content" publicKey="start_content_review_workflow__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="approve_published_content__c" flowType="object" label="Approve Published Content" publicKey="approve_published_content__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="documentLifecycleUserAction.rim_v.exportSubmissionReadyBinderAct" exportSubmissionReadyBinderXmlActionLabel="Export Submission Ready Binder" />
+        </actions>
+    </rule>
+</rules>

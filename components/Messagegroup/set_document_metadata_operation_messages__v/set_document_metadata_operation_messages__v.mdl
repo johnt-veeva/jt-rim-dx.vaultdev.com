@@ -1,0 +1,46 @@
+RECREATE Messagegroup set_document_metadata_operation_messages__v (
+   label('Set Document Metadata Update Operation Dialog Message'),
+   active(true),
+   Message duplicate_set_document_target_error__v(
+      label(),
+      active(true),
+      default_value('ERROR: Another Content Plan Item in this submission is referencing the same previously submitted document and has Node Type of Document Metadata Update. All updates should occur on a single Content Plan Item.'),
+      system_managed(true)
+   ),
+   Message ectd4_metadata_update_info__v(
+      label(),
+      active(true),
+      default_value('Select a document to perform a Document Metadata Update. The system will set the Node Type to Document Metadata Update and XML Operation to New upon successful Save'),
+      system_managed(true)
+   ),
+   Message ectd4_no_previous_content_message__v(
+      label(),
+      active(true),
+      default_value('Unable to find previously submitted eCTD 4.X content'),
+      system_managed(true)
+   ),
+   Message set_document_metadata_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Set Document Update Operation Target'),
+      system_managed(true)
+   ),
+   Message set_document_metadata_general_error__v(
+      label(),
+      active(true),
+      default_value('Error encountered, please try setting the operation again'),
+      system_managed(true)
+   ),
+   Message set_document_metadata_operation_name__v(
+      label(),
+      active(true),
+      default_value('Document Update'),
+      system_managed(true)
+   ),
+   Message set_document_metadata_success_message__v(
+      label(),
+      active(true),
+      default_value('Document Metadata Update operation successfully updated for ${documentName}'),
+      system_managed(true)
+   )
+);

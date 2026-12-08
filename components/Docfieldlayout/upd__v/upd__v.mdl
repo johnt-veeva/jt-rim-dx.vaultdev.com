@@ -1,0 +1,12 @@
+RECREATE Docfieldlayout upd__v (
+   label('UPD'),
+   active(true),
+   icon('UNDEFINED'),
+   order(27),
+   fields('Docfield.document_reference_status__v',
+      'Docfield.master_file_code__v',
+      'Docfield.upd_id__v'),
+   show_in_edit_mode(true),
+   allow_field_assignment(true),
+   panel('Documentpanel.doc_info_information__sys')
+);

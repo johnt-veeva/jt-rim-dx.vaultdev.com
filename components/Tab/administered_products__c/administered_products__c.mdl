@@ -1,0 +1,12 @@
+RECREATE Tab administered_products__c (
+   active(true),
+   all_view_label('All Administered Products'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Administered Products'),
+   my_view_label('My Administered Products'),
+   object('administered_product__rim'),
+   order(3100),
+   parent(),
+   recent_view_label('Recent Administered Products')
+);

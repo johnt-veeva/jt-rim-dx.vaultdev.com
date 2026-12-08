@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="function" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="method" qualifier="veeva.ecm.common.care.condition.metadata.field" type="string">
+                <value>EQ</value>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP0</value>
+                <expression operator="argument" type="string">
+                    <value>OUTBOUND</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP1</value>
+                <expression operator="argument" type="string">
+                    <value>Object.edl_item__v.primary_submission__v</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP2</value>
+                <expression operator="argument" type="string">
+                    <value>Object.submission__v.application_lead_market__v</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP3</value>
+                <expression operator="argument" type="string">
+                    <value>China</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP4</value>
+                <expression operator="argument" type="string">
+                    <value>string</value>
+                </expression>
+            </expression>
+        </expression>
+        <expression operator="isBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.edl_item__v.language_for_submission__v</value>
+            </expression>
+        </expression>
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.edl_item__v.xml_node_type__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>leaf__v</value>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.edl_item__v.language_for_submission__v</targetField>
+            <expression>RecordByLabel("English")</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+    </actions>
+</rule>

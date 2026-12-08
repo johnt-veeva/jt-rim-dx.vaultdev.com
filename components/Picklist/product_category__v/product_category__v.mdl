@@ -1,0 +1,46 @@
+RECREATE Picklist product_category__v (
+   label('Product Category'),
+   active(true),
+   Picklistentry pharmaceutical_product__v(
+      value('Pharmaceutical Product'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry biologics__v(
+      value('Biologics'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry vaccine__v(
+      value('Vaccine'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry medical_device__v(
+      value('Medical Device'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry in_vitro_diagnostic_device__v(
+      value('In Vitro Diagnostic Device'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry cosmetic__v(
+      value('Cosmetic'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry supplements__v(
+      value('Supplements'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry generic__v(
+      value('Generic'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

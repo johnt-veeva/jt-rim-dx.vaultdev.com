@@ -1,0 +1,15 @@
+RECREATE Layoutrule drug_marketing_submission__c.hide_procedure_tracking_no_field__c (
+   active(true),
+   description('This rule hides the Procedure Tracking Number field when the Region is not European Union, and the Lead Market is not one of the following: UK, UK (excluding NIR), or Japan'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('(application_region__rimr.name__v != ''European Union'' && application_lead_market__vr.name__v != ''United Kingdom'' && application_lead_market__vr.name__v != ''Bosnia and Herzegovina''&& application_lead_market__vr.name__v != ''United Kingdom (excluding Northern Ireland)'') && application_lead_market__vr.name__v != ''Japan'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('procedure_tracking_number__rim'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Procedure Tracking Number'),
+   order(900)
+);

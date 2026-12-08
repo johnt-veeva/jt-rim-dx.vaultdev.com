@@ -1,0 +1,23 @@
+RECREATE Report binder_documents__c (
+   label('Binder Documents'),
+   active(true),
+   description(),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('BinderSection'),
+   report_type('Reporttype.binder_section_with_document__v'),
+   editors('Group.business_administrators__v'),
+   viewers('Group.all_internal_users__v',
+      'Group.business_administrators__v'),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('binder__c',
+      'dashboard__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

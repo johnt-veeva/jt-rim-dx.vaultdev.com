@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate create_from_document_success__v (
+   label('Content Plan Create from Document - Success'),
+   active(true),
+   description('Message template for communicating the results of the Create from Document success.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${actionLabel} action successfully completed'),
+   notification('<p>Your Document, <b>${docName}</b>, created for ${objectLabel} is now available in Vault.</p>'),
+   email_body('<p>Your Document, <b>${docName}</b>, created for ${objectLabel} is now available in Vault.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

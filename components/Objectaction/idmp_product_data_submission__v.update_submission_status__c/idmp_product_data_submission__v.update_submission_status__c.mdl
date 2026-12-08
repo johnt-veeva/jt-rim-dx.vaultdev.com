@@ -1,0 +1,8 @@
+RECREATE Objectaction idmp_product_data_submission__v.update_submission_status__c (
+   label('Update Submission Status'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.idmp.pms.responsepolling.action.UpdateFhirSubmissionStatusAction'),
+   active(true),
+   available_all_states(false)
+);

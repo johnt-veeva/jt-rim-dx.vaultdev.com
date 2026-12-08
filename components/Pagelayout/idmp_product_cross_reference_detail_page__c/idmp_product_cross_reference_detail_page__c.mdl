@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_product_cross_reference_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP Product Cross Reference Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

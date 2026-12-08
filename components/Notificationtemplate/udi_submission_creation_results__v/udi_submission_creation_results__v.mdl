@@ -1,0 +1,36 @@
+RECREATE Notificationtemplate udi_submission_creation_results__v (
+   label('UDI Submission Creation Results'),
+   active(true),
+   description('Message template for communicating the results of the Create UDI Submission action.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('UDI submission creation completed with ${Custom.totalUdiWarningsLogged} warnings and ${Custom.totalUdiFailuresLogged} failures'),
+   notification('<p>UDI submission creation results for <a href="${Custom.registrationUrl}">${Custom.registrationName}</a>:</p>
+<p>
+<ul>
+	<li>Medical Device Type: ${Custom.medicalDeviceTypeSelected}</li>
+	<li>UDI Submission Type: ${Custom.udiSubmissionTypeSelected}</li>
+	<li>${Custom.totalUdiSubmissionRecordsCreated} UDI Submission records created</li>
+	<li>${Custom.totalUdiFilesPassedValidation} UDI Submission Data Files passed validation</li>
+	<li>${Custom.totalUdiFilesWithValidationWarnings} UDI Submission Data Files with validation warnings</li>
+	<li>${Custom.totalUdiWarningsLogged} Warnings</li>
+	<li>${Custom.totalUdiFailuresLogged} Failures</li>
+</ul>
+</p>
+<p>For details, see <a href="${Custom.fileInfo}">results log</a>.</p>'),
+   email_body('<p>UDI submission creation results for <a href="${Custom.registrationUrl}">${Custom.registrationName}</a>:</p>
+<p>
+<ul>
+	<li>Medical Device Type: ${Custom.medicalDeviceTypeSelected}</li>
+	<li>UDI Submission Type: ${Custom.udiSubmissionTypeSelected}</li>
+	<li>${Custom.totalUdiSubmissionRecordsCreated} UDI Submission records created</li>
+	<li>${Custom.totalUdiFilesPassedValidation} UDI Submission Data Files passed validation</li>
+	<li>${Custom.totalUdiFilesWithValidationWarnings} UDI Submission Data Files with validation warnings</li>
+	<li>${Custom.totalUdiWarningsLogged} Warnings</li>
+	<li>${Custom.totalUdiFailuresLogged} Failures</li>
+</ul>
+</p>
+<p>For details, see <a href="${Custom.fileInfo}">results log</a>.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

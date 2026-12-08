@@ -1,0 +1,34 @@
+RECREATE Vsmpicklist health_authority_response__v (
+   label('health_authority_response__v'),
+   active(true),
+   description('Defines lifecycle states for Health Authority Response, including Closed, Ongoing, and Planned, so semantic queries can interpret workflow status and progression for health_authority_response__v.state__v.'),
+   synonyms(),
+   target('Objectlifecycle.health_authority_response_lifecycle__v'),
+   target_label('Health Authority Response'),
+   Vsmvalue closed_state__v(
+      label('Closed'),
+      active(true),
+      description('End state indicating the response is completed or withdrawn. Records in this state are inactive.'),
+      synonyms('completed',
+         'no further action',
+         'withdrawn'),
+      target('closed_state__v'),
+      target_label('Closed')
+   ),
+   Vsmvalue ongoing_state__v(
+      label('Ongoing'),
+      active(true),
+      description('State indicating that the response is in progress.'),
+      synonyms('in progress'),
+      target('ongoing_state__v'),
+      target_label('Ongoing')
+   ),
+   Vsmvalue planned_state__v(
+      label('Planned'),
+      active(true),
+      description('Initial state indicating that the response is planned.'),
+      synonyms('proposed'),
+      target('planned_state__v'),
+      target_label('Planned')
+   )
+);

@@ -1,0 +1,177 @@
+RECREATE Rimobjectmapping ro_reg_packaging__v (
+   label(),
+   active(true),
+   source_object('Object.regulatory_objective_packaging__v'),
+   target_object('Object.registration_packaging__rim'),
+   Rimfieldmapping authorisation_effective_date__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.authorisation_effective_date__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.effective_date__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping confidentiality_indicator__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.confidentiality_indicator__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.confidentiality_indicator__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping di_contained_within__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.di_contained_within__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.di_contained_within__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping drug_product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.drug_product__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.drug_product__rim'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping finished_product_code__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.finished_product_code__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.finished_product_code__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping finished_product_manufacturer__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.finished_product_manufacturer__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.finished_product_manufacturer__rim'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping health_authority__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.health_authority__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.health_authority__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping manufacturing_authorisation_number__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_authorisation_number__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.manufacturing_authorisation_number__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping manufacturing_operation_start_date__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_operation_start_date__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.manufacturing_site_role_start_date__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping manufacturing_operation_stop_date__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_operation_stop_date__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.manufacturing_site_role_end_date__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping manufacturing_site_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_site_role__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.manufacturing_site_role__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping packaging__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.packaging__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.packaging__rim'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping packaging_site__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.packaging_site__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.packaging_site__rim'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping packaging_udidi__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.packaging_udidi__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.packaging_udidi__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping product_detail__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_detail__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.product_detail__rim'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping registered_site_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.registered_site_role__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.registered_site_role__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping shelf_life__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.shelf_life__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.shelf_life1__rim'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping site_product_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_product_type__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.site_product_type__v'),
+      target_object('Object.registration_packaging__rim')
+   ),
+   Rimfieldmapping site_registration__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_registration__v'),
+      source_object('Object.regulatory_objective_packaging__v'),
+      target_field('Field.site_registration__v'),
+      target_object('Object.registration_packaging__rim')
+   )
+);

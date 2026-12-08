@@ -1,0 +1,16 @@
+RECREATE Picklist active_dossier_action_type__v (
+   label('Active Dossier Action Type'),
+   active(true),
+   Picklistentry create__v(
+      value('Create'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry update__v(
+      value('Update'),
+      order(1),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('order_asc__sys')
+);

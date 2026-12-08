@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impact_assessment_with_prompt_for_pro__c (
+   label(),
+   active(true),
+   filename('Impact Assessment with Prompt for Product, Packaging, Substance and Inactive Ingredient Manufacturers.xlsx'),
+   template_file('23214cc40efeffd70d3d765906dcf2a2')
+);

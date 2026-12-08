@@ -1,0 +1,8 @@
+RECREATE Pagelayout drug_safety_event__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Drug (Safety)'),
+   page_markup(@page_markup.xml)
+);

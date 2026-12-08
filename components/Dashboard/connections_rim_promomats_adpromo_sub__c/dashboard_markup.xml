@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Eighteen-Columns" layoutVersion="V2" combinePromptsBy="referencedField">
+    <vault:chart name="submissions_transferred_and_submitted_su__c" label="Submissions Transferred and Submitted Successfully" type="number" report="Report.submissions_transferred_from_promomat__c">
+        <vault:position row="0" col="0" sizeX="9" sizeY="5" />
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="         ">
+            <vault:grouping key="NoGrouping" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="total_ad_promo_submissions_content_count__c" label="Total Ad Promo Submissions Content Count" type="number" report="Report.connection_rimpromomats_ad_promo_sub1__c">
+        <vault:position row="0" col="9" sizeX="9" sizeY="5" />
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="  ">
+            <vault:grouping key="edl_item__v.product__v" value="AllValues" labelLanguage="en" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="ad_promo_submissions_content_count_per_p__c" label="Ad Promo Submissions Content Count per Product Families" type="column" report="Report.connection_rimpromomats_ad_promo_sub1__c">
+        <vault:position row="5" col="0" sizeX="18" sizeY="9" />
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Primary Product Family" yaxislabel="Record Count (Content Plan Item)" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="edl_item__v.product__v" value="" />
+        </vault:series>
+    </vault:chart>
+</vault:dashboard>

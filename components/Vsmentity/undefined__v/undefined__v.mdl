@@ -1,0 +1,11 @@
+RECREATE Vsmentity undefined__v (
+   label('Unclassified'),
+   active(true),
+   description('Represents documents that have not yet been assigned a formal document type within the Regulatory Information Management vault. Unclassified documents are typically in a transitional state, awaiting classification into an appropriate document type category before they can be routed through standard regulatory workflows. This designation helps identify documents requiring triage or classification by document control teams.'),
+   synonyms('unclassified',
+      'uncategorized',
+      'unknown doctype',
+      'no document type'),
+   target('Doctype.undefined__v'),
+   target_label('Unclassified')
+);

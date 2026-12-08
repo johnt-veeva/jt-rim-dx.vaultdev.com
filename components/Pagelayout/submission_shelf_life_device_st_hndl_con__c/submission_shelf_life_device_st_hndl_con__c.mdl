@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_shelf_life_device_st_hndl_con__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Storage and Handling Condition Detail Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

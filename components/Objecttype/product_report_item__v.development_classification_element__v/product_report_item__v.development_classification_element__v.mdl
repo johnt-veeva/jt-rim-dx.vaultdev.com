@@ -1,0 +1,109 @@
+RECREATE Objecttype product_report_item__v.development_classification_element__v (
+   label('Development Classification Element'),
+   label_plural('Development Classification Elements'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield atc_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield atc_code_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield classification_system__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield medicinal_product__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield nullification_reason__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield nullification_reason_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield paediatric_use__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield paediatric_use_text__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_data_submission__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_report__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

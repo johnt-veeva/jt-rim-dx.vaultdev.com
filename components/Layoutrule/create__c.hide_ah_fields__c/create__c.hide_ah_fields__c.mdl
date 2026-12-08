@@ -1,0 +1,16 @@
+RECREATE Layoutrule create__c.hide_ah_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('applicable_product_type__v != ''vet_drug__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('upd_permanent_id__v',
+      'upd_product_id__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide AH Fields'),
+   order(200)
+);

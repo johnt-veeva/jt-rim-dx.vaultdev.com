@@ -1,0 +1,8 @@
+RECREATE Objectaction report_level_content_plan__v.view_submission_ready_binder__v (
+   label('Submission Ready Binder'),
+   description('Navigate to the Submission Ready Binder created as part of report publishing.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.ViewSubmissionReadyBinderAction'),
+   active(true),
+   available_all_states(true)
+);

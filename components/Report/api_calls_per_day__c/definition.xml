@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="perf_stats__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="perf_stats__v.new_api_calls__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="perf_stats__v.created_date__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="INLASTWEEK" leftValue="perf_stats__v.created_date__v" rightValue="7" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="perf_stats__v.created_date__v" period="DAY" groupBySortOn="perf_stats__v.created_date__v" groupBySortOrder="DESCENDING">
+            <vrp:function>
+                <vrp:selectItem type="FUNCTION" action="SUM" property="SUM" display="NUMBER">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="perf_stats__v.new_api_calls__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+            </vrp:function>
+        </vrp:groupItem>
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="perf_stats__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

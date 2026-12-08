@@ -1,0 +1,9 @@
+RECREATE Reporttype multipass_regis_with_documents__v (
+   label('Registrations with Submission Documents'),
+   active(true),
+   description(),
+   primary_object('1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

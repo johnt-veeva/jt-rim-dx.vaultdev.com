@@ -1,0 +1,37 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.ectd_contact_information__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="contact_first_name__v" />
+            <vault:field reference="contact_middle_name__v" />
+            <vault:field reference="contact_last_name__v" />
+            <vault:field reference="telecom_value__v" />
+            <vault:field reference="organization_name__v" />
+            <vault:field reference="telephone_capabilities__v" />
+            <vault:field reference="telephone_use__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="eCTD Details" name="ectd_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="contact_uuid__v" />
+            <vault:field reference="application__v" />
+            <vault:field reference="submission__v" />
+            <vault:field reference="contact_type__v" />
+            <vault:field reference="contact_record_type__v" />
+            <vault:field reference="code_system_oid__v" />
+            <vault:field reference="contact_status__v" />
+            <vault:field reference="contact_name_update_mode__v" />
+            <vault:field reference="telecom_update_mode__v" />
+            <vault:field reference="org_name_update_mode__v" />
+            <vault:field reference="status_update_mode__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

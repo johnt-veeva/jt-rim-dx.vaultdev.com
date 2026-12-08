@@ -1,0 +1,9 @@
+RECREATE Reporttype content_plan_item_with_submission_and__c (
+   label('Content Plan Item with Submission and Matched Document and Docume'),
+   active(true),
+   description('Content Plan Item with Primary Submission and Matched Document (Child) and Document'),
+   primary_object('edl_item__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

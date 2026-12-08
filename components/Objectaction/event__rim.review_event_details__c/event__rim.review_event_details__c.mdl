@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.review_event_details__c (
+   label('Review Event Details'),
+   description('Launches a preview to allow for bulk modifications to new or existing records related to the Event.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.preview.action.ReviewEventDetailsUserAction'),
+   active(true),
+   available_all_states(false)
+);

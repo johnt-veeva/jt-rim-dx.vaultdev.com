@@ -1,0 +1,33 @@
+RECREATE Rimobjectmapping sub_reg_site_role__v (
+   label(),
+   active(true),
+   source_object('Object.submission_site_role__v'),
+   target_object('Object.registered_site_role__v'),
+   Rimfieldmapping manufacturing_site__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_site__v'),
+      source_object('Object.submission_site_role__v'),
+      target_field('Field.manufacturing_site__v'),
+      target_object('Object.registered_site_role__v')
+   ),
+   Rimfieldmapping site_product_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_product_type__v'),
+      source_object('Object.submission_site_role__v'),
+      target_field('Field.site_product_type__v'),
+      target_object('Object.registered_site_role__v')
+   ),
+   Rimfieldmapping site_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_role__v'),
+      source_object('Object.submission_site_role__v'),
+      target_field('Field.site_role__v'),
+      target_object('Object.registered_site_role__v')
+   )
+);

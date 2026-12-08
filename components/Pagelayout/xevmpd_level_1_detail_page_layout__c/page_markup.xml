@@ -1,0 +1,26 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.xevmpd_acknowledgement__v.xevmpd_level_1__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="medicinal_product__v" />
+            <vault:field reference="product_data_submission__v" />
+            <vault:field reference="product_data_message__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="as2_message_id__v" />
+            <vault:field reference="acknowledgement_received__v" />
+            <vault:field reference="level_1_result__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+</vault:page>

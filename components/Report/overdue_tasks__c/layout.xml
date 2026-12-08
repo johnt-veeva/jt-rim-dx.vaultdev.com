@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias />
+    <vrp:sourceDocumentAlias />
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="workflow.workflow_name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="workflow.workflow_initiator__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="workflow.workflow_status__v" type="documentProperty" index="2" columnWidth="200" />
+        <vrp:column key="workflow.workflow_startDate__v" type="documentProperty" index="3" columnWidth="200" />
+        <vrp:column key="documents.name__v" type="documentProperty" index="4" columnWidth="200" />
+        <vrp:column key="task.task_assignee__v" type="documentProperty" index="5" columnWidth="155" />
+        <vrp:column key="task.task_dueDate__v" type="documentProperty" index="6" columnWidth="155" />
+        <vrp:column key="task.task_instructions__v" type="documentProperty" index="7" columnWidth="155" />
+        <vrp:column key="task.task_completionDate__v" type="documentProperty" index="8" columnWidth="155" />
+        <vrp:column key="task.task_verdict__v" type="documentProperty" index="9" columnWidth="155" />
+        <vrp:column key="task.task_document_verdict_comment__v" type="documentProperty" index="10" columnWidth="155" />
+        <vrp:column key="task.task_document_verdict_reason__v" type="documentProperty" index="11" columnWidth="155" />
+        <vrp:column key="workflow.REPORT_ACTION_COLUMN" type="documentProperty" index="12" columnWidth="155" />
+    </vrp:columns>
+</vrp:reportFormat>

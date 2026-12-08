@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate extract_alias_records_failed__v (
+   label('Extract Alias Records Failed'),
+   active(true),
+   description('Message template for unsuccessful extract of Alias Records in RIM Maintenance'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Alias Records Extract has failed.'),
+   notification('<p>Extract of Alias Records has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.aliasExtractErrors}</p>'),
+   email_body('<p>Extract of Alias Records has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.aliasExtractErrors}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

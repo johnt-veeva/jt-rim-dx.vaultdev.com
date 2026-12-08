@@ -1,0 +1,16 @@
+RECREATE Tab udi_submissions_completed__c (
+   active(false),
+   all_view_label('All UDI Submissions - Completed'),
+   enable_global_search(false),
+   filter_criteria('[{"filter":"state__v:[\"inactive_state__c\",\"failed_to_generate_state__c\",\"rejected_by_health_authority_state__c\",\"accepted_by_health_authority_state__c\",\"canceled_state__c\"]"}]'),
+   global_search_placeholder(''),
+   label('UDI Submissions - Completed'),
+   modal_create_record(false),
+   my_view_label('My UDI Submissions - Completed'),
+   object('udi_submission__v'),
+   order(5200),
+   parent(),
+   prevent_create(true),
+   recent_view_label('Recent UDI Submissions - Completed'),
+   related_object_ids('device_identifier__v')
+);

@@ -1,0 +1,40 @@
+RECREATE Vsmpicklist criticality__v (
+   label('Criticality'),
+   active(true),
+   description('Describes the priority, urgency, and compliance impact of addressing the health_authority_question__rim'),
+   synonyms(),
+   target('Picklist.criticality__v'),
+   target_label('Criticality'),
+   Vsmvalue critical__v(
+      label('Critical'),
+      active(true),
+      description('Action is necessary and of high priority and importance'),
+      synonyms(),
+      target('critical__v'),
+      target_label('Critical')
+   ),
+   Vsmvalue major__v(
+      label('Major'),
+      active(true),
+      description('Action is recommended and of medium-to-high importance'),
+      synonyms(),
+      target('major__v'),
+      target_label('Major')
+   ),
+   Vsmvalue minor__v(
+      label('Minor'),
+      active(true),
+      description('Action is not as time-sensitive and is of lower importance'),
+      synonyms(),
+      target('minor__v'),
+      target_label('Minor')
+   ),
+   Vsmvalue other_observations__v(
+      label('Other observations'),
+      active(true),
+      description('The query or question is neither time-sensitive nor planned'),
+      synonyms(),
+      target('other_observations__v'),
+      target_label('Other observations')
+   )
+);

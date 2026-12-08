@@ -1,0 +1,7 @@
+RECREATE Atomicsecurity event__rim.events_lifecycle__c.planned_state__c.atomic_security__c (
+   label('Event-Events-Planned'),
+   active(true),
+   object('Object.event__rim'),
+   object_lifecycle('Objectlifecycle.events_lifecycle__c'),
+   state('Objectlifecyclestate.planned_state__c')
+);

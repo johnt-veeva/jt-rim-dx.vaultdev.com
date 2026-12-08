@@ -1,0 +1,15 @@
+RECREATE Layoutrule device_marketing_reg_obj__c.hide_device_marketing_layout__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('type_of_application__vr.name__v != ''Marketing Device Application'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(true),
+   label('Hide Marketing Device Layout'),
+   order(100)
+);

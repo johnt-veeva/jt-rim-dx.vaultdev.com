@@ -1,0 +1,20 @@
+RECREATE Notificationtemplate global_cp_create_rollback__v (
+   label('Create Global Content Plan Rollback'),
+   active(true),
+   description('Message template for failed completion and rollback of Global Content Plan Creation or Update'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${Custom.createOrUpdate} ${Custom.globalCP} failed for ${Custom.object} ${Custom.recordName}.'),
+   notification('${Custom.createOrUpdate} ${Custom.globalCP} has failed for ${Custom.object}: ${Custom.eventLink}.
+<p>No records were created.</p>
+<p><b>Errors:</b></p>
+<blockquote>${Custom.globalCPErrorsList}</blockquote>
+<p>Please assess the errors to determine the next steps.</p>'),
+   email_body('${Custom.createOrUpdate} ${Custom.globalCP} has failed for ${Custom.object}: ${Custom.eventLink}.
+<p>No records were created.</p>
+<p><b>Errors:</b></p>
+<blockquote>${Custom.globalCPErrorsList}</blockquote>
+<p>Please assess the errors to determine the next steps.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

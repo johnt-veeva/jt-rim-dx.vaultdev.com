@@ -1,0 +1,125 @@
+RECREATE Objecttype drug_substance__v.base__v (
+   label('Base Active Substance'),
+   label_plural('Base Active Substances'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield adjuvant_use__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield allergen__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cas_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield confidentiality_indicator__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ec_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_4_code_name_actsub__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_4_display_name_actsub__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield eudamed_inn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ev_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield parent_substance__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield specified_substance_group__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_substance_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield substance_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield substance_name_long__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield us_substance_code__v(
+      source('standard'),
+      required(false)
+   )
+);

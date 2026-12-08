@@ -1,0 +1,9 @@
+RECREATE Reporttype application_prod_country_indication__v (
+   label('Application Product Country Indication'),
+   active(true),
+   description('Report type connecting Application with Product, Country and Therapeutic Indication. Users with Submissions Archive Bulk Export permission using reports of this type have the option to bulk export Submissions Archive applications.'),
+   primary_object('application__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

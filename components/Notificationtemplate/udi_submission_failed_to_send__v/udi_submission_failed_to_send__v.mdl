@@ -1,0 +1,18 @@
+RECREATE Notificationtemplate udi_submission_failed_to_send__v (
+   label('UDI Submission Sent Unsuccessfully'),
+   active(true),
+   description('Message template for communicating UDI Submissions that were not sent successfully to a Health Authority.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${Custom.udiSubmissionObjectLabel} Sent Unsuccessfully'),
+   notification('<p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p>
+<p>This ${Custom.udiSubmissionObjectLabel} was not sent successfully to the ${Custom.healthAuthorityObjectLabel}, ${Custom.healthAuthorityName}. Verify that the ${Custom.healthAuthorityName} UDI gateway profile for the ${Custom.registrationHolderFieldLabel}, ${Custom.registrationHolderName}, is configured correctly and that the ${Custom.healthAuthorityName} UDI database is available, and try to submit this ${Custom.udiSubmissionObjectLabel} again later.</p>
+<p>The lifecycle states of this ${Custom.udiSubmissionObjectLabel} as well as its data file and any associated ${Custom.registeredDeviceIdentifierObjectLabel} records have been updated, unless any warnings are indicated below.</p>
+<p>${Custom.lifecycleStateChangeWarnings}</p>'),
+   email_body('<p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p>
+<p>This ${Custom.udiSubmissionObjectLabel} was not sent successfully to the ${Custom.healthAuthorityObjectLabel}, ${Custom.healthAuthorityName}. Verify that the ${Custom.healthAuthorityName} UDI gateway profile for the ${Custom.registrationHolderFieldLabel}, ${Custom.registrationHolderName}, is configured correctly and that the ${Custom.healthAuthorityName} UDI database is available, and try to submit this ${Custom.udiSubmissionObjectLabel} again later.</p>
+<p>The lifecycle states of this ${Custom.udiSubmissionObjectLabel} as well as its data file and any associated ${Custom.registeredDeviceIdentifierObjectLabel} records have been updated, unless any warnings are indicated below.</p>
+<p>${Custom.lifecycleStateChangeWarnings}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

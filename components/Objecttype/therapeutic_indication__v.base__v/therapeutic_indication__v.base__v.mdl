@@ -1,0 +1,89 @@
+RECREATE Objecttype therapeutic_indication__v.base__v (
+   label('Base Therapeutic Indication'),
+   label_plural('Base Therapeutic Indications'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield comorbidity__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield disease_status__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_4_code_name_thin__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_4_display_name_thin__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield intended_effect__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield valid_as_of__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,286 @@
+RECREATE Messagegroup rim_saved_view_messages__v (
+   label('Saved View Message'),
+   active(true),
+   Message all_views_label__v(
+      label(),
+      active(true),
+      default_value('All Views'),
+      system_managed(true)
+   ),
+   Message clear_selection_label__v(
+      label(),
+      active(true),
+      default_value('Clear Selection'),
+      system_managed(true)
+   ),
+   Message delete_label__v(
+      label(),
+      active(true),
+      default_value('Delete'),
+      system_managed(true)
+   ),
+   Message duplicate_view_error__v(
+      label(),
+      active(true),
+      default_value('A Saved View with the name "${name}" already exists. Please choose a unique name for this view.'),
+      system_managed(true)
+   ),
+   Message my_views_label__v(
+      label(),
+      active(true),
+      default_value('My Views'),
+      system_managed(true)
+   ),
+   Message page_number_label__v(
+      label(),
+      active(true),
+      default_value('Page {0}'),
+      system_managed(true)
+   ),
+   Message page_number_of_total_label__v(
+      label(),
+      active(true),
+      default_value('{0}-{1} of {2}'),
+      system_managed(true)
+   ),
+   Message read_only_views_title__v(
+      label(),
+      active(true),
+      default_value('Read-Only Views'),
+      system_managed(true)
+   ),
+   Message rename_label__v(
+      label(),
+      active(true),
+      default_value('Rename'),
+      system_managed(true)
+   ),
+   Message rename_view_dialog_help_text__v(
+      label(),
+      active(true),
+      default_value('Update the Name, Description, and/or Icon for the current ${viewLabel} View. This will not save any viewer settings that were changed.'),
+      system_managed(true)
+   ),
+   Message rename_view_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Rename ${viewLabel} View'),
+      system_managed(true)
+   ),
+   Message save_view_action_label__v(
+      label(),
+      active(true),
+      default_value('Save View'),
+      system_managed(true)
+   ),
+   Message save_view_as_action_label__v(
+      label(),
+      active(true),
+      default_value('Save View As'),
+      system_managed(true)
+   ),
+   Message save_view_limit_reached__v(
+      label(),
+      active(true),
+      default_value('You have reached the limit for the number of views that you can create. Please delete any unused views and try again.'),
+      system_managed(true)
+   ),
+   Message save_view_limit_reached_title__v(
+      label(),
+      active(true),
+      default_value('View Creation Limit Reached'),
+      system_managed(true)
+   ),
+   Message save_view_no_longer_available__v(
+      label(),
+      active(true),
+      default_value('This view is no longer available. Please remove the view or refresh the page.'),
+      system_managed(true)
+   ),
+   Message save_view_successfully_deleted__v(
+      label(),
+      active(true),
+      default_value('Successfully deleted the view'),
+      system_managed(true)
+   ),
+   Message save_view_successfully_shared__v(
+      label(),
+      active(true),
+      default_value('Successfully shared the view'),
+      system_managed(true)
+   ),
+   Message saved_view_picklist_placeholder_label__v(
+      label(),
+      active(true),
+      default_value('Select View'),
+      system_managed(true)
+   ),
+   Message saved_view_save_success__v(
+      label(),
+      active(true),
+      default_value('Successfully saved the view'),
+      system_managed(true)
+   ),
+   Message saved_view_view_label__v(
+      label(),
+      active(true),
+      default_value('View'),
+      system_managed(true)
+   ),
+   Message saved_views_dialog_description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message saved_views_dialog_help_text__v(
+      label(),
+      active(true),
+      default_value('The custom view will include the current filters, columns, and settings.'),
+      system_managed(true)
+   ),
+   Message saved_views_dialog_icon__v(
+      label(),
+      active(true),
+      default_value('Icon'),
+      system_managed(true)
+   ),
+   Message saved_views_dialog_name_required__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message saved_views_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Save ${viewLabel} View'),
+      system_managed(true)
+   ),
+   Message saved_views_remove_view_label__v(
+      label(),
+      active(true),
+      default_value('Remove View'),
+      system_managed(true)
+   ),
+   Message saved_views_view_manager_label__v(
+      label(),
+      active(true),
+      default_value('View Manager'),
+      system_managed(true)
+   ),
+   Message share_label__v(
+      label(),
+      active(true),
+      default_value('Share'),
+      system_managed(true)
+   ),
+   Message share_view_dialog_help_text__v(
+      label(),
+      active(true),
+      default_value('Select users and groups with which to share this view.'),
+      system_managed(true)
+   ),
+   Message share_view_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Share ${viewLabel} View'),
+      system_managed(true)
+   ),
+   Message share_view_recipients_field__v(
+      label(),
+      active(true),
+      default_value('Recipients'),
+      system_managed(true)
+   ),
+   Message unable_to_save_view__v(
+      label(),
+      active(true),
+      default_value('Unable to Save View'),
+      system_managed(true)
+   ),
+   Message update_manager_dialog_title__v(
+      label(),
+      active(true),
+      default_value('${viewLabel} Views'),
+      system_managed(true)
+   ),
+   Message views_manager_created_by_label__v(
+      label(),
+      active(true),
+      default_value('Created By: {0}'),
+      system_managed(true)
+   ),
+   Message views_manager_dialog_header_label__v(
+      label(),
+      active(true),
+      default_value('{0} {1} Views'),
+      system_managed(true)
+   ),
+   Message views_manager_no_results_label__v(
+      label(),
+      active(true),
+      default_value('No Results'),
+      system_managed(true)
+   ),
+   Message views_manager_sort_date_asc_label__v(
+      label(),
+      active(true),
+      default_value('Modified Date (Oldest First)'),
+      system_managed(true)
+   ),
+   Message views_manager_sort_date_desc_label__v(
+      label(),
+      active(true),
+      default_value('Modified Date (Newest First)'),
+      system_managed(true)
+   ),
+   Message views_manager_sort_newest_label__v(
+      label(),
+      active(true),
+      default_value('Creation Date (Newest First)'),
+      system_managed(true)
+   ),
+   Message views_manager_sort_oldest_label__v(
+      label(),
+      active(true),
+      default_value('Creation Date (Oldest First)'),
+      system_managed(true)
+   ),
+   Message views_manager_sort_options_label__v(
+      label(),
+      active(true),
+      default_value('Sort Options'),
+      system_managed(true)
+   ),
+   Message views_manager_sort_owner_asc_label__v(
+      label(),
+      active(true),
+      default_value('Owner (A-Z)'),
+      system_managed(true)
+   ),
+   Message views_manager_sort_owner_desc_label__v(
+      label(),
+      active(true),
+      default_value('Owner (Z-A)'),
+      system_managed(true)
+   ),
+   Message views_manager_sort_title_asc_label__v(
+      label(),
+      active(true),
+      default_value('Title (A-Z)'),
+      system_managed(true)
+   ),
+   Message views_manager_sort_title_desc_label__v(
+      label(),
+      active(true),
+      default_value('Title (Z-A)'),
+      system_managed(true)
+   ),
+   Message views_shared_with_me_label__v(
+      label(),
+      active(true),
+      default_value('Views Shared With Me'),
+      system_managed(true)
+   )
+);

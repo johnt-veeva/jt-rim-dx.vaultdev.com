@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enableMergeCells>false</vrp:enableMergeCells>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="submission__v.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="submission__v.application__v" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="submission__v.xml_submission_id__v" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="submission__v.dossier_status__v" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="submission__v.pending_acknowledgments__v" type="documentProperty" index="4" columnWidth="178" />
+        <vrp:column key="submission__v.planned_submission_date__rim" type="documentProperty" index="5" columnWidth="170" />
+        <vrp:column key="submission__v.actual_submission_date__rim" type="documentProperty" index="6" columnWidth="161" />
+        <vrp:column key="submission__v.application_region__rim" type="documentProperty" index="7" columnWidth="155" />
+        <vrp:column key="submission__v.application_lead_market__v" type="documentProperty" index="8" columnWidth="162" />
+        <vrp:column key="submission__v___dossier_details__v.name__v" type="documentProperty" index="9" columnWidth="200" />
+        <vrp:column key="submission__v___dossier_details__v.modified_date__v" type="documentProperty" index="10" columnWidth="155" />
+        <vrp:column key="submission__v___dossier_details__v.file_count__v" type="documentProperty" index="11" columnWidth="155" />
+        <vrp:column key="submission__v___dossier_details__v.size_mb__v" type="documentProperty" index="12" columnWidth="205" />
+        <vrp:column key="submission__v___dossier_details__v.total_number_of_bookmarks__v" type="documentProperty" index="13" columnWidth="181" />
+        <vrp:column key="submission__v___dossier_details__v.total_number_of_hyperlinks__v" type="documentProperty" index="14" columnWidth="178" />
+        <vrp:column key="submission__v___dossier_details__v.gateway_correlation_id__v" type="documentProperty" index="15" columnWidth="156" />
+        <vrp:column key="submission__v___dossier_details__v.gateway_transmission_id__v" type="documentProperty" index="16" columnWidth="168" />
+    </vrp:columns>
+</vrp:reportFormat>

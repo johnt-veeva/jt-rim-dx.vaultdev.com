@@ -1,0 +1,22 @@
+RECREATE Report content_plan_items_with_1000_matched__c (
+   label('Content Plan Items with ≥1000 Matched Documents'),
+   active(true),
+   description('Content Plan Items that have 1000 or more Matched Documents. If these Matched Documents are not intended to match, please adjust the matching rules in the Content Plan Template to be more granular or remove to prevent overmatching documents.'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('MultiPass'),
+   report_type('Reporttype.cpi_with_cp_and_matched_documents__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('submission_content_plan__c',
+      'report_level_content_plan__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

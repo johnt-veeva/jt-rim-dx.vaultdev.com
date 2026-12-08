@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Eighteen-Columns" layoutVersion="V2" combinePromptsBy="referencedField">
+    <vault:chart name="sum_of_events_created__c" label="Sum of Events Created" type="number" report="Report.rimquality_connection_stats__c" description="" footer="">
+        <vault:position row="0" col="3" sizeX="12" sizeY="5" />
+        <vault:format showmetrics="false" showgroupings="false" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#427b2e" min="31.0" max="70.0" />
+            <vault:range color="#427b2e" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="connection_stats__sys___connection__sys.qual_events_auto_created__v" unitlabel="          ">
+            <vault:grouping key="connection__sys.name__v" value="AllValues" labelLanguage="en" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="sum_of_unique_crosslinks_created__c" label="Sum of Unique Crosslinks Created" type="number" report="Report.rimquality_connection_stats__c" description="" footer="">
+        <vault:position row="10" col="3" sizeX="6" sizeY="5" />
+        <vault:format showmetrics="false" showgroupings="false" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#427b2e" min="31.0" max="70.0" />
+            <vault:range color="#427b2e" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.connection_stats__sys___connection__sys" unitlabel="  ">
+            <vault:grouping key="connection__sys.name__v" value="AllValues" labelLanguage="en" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="sum_of_crosslink_versions_created__c" label="Sum of Crosslink Versions Created" type="number" report="Report.rimquality_connection_stats__c" description="" footer="">
+        <vault:position row="10" col="9" sizeX="6" sizeY="5" />
+        <vault:format showmetrics="false" showgroupings="false" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#427b2e" min="31.0" max="70.0" />
+            <vault:range color="#427b2e" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.connection_stats__sys___connection__sys" unitlabel="  ">
+            <vault:grouping key="connection__sys.name__v" value="AllValues" labelLanguage="en" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="sum_of_change_items_created__c" label="Sum of Change Items Created" type="number" report="Report.rimquality_connection_stats__c" description="" footer="">
+        <vault:position row="5" col="3" sizeX="6" sizeY="5" />
+        <vault:format showmetrics="false" showgroupings="false" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#427b2e" min="31.0" max="70.0" />
+            <vault:range color="#427b2e" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="connection_stats__sys___connection__sys.change_items_created__v" unitlabel="          ">
+            <vault:grouping key="connection__sys.name__v" value="AllValues" labelLanguage="en" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="sum_of_change_items_updated__c" label="Sum of Change Items Updated" type="number" report="Report.rimquality_connection_stats__c" description="" footer="">
+        <vault:position row="5" col="9" sizeX="6" sizeY="5" />
+        <vault:format showmetrics="false" showgroupings="false" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#427b2e" min="31.0" max="70.0" />
+            <vault:range color="#427b2e" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="connection_stats__sys___connection__sys.change_items_updated__v" unitlabel="          ">
+            <vault:grouping key="connection__sys.name__v" value="AllValues" labelLanguage="en" />
+        </vault:series>
+    </vault:chart>
+</vault:dashboard>

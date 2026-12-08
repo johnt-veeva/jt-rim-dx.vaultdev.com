@@ -1,0 +1,15 @@
+RECREATE Layoutrule drug_cp_publishing_marketing_submission__v.hide_template_constraint_field__v (
+   active(true),
+   description('This rule hides a Template Constraint Type field for regions where there is no Tempalte Constraint Type associated'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('application_lead_market__vr.name__v = ''United States'' && submission_type__rimr.name__v != ''Promotional Labeling Advertising'' || application_lead_market__vr.name__v = ''Japan'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('template_constraint_type__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Template Constraint Type'),
+   order(1000)
+);

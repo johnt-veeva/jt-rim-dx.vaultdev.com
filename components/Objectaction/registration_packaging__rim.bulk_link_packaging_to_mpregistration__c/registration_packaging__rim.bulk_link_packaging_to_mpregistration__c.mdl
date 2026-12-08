@@ -1,0 +1,8 @@
+RECREATE Objectaction registration_packaging__rim.bulk_link_packaging_to_mpregistration__c (
+   label('Bulk Link Packaging to MP-Registration'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.idmp.GenerateRelatedSourceRecords.recordactions.LinkPackagingToMpRegBulkRecordAction'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,15 @@
+RECREATE Layoutrule vault_to_vault_detail_page_layout__c.hide_quality_rim_stats__c (
+   active(true),
+   description('Hides any Connection Stats specific to Quality-RIM Connection'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('api_name__sys != ''qms_rim_connection__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('connection_stats_quality_rim__c'),
+   hide_layout(false),
+   label('Hide Quality-RIM Connection Stats'),
+   order(200)
+);

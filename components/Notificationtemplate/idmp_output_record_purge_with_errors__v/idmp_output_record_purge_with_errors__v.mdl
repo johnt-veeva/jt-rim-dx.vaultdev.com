@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate idmp_output_record_purge_with_errors__v (
+   label('IDMP Output Record Purge With Errors'),
+   active(true),
+   description('Message template for communicating errors encountered during the IDMP Output Record Purge job'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${Custom.actionLabel} Results'),
+   notification('${Custom.resultsSummary}<ul><li><a href="${Custom.resultFileUrl}">Error Detail File</a></li></ul>'),
+   email_body('${Custom.resultsSummary}<ul><li><a href="${Custom.resultFileUrl}">Error Detail File</a></li></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

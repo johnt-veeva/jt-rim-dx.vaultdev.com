@@ -1,0 +1,16 @@
+RECREATE Picklist target_search_type__v (
+   label('Target Search Type'),
+   active(true),
+   Picklistentry published_document_filename__v(
+      value('Published Document Filename'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry published_document_title__v(
+      value('Published Document Title'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

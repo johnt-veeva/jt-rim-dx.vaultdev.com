@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:rules>
+        <vwf:rule key="nt-0-1729877321436">
+            <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+                <expression operator="field" type="string">
+                    <value>Object.edl_item__v.xml_node_type__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>reference_leaf__v</value>
+                </expression>
+            </expression>
+            <actions>
+                <action type="platform.all.updateRecordAction">
+                    <targetField>Object.edl_item__v.xml_node_type__v</targetField>
+                    <expression>"leaf__v"</expression>
+                    <updateType>formula_builder</updateType>
+                </action>
+                <action type="platform.all.updateRecordAction">
+                    <targetField>Object.edl_item__v.xml_xlinkhref__v</targetField>
+                    <expression>Concat(source_edl_template_for_item__vr.folder_path__v, &#xD;
+If(&#xD;
+Right(source_edl_template_for_item__vr.folder_path__v, 1) = "/", "", "/"&#xD;
+),&#xD;
+source_edl_item_template__vr.filename__v)</expression>
+                    <updateType>formula_builder</updateType>
+                </action>
+            </actions>
+        </vwf:rule>
+    </vwf:rules>
+</vwf:stepdetails>

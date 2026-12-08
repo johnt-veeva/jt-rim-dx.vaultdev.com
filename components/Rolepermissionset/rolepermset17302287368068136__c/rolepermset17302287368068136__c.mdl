@@ -1,0 +1,6 @@
+RECREATE Rolepermissionset rolepermset17302287368068136__c (
+   label('UDI Submissions - Contributor'),
+   active(true),
+   application_role('udi_submissions_contributor__c'),
+   permission_sets('Permissionset.udi_contributor__c')
+);

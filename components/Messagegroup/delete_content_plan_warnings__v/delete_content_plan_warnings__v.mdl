@@ -1,0 +1,10 @@
+RECREATE Messagegroup delete_content_plan_warnings__v (
+   label('Delete Content Plan Warning'),
+   active(true),
+   Message disable_continuous_publishing__v(
+      label(),
+      active(true),
+      default_value('Please set ${enable_continuous_publishing_field_label} to No on the ${submission_object_label}, then try again.'),
+      system_managed(true)
+   )
+);

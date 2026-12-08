@@ -1,0 +1,73 @@
+RECREATE Objecttype product_detail_active_substance__rim.formula_ingredient__v (
+   label('Formula Ingredient'),
+   label_plural('Formula Ingredients'),
+   active(false),
+   description(),
+   additional_type_validations('concentration_strength_upper_range__v'),
+   default_type(false),
+   summary_fields(),
+   Typefield active_substance__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield colorant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_upper_range_value__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield function__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_detail__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_pack_shelf_life__c (
+   label('eAF - Pack - Shelf Life'),
+   active(false),
+   description('Registered Shelf Life or Condition with Shelf Life or Condition (Parent)'),
+   primary_object('registered_shelf_life_and_storage__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

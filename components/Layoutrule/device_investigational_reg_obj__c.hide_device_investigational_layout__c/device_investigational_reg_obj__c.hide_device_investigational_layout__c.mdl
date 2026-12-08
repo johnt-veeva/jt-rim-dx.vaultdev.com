@@ -1,0 +1,15 @@
+RECREATE Layoutrule device_investigational_reg_obj__c.hide_device_investigational_layout__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('applicable_product_type__v != ''medical_device__v'' || type_of_application__vr.name__v != ''Investigational Device Application'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(true),
+   label('Hide Investigational Device Layout'),
+   order(100)
+);

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule formulaConditionType="true">
+    <expression>country_decision_detail_count__v &gt; 1 &amp;
+        &amp; application_procedure_type__vr.vault_rim_uuid__v != '7aa0df44-87b9-4309-91a5-20185cdd2415' &amp;
+        &amp; application_procedure_type__vr.vault_rim_uuid__v != '7b178f59-470e-4b76-b2cb-f06e895e6d97' &amp;
+        &amp; application_procedure_type__vr.vault_rim_uuid__v != 'f27a10d6-710e-44a9-9098-84b11e5358cd' &amp;
+        &amp; application_procedure_type__vr.vault_rim_uuid__v != 'cb496ceb-a8f1-49ed-930e-4c32bc740c51'</expression>
+    <actions>
+        <action type="objectLifecycleEntryCriteria.all.validateRelatedRecordEntryCrit">
+            <expression operator="function" qualifier="platform.all.validateRelatedRecord">
+                <expression operator="method" qualifier="platform.all.validateRelatedRecord" type="string">
+                    <value>NONE_INCLUDES</value>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP1</value>
+                    <expression operator="argument" type="string">
+                        <value>Object.country_decision_detail__v.regulatory_objective__v</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP2</value>
+                    <expression operator="argument" type="string">
+                        <value>Objectlifecycle.country_decision_details_lifecycle__c.on_hold_with_health_authority_state__c</value>
+                    </expression>
+                    <expression operator="argument" type="string">
+                        <value>Objectlifecycle.country_decision_details_lifecycle__c.planned_state__c</value>
+                    </expression>
+                    <expression operator="argument" type="string">
+                        <value>Objectlifecycle.country_decision_details_lifecycle__c.on_hold_with_mah_state__c</value>
+                    </expression>
+                    <expression operator="argument" type="string">
+                        <value>Objectlifecycle.country_decision_details_lifecycle__c.in_progress_state__c</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP3</value>
+                    <expression operator="argument" type="string">
+                        <value>INBOUND</value>
+                    </expression>
+                </expression>
+            </expression>
+        </action>
+    </actions>
+</rule>

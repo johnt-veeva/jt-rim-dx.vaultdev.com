@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate submission_ingredients_task_errors__v (
+   label('Generate Submission Ingredients Error'),
+   active(true),
+   description('Generate Submission Ingredients job has completed with errors'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Generate Submission Ingredients Job has encountered an error'),
+   notification('<p>There were errors while generating and/or saving ${Custom.SubmissionIngredientPluralLabel} for ${Custom.SubmissionLabel} <a href="${uiBaseExtUrl}/${Custom.submissionUrl}">${Custom.submissionName}</a>.</p><p><b>Note</b>, if one or more ${Custom.SubmissionIngredientPluralLabel} for a ${Custom.ProductVariantLabel} result in error, then no ${Custom.SubmissionIngredientPluralLabel} are saved for that ${Custom.ProductVariantLabel}.</p> <a href="${uiBaseExtUrl}/${Custom.errorFileUrl}">Download the CSV file of ${Custom.ProductVariantsPluralLabel} that resulted in error</a>. Please contact your Vault Administrator.'),
+   email_body('<p>There were errors while generating and/or saving ${Custom.SubmissionIngredientPluralLabel} for ${Custom.SubmissionLabel} <a href="${uiBaseExtUrl}/${Custom.submissionUrl}">${Custom.submissionName}</a>.</p><p><b>Note</b>, if one or more ${Custom.SubmissionIngredientPluralLabel} for a ${Custom.ProductVariantLabel} result in error, then no ${Custom.SubmissionIngredientPluralLabel} are saved for that ${Custom.ProductVariantLabel}.</p> <a href="${uiBaseExtUrl}/${Custom.errorFileUrl}">Download the CSV file of ${Custom.ProductVariantsPluralLabel} that resulted in error</a>. Please contact your Vault Administrator.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

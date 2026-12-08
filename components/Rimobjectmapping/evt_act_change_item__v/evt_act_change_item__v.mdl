@@ -1,0 +1,24 @@
+RECREATE Rimobjectmapping evt_act_change_item__v (
+   label(),
+   active(true),
+   source_object('Object.event_change_item__v'),
+   target_object('Object.activity_change_item__v'),
+   Rimfieldmapping change_item__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.change_item__v'),
+      source_object('Object.event_change_item__v'),
+      target_field('Field.change_item__v'),
+      target_object('Object.activity_change_item__v')
+   ),
+   Rimfieldmapping related_change_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.related_change_type__v'),
+      source_object('Object.event_change_item__v'),
+      target_field('Field.related_change_type__v'),
+      target_object('Object.activity_change_item__v')
+   )
+);

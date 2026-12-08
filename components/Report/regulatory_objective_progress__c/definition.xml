@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.application__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.initial_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.procedure_tracking_number__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.product_family__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.global_regulatory_objective_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___regulatory_objective__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.submission_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.submission_subtype__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.procedure_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.object_type__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group>
+        <vrp:groupItem index="0" name="regulatory_objective__rim.product_family__v" groupBySortOn="regulatory_objective__rim.product_family__v" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="regulatory_objective__rim.state__v" groupBySortOn="regulatory_objective__rim.state__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="regulatory_objective__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

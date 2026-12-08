@@ -1,0 +1,8 @@
+RECREATE Rimdoctypeconfig response_to_request_for_information_rfi__c (
+   label('Response to Request for Information (RFI)'),
+   active(true),
+   document_type('Doctype.regulatory__c.response_to_questions_rtq_and_requests__c.response_to_request_for_information_rfi__c'),
+   enable_commitment_extraction(false),
+   enable_haq_panel(false),
+   response_document_type(true)
+);

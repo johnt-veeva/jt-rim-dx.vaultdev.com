@@ -1,0 +1,100 @@
+RECREATE Messagegroup idmp_output_record_purge_messages__v (
+   label('IDMP Output Record Purge Message'),
+   active(true),
+   Message count__v(
+      label(),
+      active(true),
+      default_value('Count'),
+      system_managed(true)
+   ),
+   Message error_messages__v(
+      label(),
+      active(true),
+      default_value('Error Messages'),
+      system_managed(true)
+   ),
+   Message error_subtype__v(
+      label(),
+      active(true),
+      default_value('Error Subtype'),
+      system_managed(true)
+   ),
+   Message error_type__v(
+      label(),
+      active(true),
+      default_value('Error Type'),
+      system_managed(true)
+   ),
+   Message failure_status__v(
+      label(),
+      active(true),
+      default_value('Failure'),
+      system_managed(true)
+   ),
+   Message failure_summary__v(
+      label(),
+      active(true),
+      default_value('IDMP output record purge completed with errors'),
+      system_managed(true)
+   ),
+   Message idmp_pds_locked__v(
+      label(),
+      active(true),
+      default_value('Unable to purge records. This ${object_name} is currently being used by another job.'),
+      system_managed(true)
+   ),
+   Message job_messages__v(
+      label(),
+      active(true),
+      default_value('Job Messages'),
+      system_managed(true)
+   ),
+   Message object_name__v(
+      label(),
+      active(true),
+      default_value('Object Name'),
+      system_managed(true)
+   ),
+   Message output_record_purge_title__v(
+      label(),
+      active(true),
+      default_value('IDMP Output Record Purge'),
+      system_managed(true)
+   ),
+   Message pds_id__v(
+      label(),
+      active(true),
+      default_value('PDS ID'),
+      system_managed(true)
+   ),
+   Message status__v(
+      label(),
+      active(true),
+      default_value('Status'),
+      system_managed(true)
+   ),
+   Message success_status__v(
+      label(),
+      active(true),
+      default_value('Success'),
+      system_managed(true)
+   ),
+   Message success_summary__v(
+      label(),
+      active(true),
+      default_value('IDMP output record purge completed without error'),
+      system_managed(true)
+   ),
+   Message total_records_deleted__v(
+      label(),
+      active(true),
+      default_value('Total Records Deleted'),
+      system_managed(true)
+   ),
+   Message total_records_failed__v(
+      label(),
+      active(true),
+      default_value('Total Records Failed'),
+      system_managed(true)
+   )
+);

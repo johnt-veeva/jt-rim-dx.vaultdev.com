@@ -1,0 +1,8 @@
+RECREATE Pagelayout sub_pc_physical_characteristic_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Physical Characteristic Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,8 @@
+RECREATE Objectvalidation registration__rim.renewal_date__c (
+   label('Renewal Date'),
+   active(true),
+   expression('if(isNull(eu_renewal_date__rim), true, dateDiff(dateAdd(today("user"), days(1)), eu_renewal_date__rim) >= 0 && dateDiff(registration_start_date__rim, eu_renewal_date__rim) <= 0)'),
+   description(),
+   error_message('Renewal Date must be today or in the past and after Registration Start Date'),
+   error_location('eu_renewal_date__rim')
+);

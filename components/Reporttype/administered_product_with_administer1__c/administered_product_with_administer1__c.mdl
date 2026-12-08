@@ -1,0 +1,9 @@
+RECREATE Reporttype administered_product_with_administer1__c (
+   label('eAF - AP with AP Inactive Ingredient - Multi-pass'),
+   active(false),
+   description('Administered Product with Administered Product Inactive Ingredient (Child)'),
+   primary_object('administered_product__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

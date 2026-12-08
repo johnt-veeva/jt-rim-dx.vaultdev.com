@@ -1,0 +1,8 @@
+RECREATE Pagelayout product_type_jurisdiction_detail_page_la__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Product Type Jurisdiction Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

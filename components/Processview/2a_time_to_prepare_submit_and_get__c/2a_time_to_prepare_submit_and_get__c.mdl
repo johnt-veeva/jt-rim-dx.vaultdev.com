@@ -1,0 +1,55 @@
+RECREATE Processview 2a_time_to_prepare_submit_and_get__c (
+   label('2.a. Time to prepare, submit and get HA approval'),
+   description('Measures lead time from submission planning to HA approval for high-level regulatory objectives. Use this view to evaluate the overall performance (preparation, initial submission, and subsequent HA interactions) across the product portfolio and markets.'),
+   process('Objectlifecycle.regulatory_objective_lifecycle__rim'),
+   subprocess(),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   settings(@settings.xml),
+   Chart cycle_time_trend__sys(
+      label('Cycle Time Trend'),
+      type('line'),
+      metrics('Processmetric.cycle_time_average__sys,Processmetric.cycle_time_median__sys,Processmetric.cycle_time_1st_quartile__sys,Processmetric.cycle_time_3rd_quartile__sys'),
+      grouping_field('pm_entered_end_date__sys'),
+      sort('asc'),
+      sort_field('grouping.pm_entered_end_date__sys'),
+      order(1)
+   ),
+   Chart cycle_time_distribution__sys(
+      label('Cycle Time Distribution'),
+      type('distribution'),
+      metrics('Processmetric.cycle_time_average__sys,Processmetric.cycle_time_median__sys,Processmetric.cycle_time_1st_quartile__sys,Processmetric.cycle_time_3rd_quartile__sys'),
+      grouping_field('pm_cycle_time__sys'),
+      sort('asc'),
+      sort_field('grouping.pm_cycle_time__sys'),
+      order(2)
+   ),
+   Chart cycle_time_distribution_by_type_of_appli__c(
+      label('Cycle time distribution by Type of Application'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('type_of_application__v'),
+      sort('asc'),
+      sort_field('grouping.type_of_application__v'),
+      order(3)
+   ),
+   Chart cycle_time_distribution_by_application_l__c(
+      label('Cycle time distribution by Application Lead Market'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('application_lead_market__v'),
+      sort('asc'),
+      sort_field('grouping.application_lead_market__v'),
+      order(4)
+   ),
+   Chart cycle_time_distribution_by_product_famil__c(
+      label('Cycle time distribution by Product Family'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('product_family__v'),
+      sort('asc'),
+      sort_field('grouping.product_family__v'),
+      order(5)
+   )
+);

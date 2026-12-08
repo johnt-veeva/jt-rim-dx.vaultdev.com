@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="task">
+        <vwf:label>Complete authoring for documents</vwf:label>
+        <vwf:hideHomePageLink>false</vwf:hideHomePageLink>
+        <vwf:controls>
+            <vwf:control name="completion_of_this_task_indicates_that_y__c" label="Completion of this task indicates that you are finished authoring the documents in the workflow." type="instructions">
+                <vwf:instructions>Completion of this task indicates that you are finished authoring the documents in the workflow.</vwf:instructions>
+            </vwf:control>
+            <vwf:control name="due_date__c" label="label" type="date">
+                <vwf:datefield type="date" />
+                <vwf:offset>
+                    <vwf:amount>0</vwf:amount>
+                    <vwf:unit>days</vwf:unit>
+                </vwf:offset>
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+    <vwf:assignment participant="authors__c" excludeowner="false" />
+    <vwf:assignmentType type="every" />
+    <vwf:updateSharingSettingsRules>
+        <vwf:rule event="taskAssignment" operator="add">
+            <vwf:roles>
+                <vwf:role>Doclifecyclerole.author__c</vwf:role>
+            </vwf:roles>
+        </vwf:rule>
+        <vwf:rule event="taskCancellation" operator="remove">
+            <vwf:roles>
+                <vwf:role>Doclifecyclerole.author__c</vwf:role>
+            </vwf:roles>
+        </vwf:rule>
+        <vwf:rule event="taskCompletion" operator="remove">
+            <vwf:roles>
+                <vwf:role>Doclifecyclerole.author__c</vwf:role>
+            </vwf:roles>
+        </vwf:rule>
+        <vwf:rule event="taskReassignmentFrom" operator="remove">
+            <vwf:roles>
+                <vwf:role>Doclifecyclerole.author__c</vwf:role>
+            </vwf:roles>
+        </vwf:rule>
+    </vwf:updateSharingSettingsRules>
+    <vwf:notifications>
+        <vwf:notification template="Notificationtemplate.mdwauthoringtask__c" />
+    </vwf:notifications>
+    <vwf:reminders />
+    <vwf:completeWithoutViewing value="false" />
+    <vwf:taskRequirement requirement="required" />
+    <vwf:enablePromptExclusionStateTypes value="false" />
+    <vwf:enablePromptInclusionDocTypes value="false" />
+</vwf:stepdetails>

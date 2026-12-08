@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_activity__c (
+   label('Registration with Activity'),
+   active(true),
+   description('Registration with Activity'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

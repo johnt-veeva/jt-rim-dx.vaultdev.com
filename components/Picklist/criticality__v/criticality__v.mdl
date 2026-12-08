@@ -1,0 +1,26 @@
+RECREATE Picklist criticality__v (
+   label('Criticality'),
+   active(true),
+   Picklistentry critical__v(
+      value('Critical'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry major__v(
+      value('Major'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry minor__v(
+      value('Minor'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry other_observations__v(
+      value('Other observations'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,225 @@
+RECREATE Vsmpicklist question_topic__v (
+   label('Question Topic'),
+   active(true),
+   description('Defines question topic values used by health_authority_question__rim.question_topic__v, including Acceptance Criteria, Admin / Procedural / Other, BSE / TSE, and Clinical Pharmacology, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.question_topic__v'),
+   target_label('Question Topic'),
+   Vsmvalue acceptance_criteria__v(
+      label('Acceptance Criteria'),
+      active(true),
+      description('Questions regarding predefined, justified numerical limits, ranges, or standards for tests that drug substances, products, or materials must meet to be considered acceptable for their intended use. These are typically Quality-related questions.'),
+      synonyms('method validation',
+         'testing criteria',
+         'acceptable standards'),
+      target('acceptance_criteria__v'),
+      target_label('Acceptance Criteria')
+   ),
+   Vsmvalue admin_procedural_other__v(
+      label('Admin / Procedural / Other'),
+      active(true),
+      description('Question(s) regarding administrative or procedural information related to a submission or application, or questions that do not fit neatly into any other categories. These are normally Regulatory-related questions.'),
+      synonyms('miscellaneous',
+         'administrative',
+         'procedural'),
+      target('admin_procedural_other__v'),
+      target_label('Admin / Procedural / Other')
+   ),
+   Vsmvalue bse_tse__v(
+      label('BSE / TSE'),
+      active(true),
+      description('Question(s) regarding risk of BSE/TSE associated with a drug product derived from animals. These are usually Quality-related questions.'),
+      synonyms('Bovine/Transmissible Spongiform Encephalopathy',
+         'BSE/TSE risk assessment'),
+      target('bse_tse__v'),
+      target_label('BSE / TSE')
+   ),
+   Vsmvalue clinical_pharmacology__v(
+      label('Clinical Pharmacology'),
+      active(true),
+      description('Questions regarding how the human body reacts to and processes a given drug product. These are Clinical questions related to pharmacokinetics and pharmacodynamics.'),
+      synonyms('PK/PD',
+         'pharmacokinetics',
+         'pharmacodynamics',
+         'human pk/pd',
+         'pop pk',
+         'population pk'),
+      target('clinical_pharmacology__v'),
+      target_label('Clinical Pharmacology')
+   ),
+   Vsmvalue comparability__v(
+      label('Comparability'),
+      active(true),
+      description('Questions regarding data about comparative data between a reference product, and a generic or biosimilar product. This data comes from a variety of sources, but primarily Quality, and is relevant specifically for generic drugs and biosmiilars.'),
+      synonyms('biosimilar',
+         'biocomparability',
+         'drug comparison'),
+      target('comparability__v'),
+      target_label('Comparability')
+   ),
+   Vsmvalue compatibility__v(
+      label('Compatibility'),
+      active(true),
+      description('Questions regarding the relationship and potential risks associated with drug-drug interactions or drug-excipient interactions. These questions can cover multiple disciplines, including Quality, Nonclinical, and Clinical.'),
+      synonyms('drug-drug compatibility',
+         'API-inactive ingredient compatibility',
+         'Drug-Excipient Compatibility'),
+      target('compatibility__v'),
+      target_label('Compatibility')
+   ),
+   Vsmvalue container_closure_integrity__v(
+      label('Container Closure Integrity'),
+      active(true),
+      description('Questions regarding the measures taken to ensure integrity of container closures (including tamper-proof seals and wrappings, etc.). These questions are managed by Quality.'),
+      synonyms('seal integrity',
+         'container closure',
+         'cap closure'),
+      target('container_closure_integrity__v'),
+      target_label('Container Closure Integrity')
+   ),
+   Vsmvalue crfs__v(
+      label('CRFs'),
+      active(true),
+      description('Question regarding case report forms from a clinical trial. Case report forms follow a patient\''s entire clinical trial experience and capture any assessments and adverse events that a patient has encountered while on trial. These questions are Clinical in nature.'),
+      synonyms('case report forms',
+         'case books'),
+      target('crfs__v'),
+      target_label('CRFs')
+   ),
+   Vsmvalue dose_escalation_expansion__v(
+      label('Dose Escalation / Expansion'),
+      active(true),
+      description('Questions regarding the timing and considerations for dose escalation in a clinical trial. These questions are typically managed by the Clinical team.'),
+      synonyms('titration',
+         'dose finding'),
+      target('dose_escalation_expansion__v'),
+      target_label('Dose Escalation / Expansion')
+   ),
+   Vsmvalue dose_schedule_treatment_duration__v(
+      label('Dose / Schedule / Treatment Duration'),
+      active(true),
+      description('Questions regarding the dosing or treatment schedule for a clinical or nonclinical study. Depending on the type of study, these may be addressed by Clinical or Nonclinical subject matter experts.'),
+      synonyms('treatment schedule',
+         'dosing schedule',
+         'titration schedule'),
+      target('dose_schedule_treatment_duration__v'),
+      target_label('Dose / Schedule / Treatment Duration')
+   ),
+   Vsmvalue drug_product__v(
+      label('Drug Product'),
+      active(true),
+      description('Questions regarding the makeup and manufacturing of the drug product. These questions are managed by Quality.'),
+      synonyms('product',
+         'drug'),
+      target('drug_product__v'),
+      target_label('Drug Product')
+   ),
+   Vsmvalue drug_substance__v(
+      label('Drug Substance'),
+      active(true),
+      description('Questions regarding the makeup and manufacturing of the active drug substance.These questions are typically managed by Quality.'),
+      synonyms('substance',
+         'active pharmaceutical ingredient',
+         'active substance',
+         'active moiety',
+         'API'),
+      target('drug_substance__v'),
+      target_label('Drug Substance')
+   ),
+   Vsmvalue efficacy__v(
+      label('Efficacy'),
+      active(true),
+      description('Questions regarding the measures and data supporting a product\''s ability to address a given indication. This often relates to clinical trials testing the effectiveness of a drug in a specific indication, and the questions are usually managed by Clinical.'),
+      synonyms('effectiveness',
+         'benefit',
+         'drug effect'),
+      target('efficacy__v'),
+      target_label('Efficacy')
+   ),
+   Vsmvalue eligibility_criteria__v(
+      label('Eligibility Criteria'),
+      active(true),
+      description('Questions regarding the suitability of eligibility criteria for a clinical trial. This can include questions regarding the appropriateness and inclusiveness of eligibility criteria which may impact the results of a given study. These questions are typically managed by the Clinical team.'),
+      synonyms('entry criteria'),
+      target('eligibility_criteria__v'),
+      target_label('Eligibility Criteria')
+   ),
+   Vsmvalue end_of_study_continuation_of_therapy__v(
+      label('End of study / Continuation of therapy'),
+      active(true),
+      description('Questions regarding end of treatment assessments in a clinical study and how patients can continue receiving treatment post-trial if required.These questions are typically managed by the Clinical team.'),
+      synonyms('EOS',
+         'End of Trial',
+         'EOT',
+         'expanded access'),
+      target('end_of_study_continuation_of_therapy__v'),
+      target_label('End of study / Continuation of therapy')
+   ),
+   Vsmvalue exclusivity_patents__v(
+      label('Exclusivity / Patents'),
+      active(true),
+      description('Questions regarding patents for an existing active pharmaceutical ingredient, drug product, manufacturing process or trade name. These can also refer to an extension of exclusivity, loss of exclusivity, or paragraph IV challenge to a patented product. These questions are typically managed by the Regulatory and Legal teams.'),
+      synonyms('exclusivity',
+         'loss of exclusivity',
+         'patents',
+         'paragraph IV'),
+      target('exclusivity_patents__v'),
+      target_label('Exclusivity / Patents')
+   ),
+   Vsmvalue expiry__v(
+      label('Expiry'),
+      active(true),
+      description('Questions regarding the expiry / lack of renewal of a registration in a specific market. These questions are typically managed by the Regulatory team.'),
+      synonyms('registration expiry',
+         'marketing expiry',
+         'lack of renewal',
+         'license expiry',
+         'expired',
+         'license expiration'),
+      target('expiry__v'),
+      target_label('Expiry')
+   ),
+   Vsmvalue genotoxicity__v(
+      label('Genotoxicity'),
+      active(true),
+      description('Questions regarding nonclinical studies related to genotoxicity, and general questions about the genotoxicity of a drug product. These questions are managed by the Nonclinical subject matter experts.'),
+      synonyms('carcinogenicity',
+         'dna toxicity',
+         'genotoxicity study',
+         'genotoxicity data',
+         'genotox',
+         'genetic toxicity'),
+      target('genotoxicity__v'),
+      target_label('Genotoxicity')
+   ),
+   Vsmvalue icf__v(
+      label('ICF'),
+      active(true),
+      description('Questions regarding the informed consent form for a clinical trial. These questions are typically managed by the Clinical team.'),
+      synonyms('informed consent form',
+         'informed consent',
+         'consent form'),
+      target('icf__v'),
+      target_label('ICF')
+   ),
+   Vsmvalue in_process_analytical_methods__v(
+      label('In Process Analytical Methods'),
+      active(true),
+      description('Questions regarding the assessment and testing / validation of manufacturing process while a product is undergoing that process. These are typically addressed by the Quality team/ Manufacturer.'),
+      synonyms('in-process analytical procedures',
+         'manufacturing analytical methods',
+         'In-Process Control (IPC) Testing',
+         'In-Process Monitoring'),
+      target('in_process_analytical_methods__v'),
+      target_label('In Process Analytical Methods')
+   ),
+   Vsmvalue in_process_controls__v(
+      label('In Process Controls'),
+      active(true),
+      description('Questions regarding the procedures and processes in place to ensure consistent and safe manufacture of a product. These are typically addressed by the Quality team with input from the manufacturer.'),
+      synonyms('manufacturing process',
+         'manufacturing procedures'),
+      target('in_process_controls__v'),
+      target_label('In Process Controls')
+   )
+);

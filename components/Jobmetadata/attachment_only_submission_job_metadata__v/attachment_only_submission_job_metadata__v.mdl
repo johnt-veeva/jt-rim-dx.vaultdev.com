@@ -1,0 +1,12 @@
+RECREATE Jobmetadata attachment_only_submission_job_metadata__v (
+   label('Attachment Only Submission Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Prepares and sends an Attachment Only Submission'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.attachmentonlysubmission.job.AttachmentOnlySubmissionJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

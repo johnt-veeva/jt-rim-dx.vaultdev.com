@@ -1,0 +1,16 @@
+RECREATE Picklist restriction_source__v (
+   label('Restriction Source'),
+   active(true),
+   Picklistentry internal__v(
+      value('Internal'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry regulatory_agency__v(
+      value('Regulatory Agency'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_regulatory_text_device_indica__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Indications for Use Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

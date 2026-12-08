@@ -1,0 +1,112 @@
+RECREATE Messagegroup assess_local_activities_messages__v (
+   label('Assess Local Activities Message'),
+   active(true),
+   Message assess_local_activities__v(
+      label(),
+      active(true),
+      default_value('Assess Local Activities'),
+      system_managed(true)
+   ),
+   Message confirm_filters_and_apply__v(
+      label(),
+      active(true),
+      default_value('Confirm filters and click Apply to show records.'),
+      system_managed(true)
+   ),
+   Message fastfill_limit_exceeded_hover_text__v(
+      label(),
+      active(true),
+      default_value('The number of records exceeds the maximum ${count} allowed records. Deselect records and try again.'),
+      system_managed(true)
+   ),
+   Message fastfill_placeholder__v(
+      label(),
+      active(true),
+      default_value('Fastfill ${fieldName}'),
+      system_managed(true)
+   ),
+   Message hidden_columns_filter_warning__v(
+      label(),
+      active(true),
+      default_value('The following column filters are not available and have been removed: ${removedFilters}'),
+      system_managed(true)
+   ),
+   Message invalid_field_value_warning__v(
+      label(),
+      active(true),
+      default_value('Invalid'),
+      system_managed(true)
+   ),
+   Message lifecycle_state_transition_error__v(
+      label(),
+      active(true),
+      default_value('Could not update field ${fieldLabel}. This error may occur due to an Entry Action requirement, a Record Trigger, or a missing required field.'),
+      system_managed(true)
+   ),
+   Message max_row_limit_error__v(
+      label(),
+      active(true),
+      default_value('Too many results found. Only ${maxRowNumber} rows are supported. Use filters to narrow down results.'),
+      system_managed(true)
+   ),
+   Message missing_field_value_warning__v(
+      label(),
+      active(true),
+      default_value('Missing'),
+      system_managed(true)
+   ),
+   Message needs_attention__v(
+      label(),
+      active(true),
+      default_value('Needs Attention'),
+      system_managed(true)
+   ),
+   Message no_matching_options__v(
+      label(),
+      active(true),
+      default_value('No matching options'),
+      system_managed(true)
+   ),
+   Message save_job_launch_error__v(
+      label(),
+      active(true),
+      default_value('Your previous changes for this ${objectLabel} are already being saved. Please wait and try again shortly.'),
+      system_managed(true)
+   ),
+   Message unexpected_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred. ${wizardTitle} could not be loaded.'),
+      system_managed(true)
+   ),
+   Message unsaved_grid_changes_warning__v(
+      label(),
+      active(true),
+      default_value('You have unsaved Grid changes. Would you like to save before proceeding?'),
+      system_managed(true)
+   ),
+   Message unsaved_view_and_grid_changes_warning__v(
+      label(),
+      active(true),
+      default_value('You have unsaved Grid and View changes. Would you like to save before proceeding?'),
+      system_managed(true)
+   ),
+   Message unsaved_view_changes_warning__v(
+      label(),
+      active(true),
+      default_value('You have unsaved View changes. Would you like to save before proceeding?'),
+      system_managed(true)
+   ),
+   Message view_permission_error__v(
+      label(),
+      active(true),
+      default_value('You do not have the necessary permissions to view by ${viewKey}.'),
+      system_managed(true)
+   ),
+   Message wizard_not_available__v(
+      label(),
+      active(true),
+      default_value('${wizardTitle} Not Available'),
+      system_managed(true)
+   )
+);

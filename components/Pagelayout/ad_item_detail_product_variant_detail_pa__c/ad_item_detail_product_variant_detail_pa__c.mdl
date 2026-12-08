@@ -1,0 +1,8 @@
+RECREATE Pagelayout ad_item_detail_product_variant_detail_pa__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('AD Item Detail Product Variant Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

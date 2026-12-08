@@ -1,0 +1,21 @@
+RECREATE Picklist marketing_status__rim (
+   label('Marketing Status'),
+   active(true),
+   Picklistentry marketed__rim(
+      value('Marketed'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry not_marketed__rim(
+      value('Not Marketed'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry withdrawn__rim(
+      value('Withdrawn'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

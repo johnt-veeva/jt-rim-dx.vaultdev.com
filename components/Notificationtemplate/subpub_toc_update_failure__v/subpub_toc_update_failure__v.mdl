@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate subpub_toc_update_failure__v (
+   label('Table of Contents Update Errors'),
+   active(true),
+   description('A notification used to inform users that their Table of Contents are incorrectly configured and could not be generated'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Update Table of Contents Failed'),
+   notification('<p>The following Table of Contents could not be automatically updated by the system:<ul>${failureMessage}</ul></p><p>Please ensure they have been generated recently and try again.</p>'),
+   email_body('<p>The following Table of Contents could not be automatically updated by the system:<ul>${failureMessage}</ul></p><p>Please ensure they have been generated recently and try again.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,310 @@
+RECREATE Messagegroup fhir_message_generation_messages__v (
+   label('FHIR Message Generation Message'),
+   active(true),
+   Message bulk_export_fhir_messages__v(
+      label(),
+      active(true),
+      default_value('Bulk Export FHIR Messages'),
+      system_managed(true)
+   ),
+   Message bulk_generate_fhir_messages__v(
+      label(),
+      active(true),
+      default_value('Bulk Generate FHIR Messages'),
+      system_managed(true)
+   ),
+   Message bulk_generate_unexpected_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred. The IDMP FHIR Message could not be generated.'),
+      system_managed(true)
+   ),
+   Message bulk_submit_fhir_messages__v(
+      label(),
+      active(true),
+      default_value('Bulk Submit FHIR Messages'),
+      system_managed(true)
+   ),
+   Message bulk_submit_unexpected_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred. The IDMP FHIR Message could not be submitted.'),
+      system_managed(true)
+   ),
+   Message confirmation__v(
+      label(),
+      active(true),
+      default_value('Confirmation'),
+      system_managed(true)
+   ),
+   Message confirmation_export_description_plural__v(
+      label(),
+      active(true),
+      default_value('This action will attempt to export FHIR XML messages for the ${0} selected Medicinal Products. You can access your download links from your notifications or your email.'),
+      system_managed(true)
+   ),
+   Message confirmation_export_description_singular__v(
+      label(),
+      active(true),
+      default_value('This action will attempt to export FHIR XML messages for the 1 selected Medicinal Product. You can access your download links from your notifications or your email.'),
+      system_managed(true)
+   ),
+   Message confirmation_step_description_plural__v(
+      label(),
+      active(true),
+      default_value('This action will attempt to generate FHIR XML messages for the ${0} selected Medicinal Products.'),
+      system_managed(true)
+   ),
+   Message confirmation_step_description_singular__v(
+      label(),
+      active(true),
+      default_value('This action will attempt to generate FHIR XML messages for the 1 selected Medicinal Product.'),
+      system_managed(true)
+   ),
+   Message connection_details_error__v(
+      label(),
+      active(true),
+      default_value('API service could not be retrieved from ${connection_mapping_label} for: ${record_name}'),
+      system_managed(true)
+   ),
+   Message details__v(
+      label(),
+      active(true),
+      default_value('Details'),
+      system_managed(true)
+   ),
+   Message duplicate_mp_in_selection_error__v(
+      label(),
+      active(true),
+      default_value('Multiple ${0} for the same ${1} have been selected.'),
+      system_managed(true)
+   ),
+   Message enrichment_scope_critical_data_missing__v(
+      label(),
+      active(true),
+      default_value('No critical data found for Enrichment Scope: ${field_value}. FHIR message generation will continue for the remaining selected scopes.'),
+      system_managed(true)
+   ),
+   Message enrichment_scope_missing__v(
+      label(),
+      active(true),
+      default_value('The FHIR message could not be created. ${enrichment_scope} is required on the ${idmp_pds} when ${operation_type} is ${operation_type_value}.'),
+      system_managed(true)
+   ),
+   Message error_occurred__v(
+      label(),
+      active(true),
+      default_value('Error occurred'),
+      system_managed(true)
+   ),
+   Message expected_one_found_n__v(
+      label(),
+      active(true),
+      default_value('Found ${n} ${object_name} records'),
+      system_managed(true)
+   ),
+   Message export_unexpected_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred. The IDMP FHIR Message could not be exported.'),
+      system_managed(true)
+   ),
+   Message exporting_fhir_message__v(
+      label(),
+      active(true),
+      default_value('Exporting FHIR Message Bundle. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message failure_summary__v(
+      label(),
+      active(true),
+      default_value('FHIR Message generation completed with errors'),
+      system_managed(true)
+   ),
+   Message generate_fhir_title__v(
+      label(),
+      active(true),
+      default_value('Generate FHIR Messages'),
+      system_managed(true)
+   ),
+   Message generating_fhir_message__v(
+      label(),
+      active(true),
+      default_value('Generating FHIR Message Bundle. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message idmp_pds_locked__v(
+      label(),
+      active(true),
+      default_value('Unable to generate FHIR messages. This ${object_name} is currently being used by another job.'),
+      system_managed(true)
+   ),
+   Message invalid_data_format__v(
+      label(),
+      active(true),
+      default_value('Invalid data format in ${field_name} on ${object_name} for ${record_name} : ${field_value}'),
+      system_managed(true)
+   ),
+   Message launched_wizard_message__v(
+      label(),
+      active(true),
+      default_value('Successfully launched "${wizard}" wizard'),
+      system_managed(true)
+   ),
+   Message maximum_records_message__v(
+      label(),
+      active(true),
+      default_value('Only the first ${0} selected records are shown. Please see the CSV from your notification or your email for the full list.'),
+      system_managed(true)
+   ),
+   Message missing_element_error__v(
+      label(),
+      active(true),
+      default_value('Error processing PMS API response: No ${element_name} element present'),
+      system_managed(true)
+   ),
+   Message no_record_for_pms_id__v(
+      label(),
+      active(true),
+      default_value('No ${object_name} element found for PMS ID: ${field_value}'),
+      system_managed(true)
+   ),
+   Message number_of_tasks__v(
+      label(),
+      active(true),
+      default_value('Number of Tasks'),
+      system_managed(true)
+   ),
+   Message operation_type_invalid__v(
+      label(),
+      active(true),
+      default_value('The FHIR message could not be created. ${operation_type} is not supported on the ${idmp_pds}.'),
+      system_managed(true)
+   ),
+   Message operation_type_missing__v(
+      label(),
+      active(true),
+      default_value('Generate FHIR Message could not be completed. ${operation_type} is not selected.'),
+      system_managed(true)
+   ),
+   Message output_purge_not_queued__v(
+      label(),
+      active(true),
+      default_value('The IDMP Output Record Purge job was not queued.'),
+      system_managed(true)
+   ),
+   Message output_purge_queued__v(
+      label(),
+      active(true),
+      default_value('The IDMP Output Record Purge job was queued.'),
+      system_managed(true)
+   ),
+   Message pms_api_error__v(
+      label(),
+      active(true),
+      default_value('PMS API returned an error code ${status_code}: ${error_message}'),
+      system_managed(true)
+   ),
+   Message pms_response_error__v(
+      label(),
+      active(true),
+      default_value('Error processing PMS API response: ${error_message}'),
+      system_managed(true)
+   ),
+   Message refine_selection_description__v(
+      label(),
+      active(true),
+      default_value('Refine your selection of Medicinal Products to generate FHIR XML messages.'),
+      system_managed(true)
+   ),
+   Message result_detail_file__v(
+      label(),
+      active(true),
+      default_value('Results detail file'),
+      system_managed(true)
+   ),
+   Message result_status_info__v(
+      label(),
+      active(true),
+      default_value('Info'),
+      system_managed(true)
+   ),
+   Message selection_error__v(
+      label(),
+      active(true),
+      default_value('At least one row must be selected to proceed.'),
+      system_managed(true)
+   ),
+   Message submission_mode_invalid__v(
+      label(),
+      active(true),
+      default_value('Ineligible ${field_name} indicated.'),
+      system_managed(true)
+   ),
+   Message submission_mode_missing_message__v(
+      label(),
+      active(true),
+      default_value('Failure: Job was not executed because ${submission_mode} field is not set.'),
+      system_managed(true)
+   ),
+   Message submit_pms_confirmation_step_desc_plural__v(
+      label(),
+      active(true),
+      default_value('This action will attempt to submit FHIR messages for the ${0} selected ${1} records.'),
+      system_managed(true)
+   ),
+   Message submit_pms_confirmation_step_desc_sing__v(
+      label(),
+      active(true),
+      default_value('This action will attempt to submit FHIR messages for the 1 selected ${0} record.'),
+      system_managed(true)
+   ),
+   Message submit_selection_step_description__v(
+      label(),
+      active(true),
+      default_value('Select the FHIR Messages for submission.'),
+      system_managed(true)
+   ),
+   Message submitting_fhir_message_to_pms__v(
+      label(),
+      active(true),
+      default_value('Submitting FHIR Message Bundle. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message success_summary__v(
+      label(),
+      active(true),
+      default_value('FHIR Message generation completed without error'),
+      system_managed(true)
+   ),
+   Message unmatched_element__v(
+      label(),
+      active(true),
+      default_value('Unmatched ${object_name}: ${field_names}'),
+      system_managed(true)
+   ),
+   Message unsupported_attachment_type__v(
+      label(),
+      active(true),
+      default_value('Unsupported attachment type: ${file_name}'),
+      system_managed(true)
+   ),
+   Message updated_operation_type_sender_message__v(
+      label(),
+      active(true),
+      default_value('${0} and ${1} on the related ${2} records will be updated.'),
+      system_managed(true)
+   ),
+   Message updated_provenance_sender_message__v(
+      label(),
+      active(true),
+      default_value('Provenance reason and sender on the related IDMP PDS records will be updated.'),
+      system_managed(true)
+   ),
+   Message validation_error__v(
+      label(),
+      active(true),
+      default_value('Severity: ${severity}, line: ${lineNumber}, issue: ${message}'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype xevmpd_pds_w_product_report_and_pri__c (
+   label('xEVMPD PDS with Product Report and Product Report Items'),
+   active(true),
+   description('Product Data Submission with Ingredient Product Report Items and Product Reports and Product Report Items'),
+   primary_object('product_data_submission__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout ro_ii_manufacturing_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('RO Inactive Ingredient Manufacturing Layout'),
+   page_markup(@page_markup.xml)
+);

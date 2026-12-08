@@ -1,0 +1,18 @@
+RECREATE Layoutrule idmp_master_file_detail_page_layout__c.hide_ah_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('applicable_product_type__v != ''vet_drug__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('master_file_code_text__v',
+      'master_file_code__v',
+      'master_file_unbound__v',
+      'master_file__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide AH Fields'),
+   order(100)
+);

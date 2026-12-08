@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="perf_stats__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="perf_stats__v.unique_login_count__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="perf_stats__v.created_date__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group>
+        <vrp:groupItem index="0" name="perf_stats__v.created_date__v" period="MONTH" groupBySortOn="perf_stats__v.created_date__v" groupBySortOrder="ASCENDING">
+            <vrp:function>
+                <vrp:selectItem type="FUNCTION" action="AVG" property="AVG">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="perf_stats__v.unique_login_count__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+            </vrp:function>
+        </vrp:groupItem>
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="perf_stats__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

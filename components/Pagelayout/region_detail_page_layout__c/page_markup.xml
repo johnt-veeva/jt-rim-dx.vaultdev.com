@@ -1,0 +1,39 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.region__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="region_abbreviation__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Countries" name="countries__c">
+        <vault:relatedObject relationship="countries__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="country_code__rim" width="200px" />
+            <vault:field reference="ectd_country_code__v" width="200px" />
+            <vault:field reference="alternative_country_code__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Product Type Jurisdictions" name="product_type_jurisdictions__c" helpContent="These records determine to which applications this region can be added based on the lead market's region and the applicable product type. For example, while Switzerland is located in Europe (Non-EU), its jurisdiction for medical devices is the EU.">
+        <vault:relatedObject relationship="constraints__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'product_type_jurisdiction__v'" applyOnCreate="true" />
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="country__rim" width="200px" />
+            <vault:field reference="region__rim" width="200px" />
+            <vault:field reference="cv_1__rim" width="200px" />
+            <vault:field reference="cv_2__rim" width="200px" />
+            <vault:field reference="cv_3__rim" width="200px" />
+            <vault:field reference="cv_4__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

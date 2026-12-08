@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.registration_number__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.registration_holder__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.marketing_status__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.pharmaceutical_product__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.presentation__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_indication__rim___registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_indication__rim___registration__rim.indication__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_indication__rim___registration__rim.state__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="registered_indication__rim___registration__rim.indication__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="INNER" leftValue="InnerJoin.registration__rim" rightValue="registered_indication__rim___registration__rim" labelLanguage="en" type="INNER" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="registration__rim.country__rim" groupBySortOn="registration__rim.country__rim" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="registration__rim.state__v" groupBySortOn="registration__rim.state__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="registration__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

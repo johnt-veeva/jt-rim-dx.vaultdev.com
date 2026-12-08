@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="application__v.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="application__v.application_type__rim" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="submission__v___application__v.name__v" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="submission__v___application__v.submission_type__rim" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="submission__v___application__v.submission_subtype__rim" type="documentProperty" index="4" columnWidth="155" />
+        <vrp:column key="submission__v___application__v.planned_submission_date__rim" type="documentProperty" index="5" columnWidth="171" />
+        <vrp:column key="submission__v___application__v.actual_submission_date__rim" type="documentProperty" index="6" columnWidth="162" />
+    </vrp:columns>
+</vrp:reportFormat>

@@ -1,0 +1,15 @@
+RECREATE Layoutrule risk_class_detail_page_layout__c.hide_ha_code__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('health_authority__vr.name__v != ''European Commission'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('health_authority_code__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide HA Code'),
+   order(100)
+);

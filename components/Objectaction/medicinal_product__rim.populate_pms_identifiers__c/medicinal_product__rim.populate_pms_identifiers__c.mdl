@@ -1,0 +1,8 @@
+RECREATE Objectaction medicinal_product__rim.populate_pms_identifiers__c (
+   label('Populate PMS Identifiers'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.idmp.pms.identifiermigration.action.SinglePopulatePmsIdentifiersAction'),
+   active(true),
+   available_all_states(false)
+);

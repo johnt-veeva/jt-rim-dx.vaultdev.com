@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate cmed_generic_error__v (
+   label('Create Event Details job generic error'),
+   active(true),
+   description('Message for a generic error on the Create Event Details job'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${Custom.wizardName} for ${Custom.eventName} error'),
+   notification('<p>${Custom.wizardName} could not be completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a>. Please check the event and try again.</p>'),
+   email_body('<p>${Custom.wizardName} could not be completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a>. Please check the event and try again.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

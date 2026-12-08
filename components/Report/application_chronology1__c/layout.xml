@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="date__c.date__sys.date__sys" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.submission__v.name__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.submission__v.state__v" type="documentProperty" index="2" columnWidth="187" />
+        <vrp:column key="join_ref_2__v.regulatory_objective__rim.name__v" type="documentProperty" index="3" columnWidth="200" />
+        <vrp:column key="join_ref_2__v.regulatory_objective__rim.state__v" type="documentProperty" index="4" columnWidth="235" />
+        <vrp:column key="join_ref_3__v.commitment__rim.name__v" type="documentProperty" index="5" columnWidth="200" />
+        <vrp:column key="join_ref_3__v.commitment__rim.state__v" type="documentProperty" index="6" columnWidth="192" />
+        <vrp:column key="join_ref_4__v.documents.name__v" type="documentProperty" index="7" columnWidth="200" />
+        <vrp:column key="join_ref_4__v.documents.status__v" type="documentProperty" index="8" columnWidth="200" />
+    </vrp:columns>
+</vrp:reportFormat>

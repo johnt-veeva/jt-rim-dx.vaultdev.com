@@ -1,0 +1,40 @@
+RECREATE Messagegroup active_dossier_dispatch_messages__v (
+   label('Active Dossier in Dispatch Action Message'),
+   active(true),
+   Message disposition_after__v(
+      label(),
+      active(true),
+      default_value('Dispositions requiring submission after implementation'),
+      system_managed(true)
+   ),
+   Message disposition_before__v(
+      label(),
+      active(true),
+      default_value('Dispositions requiring submission before implementation'),
+      system_managed(true)
+   ),
+   Message disposition_help_text__v(
+      label(),
+      active(true),
+      default_value('Active Dossier records are created in the ${activeDossierStatus} Status for Activities with these dispositions. Needs Submission is set to ${needsSubmission}.'),
+      system_managed(true)
+   ),
+   Message disposition_immediate__v(
+      label(),
+      active(true),
+      default_value('Dispositions for immediate implementation without additional activity'),
+      system_managed(true)
+   ),
+   Message populate_active_dossier__v(
+      label(),
+      active(true),
+      default_value('Populate Active Dossier'),
+      system_managed(true)
+   ),
+   Message populate_active_dossier_help_text__v(
+      label(),
+      active(true),
+      default_value('When enabled, Active Dossier records are created upon dispatch based on the Activities'' Local Dispositions.'),
+      system_managed(true)
+   )
+);

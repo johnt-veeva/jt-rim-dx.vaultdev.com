@@ -1,0 +1,113 @@
+RECREATE Objecttype active_substance_translation__v.base__v (
+   label('Base Active Substance Translation'),
+   label_plural('Base Active Substance Translations'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield active_substance__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield alternate_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cas_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ec_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield eudamed_inn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ev_code1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ev_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield identifier__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield preferred_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_substance_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield us_substance_code__v(
+      source('standard'),
+      required(false)
+   )
+);

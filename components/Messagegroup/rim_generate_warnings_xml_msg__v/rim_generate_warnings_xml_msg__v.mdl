@@ -1,0 +1,22 @@
+RECREATE Messagegroup rim_generate_warnings_xml_msg__v (
+   label('RIM Generate Warnings XML Messages'),
+   active(true),
+   Message generate_warnings_xml_success__v(
+      label(),
+      active(true),
+      default_value('Success: The system is generating the warnings.xml file in Submissions Archive for Submission ${sequence_id} - ${submission_name} and rerunning validation rules 2.10 and 2.11. Please monitor the Publishing Progress Indicator for completion.'),
+      system_managed(true)
+   ),
+   Message unjustified_warnings_message__v(
+      label(),
+      active(true),
+      default_value('The following Priority Rules (${unjustified_warnings}) are missing a justification. Please populate the justification on the Submission Validation Warnings section.'),
+      system_managed(true)
+   ),
+   Message unjustified_warnings_title__v(
+      label(),
+      active(true),
+      default_value('Missing justification for Validation Warnings'),
+      system_managed(true)
+   )
+);

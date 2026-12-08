@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.type__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group>
+        <vrp:groupItem index="0" name="documents.status__v" />
+        <vrp:groupItem index="1" name="documents.type__v" />
+    </vrp:group>
+    <vrp:order />
+</vrp:query>

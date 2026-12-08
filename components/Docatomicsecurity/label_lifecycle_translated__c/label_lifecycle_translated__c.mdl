@@ -1,0 +1,33 @@
+RECREATE Docatomicsecurity label_lifecycle_translated__c (
+   label('Label Lifecycle-Translated'),
+   active(true),
+   document_lifecycle('Doclifecycle.label_lifecycle__c'),
+   state('Doclifecyclestate.translated__c'),
+   Docactionsecurity default_hide__c(
+      label('DEFAULT-Hide'),
+      active(true),
+      role('Doclifecyclerole.DEFAULT'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.translated__c.change_state_to_approved_for_use__c',
+         'Doclifecyclestateuseraction.translated__c.start_approval_workflow__c',
+         'Doclifecyclestateuseraction.translated__c.start_review_workflow__c')
+   ),
+   Docactionsecurity editor_execute__c(
+      label('Editor-Execute'),
+      active(true),
+      role('Doclifecyclerole.editor__v'),
+      type('execute__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.translated__c.change_state_to_approved_for_use__c',
+         'Doclifecyclestateuseraction.translated__c.start_approval_workflow__c',
+         'Doclifecyclestateuseraction.translated__c.start_review_workflow__c')
+   ),
+   Docactionsecurity owner_execute__c(
+      label('Owner-Execute'),
+      active(true),
+      role('Doclifecyclerole.owner__v'),
+      type('execute__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.translated__c.change_state_to_approved_for_use__c',
+         'Doclifecyclestateuseraction.translated__c.start_approval_workflow__c',
+         'Doclifecyclestateuseraction.translated__c.start_review_workflow__c')
+   )
+);

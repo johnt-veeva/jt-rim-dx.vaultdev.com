@@ -1,0 +1,8 @@
+RECREATE Pagelayout dossier_safety_device__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Dossier (Safety Device)'),
+   page_markup(@page_markup.xml)
+);

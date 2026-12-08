@@ -1,0 +1,274 @@
+RECREATE Messagegroup csv_builder_messages__v (
+   label('CSV Builder Result File Message'),
+   active(true),
+   Message casro_multi_or_nonmatched_sub_type__v(
+      label(),
+      active(true),
+      default_value('Submission Type field defaulted to Planned Submission for one or more ${object_label} records as corresponding local term was not found.'),
+      system_managed(true)
+   ),
+   Message casro_record_activation_failed__v(
+      label(),
+      active(true),
+      default_value('Could not activate matching Application Join record, this may prevent related Regulatory Objective and Submission relationships from being created'),
+      system_managed(true)
+   ),
+   Message could_not_query_existing_records__v(
+      label(),
+      active(true),
+      default_value('Could not include existing ${object_label} records in preview. New records may not be deduplicated.'),
+      system_managed(true)
+   ),
+   Message could_not_update_field_message__v(
+      label(),
+      active(true),
+      default_value('Could not update field ${field_label}.'),
+      system_managed(true)
+   ),
+   Message could_not_update_lifecycle_state__v(
+      label(),
+      active(true),
+      default_value('Could not update the lifecycle state. No related records will be created.'),
+      system_managed(true)
+   ),
+   Message csv_field_invalid_for_object_type__v(
+      label(),
+      active(true),
+      default_value('Field(s) ${field_labels} is not valid for Object Type ${object_label}'),
+      system_managed(true)
+   ),
+   Message csv_no_create_permission_on_target__v(
+      label(),
+      active(true),
+      default_value('Could not create one or more ${object_label} records, because user does not have permission to create that type of record.'),
+      system_managed(true)
+   ),
+   Message csv_no_field_permission_on_target__v(
+      label(),
+      active(true),
+      default_value('Could not create one or more ${object_label} records, because user does not have permission to populate one or more fields: ${field_labels}'),
+      system_managed(true)
+   ),
+   Message csv_prereq_object_records_not_created__v(
+      label(),
+      active(true),
+      default_value('Could not create one or more ${object_label} records, because a prerequisite ${prerequisite_object_label} record does not exist or could not be created.'),
+      system_managed(true)
+   ),
+   Message csv_record_update_failure_due_to_prereq__v(
+      label(),
+      active(true),
+      default_value('Could not update one or more ${object_label} records, because a prerequisite ${prerequisite_object_label} record does not exist or could not be created.'),
+      system_managed(true)
+   ),
+   Message description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message did_not_populate_prerequisite_field__v(
+      label(),
+      active(true),
+      default_value('${field_label} field was not populated on one or more ${object_label} records because a prerequisite ${prerequisite_object_label} record failed to create.'),
+      system_managed(true)
+   ),
+   Message empty_create__v(
+      label(),
+      active(true),
+      default_value('One or more ${object_label} records were not created because all related records were intentionally not created.'),
+      system_managed(true)
+   ),
+   Message empty_update__v(
+      label(),
+      active(true),
+      default_value('One or more ${object_label} records were not updated because all related records were intentionally not created.'),
+      system_managed(true)
+   ),
+   Message error_message__v(
+      label(),
+      active(true),
+      default_value('Error Message'),
+      system_managed(true)
+   ),
+   Message field_set_to_blank__v(
+      label(),
+      active(true),
+      default_value('${field_label} field was not populated on one or more ${object_label} records because a prerequisite ${prerequisite_object_label} record was intentionally not created.'),
+      system_managed(true)
+   ),
+   Message field_updated_message__v(
+      label(),
+      active(true),
+      default_value('${field_label} field updated to current date and time.'),
+      system_managed(true)
+   ),
+   Message fields_updated__v(
+      label(),
+      active(true),
+      default_value('Fields Updated'),
+      system_managed(true)
+   ),
+   Message lc_state_update_failure__v(
+      label(),
+      active(true),
+      default_value('${object_label} lifecycle state could not be changed to ${lc_state_label}.'),
+      system_managed(true)
+   ),
+   Message lc_state_update_success__v(
+      label(),
+      active(true),
+      default_value('${object_label} lifecycle state changed to ${lc_state_label}.'),
+      system_managed(true)
+   ),
+   Message line_number__v(
+      label(),
+      active(true),
+      default_value('Line Number'),
+      system_managed(true)
+   ),
+   Message max_record_count_exceeded__v(
+      label(),
+      active(true),
+      default_value('The max record count of 100,000 has been exceeded. No related records will be created.'),
+      system_managed(true)
+   ),
+   Message missing_replacement_pair__v(
+      label(),
+      active(true),
+      default_value('Could not create one or more ${object_label} records, because no replacement pair was found.'),
+      system_managed(true)
+   ),
+   Message no_edit_field_permission__v(
+      label(),
+      active(true),
+      default_value('Could not update ${object_label} record, because user does not have permission to edit one or more fields: ${field_labels}.'),
+      system_managed(true)
+   ),
+   Message no_edit_record_permission__v(
+      label(),
+      active(true),
+      default_value('Could not update ${object_label} record, because user does not have permission to edit this record.'),
+      system_managed(true)
+   ),
+   Message no_valid_records_with_join_for_record__v(
+      label(),
+      active(true),
+      default_value('No valid ${object1PluralLabel} for the selected ${object2Label} ${object2Id}. This may be due to a missing ${object1JoinLabel} record and/or invalid ${object1Label} lifecycle state'),
+      system_managed(true)
+   ),
+   Message no_valid_records_with_joins_for_record__v(
+      label(),
+      active(true),
+      default_value('No valid ${object1PluralLabel} for the selected ${object2Label} ${object2Id}. This may be due to a missing ${object1JoinLabel} record, a missing ${object1Object2JoinLabel} record, and/or invalid ${object1Label} lifecycle state'),
+      system_managed(true)
+   ),
+   Message not_applicable_message__v(
+      label(),
+      active(true),
+      default_value('Not Applicable'),
+      system_managed(true)
+   ),
+   Message notif_unknown_error_contact_support__v(
+      label(),
+      active(true),
+      default_value('Unexpected error, please contact Veeva support for additional information'),
+      system_managed(true)
+   ),
+   Message object_name_not_system_managed__v(
+      label(),
+      active(true),
+      default_value('Could not create one or more ${object_label} records, because name is not system-managed.'),
+      system_managed(true)
+   ),
+   Message object_source_column__v(
+      label(),
+      active(true),
+      default_value('${object_label} Source'),
+      system_managed(true)
+   ),
+   Message operation__v(
+      label(),
+      active(true),
+      default_value('Operation'),
+      system_managed(true)
+   ),
+   Message parent_record_id__v(
+      label(),
+      active(true),
+      default_value('Parent Record ID'),
+      system_managed(true)
+   ),
+   Message preview_not_deleted__v(
+      label(),
+      active(true),
+      default_value('Preview could not be deleted. Run the ${clear_action_label} action from this ${object_label} to try again.'),
+      system_managed(true)
+   ),
+   Message record_activation_success__v(
+      label(),
+      active(true),
+      default_value('This record was activated from an inactive status'),
+      system_managed(true)
+   ),
+   Message record_deactivation_failure__v(
+      label(),
+      active(true),
+      default_value('This record could not be deactivated'),
+      system_managed(true)
+   ),
+   Message record_deactivation_success__v(
+      label(),
+      active(true),
+      default_value('This record was deactivated'),
+      system_managed(true)
+   ),
+   Message record_deduplicated__v(
+      label(),
+      active(true),
+      default_value('One or more ${object_label} records were not created, because they match existing or other new ${object_label} records.'),
+      system_managed(true)
+   ),
+   Message record_failed_missing_field__v(
+      label(),
+      active(true),
+      default_value('Could not create or update one or more ${object_label} records, because the ${field_label} field was not populated or its reference object was not created.'),
+      system_managed(true)
+   ),
+   Message record_id__v(
+      label(),
+      active(true),
+      default_value('Record ID'),
+      system_managed(true)
+   ),
+   Message record_name__v(
+      label(),
+      active(true),
+      default_value('Record Name'),
+      system_managed(true)
+   ),
+   Message records_created__v(
+      label(),
+      active(true),
+      default_value('Records Created'),
+      system_managed(true)
+   ),
+   Message records_created_or_updated__v(
+      label(),
+      active(true),
+      default_value('Created/Updated Count'),
+      system_managed(true)
+   ),
+   Message records_not_created__v(
+      label(),
+      active(true),
+      default_value('Record(s) Not Created'),
+      system_managed(true)
+   ),
+   Message status__v(
+      label(),
+      active(true),
+      default_value('Status'),
+      system_managed(true)
+   )
+);

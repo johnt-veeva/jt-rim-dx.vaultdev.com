@@ -1,0 +1,53 @@
+RECREATE Vsmentity ad_item_detail_product_variant__v (
+   label('AD Item Detail Product Variant'),
+   active(true),
+   description('Represents an additional Product Variant associated with the Active Dossier Item Detail that is auto-populated based on the match between related registrations, fields on the Active Dossier Item Detail, and the referenced document metadata. This allows users to track and identify where a specific product variant is relevant in the Active Dossier.'),
+   synonyms('ADID Product Variant',
+      'ADID strength',
+      'ADID PV',
+      'item detail product variant',
+      'active dossier item detail product variant'),
+   target('Object.ad_item_detail_product_variant__v'),
+   target_label('AD Item Detail Product Variant'),
+   Vsmfield active_dossier_item_detail__v(
+      label('Active Dossier Item Detail'),
+      active(true),
+      description('Reference to the Active Dossier Item Detail record associated with this product variant entry. Links this variant to a specific line item within an active dossier, enabling traceability between product variants and their corresponding ADID.'),
+      example_values(),
+      synonyms('dossier item',
+         'active item detail',
+         'dossier detail',
+         'ADID'),
+      target('active_dossier_item_detail__v'),
+      target_label('Active Dossier Item Detail'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield product__v(
+      label('Product'),
+      active(true),
+      description('Reference to the Product object associated with this AD Item Detail Product Variant. Identifies which regulatory product this variant belongs to, enabling filtering and reporting by product across dossier submissions.'),
+      example_values(),
+      synonyms('product name',
+         'associated product',
+         'drug product'),
+      target('product__v'),
+      target_label('Product'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield product_variant__v(
+      label('Product Variant'),
+      active(true),
+      description('Reference to the specific Product Variant record linked to this dossier item detail entry. A product variant typically represents a distinct formulation, strength, or packaging configuration of a product used in regulatory submissions.'),
+      example_values(),
+      synonyms('variant',
+         'product variant',
+         'drug variant',
+         'formulation variant'),
+      target('product_variant__v'),
+      target_label('Product Variant'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

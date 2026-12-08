@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype baselined__v (
+   label('Baselined'),
+   active(true),
+   description('This state type will be assigned to the Content Plan and Content Plan Item records when a Content Plan is created from the PromoMats to Regulatory Connection.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

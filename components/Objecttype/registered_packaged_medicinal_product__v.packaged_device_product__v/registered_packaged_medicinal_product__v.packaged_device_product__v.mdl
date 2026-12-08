@@ -1,0 +1,114 @@
+RECREATE Objecttype registered_packaged_medicinal_product__v.packaged_device_product__v (
+   label('Registered Packaged Device Product'),
+   label_plural('Registered Packaged Device Products'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield authorization_status_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield marketing_authorization_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_status__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([id IN (SELECT cv_1__rim FROM constraints__rimr WHERE region__rim = {{this.regulatory_objective__vr.application_region__v}} AND ( country__rim = {{this.registration__vr.country__rim}} OR country__rim = NULL ) AND status__v != 'inactive__v') AND controlled_vocabulary_type__rim = 'marketing_status__v' AND status__v != 'inactive__v'])
+   ),
+   Typefield marketing_stop_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield packaging__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield registration__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield regulatory_objective__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield smallest_salable_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield udi_publish_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield use_for_udi__v(
+      source('standard'),
+      required(false)
+   )
+);

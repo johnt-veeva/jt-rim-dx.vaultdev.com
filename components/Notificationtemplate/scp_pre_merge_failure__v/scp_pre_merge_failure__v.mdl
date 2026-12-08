@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate scp_pre_merge_failure__v (
+   label('SCP Pre-Merge – Failure'),
+   active(true),
+   description('Failure message sent when errors occur prior to merging a Submission Content Plan to a single file'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${mergeAndPublishSCPActionLabel} job failed'),
+   notification('${edlObjectLabel} <b>${edlNameHierarchyLink}</b> could not be merged.</p> <p>The merge process encountered an error ${preMergePDFValidationMessage}.</p>'),
+   email_body('${edlObjectLabel} <b>${edlNameHierarchyLink}</b> could not be merged.</p> <p>The merge process encountered an error ${preMergePDFValidationMessage}.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

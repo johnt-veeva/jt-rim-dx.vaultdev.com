@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:downRelationships>
+        <vrt:downRelationship key="country_decision_detail__v.regulatory_objective__v" />
+        <vrt:downRelationship key="registration__rim.regulatory_objective__rim" />
+    </vrt:downRelationships>
+</vrt:reportType>

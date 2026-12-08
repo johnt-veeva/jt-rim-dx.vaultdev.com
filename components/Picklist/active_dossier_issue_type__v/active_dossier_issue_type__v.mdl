@@ -1,0 +1,21 @@
+RECREATE Picklist active_dossier_issue_type__v (
+   label('Active Dossier Issue Type'),
+   active(true),
+   Picklistentry error__v(
+      value('Error'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry skipped__v(
+      value('Skipped'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry warning__v(
+      value('Warning'),
+      order(2),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('order_asc__sys')
+);

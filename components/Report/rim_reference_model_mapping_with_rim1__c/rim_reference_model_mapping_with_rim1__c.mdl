@@ -1,0 +1,20 @@
+RECREATE Report rim_reference_model_mapping_with_rim1__c (
+   label('RIM Reference Model Mapping with RIM Document Type'),
+   active(true),
+   description('RIM Reference Model Mapping with RIM Document Type Used with Multipass report--> Active Dossier Template Active Dossier Template with Document Type and Reference Model and Mapping with associated Detailed on Document Type'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.rim_reference_model_mapping_with_docu__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('View'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

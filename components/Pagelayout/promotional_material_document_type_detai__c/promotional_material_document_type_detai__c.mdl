@@ -1,0 +1,8 @@
+RECREATE Pagelayout promotional_material_document_type_detai__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Promotional Material Document Type Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

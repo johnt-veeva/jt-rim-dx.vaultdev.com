@@ -1,0 +1,150 @@
+RECREATE Doclifecycle archive__v (
+   label('Submissions Archive'),
+   active(true),
+   description('Lifecycle for archived/published submission documents'),
+   state_labels('base:general:steady',
+      'base:general:starting',
+      'rim:submission:inbound_doc_state_type_label',
+      'base:general:planned'),
+   labeled_states('Doclifecyclestate.archived__v',
+      'Doclifecyclestate.published__v',
+      'Doclifecyclestate.archived__v',
+      'Doclifecyclestate.planned__v'),
+   expiration(),
+   signature_pages(),
+   overlays(),
+   Doclifecyclerole approver__c(
+      label('Approver'),
+      active(true),
+      description('System Provided Role'),
+      application_role('approver__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.approver__c.security_options.xml)
+   ),
+   Doclifecyclerole consumer__c(
+      label('Consumer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('consumer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.consumer__c.security_options.xml)
+   ),
+   Doclifecyclerole coordinator__c(
+      label('Coordinator'),
+      active(true),
+      description('System Provided Role'),
+      application_role('coordinator__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.coordinator__c.security_options.xml)
+   ),
+   Doclifecyclerole editor__c(
+      label('Editor'),
+      active(true),
+      description('System Provided Role'),
+      application_role('editor__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.editor__c.security_options.xml)
+   ),
+   Doclifecyclerole owner__c(
+      label('Owner'),
+      active(true),
+      description('System Provided Role'),
+      application_role('owner__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.owner__c.security_options.xml)
+   ),
+   Doclifecyclerole reviewer__c(
+      label('Reviewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('reviewer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.reviewer__c.security_options.xml)
+   ),
+   Doclifecyclerole viewer__c(
+      label('Viewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('viewer__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.viewer__c.security_options.xml)
+   ),
+   Doclifecyclestate archived__v(
+      label('Final'),
+      active(true),
+      description('State that Submissions Archive documents are imported as'),
+      order(1),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(@Doclifecyclestate.archived__v.entry_action.xml),
+      user_action(),
+      security_settings(@Doclifecyclestate.archived__v.security_settings.xml)
+   ),
+   Doclifecyclestate in_review__v(
+      label('In Review'),
+      active(false),
+      description('State for published documents that are currently undergoing a review.'),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(@Doclifecyclestate.in_review__v.user_action.xml),
+      security_settings()
+   ),
+   Doclifecyclestate planned__v(
+      label('Planned'),
+      active(false),
+      description(''),
+      order(100),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings()
+   ),
+   Doclifecyclestate published__v(
+      label('Published'),
+      active(true),
+      description('Entry state for documents that are published but have not been reviewed.'),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings(@Doclifecyclestate.published__v.security_settings.xml)
+   ),
+   Doclifecyclestate rejected__v(
+      label('Rejected'),
+      active(false),
+      description('State for published documents that were rejected upon review and require corrections before they can be considered submission ready.'),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings()
+   ),
+   Doclifecyclestate submission_ready__v(
+      label('Submission Ready'),
+      active(false),
+      description('State for published documents that have undergone a review and are ready to be submitted.'),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(@Doclifecyclestate.submission_ready__v.user_action.xml),
+      security_settings()
+   )
+);

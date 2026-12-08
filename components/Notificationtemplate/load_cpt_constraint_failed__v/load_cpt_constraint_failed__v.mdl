@@ -1,0 +1,13 @@
+RECREATE Notificationtemplate load_cpt_constraint_failed__v (
+   label('Load Content Plan Template Constraint Failed'),
+   active(true),
+   description('Message template for Content Plan Template Load Fail'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Load ${cptConstraintsLabel} failed'),
+   notification('<p>Load ${cptConstraintsLabel} failed. Please see notification email for details.</p>'),
+   email_body('<p>Load ${cptConstraintsLabel} failed for the following reasons:</p>
+<p>${cptConstraintLoadFailure}</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

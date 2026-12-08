@@ -1,0 +1,15 @@
+RECREATE Tab content_plan_items__c (
+   active(true),
+   all_view_label('All Content Plan Items'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Content Plan Items'),
+   modal_create_record(false),
+   my_view_label('My Content Plan Items'),
+   object('edl_item__v'),
+   order(1900),
+   parent(),
+   prevent_create(true),
+   recent_view_label('Recent Content Plan Items')
+);

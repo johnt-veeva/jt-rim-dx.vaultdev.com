@@ -1,0 +1,11 @@
+RECREATE Tab affiliate_home__v (
+   active(true),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Affiliate Home'),
+   modal_create_record(false),
+   order(100),
+   parent(),
+   prevent_create(false),
+   vault_target('affiliate_home__v')
+);

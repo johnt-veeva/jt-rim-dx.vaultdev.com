@@ -1,0 +1,63 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.edl_template__v.module_4__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="description__c" />
+            <vault:field reference="parent__v" />
+            <vault:field reference="root_content_plan_template__v" />
+            <vault:field reference="copied_from__v" />
+            <vault:field reference="nonclinical_study_type__rim" />
+            <vault:field reference="nonclinical_study_subtype__rim" />
+            <vault:field reference="matching_fields__v" />
+            <vault:field reference="exclude_from_automatching__v" />
+            <vault:field reference="region__rim" />
+            <vault:field reference="country__rim" />
+            <vault:field reference="folder_path__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Publishing Fields" name="publishing_fields__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="xml_element_id__v" />
+            <vault:field reference="xml_element_name__v" />
+            <vault:field reference="xml_title__v" />
+            <vault:field reference="xml_attribute_type__v" />
+            <vault:field reference="xml_attribute__v" />
+            <vault:field reference="xml_ich_dtd_xsd_version__v" />
+            <vault:field reference="xml_regional_dtd_xsd_version__v" />
+            <vault:field reference="ctd_heading__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Content Plan Templates (Child)" name="edl_templates__c">
+        <vault:relatedObject relationship="parent_inbound__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="195px" />
+            <vault:field reference="description__c" width="195px" />
+            <vault:field reference="clinical_study_type__rim" width="195px" />
+            <vault:field reference="clinical_study_subtype__rim" width="195px" />
+            <vault:field reference="matching_fields__v" width="195px" />
+            <vault:field reference="external_id__rim" width="195px" />
+            <vault:field reference="object_type__v" width="195px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Content Plan Item Templates" name="edl_items_template__c">
+        <vault:relatedObject relationship="edl_item_template__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="195px" />
+            <vault:field reference="type__v" width="195px" />
+            <vault:field reference="subtype__v" width="195px" />
+            <vault:field reference="classification__v" width="195px" />
+            <vault:field reference="expected_steady_state_count__v" width="195px" />
+            <vault:field reference="object_type__v" width="195px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:field reference="external_id__rim" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="status__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_route_of_administration_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP Route of Administration Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

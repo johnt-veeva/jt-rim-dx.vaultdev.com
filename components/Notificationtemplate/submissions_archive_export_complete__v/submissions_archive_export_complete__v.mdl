@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate submissions_archive_export_complete__v (
+   label('SubmissionsArchive Export Complete'),
+   active(true),
+   description('Submissions Archive export is complete and available for download as a zip from Vault notifications and email.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Submission ${submissionName} of Application ${applicationName} completed export and is available for download.'),
+   notification('<p>Submission ${submissionName} of Application ${applicationName} completed export with a total size of ${submissionSize} GB and is available for download. Click on the link below to download the export file.</p>
+<p>${binderExportDownloadLink}</p>
+<p>This link will expire on ${binderExportExpirationDate}.</p>'),
+   email_body('<p>Submission ${submissionName} of Application ${applicationName} completed export with a total size of ${submissionSize} GB and is available for download. Click on the link below to download the export file.</p>
+<p>${binderExportDownloadLink}</p>
+<p>This link will expire on ${binderExportExpirationDate}.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

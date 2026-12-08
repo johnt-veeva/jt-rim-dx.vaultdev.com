@@ -1,0 +1,10 @@
+RECREATE Dashboard commitments__c (
+   active(true),
+   label('Commitments'),
+   description(),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

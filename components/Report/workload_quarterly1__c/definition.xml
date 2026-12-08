@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.description_of_change__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.initial_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.product_family__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___regulatory_objective__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.application__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.application_region__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.planned_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.submission_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.submission_subtype__rim" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="regulatory_objective__rim.state__v" rightValue="In Progress;;;On Hold by Health Authority;;;On Hold by MAH;;;Planned;;;Procedure End/Opinion" labelValues="In Progress;;;On Hold by Health Authority;;;On Hold by MAH;;;Planned;;;Procedure End/Opinion" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="regulatory_objective__rim.target_approval_date__rim" period="QUARTER" groupBySortOn="regulatory_objective__rim.target_approval_date__rim" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="regulatory_objective__rim.name__v" groupBySortOn="regulatory_objective__rim.name__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="regulatory_objective__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

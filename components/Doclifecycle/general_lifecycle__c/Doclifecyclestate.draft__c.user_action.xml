@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="authoring_mdw_general_lifecycle__c" flowType="object" label="Start Authoring" publicKey="start_authoring__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="review_mdw_general_lifecycle__c" flowType="object" label="Start Review" publicKey="start_review__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="approval_mdw_general_lifecycle__c" flowType="object" label="Start Approval" publicKey="start_approval1__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="esignatureapproval_mdw_general_lifecycle__c" flowType="object" label="Start eSignature Approval" publicKey="start_approval__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="approved__c" label="Change State to Approved" publicKey="change_state_to_approved__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="in_translation__c" label="Change State to In Translation" publicKey="change_state_to_in_translation__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="Custom" customActionKey="where_submitted_report__c" label="Where Used in Content Plan Report" publicKey="a1569953397665__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="in">
+            <expression operator="field" type="string">
+                <value>Document.subtype__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>regulatory__c.correspondence__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="Custom" customActionKey="correspondence_with_commitments_report__c" label="Correspondence with Commitments Report" publicKey="a1614432124639__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="Custom" customActionKey="correspondence_with_haq_report__c" label="Correspondence with HAQ Report" publicKey="a16144321246391__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

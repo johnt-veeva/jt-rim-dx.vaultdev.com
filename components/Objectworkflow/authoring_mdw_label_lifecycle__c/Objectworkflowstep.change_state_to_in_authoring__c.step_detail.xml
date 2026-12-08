@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:rules>
+        <vwf:rule key="nt-0-1583764519053">
+            <actions>
+                <action type="workflowContentAction.base.changeContentLifecycleState">
+                    <lifecycle>label_lifecycle__c</lifecycle>
+                    <lifecycleState>in_authoring__c</lifecycleState>
+                </action>
+            </actions>
+        </vwf:rule>
+    </vwf:rules>
+</vwf:stepdetails>

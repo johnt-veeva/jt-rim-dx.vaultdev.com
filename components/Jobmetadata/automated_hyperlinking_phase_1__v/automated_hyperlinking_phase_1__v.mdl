@@ -1,0 +1,12 @@
+RECREATE Jobmetadata automated_hyperlinking_phase_1__v (
+   label('Automated Hyperlinking Job Phase 1'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Extract Veeva Specific URLs from a given Content Plan subtree and batch them for resolution'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionspublishing.automatedhyperlinking.jobs.AutomatedHyperlinkingPhase1Job'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

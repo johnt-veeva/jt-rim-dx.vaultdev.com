@@ -1,0 +1,14 @@
+RECREATE Jobmetadata rim_qual_enhanced_cc_in_job__v (
+   label('Enhanced Change Control Inbound Job (Quality to RIM)'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('A job that controls scheduling the related Enhanced CC transfer jobs from Quality to RIM.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimqms.enhancedchangecontrol.RimQualityEnhancedChangeControlInboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

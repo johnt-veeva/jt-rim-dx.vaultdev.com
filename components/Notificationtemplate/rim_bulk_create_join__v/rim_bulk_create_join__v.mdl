@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_bulk_create_join__v (
+   label('RIM Bulk Create Summary For Join Records'),
+   active(true),
+   description('Message template for RIM bulk create summary for join records'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Bulk Create Registration Join Record Creation Completed'),
+   notification('<b>Bulk Create Registration Join Record Creation Summary:</b><br>${bulkUpdatesList} ${bulkFailuresHeader} <br>${bulkSuccessHeader}'),
+   email_body('<b>Bulk Create Registration Join Record Creation Summary:</b><br>${bulkUpdatesList}<br><b>Results:</b><br>${bulkFailuresList} ${bulkSuccessList}'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

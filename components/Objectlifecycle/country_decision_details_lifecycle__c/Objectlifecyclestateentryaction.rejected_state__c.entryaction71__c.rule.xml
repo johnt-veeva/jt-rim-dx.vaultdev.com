@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Recordaction.com.veeva.vault.app.regulatory.activedossier.status.actions.CddStatusCalculationLifecycleEntryAction">
+            <configParameters>
+                <configParameter valueType="Picklist" name="decisionStatus">
+                    <configParameterValue><![CDATA[rejected__v]]></configParameterValue>
+                </configParameter>
+            </configParameters>
+        </action>
+    </actions>
+</rule>

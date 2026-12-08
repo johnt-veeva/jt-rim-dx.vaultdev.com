@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_create_as_ii_alias_job_metadata__v (
+   label('Create Active Substance Inactive Ingredient Alias Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Creates Active Substance or Inactive Ingredient Alias records when triggered by creation of a Active Substance or Inactive Ingredient record'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.createaliasrecords.jobs.RimCreateAliasRecordTriggerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias />
+    <vrp:sourceDocumentAlias />
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="registration__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="registration__rim.country__rim" type="documentProperty" index="1" columnWidth="85" />
+        <vrp:column key="registration__rim.registration_holder__rim" type="documentProperty" index="2" columnWidth="138" />
+        <vrp:column key="registration__rim.invented_name__rim" type="documentProperty" index="3" columnWidth="114" />
+        <vrp:column key="registration__rim.registration_number__rim" type="documentProperty" index="4" columnWidth="145" />
+        <vrp:column key="registration__rim.application__rim" type="documentProperty" index="5" columnWidth="96" />
+        <vrp:column key="registration__rim.pharmaceutical_product__rim" type="documentProperty" index="6" columnWidth="161" />
+        <vrp:column key="registration__rim.presentation__rim" type="documentProperty" index="7" columnWidth="102" />
+    </vrp:columns>
+</vrp:reportFormat>

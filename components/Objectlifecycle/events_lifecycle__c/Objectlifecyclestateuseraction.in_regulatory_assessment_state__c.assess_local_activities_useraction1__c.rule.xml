@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.event__rim.assess_local_activities__v">
+            <lcActionLabelXmlIdentifier>Assess Local Activities</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

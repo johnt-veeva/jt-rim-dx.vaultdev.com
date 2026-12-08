@@ -1,0 +1,15 @@
+RECREATE Atomicsecurity submission__v.submission_lifecycle_lifecycle__c.planned_state__c.atomic_security__c (
+   label('Submission-Submission Lifecyc-Planned'),
+   active(true),
+   object('Object.submission__v'),
+   object_lifecycle('Objectlifecycle.submission_lifecycle_lifecycle__c'),
+   state('Objectlifecyclestate.planned_state__c'),
+   Actionsecurity DEFAULT.hide__v.action_security__c(
+      label('DEFAULT-Hide'),
+      active(true),
+      role('Objectlifecyclerole.DEFAULT'),
+      type('hide__v'),
+      object_actions('Objectaction.submission__v.import__v'),
+      lifecycle_actions()
+   )
+);

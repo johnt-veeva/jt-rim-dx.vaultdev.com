@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate registration_data_rejected__v (
+   label('Registration Data Rejected'),
+   active(true),
+   description('Notification to the initiator of a registration data verification workflow that the data has been rejected.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.registration__rim'),
+   subject('Rejected: Registration Data Update for ${Object.name__v}'),
+   notification('The proposed data updates for ${Object.name__v} have been rejected by the verification team. Please re-submit via the manage registered details wizard.'),
+   email_body('The proposed data updates for ${Object.name__v} have been rejected by the verification team. Please re-submit proposed updates via the manage registered details wizard.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

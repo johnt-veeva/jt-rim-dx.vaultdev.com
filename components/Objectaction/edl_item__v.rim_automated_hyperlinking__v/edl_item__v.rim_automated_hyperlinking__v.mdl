@@ -1,0 +1,8 @@
+RECREATE Objectaction edl_item__v.rim_automated_hyperlinking__v (
+   label('Create Automated Links'),
+   description('Action to trigger Automated Hyperlinking job'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissionspublishing.automatedhyperlinking.CPIAutomatedHyperlinkingRecordAction'),
+   active(true),
+   available_all_states(true)
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist tags__v (
+   label('Tags'),
+   active(true),
+   Picklistentry created_from_ingested_email__v(
+      value('Created from Ingested Email'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry rim_autoclassified__v(
+      value('RIM Auto-classified'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

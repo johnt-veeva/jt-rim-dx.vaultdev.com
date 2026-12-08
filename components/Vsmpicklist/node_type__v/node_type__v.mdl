@@ -1,0 +1,98 @@
+RECREATE Vsmpicklist node_type__v (
+   label('Node Type'),
+   active(true),
+   description('Defines node type categories used by edl_item__v.xml_node_type__v, including Leaf, Reference-Leaf, STF-Leaf, and Index-Leaf, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.node_type__v'),
+   target_label('Node Type'),
+   Vsmvalue document_metadata_update__v(
+      label('Document Metadata Update'),
+      active(true),
+      description('A Document Metadata Update node type in regulatory submissions (specifically within eCTD v4.0) is a specialized instruction used in the electronic submission backbone (XML) to change the information about a previously submitted document without replacing the document\''s actual content.'),
+      synonyms('doc metadata update',
+         'update metadata',
+         'ectd 4 doc metadata update'),
+      target('document_metadata_update__v'),
+      target_label('Document Metadata Update')
+   ),
+   Vsmvalue index_leaf__v(
+      label('Index-Leaf'),
+      active(true),
+      description('The index leaf represents the index.xml file used to organize the xml backbone of a submission.'),
+      synonyms('index.xml'),
+      target('index_leaf__v'),
+      target_label('Index-Leaf')
+   ),
+   Vsmvalue leaf__v(
+      label('Leaf'),
+      active(true),
+      description('A leaf represents a document or file in the XML backbone.'),
+      synonyms('document',
+         'file'),
+      target('leaf__v'),
+      target_label('Leaf')
+   ),
+   Vsmvalue r022__v(
+      label('R.022'),
+      active(true),
+      description('An R.022 node type refers specifically to a regional eCTD (electronic Common Technical Document) requirement used in the Eurasian Economic Union (EAEU) for regulatory submissions.'),
+      synonyms('eaeu node',
+         'EAEU R.022 1.0',
+         'EAEU R.022 1.1.0',
+         'EAEU regional'),
+      target('r022__v'),
+      target_label('R.022')
+   ),
+   Vsmvalue reference_leaf__v(
+      label('Reference-Leaf'),
+      active(true),
+      description('A reference leaf represents a link to a document or file that exists within the dossier.'),
+      synonyms('ref leaf',
+         'cross-ref',
+         'cross-reference link',
+         'cross-reference leaf'),
+      target('reference_leaf__v'),
+      target_label('Reference-Leaf')
+   ),
+   Vsmvalue regional_leaf__v(
+      label('Regional-Leaf'),
+      active(true),
+      description('The Regional leaf represents the regional xml file that contains region-specific information and is captured in the module 1 folder structure.'),
+      synonyms('module 1 xml',
+         'm1 xml',
+         'regional xml'),
+      target('regional_leaf__v'),
+      target_label('Regional-Leaf')
+   ),
+   Vsmvalue stf_leaf__v(
+      label('STF-Leaf'),
+      active(true),
+      description('An STF leaf includes study information, including the study type, study identifier, and study title. This is used to group clinical and nonclinical study documents.'),
+      synonyms('stf',
+         'study tagging file'),
+      target('stf_leaf__v'),
+      target_label('STF-Leaf')
+   ),
+   Vsmvalue submission_unit__v(
+      label('Submission-Unit'),
+      active(true),
+      description('A submission unit node type in regulatory submissions, specifically within the context of the Electronic Common Technical Document (eCTD) v4.0, defines the purpose and context of a specific set of documents submitted at one time, such as an original application, a response to questions, or a promotional piece'),
+      synonyms('sub unit',
+         'subs unit',
+         'submission unit',
+         'submission description',
+         'submission definition'),
+      target('submission_unit__v'),
+      target_label('Submission-Unit')
+   ),
+   Vsmvalue table_of_contents__v(
+      label('Table of Contents'),
+      active(true),
+      description('Table of Contents nodes are typically used for non-eCTD submissions where there is no xml backbone to organize submission contents.'),
+      synonyms('ToC',
+         'contents',
+         'index'),
+      target('table_of_contents__v'),
+      target_label('Table of Contents')
+   )
+);

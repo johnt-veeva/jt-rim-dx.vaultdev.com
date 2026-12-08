@@ -1,0 +1,15 @@
+RECREATE Layoutrule packaging_product_detail_detail_page_lay__c.hide_unit_of_presentation__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('copackaged_or_integral_device__v = TRUE'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('unit_of_presentation__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Unit of Presentation'),
+   order(200)
+);

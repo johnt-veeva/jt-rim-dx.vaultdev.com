@@ -1,0 +1,8 @@
+RECREATE Objectaction activity__rim.start_splitting_process__c (
+   label('Start Splitting Process'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.splitactivity.action.SplitActivityUserAction'),
+   active(true),
+   available_all_states(false)
+);

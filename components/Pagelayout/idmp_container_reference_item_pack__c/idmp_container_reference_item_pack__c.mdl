@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_container_reference_item_pack__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP - Container Reference Item - Package Reference Item'),
+   page_markup(@page_markup.xml)
+);

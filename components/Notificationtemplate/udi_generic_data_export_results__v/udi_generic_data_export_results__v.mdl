@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate udi_generic_data_export_results__v (
+   label('UDI Generic Data Export Results'),
+   active(true),
+   description('Message sent upon completion of the UDI Generic Data Export action'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${Custom.UDIExportLabel} ${Custom.UDIExportStatus} for ${Custom.registrationName}'),
+   notification('<p>${Custom.UDIExportLabel} ${Custom.UDIExportStatus} for <a href="${Custom.registrationUrl}">${Custom.registrationName}</a>. ${Custom.downloadHelpText}</p>
+    <p><a href="${Custom.UDIExportDownloadUrl}">${Custom.UDIExportDownloadName}</a></p> <p>${Custom.UDIExportError}</p>'),
+   email_body('<p>${Custom.UDIExportLabel} ${Custom.UDIExportStatus} for <a href="${Custom.registrationUrl}">${Custom.registrationName}</a>. ${Custom.downloadHelpText}</p>
+    <p><a href="${Custom.UDIExportDownloadUrl}">${Custom.UDIExportDownloadName}</a></p> <p>${Custom.UDIExportError}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,61 @@
+RECREATE Rimobjectconfiguration submission_pharmaceutical_form__v (
+   label(),
+   active(true),
+   object('Object.submission_pharmaceutical_form__v'),
+   Rimfieldconfig pharmaceutical_form__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.pharmaceutical_form__v'),
+      object('Object.submission_pharmaceutical_form__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig related_change_type__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.related_change_type__v'),
+      object('Object.submission_pharmaceutical_form__v'),
+      unique_across_applications(),
+      unique_across_events(),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig submission__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.submission__v'),
+      object('Object.submission_pharmaceutical_form__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig xml_sub_pharmaceutical_form_name__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.xml_sub_pharmaceutical_form_name__v'),
+      object('Object.submission_pharmaceutical_form__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   )
+);

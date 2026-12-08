@@ -1,0 +1,436 @@
+RECREATE Messagegroup udi_data_generation_result_file_messages__v (
+   label('UDI Data Generation Result File Message'),
+   active(true),
+   Message csv_title__v(
+      label(),
+      active(true),
+      default_value('Generate UDI Data Results'),
+      system_managed(true)
+   ),
+   Message device_identifier_creation_vof_warning__v(
+      label(),
+      active(true),
+      default_value('${device_identifier_object_label} record could not be created: ${vof_error_message}'),
+      system_managed(true)
+   ),
+   Message device_identifier_records_created__v(
+      label(),
+      active(true),
+      default_value('Device Identifier records created'),
+      system_managed(true)
+   ),
+   Message device_identifier_success__v(
+      label(),
+      active(true),
+      default_value('${device_identifier_object_label} record successfully created: ${record_id}'),
+      system_managed(true)
+   ),
+   Message di_creation_missing_product_warning__v(
+      label(),
+      active(true),
+      default_value('Could not create a ${device_identifier_object_label} record, because the following ${packaging_object_label} record is missing a ${packaging_Product_field_label} or its ${packaging_Product_field_label} is missing a ${basic_udi_field_label}: ${packaging_record_name}'),
+      system_managed(true)
+   ),
+   Message di_creation_product_variant_warning__v(
+      label(),
+      active(true),
+      default_value('Could not create a ${device_identifier_object_label} record, because the following ${packaging_object_label} record is missing a ${product_variant_field_label}: ${packaging_record_name}'),
+      system_managed(true)
+   ),
+   Message di_creation_product_warning__v(
+      label(),
+      active(true),
+      default_value('Could not create a ${device_identifier_object_label} record, because the following ${packaging_object_label} record is missing a ${product_field_label}: ${packaging_record_name}'),
+      system_managed(true)
+   ),
+   Message di_creation_udigroup_device_warning__v(
+      label(),
+      active(true),
+      default_value('${registered_packaged_medicinal_product_object_label} record with ${use_for_udi_field_label} = Yes was skipped because it could not be matched to a ${device_identifier_basic_udi_di_object_type_label}: ${record_name}'),
+      system_managed(true)
+   ),
+   Message di_creation_udigroup_udidi_warning__v(
+      label(),
+      active(true),
+      default_value('the ${device_identifier_udi_group_field_label} field could not be populated on a ${device_identifier_object_label} record: ${record_name}'),
+      system_managed(true)
+   ),
+   Message di_creation_with_packaging_warning__v(
+      label(),
+      active(true),
+      default_value('Could not create a ${device_identifier_object_label} record, because the following ${packaging_object_label} record is missing a ${packaging_device_identifier_field_label} or its ${packaging_device_identifier_field_label} does not have a valid ${issuing_agency_field_label}: ${packaging_record_name}'),
+      system_managed(true)
+   ),
+   Message di_creation_with_product_warning__v(
+      label(),
+      active(true),
+      default_value('Could not create a ${device_identifier_object_label} record, because the following ${product_object_label} record is missing a ${basic_udi_field_label} or its ${basic_udi_field_label} does not have a valid ${issuing_agency_field_label}: ${product_record_name}'),
+      system_managed(true)
+   ),
+   Message different_basic_udi_attributes_reason__v(
+      label(),
+      active(true),
+      default_value('${generate_udi_data_action_label} was terminated because a ${product_object_label}, ${record_id}, had the same ${basic_udi_di_field_label} as another ${product_object_label}, ${record_id2}, but one or more of their ${object_type_name} did not match'),
+      system_managed(true)
+   ),
+   Message different_reg_clinical_study_reason__v(
+      label(),
+      active(true),
+      default_value('${generate_udi_data_action_label} was terminated because a ${product_object_label}, ${record_id}, had the same ${basic_udi_di_field_label} as another ${product_object_label}, ${record_id2}, but their ${object_name} did not match'),
+      system_managed(true)
+   ),
+   Message document_passed_validation__v(
+      label(),
+      active(true),
+      default_value('The following document passed ${health_authority_type} XML validation: ${document_name}'),
+      system_managed(true)
+   ),
+   Message document_validation_warning__v(
+      label(),
+      active(true),
+      default_value('Verify that your source data is correct and run the ${generate_udi_data_action_label} action again, because the following document has one or more ${health_authority_type} XML validation errors: ${document_name}'),
+      system_managed(true)
+   ),
+   Message dup_di_datacarrier_packaging_warning__v(
+      label(),
+      active(true),
+      default_value('${registered_packaged_medicinal_product_object_label} record with ${use_for_udi_field_label} = Yes has ${packaging_object_label} with duplicate ${device_identifier_field_label} and was skipped: ${record_name}'),
+      system_managed(true)
+   ),
+   Message dup_di_datacarrier_product_warning__v(
+      label(),
+      active(true),
+      default_value('${registered_product_object_label} record with ${use_for_udi_field_label} = Yes has ${product_object_label} with duplicate ${basic_udi_di_field_label} and was skipped: ${record_name}'),
+      system_managed(true)
+   ),
+   Message dup_reg_packaged_med_product_warning__v(
+      label(),
+      active(true),
+      default_value('Duplicate ${registered_packaged_medicinal_product_object_label} record with ${use_for_udi_field_label} = Yes was skipped: ${record_name}'),
+      system_managed(true)
+   ),
+   Message duplicate_reg_prod_char_excluded__v(
+      label(),
+      active(true),
+      default_value('This ${reg_product_char_basic_udi_att_object_type_label}: ${registered_product_char_record_name} is a duplicate and was excluded. Please include any related ${reg_di_udi_di_object_type_label} in an ${udi_submission_additional_object_type_label}.'),
+      system_managed(true)
+   ),
+   Message duplicate_registered_product_warning__v(
+      label(),
+      active(true),
+      default_value('Duplicate ${registered_product_object_label} record with ${use_for_udi_field_label} = Yes was skipped: ${record_name}'),
+      system_managed(true)
+   ),
+   Message excluded_udi_count_reg_prod_char_warning__v(
+      label(),
+      active(true),
+      default_value('The ${reg_product_char_basic_udi_att_object_type_label}: ${registered_product_char_record_name} has ${count_of_excluded_udi} ${reg_di_udi_di_object_type_label} that were excluded. Please include these in an ${udi_submission_additional_object_type_label}.'),
+      system_managed(true)
+   ),
+   Message excluded_udi_count_reg_product_warning__v(
+      label(),
+      active(true),
+      default_value('The ${registered_product_object_label}: ${registered_product_record_name} has ${count_of_excluded_udi} ${registered_packaged_medicinal_product_object_label} that were excluded. Please include these in an ${udi_submission_additional_object_type_label}.'),
+      system_managed(true)
+   ),
+   Message failure__v(
+      label(),
+      active(true),
+      default_value('FAILURE'),
+      system_managed(true)
+   ),
+   Message failures__v(
+      label(),
+      active(true),
+      default_value('Failures'),
+      system_managed(true)
+   ),
+   Message generic_different_value_reason__v(
+      label(),
+      active(true),
+      default_value('${generate_udi_data_action_label} was terminated because a ${product_object_label}, ${record_id}, had the same ${basic_udi_di_field_label} as another ${product_object_label}, ${record_id2}, but their ${object_type_name} did not match'),
+      system_managed(true)
+   ),
+   Message invalid_enum_value_warning__v(
+      label(),
+      active(true),
+      default_value('${enum_value} from the ${object_label} record ${record_name} is not a valid value for ${class_name}'),
+      system_managed(true)
+   ),
+   Message invalid_obj_type_for_med_device_type__v(
+      label(),
+      active(true),
+      default_value('${udi_submission_object_type_label} is not a valid ${object_type_name} for the ${medical_device_type_label}, ${record_name}'),
+      system_managed(true)
+   ),
+   Message mismatched_sub_medical_device_warning__v(
+      label(),
+      active(true),
+      default_value('${udi_submission_object_type_label} is not a valid ${udi_submission_object_label} object type for the medical device type, ${medical_device_type_label}'),
+      system_managed(true)
+   ),
+   Message missing_health_authority_token__v(
+      label(),
+      active(true),
+      default_value('Health Authority Token not found. You must configure an EU EUDAMED UDI gateway profile.'),
+      system_managed(true)
+   ),
+   Message multiple_object_record_warning__v(
+      label(),
+      active(true),
+      default_value('More than one ${object_type_name} source record for ${object_name} detected, but only one is allowed.'),
+      system_managed(true)
+   ),
+   Message new_loc_obj_exceed_limit__v(
+      label(),
+      active(true),
+      default_value('The ${reg_product_char_basic_udi_att_object_type_label}: ${registered_product_char_record_name} has ${count_of_excluded_udi} ${reg_di_udi_di_object_type_label} that exceed the limit of ${configured_limit_value}. Please include these in an ${udi_submission_additional_object_type_label}.'),
+      system_managed(true)
+   ),
+   Message old_loc_obj_exceed_limit__v(
+      label(),
+      active(true),
+      default_value('The ${registered_product_object_label}: ${registered_product_record_name} has ${count_of_excluded_udi} ${registered_packaged_medicinal_product_object_label} that exceed the limit of ${configured_limit_value}. Please include these in an ${udi_submission_additional_object_type_label}.'),
+      system_managed(true)
+   ),
+   Message reg_device_identifier_creation_success__v(
+      label(),
+      active(true),
+      default_value('${registered_device_identifier_object_label} record successfully created: ${record_id}'),
+      system_managed(true)
+   ),
+   Message reg_device_identifier_creation_warning__v(
+      label(),
+      active(true),
+      default_value('${registered_device_identifier_object_label} record could not be created: ${vof_error_message}'),
+      system_managed(true)
+   ),
+   Message reg_device_identifier_records_created__v(
+      label(),
+      active(true),
+      default_value('Registered Device Identifier records created'),
+      system_managed(true)
+   ),
+   Message reg_di_country_records_created__v(
+      label(),
+      active(true),
+      default_value('Registered Device Identifier Country records created'),
+      system_managed(true)
+   ),
+   Message requested_by__v(
+      label(),
+      active(true),
+      default_value('Requested By'),
+      system_managed(true)
+   ),
+   Message requested_medical_device_type__v(
+      label(),
+      active(true),
+      default_value('Medical Device Type'),
+      system_managed(true)
+   ),
+   Message requested_on__v(
+      label(),
+      active(true),
+      default_value('Requested On'),
+      system_managed(true)
+   ),
+   Message requested_udi_submission_type__v(
+      label(),
+      active(true),
+      default_value('UDI Submission Type'),
+      system_managed(true)
+   ),
+   Message submission_packaged_accepted_warning__v(
+      label(),
+      active(true),
+      default_value('${registered_packaged_medicinal_product_object_label} was skipped, because its associated ${device_identifier_object_label} has already been accepted and cannot be submitted again in a ${udi_submission_object_type_label} submission: ${record_name}'),
+      system_managed(true)
+   ),
+   Message submission_packaged_not_accepted_warning__v(
+      label(),
+      active(true),
+      default_value('${registered_packaged_medicinal_product_object_label} was skipped, because its associated ${device_identifier_object_label} has not been accepted yet so it cannot be submitted in a ${udi_submission_object_type_label} submission yet: ${record_name}'),
+      system_managed(true)
+   ),
+   Message submission_product_accepted_warning__v(
+      label(),
+      active(true),
+      default_value('${registered_product_object_label} was skipped, because its associated ${device_identifier_object_label} has already been accepted and cannot be submitted again in a ${udi_submission_object_type_label} submission: ${record_name}'),
+      system_managed(true)
+   ),
+   Message submission_product_not_accepted_warning__v(
+      label(),
+      active(true),
+      default_value('${registered_product_object_label} was skipped, because its associated ${device_identifier_object_label} has not been accepted yet so it cannot be submitted in a ${udi_submission_object_type_label} submission yet: ${record_name}'),
+      system_managed(true)
+   ),
+   Message successe__v(
+      label(),
+      active(true),
+      default_value('SUCCESS'),
+      system_managed(true)
+   ),
+   Message udi_group_submission_details__v(
+      label(),
+      active(true),
+      default_value('UDI Group Submission Details'),
+      system_managed(true)
+   ),
+   Message udi_group_submission_di_records_created__v(
+      label(),
+      active(true),
+      default_value('UDI Group Submission DI records created'),
+      system_managed(true)
+   ),
+   Message udi_group_submission_passed_validation__v(
+      label(),
+      active(true),
+      default_value('UDI Group Submission data files passing validation'),
+      system_managed(true)
+   ),
+   Message udi_group_submission_records_created__v(
+      label(),
+      active(true),
+      default_value('UDI Group Submission records created'),
+      system_managed(true)
+   ),
+   Message udi_group_submission_summary__v(
+      label(),
+      active(true),
+      default_value('UDI Group Submission Summary'),
+      system_managed(true)
+   ),
+   Message udi_group_submission_validation_warnings__v(
+      label(),
+      active(true),
+      default_value('UDI Group Submission data files with validation warnings'),
+      system_managed(true)
+   ),
+   Message udi_submission_creation_success__v(
+      label(),
+      active(true),
+      default_value('${udi_submission_object_label} record successfully created: ${record_id}'),
+      system_managed(true)
+   ),
+   Message udi_submission_creation_warning__v(
+      label(),
+      active(true),
+      default_value('${udi_submission_object_label} record could not be created: ${vof_error_message}'),
+      system_managed(true)
+   ),
+   Message udi_submission_details__v(
+      label(),
+      active(true),
+      default_value('UDI Submission Details'),
+      system_managed(true)
+   ),
+   Message udi_submission_di_creation_success__v(
+      label(),
+      active(true),
+      default_value('${udi_submission_di_object_label} record successfully created: ${record_id}'),
+      system_managed(true)
+   ),
+   Message udi_submission_di_creation_warning__v(
+      label(),
+      active(true),
+      default_value('${udi_submission_di_object_label} record could not be created: ${vof_error_message}'),
+      system_managed(true)
+   ),
+   Message udi_submission_di_records_created__v(
+      label(),
+      active(true),
+      default_value('UDI Submission DI records created'),
+      system_managed(true)
+   ),
+   Message udi_submission_doc_creation_failure__v(
+      label(),
+      active(true),
+      default_value('${generate_udi_data_action_label} was terminated because a ${udi_submission_document_type_label} document could not be created: ${docs_error_message}'),
+      system_managed(true)
+   ),
+   Message udi_submission_doc_type_creation_success__v(
+      label(),
+      active(true),
+      default_value('${udi_submission_document_type_label} document successfully created: ${document_name}'),
+      system_managed(true)
+   ),
+   Message udi_submission_group_records_created__v(
+      label(),
+      active(true),
+      default_value('UDI Submission Group records created'),
+      system_managed(true)
+   ),
+   Message udi_submission_lifecycle_not_applicable__v(
+      label(),
+      active(true),
+      default_value('Specified lifecycle not applicable for document type'),
+      system_managed(true)
+   ),
+   Message udi_submission_passed_validation__v(
+      label(),
+      active(true),
+      default_value('UDI Submission data files passing validation'),
+      system_managed(true)
+   ),
+   Message udi_submission_records_created__v(
+      label(),
+      active(true),
+      default_value('UDI Submission records created'),
+      system_managed(true)
+   ),
+   Message udi_submission_summary__v(
+      label(),
+      active(true),
+      default_value('UDI Submission Summary'),
+      system_managed(true)
+   ),
+   Message udi_submission_validation_warnings__v(
+      label(),
+      active(true),
+      default_value('UDI Submission data files with validation warnings'),
+      system_managed(true)
+   ),
+   Message validation_result_attach_warning__v(
+      label(),
+      active(true),
+      default_value('validation results could not be attached to ${document_name}: ${platform_error_message}'),
+      system_managed(true)
+   ),
+   Message warning__v(
+      label(),
+      active(true),
+      default_value('WARNING'),
+      system_managed(true)
+   ),
+   Message warnings__v(
+      label(),
+      active(true),
+      default_value('Warnings'),
+      system_managed(true)
+   ),
+   Message xml_addition_non_group_warning__v(
+      label(),
+      active(true),
+      default_value('could not add XML for ${device_identifier_udi_di_object_type_label} because the ${rpmp_medical_device_type_field_label} on ${record_name} does not match the ${registered_product_medical_device_type_field_label} of the {device_identifier_basic_udi_di_object_type_label}'),
+      system_managed(true)
+   ),
+   Message xml_creation_failure__v(
+      label(),
+      active(true),
+      default_value('${generate_udi_data_action_label} was terminated because it could not create XML for any ${device_identifier_basic_udi_di_object_type_label} or ${device_identifier_eudamed_di_object_type_label}'),
+      system_managed(true)
+   ),
+   Message xml_creation_non_group_failure__v(
+      label(),
+      active(true),
+      default_value('${generate_udi_data_action_label} was terminated because it could not create XML for any ${device_identifier_udi_di_object_type_label} or ${device_identifier_eudamed_id_object_type_label}'),
+      system_managed(true)
+   ),
+   Message xml_submission_creation_failure__v(
+      label(),
+      active(true),
+      default_value('${generate_udi_data_action_label} was terminated because it could not create XML for any ${device_identifier_udi_di_object_type_label}'),
+      system_managed(true)
+   )
+);

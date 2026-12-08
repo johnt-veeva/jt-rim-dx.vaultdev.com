@@ -1,0 +1,20 @@
+RECREATE Documentstagegroup binder_lifecycle__c (
+   label('Binder Lifecycle'),
+   active(true),
+   description(),
+   document_lifecycle('Doclifecycle.binder_lifecycle__c'),
+   Documentstage approved__c(
+      label('Approved'),
+      active(true),
+      description(),
+      document_lifecycle_states_ref('Doclifecyclestate.approved__c'),
+      order(2)
+   ),
+   Documentstage draft__c(
+      label('Draft'),
+      active(true),
+      description(),
+      document_lifecycle_states_ref('Doclifecyclestate.draft__c'),
+      order(1)
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate single_fhir_message_generation_success__v (
+   label('FHIR Single Message Generation Success'),
+   active(true),
+   description('Message template for communicating results of the Single IDMP FHIR Message Generation Success'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${Custom.actionLabel} Results'),
+   notification('${Custom.resultsSummary}<ul><li><a href="${Custom.xmlLocationUrl}">${Custom.xmlLocationName}</a></li></ul>'),
+   email_body('${Custom.resultsSummary}<ul><li><a href="${Custom.xmlLocationUrl}">${Custom.xmlLocationName}</a></li></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

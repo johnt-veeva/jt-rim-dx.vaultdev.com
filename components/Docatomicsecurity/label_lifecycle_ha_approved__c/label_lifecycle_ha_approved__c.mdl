@@ -1,0 +1,54 @@
+RECREATE Docatomicsecurity label_lifecycle_ha_approved__c (
+   label('Label Lifecycle-HA Approved'),
+   active(true),
+   document_lifecycle('Doclifecycle.label_lifecycle__c'),
+   state('Doclifecyclestate.ha_approved__c'),
+   Docactionsecurity approver_hide__c(
+      label('Approver-Hide'),
+      active(true),
+      role('Doclifecyclerole.approver__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.ha_approved__c.change_state_to_current_inuse__c',
+         'Doclifecyclestateuseraction.ha_approved__c.change_state_to_historical__c')
+   ),
+   Docactionsecurity author_hide__c(
+      label('Author-Hide'),
+      active(true),
+      role('Doclifecyclerole.author__c'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.ha_approved__c.change_state_to_current_inuse__c',
+         'Doclifecyclestateuseraction.ha_approved__c.change_state_to_historical__c')
+   ),
+   Docactionsecurity consumer_hide__c(
+      label('Consumer-Hide'),
+      active(true),
+      role('Doclifecyclerole.consumer__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.ha_approved__c.change_state_to_current_inuse__c',
+         'Doclifecyclestateuseraction.ha_approved__c.change_state_to_historical__c')
+   ),
+   Docactionsecurity coordinator_hide__c(
+      label('Coordinator-Hide'),
+      active(true),
+      role('Doclifecyclerole.coordinator__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.ha_approved__c.change_state_to_current_inuse__c',
+         'Doclifecyclestateuseraction.ha_approved__c.change_state_to_historical__c')
+   ),
+   Docactionsecurity reviewer_hide__c(
+      label('Reviewer-Hide'),
+      active(true),
+      role('Doclifecyclerole.reviewer__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.ha_approved__c.change_state_to_current_inuse__c',
+         'Doclifecyclestateuseraction.ha_approved__c.change_state_to_historical__c')
+   ),
+   Docactionsecurity viewer_hide__c(
+      label('Viewer-Hide'),
+      active(true),
+      role('Doclifecyclerole.viewer__v'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.ha_approved__c.change_state_to_current_inuse__c',
+         'Doclifecyclestateuseraction.ha_approved__c.change_state_to_historical__c')
+   )
+);

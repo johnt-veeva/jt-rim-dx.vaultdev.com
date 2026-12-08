@@ -1,0 +1,11 @@
+RECREATE Ainotebook regulatory__v (
+   label('Regulatory'),
+   active(false),
+   allow_connections(),
+   description(),
+   notebook_type('REMOTE'),
+   runtime_code(),
+   source_connection(),
+   source_notebook('regulatory__v'),
+   system_managed()
+);

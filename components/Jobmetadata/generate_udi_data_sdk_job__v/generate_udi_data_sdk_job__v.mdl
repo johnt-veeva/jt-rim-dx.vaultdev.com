@@ -1,0 +1,12 @@
+RECREATE Jobmetadata generate_udi_data_sdk_job__v (
+   label('Create UDI Submission'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('on triggering the generate udi data user action, evaluate the relevant source objects and create or update UDI-related records and EU UDI XML documents'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.udi.jobs.GenerateUDIDataJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

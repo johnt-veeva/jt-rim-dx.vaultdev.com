@@ -1,0 +1,31 @@
+RECREATE Vsmpicklist default_status__v (
+   label('Default Status'),
+   active(true),
+   description('Used to define whether a record is active or inactive.'),
+   synonyms('status',
+      'record status'),
+   target('Picklist.default_status__v'),
+   target_label('Default Status'),
+   Vsmvalue active__v(
+      label('Active'),
+      active(true),
+      description('Indicates that a record is active and able to be updated.'),
+      synonyms('live',
+         'in use',
+         'available',
+         'activated'),
+      target('active__v'),
+      target_label('Active')
+   ),
+   Vsmvalue inactive__v(
+      label('Inactive'),
+      active(true),
+      description('Indicates the record has been deactivated and is no longer available for selection or use in active business processes.'),
+      synonyms('not active',
+         'not in use',
+         'inactivated',
+         'deactivated'),
+      target('inactive__v'),
+      target_label('Inactive')
+   )
+);

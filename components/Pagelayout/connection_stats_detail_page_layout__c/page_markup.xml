@@ -1,0 +1,36 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.connection_stats__sys">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="connection__sys" />
+            <vault:field reference="messages_sent__sys" />
+            <vault:field reference="messages_received__sys" />
+            <vault:field reference="messages_failed__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Connection Stats" name="connection_stats__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="studies_created__v" />
+            <vault:field reference="studies_updated__v" />
+            <vault:field reference="sites_created__v" />
+            <vault:field reference="sites_updated__v" />
+            <vault:field reference="product_studies_created__v" />
+            <vault:field reference="change_items_created__v" />
+            <vault:field reference="change_items_updated__v" />
+            <vault:field reference="qual_events_auto_created__v" />
+            <vault:field reference="contacts_created__v" />
+            <vault:field reference="contacts_updated__v" />
+            <vault:field reference="pm_submissions_created__v" />
+            <vault:field reference="unique_crosslinks_created__v" />
+            <vault:field reference="crosslink_versions_created__v" />
+            <vault:field reference="document_metadata_updates__v" />
+            <vault:field reference="user_exception_messages__v" />
+            <vault:field reference="user_exception_items__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

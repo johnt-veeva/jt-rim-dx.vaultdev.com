@@ -1,0 +1,19 @@
+RECREATE Rimeventchangetype as_manufacturer_change__v (
+   label('Active Substance Manufacturer Change'),
+   active(true),
+   primary_event_change_detail('Rimeventchangedetail.active_substance_manufacturing_details__v'),
+   related_change_type_add('Picklistentry.add_as_manuf_details__v'),
+   related_change_type_picklist('Picklist.related_change_type__v'),
+   related_change_type_replaced_by('Picklistentry.replaced_by_active_substance_details__v'),
+   related_change_type_replacing('Picklistentry.replacing_as_manuf_details__v'),
+   related_change_type_update('Picklistentry.update_as_manuf_details__v'),
+   related_change_type_withdraw('Picklistentry.withdraw_as_manuf_details__v'),
+   type_description('Can be used to add details to an event for a change related to active substance manufacturer.'),
+   Rimeventchangetypedetail active_substance_manufacturing_details__c(
+      label('Active Substance Manufacturing Details'),
+      active(true),
+      detail_is_required(true),
+      detail_order(1),
+      type_detail('Rimeventchangedetail.active_substance_manufacturing_details__v')
+   )
+);

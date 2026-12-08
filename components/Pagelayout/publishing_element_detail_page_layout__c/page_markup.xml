@@ -1,0 +1,24 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.publishing_element__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="applicable_node_type__v" />
+            <vault:spacer />
+            <vault:field reference="page_numbering__v" />
+            <vault:field reference="toc_template__v" />
+            <vault:control reference="publishing_element_overlay__v" name="publishing_element_overlay__c" />
+            <vault:field reference="source_of_pub_overlay__v" />
+            <vault:field reference="return_bookmarks__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Fields" name="system_fields__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="status__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

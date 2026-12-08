@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impact_assessment_packaging_details__c (
+   label(),
+   active(true),
+   filename('Impact Assessment - Packaging Details New.xlsx'),
+   template_file('552e68ebed12dc009a97b2ee799f6127')
+);

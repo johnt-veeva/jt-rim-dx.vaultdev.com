@@ -1,0 +1,9 @@
+RECREATE Reporttype product_with_registration__c (
+   label('Product with Registration'),
+   active(true),
+   description('Product with Registrations'),
+   primary_object('drug_product__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

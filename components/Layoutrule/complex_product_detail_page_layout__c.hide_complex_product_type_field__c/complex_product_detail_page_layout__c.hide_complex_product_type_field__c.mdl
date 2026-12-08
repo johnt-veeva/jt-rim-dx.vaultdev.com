@@ -1,0 +1,15 @@
+RECREATE Layoutrule complex_product_detail_page_layout__c.hide_complex_product_type_field__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('1 = 1'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('applicable_product_type__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Complex Product Type field'),
+   order(300)
+);

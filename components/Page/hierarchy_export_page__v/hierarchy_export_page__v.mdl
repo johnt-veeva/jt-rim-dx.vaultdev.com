@@ -1,0 +1,14 @@
+RECREATE Page hierarchy_export_page__v (
+   label('Hierarchy Export'),
+   active(true),
+   client_distribution(),
+   default_client_code('hierarchy_export_page__v'),
+   description('Hierarchy Export Page'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.common.export.HierarchyExportPage'),
+   url_path_name('hierarchy-export')
+);

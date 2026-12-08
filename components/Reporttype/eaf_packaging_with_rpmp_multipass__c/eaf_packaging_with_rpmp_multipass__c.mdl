@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_packaging_with_rpmp_multipass__c (
+   label('eAF - Packaging with RPMP - Multipass'),
+   active(false),
+   description('Packaging with Registered Packaged Medicinal Products (Child)'),
+   primary_object('packaging__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

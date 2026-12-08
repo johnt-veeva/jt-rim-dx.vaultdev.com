@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation registered_site_co_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.registered_site_contact_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.planned_state1__c'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

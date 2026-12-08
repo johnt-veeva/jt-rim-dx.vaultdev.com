@@ -1,0 +1,9 @@
+RECREATE Reporttype ro_with_application_multipass__c (
+   label('Regulatory Objective with Application - Multi-pass'),
+   active(true),
+   description('Regulatory Objective with Application'),
+   primary_object('regulatory_objective__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

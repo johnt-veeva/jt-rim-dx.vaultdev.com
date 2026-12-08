@@ -1,0 +1,9 @@
+RECREATE Objectvalidation application_extended_ectd_keyword__v.active_substance_or_product_only__v (
+   label('Active Substance or Product only'),
+   active(true),
+   expression('If(Not(IsBlank(application_active_substance__v)) && Not(IsBlank(application_product__v)), false, true)'),
+   description('Application Active Substance and Application Product cannot both be populated.'),
+   error_message('Application Active Substance and Application Product cannot both be populated.'),
+   error_location('application_product__v',
+      'application_active_substance__v')
+);

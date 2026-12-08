@@ -1,0 +1,69 @@
+RECREATE Rimobjectmapping evt_app_site_organization__v (
+   label(),
+   active(true),
+   source_object('Object.event_site_organization__v'),
+   target_object('Object.application_site_organization__v'),
+   Rimfieldmapping distributor_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.distributor_type__v'),
+      source_object('Object.event_site_organization__v'),
+      target_field('Field.distributor_type__v'),
+      target_object('Object.application_site_organization__v')
+   ),
+   Rimfieldmapping make_contact_details_public__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.make_contact_details_public__v'),
+      source_object('Object.event_site_organization__v'),
+      target_field('Field.make_contact_details_public__v'),
+      target_object('Object.application_site_organization__v')
+   ),
+   Rimfieldmapping manufacturing_site__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_site__v'),
+      source_object('Object.event_site_organization__v'),
+      target_field('Field.manufacturing_site__v'),
+      target_object('Object.application_site_organization__v')
+   ),
+   Rimfieldmapping organization__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.organization__v'),
+      source_object('Object.event_site_organization__v'),
+      target_field('Field.organization__v'),
+      target_object('Object.application_site_organization__v')
+   ),
+   Rimfieldmapping organization_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.organization_role__v'),
+      source_object('Object.event_site_organization__v'),
+      target_field('Field.organization_role__v'),
+      target_object('Object.application_site_organization__v')
+   ),
+   Rimfieldmapping product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product__v'),
+      source_object('Object.event_site_organization__v'),
+      target_field('Field.product__v'),
+      target_object('Object.application_site_organization__v')
+   ),
+   Rimfieldmapping site_product_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_product_type__v'),
+      source_object('Object.event_site_organization__v'),
+      target_field('Field.site_product_type__v'),
+      target_object('Object.application_site_organization__v')
+   )
+);

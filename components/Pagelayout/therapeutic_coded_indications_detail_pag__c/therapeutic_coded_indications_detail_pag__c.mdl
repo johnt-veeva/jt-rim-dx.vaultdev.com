@@ -1,0 +1,8 @@
+RECREATE Pagelayout therapeutic_coded_indications_detail_pag__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Therapeutic Coded Indications Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

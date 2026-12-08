@@ -1,0 +1,23 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.regulatory_objective_nonclinical_study__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="regulatory_objective__v" />
+            <vault:field reference="nonclinical_study__v" />
+            <vault:field reference="nonclinical_study_type__v" />
+            <vault:field reference="nonclinical_study_subtype__v" />
+            <vault:field reference="related_change_type__v" />
+            <vault:field reference="use_for_registrations__v" />
+            <vault:field reference="application_source__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

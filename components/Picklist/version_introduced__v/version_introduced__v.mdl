@@ -1,0 +1,36 @@
+RECREATE Picklist version_introduced__v (
+   label('Version Introduced'),
+   active(true),
+   Picklistentry 21_2__v(
+      value('21.2'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry 23_1__v(
+      value('23.1'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry 23_3__v(
+      value('23.3'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry 25_2__v(
+      value('25.2'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry 25_3__v(
+      value('25.3'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry 26_1__v(
+      value('26.1'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

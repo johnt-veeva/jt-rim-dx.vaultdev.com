@@ -1,0 +1,15 @@
+RECREATE Layoutrule drug_marketing_application__c.hide_application_uuid__c (
+   active(true),
+   description('Hides Application UUID field for markets where not applicable'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('region__vr.name__v != ''European Union'' && lead_market__rimr.name__v != ''United Kingdom'' && lead_market__rimr.name__v != ''Bosnia and Herzegovina'' && lead_market__rimr.name__v != ''Taiwan'' && lead_market__rimr.name__v != ''Japan'' && lead_market__rimr.name__v != ''United States'' && lead_market__rimr.name__v != ''Jordan'' && lead_market__rimr.name__v != ''United Kingdom (excluding Northern Ireland)'' && lead_market__rimr.name__v != ''Ukraine'' && lead_market__rimr.name__v != ''World Health Organization''  || applicable_product_type__v != ''drug__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('application_uuid__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Application UUID'),
+   order(1000)
+);

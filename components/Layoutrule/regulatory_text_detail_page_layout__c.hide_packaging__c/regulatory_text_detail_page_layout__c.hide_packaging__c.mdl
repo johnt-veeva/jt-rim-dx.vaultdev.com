@@ -1,0 +1,15 @@
+RECREATE Layoutrule regulatory_text_detail_page_layout__c.hide_packaging__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('object_type__vr.name__v != ''device_trade_name__v'' && object_type__vr.name__v != ''device_description__v'' && object_type__vr.name__v != ''device_marketing_substatus_details__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('packaging__c'),
+   hide_layout(false),
+   label('Hide Packaging'),
+   order(200)
+);

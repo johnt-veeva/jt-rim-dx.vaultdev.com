@@ -1,0 +1,16 @@
+RECREATE Picklist dependency_rule__v (
+   label('Dependency Rule'),
+   active(true),
+   Picklistentry always__v(
+      value('Always'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry conditional__v(
+      value('Conditional'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

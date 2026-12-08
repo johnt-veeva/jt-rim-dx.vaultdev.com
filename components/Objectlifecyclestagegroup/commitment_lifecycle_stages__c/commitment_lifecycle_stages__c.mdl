@@ -1,0 +1,28 @@
+RECREATE Objectlifecyclestagegroup commitment_lifecycle_stages__c (
+   label('Commitment Lifecycle Stages'),
+   active(true),
+   description(),
+   object_lifecycle('Objectlifecycle.commitment_lifecycle__c'),
+   object_type('Objecttype.commitment__rim.base__v'),
+   Objectlifecyclestage closed__c(
+      label('Closed'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.completed_state__c'),
+      order(3)
+   ),
+   Objectlifecyclestage ongoing__c(
+      label('Ongoing'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.ongoing_state__c'),
+      order(2)
+   ),
+   Objectlifecyclestage open__c(
+      label('Open'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.planned_state__c'),
+      order(1)
+   )
+);

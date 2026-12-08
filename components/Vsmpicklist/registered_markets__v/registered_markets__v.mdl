@@ -1,0 +1,16 @@
+RECREATE Vsmpicklist registered_markets__v (
+   label('Registered Markets'),
+   active(true),
+   description('Defines registered markets values used by drug_product__v.registered_markets__v, including European Union, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.registered_markets__v'),
+   target_label('Registered Markets'),
+   Vsmvalue european_union__v(
+      label('European Union'),
+      active(true),
+      description('The European Union countries which make up a typical centralised procedure.'),
+      synonyms('EU'),
+      target('european_union__v'),
+      target_label('European Union')
+   )
+);

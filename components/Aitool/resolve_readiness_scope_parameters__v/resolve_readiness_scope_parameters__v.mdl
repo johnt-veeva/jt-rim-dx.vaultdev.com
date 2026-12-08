@@ -1,0 +1,8 @@
+RECREATE Aitool resolve_readiness_scope_parameters__v (
+   label('Resolve Readiness Scope Parameters'),
+   active(true),
+   configuration(),
+   description('Resolves user-provided free text input describing the relevant Content Plan sections, Content Plan Items, or matched documents into the Vault record IDs to define the scope of the readiness retrieval.'),
+   input(),
+   tool_type('Aitooltype.resolve_readiness_scope_parameters__v')
+);

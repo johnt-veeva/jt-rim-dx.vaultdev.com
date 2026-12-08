@@ -1,0 +1,15 @@
+RECREATE Rimobjectmapping evt_app_ext_ectd_keyword__v (
+   label(),
+   active(true),
+   source_object('Object.event_extended_ectd_keyword__v'),
+   target_object('Object.application_extended_ectd_keyword__v'),
+   Rimfieldmapping extended_ectd_keyword__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.extended_ectd_keyword__v'),
+      source_object('Object.event_extended_ectd_keyword__v'),
+      target_field('Field.extended_ectd_keyword__v'),
+      target_object('Object.application_extended_ectd_keyword__v')
+   )
+);

@@ -1,0 +1,100 @@
+RECREATE Messagegroup rim_seq_search_type_paste_msgs__v (
+   label('Sequence Search Type Paste Messages'),
+   active(true),
+   Message already_selected_label__v(
+      label(),
+      active(true),
+      default_value('Already selected'),
+      system_managed(true)
+   ),
+   Message button_cancel__v(
+      label(),
+      active(true),
+      default_value('Cancel'),
+      system_managed(true)
+   ),
+   Message button_continue__v(
+      label(),
+      active(true),
+      default_value('Continue'),
+      system_managed(true)
+   ),
+   Message download_csv_label__v(
+      label(),
+      active(true),
+      default_value('Download CSV'),
+      system_managed(true)
+   ),
+   Message duplicate_label__v(
+      label(),
+      active(true),
+      default_value('Duplicate'),
+      system_managed(true)
+   ),
+   Message loading_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Processing...'),
+      system_managed(true)
+   ),
+   Message multiple_duplicate_summary_label__v(
+      label(),
+      active(true),
+      default_value('{0} duplicates'),
+      system_managed(true)
+   ),
+   Message multiple_match_summary_label__v(
+      label(),
+      active(true),
+      default_value('{0} matches found'),
+      system_managed(true)
+   ),
+   Message multiple_matches_label__v(
+      label(),
+      active(true),
+      default_value('Multiple matches'),
+      system_managed(true)
+   ),
+   Message multiple_unmatched_summary_label__v(
+      label(),
+      active(true),
+      default_value('{0} unmatched'),
+      system_managed(true)
+   ),
+   Message not_found_label__v(
+      label(),
+      active(true),
+      default_value('Not found'),
+      system_managed(true)
+   ),
+   Message single_duplicate_summary_label__v(
+      label(),
+      active(true),
+      default_value('{0} duplicate'),
+      system_managed(true)
+   ),
+   Message single_match_summary_label__v(
+      label(),
+      active(true),
+      default_value('{0} match found'),
+      system_managed(true)
+   ),
+   Message single_unmatched_summary_label__v(
+      label(),
+      active(true),
+      default_value('{0} unmatched'),
+      system_managed(true)
+   ),
+   Message success_label__v(
+      label(),
+      active(true),
+      default_value('Matched'),
+      system_managed(true)
+   ),
+   Message summary_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Paste Summary'),
+      system_managed(true)
+   )
+);

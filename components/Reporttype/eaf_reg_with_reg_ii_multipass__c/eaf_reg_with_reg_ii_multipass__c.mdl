@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_reg_with_reg_ii_multipass__c (
+   label('eAF - Registration with Registered II - Multipass'),
+   active(false),
+   description('Registration with Registered Inactive Ingredients (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

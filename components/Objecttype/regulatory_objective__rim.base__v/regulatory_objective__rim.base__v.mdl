@@ -1,0 +1,268 @@
+RECREATE Objecttype regulatory_objective__rim.base__v (
+   label('Base Regulatory Objective'),
+   label_plural('Base Regulatory Objective'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield actual_approval_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield application_lead_market__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_procedure_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_region__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield corresponding_ccds__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield corresponding_ccds_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_decision_detail_count__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ctr_part_i_verdict__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description_of_change__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield eu_ctr_part__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield expected_ha_response_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_regulatory_objective_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ha_opinion_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield idmp_job_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield idmp_submission_mode__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_submission_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield labeling_impact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield overall_disposition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_tracking_number__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_family__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_objective_status__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_objective_type__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reporting_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield resulting_local_label__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield resulting_local_label_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reviewing_country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_class__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield safety_category__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission_uuid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield target_approval_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield trigger_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield type_of_application__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield types_of_changes__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield variation_scope__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield worksharing__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield worksharing_tracking_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xevmpd_submission_needed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction bulk_create_fhir_messages__c(
+      action('regulatory_objective__rim.bulk_create_fhir_messages__c')
+   ),
+   Typeaction bulk_export_fhir_messages__c(
+      action('regulatory_objective__rim.bulk_export_fhir_messages__c')
+   ),
+   Typeaction bulk_submit_fhir_messages__c(
+      action('regulatory_objective__rim.bulk_submit_fhir_messages__c')
+   ),
+   Typeaction create_registrations__c(
+      action('regulatory_objective__rim.create_registrations__c')
+   ),
+   Typeaction edit_active_dossier__v(
+      action('regulatory_objective__rim.edit_active_dossier__v')
+   ),
+   Typeaction generate_dadi_report__c(
+      action('regulatory_objective__rim.generate_dadi_report__c')
+   ),
+   Typeaction generate_idmp_records__c(
+      action('regulatory_objective__rim.generate_idmp_records__c')
+   ),
+   Typeaction submission_wizard__v(
+      action('regulatory_objective__rim.submission_wizard__v')
+   ),
+   Typeaction view_active_dossier__v(
+      action('regulatory_objective__rim.view_active_dossier__v')
+   )
+);

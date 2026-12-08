@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate udi_submission_accepted_rejected_success__v (
+   label('UDI Submission Accept/Reject - Success'),
+   active(true),
+   description('Message template for communicating the results of the Accepted by HA and Rejected by HA actions for UDI Submissions when successful.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${Custom.udiSubmissionAcceptedRejectedActionName} completed successfully'),
+   notification('<p>${Custom.udiSubmissionAcceptedRejectedActionName} completed successfully</p><p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p><p>The XML file for this ${Custom.udiSubmissionObjectLabel} and any associated ${Custom.rdiObjectLabel} records have also been updated.</p>'),
+   email_body('<p>${Custom.udiSubmissionAcceptedRejectedActionName} completed successfully</p><p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p><p>The XML file for this ${Custom.udiSubmissionObjectLabel} and any associated ${Custom.rdiObjectLabel} records have also been updated.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

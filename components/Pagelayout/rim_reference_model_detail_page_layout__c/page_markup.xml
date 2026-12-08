@@ -1,0 +1,47 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.rim_reference_model__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="primary_document_type__v" />
+            <vault:field reference="parent__v" />
+            <vault:field reference="version_introduced__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Child Reference Models" name="rim_reference_models__c">
+        <vault:relatedObject relationship="rim_reference_models__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="parent__v" width="200px" />
+            <vault:field reference="version_introduced__v" width="200px" />
+            <vault:field reference="primary_document_type__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="RIM Reference Model Mappings" name="rim_reference_model_mappings__c">
+        <vault:relatedObject relationship="rim_reference_model_mappings__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="mapping_id__v" width="200px" />
+            <vault:field reference="rim_document_type__v" width="200px" />
+            <vault:field reference="mapping_location__v" width="200px" />
+            <vault:field reference="mapping_type__v" width="200px" />
+            <vault:field reference="rim_reference_model__v" width="200px" />
+            <vault:field reference="version_introduced__v" width="200px" />
+            <vault:field reference="unique_mapping_id__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Active Dossier Templates" name="active_dossier_templates__c">
+        <vault:relatedObject relationship="active_dossier_templates__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="display_name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="id" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

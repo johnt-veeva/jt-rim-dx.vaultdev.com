@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate manage_idmp_data_viewers_failure__v (
+   label('Manage IDMP Data Viewers Failure'),
+   active(true),
+   description('Message template for communicating errors of the Manage IDMP Data Viewers action'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.idmp_grouping__v'),
+   subject('Manage IDMP Data Viewers Completed With Errors'),
+   notification('<p>The ${Custom.actionlabel} action for ${Custom.recordname} has been completed with errors.</p><p><ul><li><a href="${Custom.resulturl}" target="_blank">Result File</a></li></ul></p>'),
+   email_body('<p>The ${Custom.actionlabel} action for ${Custom.recordname} has been completed with errors.</p><p><ul><li><a href="${Custom.resulturl}">Result File</a></li></ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,40 @@
+RECREATE Objectlifecyclestagegroup labeling_event_stage_group__c (
+   label('Labeling Event Stage Group'),
+   active(true),
+   description('Lifecycle stage group for events of type labeling event.'),
+   object_lifecycle('Objectlifecycle.events_lifecycle__c'),
+   object_type('Objecttype.event__rim.labeling__rim'),
+   Objectlifecyclestage closed_stage__c(
+      label('Closed'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.cancelled_state__c',
+         'Objectlifecyclestate.change_control_closed__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.inactive_state__c'),
+      order(4)
+   ),
+   Objectlifecyclestage in_assessment_stage__c(
+      label('In Assessment'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.in_regulatory_assessment_state__c'),
+      order(2)
+   ),
+   Objectlifecyclestage in_progress_stage__c(
+      label('In Progress'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.on_hold_state__c',
+         'Objectlifecyclestate.regulatory_assessment_complete_state__c'),
+      order(3)
+   ),
+   Objectlifecyclestage planned__c(
+      label('Planned'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.planned_state__c'),
+      order(1)
+   )
+);

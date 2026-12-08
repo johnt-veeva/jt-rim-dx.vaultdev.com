@@ -1,0 +1,15 @@
+RECREATE Layoutrule drug_marketing_submission__c.hide_product_type__c (
+   active(true),
+   description('Hide Product Type field'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('application_region__rimr.name__v != ''International'' && application_lead_market__vr.name__v != ''Singapore'' && application_lead_market__vr.name__v != ''China'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('product_type__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Product Type fields'),
+   order(1200)
+);

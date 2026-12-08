@@ -1,0 +1,14 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.substance_restriction__v.special_ingredient_restriction__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="object_type__v" />
+            <vault:field reference="restriction_source__v" />
+            <vault:field reference="name__v" />
+            <vault:field reference="ingredient__v" />
+            <vault:field reference="country__v" />
+            <vault:field reference="product_type__v" />
+            <vault:field reference="function__v" />
+            <vault:field reference="status__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

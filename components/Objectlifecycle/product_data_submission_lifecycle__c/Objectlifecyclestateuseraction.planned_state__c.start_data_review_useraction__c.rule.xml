@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.product_data_submission__v.product_report__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_STATE_CHANGE_ACTION" transitionState="Objectlifecyclestate.in_data_review_state__c" />
+    </actions>
+</rule>

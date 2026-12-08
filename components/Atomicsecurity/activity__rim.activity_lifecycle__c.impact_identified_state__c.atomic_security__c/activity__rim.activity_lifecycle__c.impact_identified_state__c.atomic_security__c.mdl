@@ -1,0 +1,14 @@
+RECREATE Atomicsecurity activity__rim.activity_lifecycle__c.impact_identified_state__c.atomic_security__c (
+   label('Activity-Activity-Impact Identified'),
+   active(true),
+   object('Object.activity__rim'),
+   object_lifecycle('Objectlifecycle.activity_lifecycle__c'),
+   state('Objectlifecyclestate.impact_identified_state__c'),
+   Fieldsecurity DEFAULT.hide__v.field_security__c(
+      label('DEFAULT-Hide'),
+      active(true),
+      role('Objectlifecyclerole.DEFAULT'),
+      type('hide__v'),
+      fields('Field.reference_country__rim')
+   )
+);

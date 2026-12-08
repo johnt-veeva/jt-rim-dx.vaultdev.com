@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate create_published_content_failure__v (
+   label('Create Published Content - Failure'),
+   active(true),
+   description('Failure message when publishing matched documents for a report level content plan and creating submission ready binder.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${publishDocsActionLabel} failed to complete'),
+   notification('<p>${publishDocsActionLabel} for ${objectLabel}: ${objectRecordName} was not created for the following reasons:</p>
+<p>${contentPlanPublishValidation}</p>
+<p>Correct these errors and reinitiate the ${publishDocsActionLabel} from the ${objectLabel} record.</p>'),
+   email_body('<p>${publishDocsActionLabel} for ${objectLabel}: ${objectRecordName} was not created for the following reasons:</p>
+<p>${contentPlanPublishValidation}</p>
+<p>Correct these errors and reinitiate the ${publishDocsActionLabel} from the ${objectLabel} record.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,688 @@
+RECREATE Messagegroup rim_cmed_ui_messages__v (
+   label('Create and Manage Event Details UI Messages'),
+   active(true),
+   Message action_select_placeholder__v(
+      label(),
+      active(true),
+      default_value('Select action'),
+      system_managed(true)
+   ),
+   Message add_advanced_relationships__v(
+      label(),
+      active(true),
+      default_value('Add advanced relationships'),
+      system_managed(true)
+   ),
+   Message add_change__v(
+      label(),
+      active(true),
+      default_value('Add Change'),
+      system_managed(true)
+   ),
+   Message add_relationship__v(
+      label(),
+      active(true),
+      default_value('Add Relationship'),
+      system_managed(true)
+   ),
+   Message both_manufacturers__v(
+      label(),
+      active(true),
+      default_value('Both Manufacturers'),
+      system_managed(true)
+   ),
+   Message ced_wizard_add_body__v(
+      label(),
+      active(true),
+      default_value('Enter the details required to approve or authorize a new item. Also include any additional details needed to identify impacted registrations or populate sections in a submission content plan for this change.'),
+      system_managed(true)
+   ),
+   Message ced_wizard_replace_body__v(
+      label(),
+      active(true),
+      default_value('Enter the details required to replace an item, which is already approved or authorized, with another item. Also include any additional details needed to identify impacted registrations or populate sections in a submission content plan for this change.'),
+      system_managed(true)
+   ),
+   Message ced_wizard_update_body__v(
+      label(),
+      active(true),
+      default_value('Enter the details required to populate sections in a submission content plan where documents will be updated.'),
+      system_managed(true)
+   ),
+   Message ced_wizard_withdraw_body__v(
+      label(),
+      active(true),
+      default_value('Enter the details required to withdraw an item that is already approved or authorized. Also include any additional details needed to identify impacted registrations or populate sections in a submission content plan for this change.'),
+      system_managed(true)
+   ),
+   Message change_type_optional__v(
+      label(),
+      active(true),
+      default_value('If content plan section is not needed for this change type, no Related Change Type value needs to be specified.'),
+      system_managed(true)
+   ),
+   Message changes_will_be_lost__v(
+      label(),
+      active(true),
+      default_value('Your changes will be lost.'),
+      system_managed(true)
+   ),
+   Message changes_will_be_lost_unless_save__v(
+      label(),
+      active(true),
+      default_value('Your changes will be lost if you don''t save them.'),
+      system_managed(true)
+   ),
+   Message cmed_select_all_special_record_exclusion__v(
+      label(),
+      active(true),
+      default_value('${change_item_object_plural_label} are not proposed or created for special records (e.g., ''All'') for ${product_field_label}, ${product_variant_field_label}, or ${inactive_ingredient_field_label} when the ''Select All'' checkbox is selected.'),
+      system_managed(true)
+   ),
+   Message confirm_deletion__v(
+      label(),
+      active(true),
+      default_value('Confirm Deletion'),
+      system_managed(true)
+   ),
+   Message constraint_field_help_text__v(
+      label(),
+      active(true),
+      default_value('Filters ${label} options - not saved in output'),
+      system_managed(true)
+   ),
+   Message constraint_field_placeholder_text__v(
+      label(),
+      active(true),
+      default_value('Select to filter ${label}'),
+      system_managed(true)
+   ),
+   Message create_event_details_page_subtitle__v(
+      label(),
+      active(true),
+      default_value('Populate one or more changes to generate new details for this event'),
+      system_managed(true)
+   ),
+   Message create_event_details_page_title__v(
+      label(),
+      active(true),
+      default_value('Create Event Details: ${event_name}'),
+      system_managed(true)
+   ),
+   Message delete_advanced_row__v(
+      label(),
+      active(true),
+      default_value('Delete advanced row'),
+      system_managed(true)
+   ),
+   Message delete_change__v(
+      label(),
+      active(true),
+      default_value('Delete change'),
+      system_managed(true)
+   ),
+   Message dep_tooltip_all_available__v(
+      label(),
+      active(true),
+      default_value('All ${object_plural_label} are available'),
+      system_managed(true)
+   ),
+   Message dep_tooltip_all_values_available__v(
+      label(),
+      active(true),
+      default_value('All ${label} values are available'),
+      system_managed(true)
+   ),
+   Message dep_tooltip_filtered_by__v(
+      label(),
+      active(true),
+      default_value('Filtered by selected ${field_label}'),
+      system_managed(true)
+   ),
+   Message dep_tooltip_filtered_by_three__v(
+      label(),
+      active(true),
+      default_value('Filtered by the selected ${first_label}, ${second_label}, or ${third_label}'),
+      system_managed(true)
+   ),
+   Message dep_tooltip_filtered_by_two__v(
+      label(),
+      active(true),
+      default_value('Filtered by selected ${first_label} or ${second_label}'),
+      system_managed(true)
+   ),
+   Message dep_tooltip_filtered_by_two_and__v(
+      label(),
+      active(true),
+      default_value('Filtered by selected ${first_label} and ${second_label}'),
+      system_managed(true)
+   ),
+   Message do_you_wish_to_continue__v(
+      label(),
+      active(true),
+      default_value('Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message duplicate_change_detail__v(
+      label(),
+      active(true),
+      default_value('The same ${type_detail} value cannot be referenced by more than one ${change_type_detail_component_name}.'),
+      system_managed(true)
+   ),
+   Message duplicate_field__v(
+      label(),
+      active(true),
+      default_value('The same ${detail_field} value cannot be referenced by more than one ${change_detail_field_component_name}.'),
+      system_managed(true)
+   ),
+   Message ecd_add_change_detail_field__v(
+      label(),
+      active(true),
+      default_value('Add change detail field'),
+      system_managed(true)
+   ),
+   Message ecd_create_and_edit_help_content__v(
+      label(),
+      active(true),
+      default_value('Use this page to define the details of a change detail that can be included in one or more event change types.'),
+      system_managed(true)
+   ),
+   Message ecd_create_label__v(
+      label(),
+      active(true),
+      default_value('Create Event Change Detail'),
+      system_managed(true)
+   ),
+   Message ecd_delete_change_detail_field__v(
+      label(),
+      active(true),
+      default_value('Delete change detail field'),
+      system_managed(true)
+   ),
+   Message ecd_detail_description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message ecd_detail_object__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(true)
+   ),
+   Message ecd_detail_object_type__v(
+      label(),
+      active(true),
+      default_value('Object Type'),
+      system_managed(true)
+   ),
+   Message ecd_duplicate_name_error__v(
+      label(),
+      active(true),
+      default_value('Another Event Change Detail has the same value'),
+      system_managed(true)
+   ),
+   Message ecd_help_content__v(
+      label(),
+      active(true),
+      default_value('Use this page to view, manage, and create Event Change Details.'),
+      system_managed(true)
+   ),
+   Message ecd_label__v(
+      label(),
+      active(true),
+      default_value('Event Change Detail'),
+      system_managed(true)
+   ),
+   Message ecd_plural_label__v(
+      label(),
+      active(true),
+      default_value('Event Change Details'),
+      system_managed(true)
+   ),
+   Message ecf_detail_field__v(
+      label(),
+      active(true),
+      default_value('Field'),
+      system_managed(true)
+   ),
+   Message ecf_detail_field_is_required__v(
+      label(),
+      active(true),
+      default_value('Required'),
+      system_managed(true)
+   ),
+   Message ecf_detail_field_order__v(
+      label(),
+      active(true),
+      default_value('Order'),
+      system_managed(true)
+   ),
+   Message ecf_detail_object__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(true)
+   ),
+   Message ecf_detail_suppress_special_records__v(
+      label(),
+      active(true),
+      default_value('Suppress Special Records'),
+      system_managed(true)
+   ),
+   Message ecf_label__v(
+      label(),
+      active(true),
+      default_value('Field'),
+      system_managed(true)
+   ),
+   Message ecf_plural_label__v(
+      label(),
+      active(true),
+      default_value('Fields'),
+      system_managed(true)
+   ),
+   Message ect_add_change_type_detail__v(
+      label(),
+      active(true),
+      default_value('Add change type detail'),
+      system_managed(true)
+   ),
+   Message ect_create_and_edit_help_content__v(
+      label(),
+      active(true),
+      default_value('Use this page to define the details of a change type that can be selected within the Create Event Details action.'),
+      system_managed(true)
+   ),
+   Message ect_create_label__v(
+      label(),
+      active(true),
+      default_value('Create Event Change Type'),
+      system_managed(true)
+   ),
+   Message ect_delete_change_type_detail__v(
+      label(),
+      active(true),
+      default_value('Delete change type detail'),
+      system_managed(true)
+   ),
+   Message ect_duplicate_name_error__v(
+      label(),
+      active(true),
+      default_value('Another Event Change Type has the same value'),
+      system_managed(true)
+   ),
+   Message ect_help_content__v(
+      label(),
+      active(true),
+      default_value('Use this page to view, manage, and create Event Change Types.'),
+      system_managed(true)
+   ),
+   Message ect_label__v(
+      label(),
+      active(true),
+      default_value('Event Change Type'),
+      system_managed(true)
+   ),
+   Message ect_plural_label__v(
+      label(),
+      active(true),
+      default_value('Event Change Types'),
+      system_managed(true)
+   ),
+   Message ect_primary_event_change_detail__v(
+      label(),
+      active(true),
+      default_value('Primary Event Change Detail'),
+      system_managed(true)
+   ),
+   Message ect_related_change_type_add__v(
+      label(),
+      active(true),
+      default_value('Related Change Type - Add'),
+      system_managed(true)
+   ),
+   Message ect_related_change_type_picklist__v(
+      label(),
+      active(true),
+      default_value('Related Change Type Picklist'),
+      system_managed(true)
+   ),
+   Message ect_related_change_type_replaced_by__v(
+      label(),
+      active(true),
+      default_value('Related Change Type - Replaced By'),
+      system_managed(true)
+   ),
+   Message ect_related_change_type_replacing__v(
+      label(),
+      active(true),
+      default_value('Related Change Type - Replacing'),
+      system_managed(true)
+   ),
+   Message ect_related_change_type_update__v(
+      label(),
+      active(true),
+      default_value('Related Change Type - Update'),
+      system_managed(true)
+   ),
+   Message ect_related_change_type_withdraw__v(
+      label(),
+      active(true),
+      default_value('Related Change Type - Withdraw'),
+      system_managed(true)
+   ),
+   Message ect_type_description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message edit_details__v(
+      label(),
+      active(true),
+      default_value('Edit details'),
+      system_managed(true)
+   ),
+   Message empty_section_text__v(
+      label(),
+      active(true),
+      default_value('The default selections for this section will be populated automatically.'),
+      system_managed(true)
+   ),
+   Message etd_detail_is_required__v(
+      label(),
+      active(true),
+      default_value('Required'),
+      system_managed(true)
+   ),
+   Message etd_detail_order__v(
+      label(),
+      active(true),
+      default_value('Order'),
+      system_managed(true)
+   ),
+   Message etd_label__v(
+      label(),
+      active(true),
+      default_value('Change Detail'),
+      system_managed(true)
+   ),
+   Message etd_plural_label__v(
+      label(),
+      active(true),
+      default_value('Change Details'),
+      system_managed(true)
+   ),
+   Message etd_type_detail__v(
+      label(),
+      active(true),
+      default_value('Event Change Detail'),
+      system_managed(true)
+   ),
+   Message existing_change_items__v(
+      label(),
+      active(true),
+      default_value('Existing ${changeItemName}'),
+      system_managed(true)
+   ),
+   Message existing_change_items_count__v(
+      label(),
+      active(true),
+      default_value('${count} Existing ${changeItemName}'),
+      system_managed(true)
+   ),
+   Message expand_change_detail__v(
+      label(),
+      active(true),
+      default_value('Expand or collapse Change Detail'),
+      system_managed(true)
+   ),
+   Message failed_save__v(
+      label(),
+      active(true),
+      default_value('Failed to save ${label}'),
+      system_managed(true)
+   ),
+   Message generate_preview__v(
+      label(),
+      active(true),
+      default_value('Generate Preview'),
+      system_managed(true)
+   ),
+   Message generating_review__v(
+      label(),
+      active(true),
+      default_value('Generating data preview. A notification will be sent when ready to review'),
+      system_managed(true)
+   ),
+   Message invalid_action_configuration__v(
+      label(),
+      active(true),
+      default_value('This action is not configured correctly, please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message invalid_attribute__v(
+      label(),
+      active(true),
+      default_value('Invalid value specified for ${attribute_name}.'),
+      system_managed(true)
+   ),
+   Message invalid_component_label_length__v(
+      label(),
+      active(true),
+      default_value('${label} cannot exceed ${max_length} characters.'),
+      system_managed(true)
+   ),
+   Message invalid_detail_object__v(
+      label(),
+      active(true),
+      default_value('${detail_object} references an unsupported object.'),
+      system_managed(true)
+   ),
+   Message invalid_detail_object_type__v(
+      label(),
+      active(true),
+      default_value('The ${detail_object_type} cannot be for a different object than the ${detail_object}.'),
+      system_managed(true)
+   ),
+   Message invalid_field__v(
+      label(),
+      active(true),
+      default_value('${detail_field} references an unsupported field.'),
+      system_managed(true)
+   ),
+   Message invalid_object_for_detail_field__v(
+      label(),
+      active(true),
+      default_value('${detail_object} for each ${change_detail_field_component_name} must match the ${detail_object} of the ${change_detail_component_name}.'),
+      system_managed(true)
+   ),
+   Message invalid_related_change_type_picklist__v(
+      label(),
+      active(true),
+      default_value('${related_change_type_picklist} must be \''${related_change_type_picklist_key}\''.'),
+      system_managed(true)
+   ),
+   Message missing_label__v(
+      label(),
+      active(true),
+      default_value('${label} can not be empty.'),
+      system_managed(true)
+   ),
+   Message missing_label_message__v(
+      label(),
+      active(true),
+      default_value('${label} cannot be empty.'),
+      system_managed(true)
+   ),
+   Message missing_parent_field__v(
+      label(),
+      active(true),
+      default_value('A prerequisite ${change_detail_field_component_name} is missing.'),
+      system_managed(true)
+   ),
+   Message missing_required_change_detail__v(
+      label(),
+      active(true),
+      default_value('A ${change_detail_field_component_name} requires ${detail_field_is_required} to be true.'),
+      system_managed(true)
+   ),
+   Message new_change_items__v(
+      label(),
+      active(true),
+      default_value('New ${changeItemName}'),
+      system_managed(true)
+   ),
+   Message new_change_items_count__v(
+      label(),
+      active(true),
+      default_value('${count} New ${changeItemName}'),
+      system_managed(true)
+   ),
+   Message no_detail_for_primary_change_detail__v(
+      label(),
+      active(true),
+      default_value('The ${primary_event_change_detail} must have a ${change_type_detail_component_name}.'),
+      system_managed(true)
+   ),
+   Message no_details_added__v(
+      label(),
+      active(true),
+      default_value('No ${detailName} details have been added.'),
+      system_managed(true)
+   ),
+   Message not_added_yet__v(
+      label(),
+      active(true),
+      default_value('${name} not added yet.'),
+      system_managed(true)
+   ),
+   Message object_details__v(
+      label(),
+      active(true),
+      default_value('${objectName} Details'),
+      system_managed(true)
+   ),
+   Message preview_header_description__v(
+      label(),
+      active(true),
+      default_value('Bulk creation and management of event details'),
+      system_managed(true)
+   ),
+   Message preview_title__v(
+      label(),
+      active(true),
+      default_value('Review and Refine ${event_label} Details: ${event_name}'),
+      system_managed(true)
+   ),
+   Message primary_change_type_not_required__v(
+      label(),
+      active(true),
+      default_value('${detail_is_required} must be true for a ${change_type_detail_component_name} if it is the ${primary_event_change_detail}.'),
+      system_managed(true)
+   ),
+   Message record_type_existing__v(
+      label(),
+      active(true),
+      default_value('Existing'),
+      system_managed(true)
+   ),
+   Message record_type_field__v(
+      label(),
+      active(true),
+      default_value('Record Type'),
+      system_managed(true)
+   ),
+   Message record_type_new__v(
+      label(),
+      active(true),
+      default_value('New'),
+      system_managed(true)
+   ),
+   Message remove_detail__v(
+      label(),
+      active(true),
+      default_value('Remove detail'),
+      system_managed(true)
+   ),
+   Message select_change_field_placeholder__v(
+      label(),
+      active(true),
+      default_value('Change field'),
+      system_managed(true)
+   ),
+   Message select_change_type_body__v(
+      label(),
+      active(true),
+      default_value('Select a change type needed to carry out this event.'),
+      system_managed(true)
+   ),
+   Message select_change_type_placeholder__v(
+      label(),
+      active(true),
+      default_value('Select change type'),
+      system_managed(true)
+   ),
+   Message start_typing_to_filter__v(
+      label(),
+      active(true),
+      default_value('Start typing to filter list...'),
+      system_managed(true)
+   ),
+   Message submit_failure__v(
+      label(),
+      active(true),
+      default_value('Event Detail Preview could not be generated'),
+      system_managed(true)
+   ),
+   Message submit_non_preview_failure__v(
+      label(),
+      active(true),
+      default_value('Event Details could not be generated'),
+      system_managed(true)
+   ),
+   Message submit_non_preview_success__v(
+      label(),
+      active(true),
+      default_value('Generating Event Details. You will receive a notification when processing is complete'),
+      system_managed(true)
+   ),
+   Message submit_success__v(
+      label(),
+      active(true),
+      default_value('Generating Event Detail Preview. You will receive a notification when processing is complete'),
+      system_managed(true)
+   ),
+   Message successfully_saved__v(
+      label(),
+      active(true),
+      default_value('Successfully saved ${label}'),
+      system_managed(true)
+   ),
+   Message unable_to_inactivate_detail__v(
+      label(),
+      active(true),
+      default_value('Cannot change active to false because this ${change_detail_component_name} is referenced by at least one ${change_type_component_name}.'),
+      system_managed(true)
+   ),
+   Message unsaved_changes__v(
+      label(),
+      active(true),
+      default_value('Unsaved Changes'),
+      system_managed(true)
+   ),
+   Message use_search_bar__v(
+      label(),
+      active(true),
+      default_value('Use search bar to find an item, and then use the table below to make selection.'),
+      system_managed(true)
+   ),
+   Message wizard_not_available__v(
+      label(),
+      active(true),
+      default_value('${wizard_title} Not Available'),
+      system_managed(true)
+   )
+);

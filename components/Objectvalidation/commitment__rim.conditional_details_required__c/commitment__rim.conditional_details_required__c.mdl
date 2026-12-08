@@ -1,0 +1,8 @@
+RECREATE Objectvalidation commitment__rim.conditional_details_required__c (
+   label(' Conditional Details required'),
+   active(true),
+   expression('If(deadline_type__v!=''conditional__v'',true, Not(IsBlank(conditional_details__v)))'),
+   description(),
+   error_message('Conditional Details is required when Deadline is Conditional'),
+   error_location('conditional_details__v')
+);

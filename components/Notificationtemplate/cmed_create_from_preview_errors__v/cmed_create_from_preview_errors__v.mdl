@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate cmed_create_from_preview_errors__v (
+   label('CMED - Create from Preview - Errors'),
+   active(true),
+   description('Message template for communicating the results of Create and Manage Event Details when errors occur.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Create and Manage Event Details for ${Custom.eventName} Completed with Errors'),
+   notification('<p>Create and Manage Event Details has completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> with one or more errors.</p><p>See results file for details: <a href="${Custom.fileInfo}">Results</a></p>'),
+   email_body('<p>Create and Manage Event Details has completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> with one or more errors.</p><p>See results file for details: <a href="${Custom.fileInfo}">Results</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

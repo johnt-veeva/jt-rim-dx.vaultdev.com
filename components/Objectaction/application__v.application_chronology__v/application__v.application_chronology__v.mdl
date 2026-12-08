@@ -1,0 +1,8 @@
+RECREATE Objectaction application__v.application_chronology__v (
+   label('Chronology Report'),
+   description('Runs the application chronology query action'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.RunChronologyAction'),
+   active(true),
+   available_all_states(true)
+);

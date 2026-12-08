@@ -1,0 +1,21 @@
+RECREATE Picklist formula_compliance_status__v (
+   label('Formula Compliance Status'),
+   active(true),
+   Picklistentry compliant__v(
+      value('Compliant'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry warning__v(
+      value('Warning'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry not_compliant__v(
+      value('Not Compliant'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

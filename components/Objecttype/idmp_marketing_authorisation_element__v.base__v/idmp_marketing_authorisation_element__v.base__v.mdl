@@ -1,0 +1,313 @@
+RECREATE Objecttype idmp_marketing_authorisation_element__v.base__v (
+   label('Base IDMP Marketing Authorisation Eleme'),
+   label_plural('Base IDMP Marketing Authorisation Eleme'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorisation_status1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorisation_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorisation_status_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorisation_status_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorisation_status_date1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorisation_status_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorisation_status_date_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorisation_status_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorisation_status_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_of_first_authorisation1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_of_first_authorisation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_of_first_authorisation_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield idmp_medicinal_product_element__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield idmp_product_data_submission__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield international_birthdate__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield international_birthdate_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_auth_regulator_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_auth_regulator_org_id_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_auth_regulatory_org_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_authorisation_holder__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_authorisation_holder_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_authorisation_holder_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_authorisation_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_authorisation_number_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_authorisation_regulator1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_authorisation_regulator__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_authorisation_regulator_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medicinal_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield procedure_end_date1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_end_date_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_identifier__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_identifier_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_submission_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_submission_start_date_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_type_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_type_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_type_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_type_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reg_application_procedure_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reg_application_procedure_type_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reg_application_procedure_type_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reg_application_procedure_type_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reg_application_procedure_type_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_application_end_date1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_application_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_application_end_date_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_application_procedure_id1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_application_procedure_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_application_procedure_id_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_authorisation_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_authorisation_type_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_authorisation_type_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_authorisation_type_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_authorisation_type_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_objective__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

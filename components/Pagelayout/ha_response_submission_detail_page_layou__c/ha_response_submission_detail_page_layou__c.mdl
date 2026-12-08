@@ -1,0 +1,8 @@
+RECREATE Pagelayout ha_response_submission_detail_page_layou__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('HA Response Submission Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata generate_fhir_messages_job__v (
+   label('Generate FHIR Messages'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Generates FHIR messages XML'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.fhirmessagegeneration.jobs.GenerateFhirMessagesJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

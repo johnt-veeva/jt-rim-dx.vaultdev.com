@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_registered_inactive__c (
+   label('Registered Inactive Ingredients'),
+   active(true),
+   description('Registration with Registered Inactive Ingredients (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

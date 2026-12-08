@@ -1,0 +1,17 @@
+RECREATE Layoutrule medical_device_product_detail_page_layo1__c.hide_udi_details__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('1=1'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('regulatory_text1__c',
+      'clinical_studies__c',
+      'basic_udi_attribute_sets__c'),
+   hide_layout(false),
+   label('Hide UDI Details'),
+   order(100)
+);

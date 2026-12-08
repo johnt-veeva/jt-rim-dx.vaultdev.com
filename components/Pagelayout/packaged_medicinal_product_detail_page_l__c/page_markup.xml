@@ -1,0 +1,28 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.shelf_life__rim.packaged_medicinal_product__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="shelf_life_type__rim" />
+            <vault:field reference="shelf_life_period__rim" />
+            <vault:field reference="shelf_life_unit_of_measurement__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Packaging" name="packaging_shelf_life__c">
+        <vault:relatedObject relationship="packaging_shelf_life__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="packaging__rim" width="200px" />
+            <vault:field reference="storage_condition__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="autoname_calc__c" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

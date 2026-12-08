@@ -1,0 +1,13 @@
+RECREATE Jobmetadata migrate_section_name_from_cdn__v (
+   label('Migrate Section Name from CDN to SA Metadata title field'),
+   active(false),
+   chunk_size(200),
+   continue_on_error(true),
+   description('This job does the migration of migrating the section_name field of CDN to title__v field of Submission Metadata Records'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionsarchive.jobs.MigrateSectionNameFromCDNToSAMetadataTitleFieldJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

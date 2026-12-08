@@ -1,0 +1,15 @@
+RECREATE Layoutrule vault_to_vault_detail_page_layout__v.hide_rim_promomats_stats__v (
+   active(true),
+   description('Hides any Connection Stats specific to RIM-PromoMats Connection'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('api_name__sys != ''rim_to_promomats__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('connection_stats_rim_promomats__c'),
+   hide_layout(false),
+   label('Hide RIM-PromoMats Connection Stats'),
+   order(300)
+);

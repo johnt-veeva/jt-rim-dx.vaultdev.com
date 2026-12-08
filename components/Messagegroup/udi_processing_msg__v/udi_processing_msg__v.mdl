@@ -1,0 +1,46 @@
+RECREATE Messagegroup udi_processing_msg__v (
+   label('UDI Processing Message'),
+   active(true),
+   Message launch_udi_dialog__v(
+      label(),
+      active(true),
+      default_value('Launching UDI Selection Dialog'),
+      system_managed(true)
+   ),
+   Message medical_device_type_tooltip__v(
+      label(),
+      active(true),
+      default_value('Type of medical device based on local UDI regulations.'),
+      system_managed(true)
+   ),
+   Message regulatory_objective_tooltip__v(
+      label(),
+      active(true),
+      default_value('Optional control to only include devices that were last updated by the selected ${object_name}.'),
+      system_managed(true)
+   ),
+   Message select_udi_submission_options__v(
+      label(),
+      active(true),
+      default_value('Select ${object_name} Options'),
+      system_managed(true)
+   ),
+   Message udi_submission_type_tooltip__v(
+      label(),
+      active(true),
+      default_value('${object_type_name} based on nature of the change/event and local UDI regulations.'),
+      system_managed(true)
+   ),
+   Message xml_version__v(
+      label(),
+      active(true),
+      default_value('XML Version'),
+      system_managed(true)
+   ),
+   Message xml_version_tooltip__v(
+      label(),
+      active(true),
+      default_value('Only override the default version number if necessary (e.g. to make a submission to the EUDAMED Playground).'),
+      system_managed(true)
+   )
+);

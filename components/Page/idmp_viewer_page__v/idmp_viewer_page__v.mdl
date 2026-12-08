@@ -1,0 +1,14 @@
+RECREATE Page idmp_viewer_page__v (
+   label('IDMP Viewer'),
+   active(true),
+   client_distribution(),
+   default_client_code('idmp_viewer_page__v'),
+   description('IDMP Viewer'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.IdmpViewerPage'),
+   url_path_name('idmp-viewer')
+);

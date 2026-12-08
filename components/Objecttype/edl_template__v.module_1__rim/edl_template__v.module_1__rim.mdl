@@ -1,0 +1,149 @@
+RECREATE Objecttype edl_template__v.module_1__rim (
+   label('Regional (Module 1)'),
+   label_plural('Regional (Module 1)'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield adpromo_scope__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield copied_from__v(
+      source('application'),
+      required(false)
+   ),
+   Typefield country__rim(
+      source('application'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ctd_heading__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__c(
+      source('custom'),
+      required(false)
+   ),
+   Typefield exclude_from_automatching__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield external_id__rim(
+      source('application'),
+      required(false)
+   ),
+   Typefield folder_path__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield hierarchy_path__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield mandatory_for_dispatch_acceptance__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield matching_fields__v(
+      source('application'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modulesection__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield parent__v(
+      source('application'),
+      required(false)
+   ),
+   Typefield region__rim(
+      source('application'),
+      required(false)
+   ),
+   Typefield related_object_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield root_content_plan_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield vault_rim_uuid__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_attribute__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_attribute_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_element_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_element_name__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_ich_dtd_xsd_version__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_regional_dtd_xsd_version__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_title__v(
+      source('custom'),
+      required(false)
+   )
+);

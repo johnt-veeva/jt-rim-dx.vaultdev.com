@@ -1,0 +1,41 @@
+RECREATE Picklist template_constraint_type__v (
+   label('Template Constraint Type'),
+   active(true),
+   Picklistentry initial_b__c(
+      value('Initial B'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry predissemination_review_of_television_a__c(
+      value('Pre-Dissemination Review of Television Ads'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry presubmission_accelerated_launch__c(
+      value('Presubmission Accelerated Launch'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry presubmission_accelerated_nonlaunch__c(
+      value('Presubmission Accelerated Non-launch'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry promotional_2253__c(
+      value('Promotional 2253'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry request_for_advisory_launch__c(
+      value('Request for Advisory Launch'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry request_for_advisory_nonlaunch__c(
+      value('Request for Advisory Non-Launch'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

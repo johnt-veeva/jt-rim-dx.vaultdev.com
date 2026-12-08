@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:upRelationships>
+        <vrt:upRelationship key="health_authority_question__rim.question_source_document__v" />
+    </vrt:upRelationships>
+    <vrt:downRelationships>
+        <vrt:downRelationship key="health_authority_question_product_family__v.health_authority_question__v">
+            <vrt:upRelationships>
+                <vrt:upRelationship key="health_authority_question_product_family__v.product_family__v" />
+            </vrt:upRelationships>
+        </vrt:downRelationship>
+        <vrt:downRelationship key="health_authority_question_application__v.health_authority_question__v">
+            <vrt:upRelationships>
+                <vrt:upRelationship key="health_authority_question_application__v.application__v" />
+            </vrt:upRelationships>
+        </vrt:downRelationship>
+    </vrt:downRelationships>
+</vrt:reportType>

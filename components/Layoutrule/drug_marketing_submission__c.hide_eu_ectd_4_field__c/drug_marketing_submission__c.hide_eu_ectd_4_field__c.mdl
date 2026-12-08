@@ -1,0 +1,15 @@
+RECREATE Layoutrule drug_marketing_submission__c.hide_eu_ectd_4_field__c (
+   active(true),
+   description('Hide EU Application Legal Basis for all non EU 4.0 submissions'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('application_region__rimr.name__v != ''European Union'' || xml_ich_dtd_xsd_version__vr.name__v != ''ICH 4.0'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('application_legal_basis__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide EU eCTD 4 Field '),
+   order(1400)
+);

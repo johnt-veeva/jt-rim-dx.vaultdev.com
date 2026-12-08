@@ -1,0 +1,28 @@
+RECREATE Objectlifecyclestagegroup haq_lifecycle_stages__c (
+   label('HAQ Lifecycle Stages'),
+   active(true),
+   description(),
+   object_lifecycle('Objectlifecycle.health_authority_question_lc_lifecycle__c'),
+   object_type('Objecttype.health_authority_question__rim.base__v'),
+   Objectlifecyclestage closed__c(
+      label('Closed'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.closed_state__c'),
+      order(3)
+   ),
+   Objectlifecyclestage ongoing__c(
+      label('Ongoing'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.ongoing_state__c'),
+      order(2)
+   ),
+   Objectlifecyclestage open__c(
+      label('Open'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.open_state__c'),
+      order(1)
+   )
+);

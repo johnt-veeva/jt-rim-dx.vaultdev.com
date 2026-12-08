@@ -1,0 +1,25 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.regulatory_objective_packaging__v.packaged_device_product__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="regulatory_objective__v" />
+            <vault:field reference="drug_product__v" />
+            <vault:field reference="product_detail__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="related_change_type__v" />
+            <vault:field reference="finished_product_manufacturer__v" />
+            <vault:field reference="packaging_site__v" />
+            <vault:field reference="manufacturing_site_role__v" />
+            <vault:field reference="application_source__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="site_product_type__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

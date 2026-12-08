@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.document_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.created_by__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.document_creation_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.total_days_to_approve__c" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.days_in_approval__c" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.times_in_approval__c" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="documents.status__v" rightValue="approved__v;;;approved__c;;;approved__del" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="NE" leftValue="documents.type__v" rightValue="submissions__c" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="documents.type__v">
+            <vrp:function>
+                <vrp:selectItem type="FUNCTION" action="AVG" property="AVG">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.total_days_to_approve__c" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="AVG" property="AVG">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.days_in_approval__c" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="AVG" property="AVG">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.times_in_approval__c" />
+                    </vrp:children>
+                </vrp:selectItem>
+            </vrp:function>
+        </vrp:groupItem>
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="documents.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

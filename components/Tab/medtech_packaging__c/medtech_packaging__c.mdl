@@ -1,0 +1,15 @@
+RECREATE Tab medtech_packaging__c (
+   active(true),
+   all_view_label('All Packaged Products'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Packaged Products'),
+   modal_create_record(false),
+   my_view_label('My Packaged Products'),
+   object_type('Objecttype.packaging__rim.device_packaging__v'),
+   order(3700),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Packaged Products')
+);

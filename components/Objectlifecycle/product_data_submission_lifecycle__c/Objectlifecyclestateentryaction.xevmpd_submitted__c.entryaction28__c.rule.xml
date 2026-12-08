@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.product_data_submission__v.medicinal_product__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.medicinal_product_lifecycle__c.locked_state__c</targetLifecycle>
+            <direction>OUTBOUND</direction>
+        </action>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.product_data_message__v.product_data_submission__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.product_data_message_lifecycle_lifecycle__c.locked_state__c</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+    </actions>
+</rule>

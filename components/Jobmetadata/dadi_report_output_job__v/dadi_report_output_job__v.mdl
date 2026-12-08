@@ -1,0 +1,12 @@
+RECREATE Jobmetadata dadi_report_output_job__v (
+   label('eAF Report Output'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Generates collection of eAF reports'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.dadireport.jobs.DadiReportOutputJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

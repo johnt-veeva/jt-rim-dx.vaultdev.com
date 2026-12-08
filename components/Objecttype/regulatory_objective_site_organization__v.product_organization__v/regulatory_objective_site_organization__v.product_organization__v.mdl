@@ -1,0 +1,102 @@
+RECREATE Objecttype regulatory_objective_site_organization__v.product_organization__v (
+   label('Product Organization'),
+   label_plural('Product Organizations'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield application_source__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([object_type__vr.api_name__v = 'product_organization__v'])
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield make_contact_details_public__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield organization__v(
+      source('standard'),
+      required(true),
+      relationship_criteria([organization_type__rim CONTAINS ('manufacturer__rim', 'industry__v', 'registration_holder__rim', 'sme__v', 'other__rim')])
+   ),
+   Typefield organization_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield originating_event_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false),
+      relationship_criteria([id IN (SELECT id FROM regulatory_objective_drug_products__vr WHERE regulatory_objective__v = {{this.regulatory_objective__v}})])
+   ),
+   Typefield regulatory_objective__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield related_change_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ro_autoname_calculation__c(
+      source('custom'),
+      required(false),
+      default_value('Concat(Left(product__vr.name__v,50),"-",Left(organization__vr.name__v,40),"-",Left(organization_role__vr.name__v,28))')
+   ),
+   Typefield site_product_type__v(
+      source('standard'),
+      required(true),
+      pickentries('Picklist.applicable_product_type__v.medical_device__v')
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_udi__v(
+      source('standard'),
+      required(false)
+   )
+);

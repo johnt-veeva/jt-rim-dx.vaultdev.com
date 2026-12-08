@@ -1,0 +1,7 @@
+RECREATE Searchablefield country_osf000000001i01__c (
+   label(),
+   active(true),
+   field('Field.country_code__rim'),
+   object('Object.country__v'),
+   required()
+);

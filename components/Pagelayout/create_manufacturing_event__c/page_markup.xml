@@ -1,0 +1,48 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.event__rim.manufacturing__rim">
+    <vault:page label="Event Details" name="event_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="applicable_product_type__v" />
+                <vault:field reference="impacted_product__rim" />
+                <vault:field reference="planned_start_date__rim" />
+                <vault:field reference="planned_completion_date__rim" />
+                <vault:field reference="related_change_control_number__rim" />
+                <vault:field reference="description__v" />
+                <vault:field reference="labeling_impact__v" />
+                <vault:field reference="ccds_to_be_updated__v" />
+                <vault:field reference="ccds_with_changes_reflected__v" />
+                <vault:field reference="safety_category__v" />
+                <vault:field reference="trigger_date__v" />
+                <vault:field reference="due_date__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+    </vault:page>
+    <vault:page label="Global Content Plan Details" name="gcp_details__c">
+        <vault:section title="Global Content Plan Details" name="gcp_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="global_application__v" />
+                <vault:field reference="global_submission__v" />
+                <vault:field reference="global_content_plan__v" />
+                <vault:field reference="content_plan_template__v" />
+                <vault:field reference="initial_dispatch_date__v" />
+                <vault:field reference="last_dispatch_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:spacer />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

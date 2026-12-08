@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="wad" name="start__c">
+        <vwf:label>Start</vwf:label>
+        <vwf:controls>
+            <vwf:control name="you_are_about_to_request_authoring_of_a__c" label="You are about to send for authoring. Please complete the following fields to begin this workflow:" type="instructions">
+                <vwf:instructions>You are about to send for authoring. Please complete the following fields to begin this workflow:</vwf:instructions>
+            </vwf:control>
+            <vwf:control name="authors__c" label="Authors" type="participant">
+                <vwf:taskinstructions required="false" />
+                <vwf:defaultusers enabled="true" />
+            </vwf:control>
+            <vwf:control name="due_date__c" label="Due Date" type="date">
+                <vwf:datefield type="date" />
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+</vwf:stepdetails>

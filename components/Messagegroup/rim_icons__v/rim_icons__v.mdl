@@ -1,0 +1,304 @@
+RECREATE Messagegroup rim_icons__v (
+   label('Saved View Message Icon'),
+   active(true),
+   Message icon_area_chart__v(
+      label(),
+      active(true),
+      default_value('area chart'),
+      system_managed(true)
+   ),
+   Message icon_bar_chart__v(
+      label(),
+      active(true),
+      default_value('bar chart'),
+      system_managed(true)
+   ),
+   Message icon_book__v(
+      label(),
+      active(true),
+      default_value('book'),
+      system_managed(true)
+   ),
+   Message icon_bookmark__v(
+      label(),
+      active(true),
+      default_value('bookmark'),
+      system_managed(true)
+   ),
+   Message icon_briefcase__v(
+      label(),
+      active(true),
+      default_value('briefcase'),
+      system_managed(true)
+   ),
+   Message icon_bullhorn__v(
+      label(),
+      active(true),
+      default_value('bullhorn'),
+      system_managed(true)
+   ),
+   Message icon_calendar__v(
+      label(),
+      active(true),
+      default_value('calendar'),
+      system_managed(true)
+   ),
+   Message icon_check__v(
+      label(),
+      active(true),
+      default_value('check'),
+      system_managed(true)
+   ),
+   Message icon_cube__v(
+      label(),
+      active(true),
+      default_value('cube'),
+      system_managed(true)
+   ),
+   Message icon_cubes__v(
+      label(),
+      active(true),
+      default_value('cubes'),
+      system_managed(true)
+   ),
+   Message icon_desktop__v(
+      label(),
+      active(true),
+      default_value('desktop'),
+      system_managed(true)
+   ),
+   Message icon_envelope__v(
+      label(),
+      active(true),
+      default_value('envelope'),
+      system_managed(true)
+   ),
+   Message icon_file_archive_o__v(
+      label(),
+      active(true),
+      default_value('file archive'),
+      system_managed(true)
+   ),
+   Message icon_file_audio_o__v(
+      label(),
+      active(true),
+      default_value('file audio'),
+      system_managed(true)
+   ),
+   Message icon_file_code_o__v(
+      label(),
+      active(true),
+      default_value('file code'),
+      system_managed(true)
+   ),
+   Message icon_file_image_o__v(
+      label(),
+      active(true),
+      default_value('file image'),
+      system_managed(true)
+   ),
+   Message icon_file_movie_o__v(
+      label(),
+      active(true),
+      default_value('file movie'),
+      system_managed(true)
+   ),
+   Message icon_file_pdf_o__v(
+      label(),
+      active(true),
+      default_value('file pdf'),
+      system_managed(true)
+   ),
+   Message icon_file_powerpoint_o__v(
+      label(),
+      active(true),
+      default_value('file powerpoint'),
+      system_managed(true)
+   ),
+   Message icon_file_sound_o__v(
+      label(),
+      active(true),
+      default_value('file sound'),
+      system_managed(true)
+   ),
+   Message icon_file_text_o__v(
+      label(),
+      active(true),
+      default_value('file text'),
+      system_managed(true)
+   ),
+   Message icon_file_video_o__v(
+      label(),
+      active(true),
+      default_value('file video'),
+      system_managed(true)
+   ),
+   Message icon_file_word_o__v(
+      label(),
+      active(true),
+      default_value('file word'),
+      system_managed(true)
+   ),
+   Message icon_film__v(
+      label(),
+      active(true),
+      default_value('film'),
+      system_managed(true)
+   ),
+   Message icon_flag__v(
+      label(),
+      active(true),
+      default_value('flag'),
+      system_managed(true)
+   ),
+   Message icon_folder__v(
+      label(),
+      active(true),
+      default_value('folder'),
+      system_managed(true)
+   ),
+   Message icon_globe__v(
+      label(),
+      active(true),
+      default_value('globe'),
+      system_managed(true)
+   ),
+   Message icon_graduation_cap__v(
+      label(),
+      active(true),
+      default_value('graduation cap'),
+      system_managed(true)
+   ),
+   Message icon_heart__v(
+      label(),
+      active(true),
+      default_value('heart'),
+      system_managed(true)
+   ),
+   Message icon_heartbeat__v(
+      label(),
+      active(true),
+      default_value('heartbeat'),
+      system_managed(true)
+   ),
+   Message icon_image__v(
+      label(),
+      active(true),
+      default_value('image'),
+      system_managed(true)
+   ),
+   Message icon_key__v(
+      label(),
+      active(true),
+      default_value('key'),
+      system_managed(true)
+   ),
+   Message icon_lightbulb__v(
+      label(),
+      active(true),
+      default_value('lightbulb'),
+      system_managed(true)
+   ),
+   Message icon_line_chart__v(
+      label(),
+      active(true),
+      default_value('line chart'),
+      system_managed(true)
+   ),
+   Message icon_medkit__v(
+      label(),
+      active(true),
+      default_value('medkit'),
+      system_managed(true)
+   ),
+   Message icon_mobile__v(
+      label(),
+      active(true),
+      default_value('mobile'),
+      system_managed(true)
+   ),
+   Message icon_music__v(
+      label(),
+      active(true),
+      default_value('music'),
+      system_managed(true)
+   ),
+   Message icon_newspaper_o__v(
+      label(),
+      active(true),
+      default_value('newspaper'),
+      system_managed(true)
+   ),
+   Message icon_paperclip__v(
+      label(),
+      active(true),
+      default_value('paperclip'),
+      system_managed(true)
+   ),
+   Message icon_percent__v(
+      label(),
+      active(true),
+      default_value('percent'),
+      system_managed(true)
+   ),
+   Message icon_pie_chart__v(
+      label(),
+      active(true),
+      default_value('pie chart'),
+      system_managed(true)
+   ),
+   Message icon_question_circle__v(
+      label(),
+      active(true),
+      default_value('question circle'),
+      system_managed(true)
+   ),
+   Message icon_star__v(
+      label(),
+      active(true),
+      default_value('star'),
+      system_managed(true)
+   ),
+   Message icon_stethoscope__v(
+      label(),
+      active(true),
+      default_value('stethoscope'),
+      system_managed(true)
+   ),
+   Message icon_television__v(
+      label(),
+      active(true),
+      default_value('television'),
+      system_managed(true)
+   ),
+   Message icon_thumbs_up__v(
+      label(),
+      active(true),
+      default_value('thumbs up'),
+      system_managed(true)
+   ),
+   Message icon_university__v(
+      label(),
+      active(true),
+      default_value('university'),
+      system_managed(true)
+   ),
+   Message icon_user_md__v(
+      label(),
+      active(true),
+      default_value('user md'),
+      system_managed(true)
+   ),
+   Message icon_video_camera__v(
+      label(),
+      active(true),
+      default_value('video camera'),
+      system_managed(true)
+   ),
+   Message icon_wrench__v(
+      label(),
+      active(true),
+      default_value('wrench'),
+      system_managed(true)
+   )
+);

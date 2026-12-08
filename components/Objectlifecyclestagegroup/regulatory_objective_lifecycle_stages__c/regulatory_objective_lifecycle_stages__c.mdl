@@ -1,0 +1,29 @@
+RECREATE Objectlifecyclestagegroup regulatory_objective_lifecycle_stages__c (
+   label('Regulatory Objective Lifecycle Stages'),
+   active(true),
+   description(),
+   object_lifecycle('Objectlifecycle.regulatory_objective_lifecycle__rim'),
+   object_type('Objecttype.regulatory_objective__rim.regulatory_objective__v'),
+   Objectlifecyclestage ha_approved_authorized__c(
+      label('HA Approved / Authorized'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.health_authority_approved_state__rim',
+         'Objectlifecyclestate.procedure_end_opinion_state__c'),
+      order(3)
+   ),
+   Objectlifecyclestage in_progress__c(
+      label('In Progress'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.in_progress_state__c'),
+      order(2)
+   ),
+   Objectlifecyclestage planned__c(
+      label('Planned'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.planned_state__c'),
+      order(1)
+   )
+);

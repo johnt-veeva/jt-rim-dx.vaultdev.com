@@ -1,0 +1,8 @@
+RECREATE Pagelayout pv_inactive_preferred_strength__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('PV Inactive Ingredient Preferred Strength'),
+   page_markup(@page_markup.xml)
+);

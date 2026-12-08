@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_human_variation_product_data__c (
+   label('eAF - Human Variation - Product Data - Multi-Pass'),
+   active(true),
+   description('For use in the eAF human variation report for product selection.'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

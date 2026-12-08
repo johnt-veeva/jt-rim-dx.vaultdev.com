@@ -1,0 +1,16 @@
+RECREATE Messagegroup rim_prepare_resubmission_msg__v (
+   label('Prepare Resubmission Message'),
+   active(true),
+   Message dialog_message__v(
+      label(),
+      active(true),
+      default_value('This will update the dossier status and clear the filename and gateway correlation and transmission IDs, this action cannot be undone. Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message dialog_title__v(
+      label(),
+      active(true),
+      default_value('Prepare Resubmission'),
+      system_managed(true)
+   )
+);

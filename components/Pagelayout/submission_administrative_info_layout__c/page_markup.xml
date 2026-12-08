@@ -1,0 +1,24 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.submission_administrative_information__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="application__v" />
+            <vault:field reference="submission__v" />
+            <vault:field reference="submission_country__v" />
+            <vault:field reference="related_field__v" />
+            <vault:field reference="default_value__v" />
+            <vault:field reference="overwritten_value__v" />
+            <vault:field reference="excluded__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate create_content_plan_complete__v (
+   label('RIM Content Plan Create Complete'),
+   active(false),
+   description('Notification template for the completion of EDL and EDL Item creation as part of a submission plan.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Create ${edlObjectLabel} job completed'),
+   notification('<p>Create ${edlObjectLabel} has completed for Application ${applicationName} Submission ${submissionName}.</p>
+ 	 	<p>Plan Name: ${edlNameHierarchyLink}</p>
+ 	 	<ul><li>Plan Sections:</li><ul><li>${numCreatedPlans} Created</li><li>${numFailedPlans} Failed</li></ul></ul><ul><li>Plan Items:</li><ul><li>${numCreatedPlanItems} Created</li><li>${numFailedPlanItems} Failed</li></ul></ul>'),
+   email_body('<p>Create ${edlObjectLabel} has completed for Application ${applicationName} Submission ${submissionName}.</p>
+ 	 	<p>Plan Name: ${edlNameHierarchyLink}</p>
+ 	 	<ul><li>Plan Sections:</li><ul><li>${numCreatedPlans} Created</li><li>${numFailedPlans} Failed</li></ul></ul><ul><li>Plan Items:</li><ul><li>${numCreatedPlanItems} Created</li><li>${numFailedPlanItems} Failed</li></ul></ul>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,61 @@
+RECREATE Rimobjectconfiguration application_site_role__v (
+   label(),
+   active(true),
+   object('Object.application_site_role__v'),
+   Rimfieldconfig application__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.application__v'),
+      object('Object.application_site_role__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig manufacturing_site__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.manufacturing_site__v'),
+      object('Object.application_site_role__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig site_product_type__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.site_product_type__v'),
+      object('Object.application_site_role__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig site_role__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.site_role__v'),
+      object('Object.application_site_role__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   )
+);

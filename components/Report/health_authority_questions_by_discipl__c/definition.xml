@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.question_id__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.assigned_department__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.health_authority__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.date_received__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.product__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.full_question__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.full_response__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.question_source__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.question_topic__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.ctd_sections_impacted__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.applications__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___health_authority_question__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___health_authority_question__v.method_of_communication__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___health_authority_question__v.correspondence_scope__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___health_authority_question__v.issued_start_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___health_authority_question__v.product__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___health_authority_question__v.applications__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___health_authority_question__v.regulatory_objectives__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___health_authority_question__v.submissions__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___health_authority_question__v.manufacturer__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="health_authority_question__rim.assigned_department__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="health_authority_question__rim.product__v" groupBySortOn="health_authority_question__rim.product__v" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="health_authority_question__rim.state__v" groupBySortOn="health_authority_question__rim.state__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="health_authority_question__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

@@ -1,0 +1,8 @@
+RECREATE Pagelayout change_item_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(true),
+   label('Product Change Layout'),
+   page_markup(@page_markup.xml)
+);

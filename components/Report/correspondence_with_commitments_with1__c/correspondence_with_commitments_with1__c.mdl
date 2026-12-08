@@ -1,0 +1,21 @@
+RECREATE Report correspondence_with_commitments_with1__c (
+   label('Correspondence with Commitments (with Document Prompt)'),
+   active(true),
+   description('Used for the user action on Correspondence Documents'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('MultiPass'),
+   report_type('Reporttype.correspondence_with_commitments__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('health_authority_interaction__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

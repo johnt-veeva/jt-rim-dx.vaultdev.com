@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>false</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="registered_packaged_medicinal_product__v.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="registered_packaged_medicinal_product__v.packaging__v" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="registered_packaged_medicinal_product__v.pcid__v" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="registered_packaged_medicinal_product__v.authorization_status__v" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="registered_packaged_medicinal_product__v.marketing_authorization_number__v" type="documentProperty" index="4" columnWidth="205" />
+        <vrp:column key="registered_packaged_medicinal_product__v.legal_status_of_supply__v" type="documentProperty" index="5" columnWidth="155" />
+        <vrp:column key="registered_packaged_medicinal_product__v.marketing_status__v" type="documentProperty" index="6" columnWidth="155" />
+    </vrp:columns>
+</vrp:reportFormat>

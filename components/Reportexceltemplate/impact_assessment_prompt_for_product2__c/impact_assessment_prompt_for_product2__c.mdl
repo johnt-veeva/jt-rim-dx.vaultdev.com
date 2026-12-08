@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impact_assessment_prompt_for_product2__c (
+   label(),
+   active(true),
+   filename('Impact Assessment - Prompt for Product for Investigational Medicinal Products.xlsx'),
+   template_file('b2669098f2a1293d82b1459f1f012991')
+);

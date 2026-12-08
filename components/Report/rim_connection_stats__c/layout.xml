@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enableMergeCells>false</vrp:enableMergeCells>
+    <vrp:mergeCellsWithinView>false</vrp:mergeCellsWithinView>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="connection__sys.name__v" type="documentProperty" index="0" columnWidth="374" />
+        <vrp:column key="connection__sys.state__v" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="connection_stats__sys___connection__sys.name__v" type="documentProperty" index="2" columnWidth="139" vaultLanguageAlias="Date" />
+        <vrp:column key="connection_stats__sys___connection__sys.studies_created__v" type="documentProperty" index="3" columnWidth="133" />
+        <vrp:column key="connection_stats__sys___connection__sys.studies_updated__v" type="documentProperty" index="4" columnWidth="126" />
+        <vrp:column key="connection_stats__sys___connection__sys.sites_created__v" type="documentProperty" index="5" columnWidth="113" />
+        <vrp:column key="connection_stats__sys___connection__sys.sites_updated__v" type="documentProperty" index="6" columnWidth="111" />
+        <vrp:column key="connection_stats__sys___connection__sys.product_studies_created__v" type="documentProperty" index="7" columnWidth="128" />
+        <vrp:column key="connection_stats__sys___connection__sys.crosslink_versions_created__v" type="documentProperty" index="8" columnWidth="136" />
+        <vrp:column key="connection_stats__sys___connection__sys.unique_crosslinks_created__v" type="documentProperty" index="9" columnWidth="138" />
+        <vrp:column key="connection_stats__sys___connection__sys.document_metadata_updates__v" type="documentProperty" index="10" columnWidth="139" />
+    </vrp:columns>
+    <vrp:relationshipObjectJoinTypes>
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1781241201986" vobjectJoinType="NONE" />
+    </vrp:relationshipObjectJoinTypes>
+</vrp:reportFormat>

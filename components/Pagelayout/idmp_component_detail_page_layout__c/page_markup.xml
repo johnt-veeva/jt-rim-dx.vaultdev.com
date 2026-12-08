@@ -1,0 +1,35 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_component__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_container__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="container__v" />
+            <vault:field reference="component__v" />
+            <vault:field reference="component_type__v" />
+            <vault:field reference="component_type_term__v" />
+            <vault:field reference="component_type_term_text__v" />
+            <vault:field reference="component_type_code__v" />
+            <vault:field reference="component_type_code_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="PDS Component Materials" name="idmp_component_materials__c">
+        <vault:relatedObject relationship="idmp_component_material_s__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="198px" />
+            <vault:field reference="container__v" width="198px" />
+            <vault:field reference="component__v" width="198px" />
+            <vault:field reference="component_material__v" width="198px" />
+            <vault:field reference="material__v" width="198px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

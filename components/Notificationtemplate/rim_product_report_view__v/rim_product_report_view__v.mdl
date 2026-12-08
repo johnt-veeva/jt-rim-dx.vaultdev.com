@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_product_report_view__v (
+   label('Generate Product Report Results'),
+   active(true),
+   description('Message template for communicating the results of generating the product report data'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${actionLabel} Results'),
+   notification('<b>${actionLabel} Results:</b><br>${resultsSummary}<li>Results File: ${fileInfo}</li>'),
+   email_body('<b>${actionLabel} Results: </b><br>${resultsSummary}<li>Results File: ${fileInfo}</li>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

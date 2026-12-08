@@ -1,0 +1,8 @@
+RECREATE Pagelayout application_device_intended_use_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Application Device Intended Use Layout'),
+   page_markup(@page_markup.xml)
+);

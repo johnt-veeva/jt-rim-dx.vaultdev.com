@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="registration__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="registration__rim.marketing_status__rim" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="registration__rim.marketing_start_date__rim" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="registration__rim.country__rim" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="registration__rim.registration_holder__rim" type="documentProperty" index="4" columnWidth="155" />
+        <vrp:column key="registration__rim.legal_status_of_supply__rim" type="documentProperty" index="5" columnWidth="155" />
+        <vrp:column key="registration__rim.registration_number__rim" type="documentProperty" index="6" columnWidth="155" />
+        <vrp:column key="registration__rim.registration_start_date__rim" type="documentProperty" index="7" columnWidth="155" />
+        <vrp:column key="registration__rim.eu_renewal_date__rim" type="documentProperty" index="8" columnWidth="155" />
+        <vrp:column key="registration__rim___application__rim.name__v" type="documentProperty" index="9" columnWidth="200" />
+        <vrp:column key="registration__rim___application__rim.application_procedure__rim" type="documentProperty" index="10" columnWidth="155" />
+        <vrp:column key="registration__rim___application__rim.region__v" type="documentProperty" index="11" columnWidth="155" />
+        <vrp:column key="registration__rim___application__rim.lead_market__rim" type="documentProperty" index="12" columnWidth="155" />
+        <vrp:column key="registration__rim___application__rim.product__v" type="documentProperty" index="13" columnWidth="158" />
+        <vrp:column key="registration__rim___pharmaceutical_product__rim.name__v" type="documentProperty" index="14" columnWidth="200" />
+        <vrp:column key="registration__rim___pharmaceutical_product__rim.manufactured_dosage_form__rim" type="documentProperty" index="15" columnWidth="180" />
+        <vrp:column key="registration__rim___presentation__rim.name__v" type="documentProperty" index="16" columnWidth="200" />
+    </vrp:columns>
+</vrp:reportFormat>

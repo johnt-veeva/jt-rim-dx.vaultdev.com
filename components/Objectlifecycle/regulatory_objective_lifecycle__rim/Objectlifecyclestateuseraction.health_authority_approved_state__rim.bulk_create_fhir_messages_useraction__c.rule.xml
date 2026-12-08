@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.regulatory_objective__rim.bulk_create_fhir_messages__c">
+            <lcActionLabelXmlIdentifier>Bulk Create FHIR Messages</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

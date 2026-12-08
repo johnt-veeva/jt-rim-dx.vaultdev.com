@@ -1,0 +1,29 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.publishing_validation_status__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="type__v" />
+            <vault:field reference="source_document_id__v" />
+            <vault:field reference="source_document_major_version__v" />
+            <vault:field reference="source_document_minor_version__v" />
+            <vault:field reference="published_document_id__v" />
+            <vault:field reference="published_document_major_version__v" />
+            <vault:field reference="published_document_minor_version__v" />
+            <vault:field reference="annotation_id__v" />
+            <vault:field reference="object_name__v" />
+            <vault:field reference="record_id__v" />
+            <vault:field reference="field_id__v" />
+            <vault:field reference="dirty__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="edl__v" />
+            <vault:field reference="edl_item__v" />
+            <vault:field reference="application__v" />
+            <vault:field reference="submission__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,9 @@
+RECREATE Reporttype product__c (
+   label('Product'),
+   active(true),
+   description('Product'),
+   primary_object('drug_product__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

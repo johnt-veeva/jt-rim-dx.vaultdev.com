@@ -1,0 +1,35 @@
+RECREATE Vsmentity commitment_submission__v (
+   label('Commitment Submission'),
+   active(true),
+   description('Represents a regulatory submission submitted in order to communicate about, or to satisfy a commitment issued by a health authority. Commitment submissions track the formal responses or deliverables required to fulfill commitments made during the regulatory approval process, such as post-marketing studies or labeling updates. Used to manage and monitor the lifecycle of submissions tied to specific regulatory commitments, ensuring compliance with health authority requirements. It can also be used to search which submissions are related to a specific regulatory commitment.'),
+   synonyms('commitment submission',
+      'commitment filing'),
+   target('Object.commitment_submission__rim'),
+   target_label('Commitment Submission'),
+   Vsmfield commitment__v(
+      label('Commitment'),
+      active(true),
+      description('Reference to the parent Commitment record associated with this submission. Use to identify which regulatory commitment this submission is fulfilling or tracking against.'),
+      example_values(),
+      synonyms('linked commitment',
+         'regulatory commitment',
+         'commitment record'),
+      target('commitment__rim'),
+      target_label('Commitment'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield submission__v(
+      label('Submission'),
+      active(true),
+      description('Reference to the Submission record associated with this commitment. Use to identify which regulatory submission is fulfilling or responding to the related commitment.'),
+      example_values(),
+      synonyms('linked submission',
+         'regulatory submission',
+         'dossier submission'),
+      target('submission__rim'),
+      target_label('Submission'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

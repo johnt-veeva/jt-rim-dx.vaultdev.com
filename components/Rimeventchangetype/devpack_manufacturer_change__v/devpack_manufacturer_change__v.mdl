@@ -1,0 +1,19 @@
+RECREATE Rimeventchangetype devpack_manufacturer_change__v (
+   label('Device Packaging Manufacturer Change'),
+   active(false),
+   primary_event_change_detail('Rimeventchangedetail.device_packaging_details__v'),
+   related_change_type_add('Picklistentry.add_devpack_manuf_details__v'),
+   related_change_type_picklist('Picklist.related_change_type__v'),
+   related_change_type_replaced_by('Picklistentry.replaced_devpack_manuf_details__v'),
+   related_change_type_replacing('Picklistentry.replacing_devpack_manuf_details__v'),
+   related_change_type_update(),
+   related_change_type_withdraw('Picklistentry.withdraw_devpack_manuf_details__v'),
+   type_description('Can be used to add details to an event for a change related to device packaging manufacturer.'),
+   Rimeventchangetypedetail device_packaging_details__v(
+      label('Device Packaging Details'),
+      active(false),
+      detail_is_required(true),
+      detail_order(1),
+      type_detail('Rimeventchangedetail.device_packaging_details__v')
+   )
+);

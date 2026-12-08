@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate sub_inherit_obj_data__v (
+   label('Pull Objective Data'),
+   active(true),
+   description('Notification template for user action that pulls data from regulatory objective details to the submission join records.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Object Data Pull Complete'),
+   notification('<p> Your request to pull data from the regulatory objectives to a submission is complete. </p> <p> Details </p> <ul> <li> Data pull for ${objectName} - &quot;${recordName}&quot; completed for the following related objects.</li> <li> Start Time: ${startTime} </li> <li> Duration : ${duration} </li> </li> </ul> <br><b>Bulk Create Submission Join Record Creation Summary:</b><br>(Note: If no records are listed under ''Unable to create the following join records'', then there were no failures. If no records are listed under ''Successful to create the following join records'', then there were no successes)<br>${bulkUpdatesList}<br><b>Results:</b><br>${bulkFailuresList} ${bulkSuccessList}'),
+   email_body('<p> Your request to pull data from the regulatory objectives to a submission is complete. </p> <p> Details </p> <ul> <li> Data pull for ${objectName} - &quot;${recordName}&quot; completed for the following related objects.</li> <li> Start Time: ${startTime} </li> <li> Duration : ${duration} </li> </li> </ul> <br><b>Bulk Create Submission Join Record Creation Summary:</b><br>(Note: If no records are listed under ''Unable to create the following join records'', then there were no failures. If no records are listed under ''Successful to create the following join records'', then there were no successes) <br>${bulkUpdatesList}<br><b>Results:</b><br>${bulkFailuresList} ${bulkSuccessList}'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

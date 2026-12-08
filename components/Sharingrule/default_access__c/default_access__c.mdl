@@ -1,0 +1,10 @@
+RECREATE Sharingrule default_access__c (
+   label('Default Access'),
+   active(true),
+   description('Provides access to all applications for users. Permissions are still enforced based on permission sets. Enables sharing settings for the object so that users set in the Submission Owner role receive Comparison Ready notifications'),
+   object('application__v'),
+   criteria(),
+   Sharingrole editor__v(
+      members('Group.all_internal_users__v')
+   )
+);

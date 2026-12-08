@@ -1,0 +1,19 @@
+RECREATE Layoutrule user_detail_page_layout__c.hide_app_license_type__sys (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('true'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('license_rimsubspublishing__sys',
+      'license_rimlabeling__sys',
+      'license_rimsubs__sys',
+      'license_rimsubsarch__sys',
+      'license_rimreg__sys'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Application License Field Sections'),
+   order(200)
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype clinical_study__c (
+   label('Clinical Study'),
+   active(true),
+   description('Clinical Study'),
+   primary_object('clinical_study__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

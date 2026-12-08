@@ -1,0 +1,113 @@
+RECREATE Objecttype udi_submission__v.base__v (
+   label('Base UDI Submission'),
+   label_plural('Base UDI Submissions'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield correlation_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield market__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medical_device_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield udi_submission_group__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield validation_criteria_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield validation_errors__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction resubmit_udi_submission__c(
+      action('udi_submission__v.resubmit_udi_submission__c')
+   ),
+   Typeaction review_udi_submission__c(
+      action('udi_submission__v.review_udi_submission__c')
+   ),
+   Typeaction udi_submission_accepted_by_ha__c(
+      action('udi_submission__v.udi_submission_accepted_by_ha__c')
+   ),
+   Typeaction udi_submission_rejected_by_ha__c(
+      action('udi_submission__v.udi_submission_rejected_by_ha__c')
+   )
+);

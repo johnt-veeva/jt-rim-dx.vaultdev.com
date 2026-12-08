@@ -1,0 +1,110 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.drug_product__v.multiform_product__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="product__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Drug Details" name="drug_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="manufactured_dosage_form__rim" />
+            <vault:field reference="eu_birthdate__rim" />
+            <vault:field reference="international_birthdate__rim" />
+            <vault:field reference="comparator_product__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Device Details" name="device_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="basic_udidi__v" />
+            <vault:field reference="device_name__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Manufactured Dosage Form Preferred Term" name="manufactured_dosage_form_preferred__c">
+        <vault:relatedObject relationship="product_manufactured_dosage_form__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'manuf_dosage_form_preferred_term__v'" applyOnCreate="true" />
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="manufactured_dosage_form__v" width="200px" />
+            <vault:field reference="preferred_term__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Manufactured Dosage Form Exceptions" name="manufactured_dosage_form_exceptions__c">
+        <vault:relatedObject relationship="product_manufactured_dosage_form__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'manufactured_dosage_form_exception__v'" applyOnCreate="true" />
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="manufactured_dosage_form__v" width="200px" />
+            <vault:field reference="country__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Product Families" name="product_families__c">
+        <vault:relatedObject relationship="product_pharmaceutical_products__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="product__rimr.name__v" width="200px" />
+            <vault:field reference="product__rimr.scientific_name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Product Variants" name="product_variants__c">
+        <vault:relatedObject relationship="product_details__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'multiform_product_variant__v'" applyOnCreate="true" />
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="object_type__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Manufacturers" name="manufacturers__c">
+        <vault:relatedObject relationship="pharma_product_manufacturers__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="manufacturer__rimr.name__v" width="200px" />
+            <vault:field reference="manufacturer__rimr.organization__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Bulk Product Shelf Life and Storage" name="product_shelf_life_and_storage__c">
+        <vault:relatedObject relationship="product_shelf_life_and_storage__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'bulk_product__v'" applyOnCreate="true" />
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="shelf_life__vr.name__v" width="200px" />
+            <vault:field reference="shelf_life__vr.shelf_life_type__rim" width="200px" />
+            <vault:field reference="shelf_life__vr.shelf_life_period__rim" width="200px" />
+            <vault:field reference="shelf_life__vr.shelf_life_unit_of_measurement__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Basic UDI Attribute Sets" name="basic_udi_attribute_sets__c">
+        <vault:relatedObject relationship="product_udi_attributes__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'basic_udi_attributes__v'" applyOnCreate="true" />
+            <vault:field reference="udi_attribute_sets__vr.name__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Device Intended Uses" name="regulatory_text__c">
+        <vault:relatedObject relationship="product_regulatory_text__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v CONTAINS ('device_intended_use__v')" applyOnCreate="true" />
+            <vault:field reference="regulatory_text__vr.name__v" width="200px" />
+            <vault:field reference="regulatory_text__vr.object_type__v" width="200px" />
+            <vault:field reference="regulatory_text__vr.full_text__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Device Certificates" name="regulatory_authorisations__c">
+        <vault:relatedObject relationship="product_regulatory_authorization__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'device_certificate__v'" applyOnCreate="true" />
+            <vault:field reference="regulatory_authorization__vr.name__v" width="200px" />
+            <vault:field reference="regulatory_authorization__vr.market__v" width="200px" />
+            <vault:field reference="regulatory_authorization__vr.certificate_type__v" width="200px" />
+            <vault:field reference="regulatory_authorization__vr.authorization_number__v" width="200px" />
+            <vault:field reference="regulatory_authorization__vr.revision_number__v" width="200px" />
+            <vault:field reference="regulatory_authorization__vr.expiry_date__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Clinical Studies" name="clinical_studies__c">
+        <vault:relatedObject relationship="clinical_study_products__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="clinical_study__vr.name__v" width="200px" />
+            <vault:field reference="clinical_study__vr.study_type__rim" width="200px" />
+            <vault:field reference="clinical_study__vr.study_subtype__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="idmp_applicable_product_type__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

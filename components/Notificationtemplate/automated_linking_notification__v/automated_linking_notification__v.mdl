@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate automated_linking_notification__v (
+   label('Automated Hyperlinking Job Completion'),
+   active(true),
+   description('Notification indicating that Automated Hyperlinking job has been completed'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Automated Hyperlinking Job Completed'),
+   notification('Automated Hyperlinking from <a href="${Custom.recordUrl}">${Custom.recordName}</a> is complete, links are now publishing<br><ul><li>${Custom.numberOfProcessedLinks} Links Processed</li><li>${Custom.numberOfResolvedLinks} Links Successfully Resolved</li><li>${Custom.numberOfFailedLinks} Links Failed</li></ul><br><a href="${Custom.linkEvaluatorUrl}">View Link Evaluator</a>'),
+   email_body('Automated Hyperlinking from <a href="${Custom.recordUrl}">${Custom.recordName}</a> is complete, links are now publishing<br><ul><li>${Custom.numberOfProcessedLinks} Links Processed</li><li>${Custom.numberOfResolvedLinks} Links Successfully Resolved</li><li>${Custom.numberOfFailedLinks} Links Failed</li></ul><br><a href="${Custom.linkEvaluatorUrl}">View Link Evaluator</a>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

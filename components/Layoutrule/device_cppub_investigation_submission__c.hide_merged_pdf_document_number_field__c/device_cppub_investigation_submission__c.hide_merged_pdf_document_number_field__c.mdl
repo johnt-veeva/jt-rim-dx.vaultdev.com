@@ -1,0 +1,15 @@
+RECREATE Layoutrule device_cppub_investigation_submission__c.hide_merged_pdf_document_number_field__c (
+   active(true),
+   description('This rule hides the Merged PDF Document Number field when it is not populated.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('merged_pdf_document_number__v = '''''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('merged_pdf_document_number__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Merged PDF Document Number field'),
+   order(1300)
+);

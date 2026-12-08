@@ -1,0 +1,40 @@
+RECREATE Vsmpicklist sme_status__v (
+   label('SME Status'),
+   active(true),
+   description('Defines sme status values used by organization__rim.sme_status__rim, including Medium, Micro, N/A, and Small, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.sme_status__rim'),
+   target_label('SME Status'),
+   Vsmvalue medium__v(
+      label('Medium'),
+      active(true),
+      description('Company meeting the following criteria: < 250 employees AND €50M turnover OR €43M balance sheet.'),
+      synonyms(),
+      target('medium__rim'),
+      target_label('Medium')
+   ),
+   Vsmvalue micro__v(
+      label('Micro'),
+      active(true),
+      description('Company meeting the following criteria: < 10 employees AND €2M turnover OR €2M balance'),
+      synonyms(),
+      target('micro__rim'),
+      target_label('Micro')
+   ),
+   Vsmvalue na__v(
+      label('N/A'),
+      active(true),
+      description('Not applicable.'),
+      synonyms('not applicable'),
+      target('na__rim'),
+      target_label('N/A')
+   ),
+   Vsmvalue small__v(
+      label('Small'),
+      active(true),
+      description('Company meeting the following criteria: < 50 employees AND €10M turnover OR €10M balance sheet.'),
+      synonyms(),
+      target('small__rim'),
+      target_label('Small')
+   )
+);

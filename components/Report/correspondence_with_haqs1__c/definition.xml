@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="health_authority_question__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___health_authority_question__v.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="documents___health_authority_question__v.type__v" rightValue="regulatory__c" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="IN" leftValue="documents___health_authority_question__v.subtype__v" rightValue="regulatory__c.correspondence__c" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="health_authority_question__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

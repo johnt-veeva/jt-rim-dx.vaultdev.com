@@ -1,0 +1,7 @@
+RECREATE Tag rim_autoclassified__v (
+   label('RIM Auto-classified'),
+   phrases(),
+   auto_tag(false),
+   include_archive(false),
+   active(true)
+);

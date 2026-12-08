@@ -1,0 +1,20 @@
+RECREATE Notificationtemplate comparison_generation_failure__v (
+   label('Comparison Generation Failed'),
+   active(true),
+   description('Message sent to user who initiated a content plan comparison when a comparison generation fails'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.submission__v'),
+   subject('Notification: A comparison has failed to generate for ${submissionLabel} ${applicationName}-${submissionName}.'),
+   notification('<p>A comparison for ${submissionLabel} ${applicationLink}-${submissionLink} has failed to generate.</p>
+<p><b>Details:</b></p>
+<p>${comparisonDetails}</p>
+<p>${comparisonError}</p>
+<p>Please review the error and determine next steps.</p>'),
+   email_body('<p>A comparison for ${submissionLabel} ${applicationLink}-${submissionLink} has failed to generate.</p>
+<p><b>Details:</b></p>
+<p>${comparisonDetails}</p>
+<p>${comparisonError}</p>
+<p>Please review the error and determine next steps.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="documents.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="documents.document_number__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="documents.created_by__v" type="documentProperty" index="2" columnWidth="200" />
+        <vrp:column key="documents.document_creation_date__v" type="documentProperty" index="3" columnWidth="103" />
+        <vrp:column key="documents.total_days_to_approve__c" type="documentProperty" index="4" columnWidth="153" />
+        <vrp:column key="documents.days_in_approval__c" type="documentProperty" index="5" columnWidth="125" />
+        <vrp:column key="documents.times_in_approval__c" type="documentProperty" index="6" columnWidth="131" />
+    </vrp:columns>
+</vrp:reportFormat>

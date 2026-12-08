@@ -1,0 +1,11 @@
+RECREATE Docfieldlayout reporting_details__c (
+   label('Reporting Details'),
+   active(true),
+   icon('UNDEFINED'),
+   order(3),
+   fields('Docfield.report_period_start__c',
+      'Docfield.report_period_end__c',
+      'Docfield.data_lock_point__c',
+      'Docfield.initial_minor_version_date__c'),
+   panel('Documentpanel.doc_info_information__sys')
+);

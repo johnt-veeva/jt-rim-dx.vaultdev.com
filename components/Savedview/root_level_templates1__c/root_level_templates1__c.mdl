@@ -1,0 +1,22 @@
+RECREATE Savedview root_level_templates1__c (
+   label('Root Level Templates'),
+   description('Displays content plan template records that do not have Parent field populated.'),
+   tab('Tab.content_plan_templates__c'),
+   created_by('System'),
+   icon('CUBES'),
+   search_criteria('{"searchString":"","facetFilters":"_adv.parent__v:","doFacetSearch":"false","doAccurateCount":"false","maxResults":"25","sortOrder":"asc","objectName":"edl_template__v","sortBy":"name__v","runSmartFilter":"false"}'),
+   view_layout('{"viewColumns":{"vault_rim_uuid__v":{"name":"vault_rim_uuid__v","order":11.0,"width":160},"modified_date__v":{"name":"modified_date__v","order":9.0,"width":160},"external_id__rim":{"name":"external_id__rim","order":10.0,"width":103},"country__rim":{"name":"country__rim","order":5.0,"width":136},"region__rim":{"name":"region__rim","order":4.0,"width":104},"name__v":{"name":"name__v","order":0.0,"width":253},"parent__v":{"name":"parent__v","order":3.0,"width":148},"created_date__v":{"name":"created_date__v","order":7.0,"width":160},"description__c":{"name":"description__c","order":2.0,"width":160},"modified_by__v":{"name":"modified_by__v","order":8.0,"width":129},"status__v":{"name":"status__v","order":1.0,"width":100},"created_by__v":{"name":"created_by__v","order":6.0,"width":111}},"truncateText":false}'),
+   mandatory(true),
+   view_layout_type('REPORTING'),
+   search_criteria_list(),
+   collection(),
+   report_layouts(),
+   vql_search_criteria(),
+   managed(true),
+   owner('System'),
+   status('active__v'),
+   grid_id(),
+   grid_location(),
+   object_public_key(),
+   view_type('tab')
+);

@@ -1,0 +1,38 @@
+RECREATE Vsmentity commitment_nonclinical_study__v (
+   label('Commitment Nonclinical Study'),
+   active(true),
+   description('Represents a nonclinical (preclinical) study that has been committed to a health authority as part of a regulatory obligation or post-approval commitment. These studies are typically required by health authorities as conditions of product approval, linking regulatory commitments to specific nonclinical research activities. Used by regulatory affairs and nonclinical science teams to track the status and fulfillment of study-based commitments made to agencies such as FDA or EMA. Querying this object helps organizations monitor compliance with outstanding regulatory commitments involving animal or in vitro studies.'),
+   synonyms('nonclinical commitment study',
+      'nonclinical post-approval study',
+      'commitment preclinical study'),
+   target('Object.commitment_nonclinical_study__v'),
+   target_label('Commitment Nonclinical Study'),
+   Vsmfield commitment__v(
+      label('Commitment'),
+      active(true),
+      description('Reference to the parent Commitment record that this nonclinical study is associated with. Use this field to navigate from a specific nonclinical study back to the regulatory commitment it fulfills or supports.'),
+      example_values(),
+      synonyms('regulatory commitment',
+         'linked commitment',
+         'parent commitment'),
+      target('commitment__v'),
+      target_label('Commitment'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield nonclinical_study__v(
+      label('Nonclinical Study'),
+      active(true),
+      description('Reference to the Nonclinical Study record associated with this commitment. Use this field to identify which specific nonclinical or preclinical study is required or tracked as part of the regulatory commitment.'),
+      example_values(),
+      synonyms('nonclinical study',
+         'preclinical study',
+         'preclinical trial',
+         'animal study',
+         'in vitro study'),
+      target('nonclinical_study__v'),
+      target_label('Nonclinical Study'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_medicinal_product_a__c (
+   label('Registration with Medicinal Product and Regulatory Objective'),
+   active(true),
+   description('Registration with Medicinal Product and Regulatory Objective'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

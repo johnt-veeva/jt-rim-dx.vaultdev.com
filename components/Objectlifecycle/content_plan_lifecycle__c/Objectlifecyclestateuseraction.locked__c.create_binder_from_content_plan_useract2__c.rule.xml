@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.edl__v.submission__rim</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_RUN_WORKFLOW_ACTION" objectWorkflow="Objectworkflow.create_binder_workflow__c" displayInAllActionsMenu="true" actionIcon="create__sys" />
+    </actions>
+</rule>

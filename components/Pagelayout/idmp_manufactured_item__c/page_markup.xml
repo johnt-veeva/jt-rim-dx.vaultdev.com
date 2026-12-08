@@ -1,0 +1,65 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_manufactured_item__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_packaged_medicinal_product_element__v" />
+            <vault:field reference="medicinal_product__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="packaging_product_variant__v" />
+            <vault:field reference="product__v" />
+            <vault:field reference="product_variant__v" />
+            <vault:field reference="unit_of_presentation__v" />
+            <vault:field reference="unit_of_presentation_term__v" />
+            <vault:field reference="unit_of_presentation_term_text__v" />
+            <vault:field reference="unit_of_presentation_code__v" />
+            <vault:field reference="unit_of_presentation_code_text__v" />
+            <vault:field reference="manufactured_item_quantity_value__v" />
+            <vault:field reference="manufactured_item_quantity_value_text__v" />
+            <vault:field reference="manufactured_item_quantity_unit__v" />
+            <vault:field reference="manufactured_item_quantity_unit_term__v" />
+            <vault:field reference="manuf_item_quantity_unit_term_text__v" />
+            <vault:field reference="manufactured_item_quantity_unit_code__v" />
+            <vault:field reference="manuf_item_quantity_unit_code_text__v" />
+            <vault:field reference="quantity_operator__v" />
+            <vault:field reference="quantity_operator_term__v" />
+            <vault:field reference="quantity_operator_term_text__v" />
+            <vault:field reference="quantity_operator_code__v" />
+            <vault:field reference="quantity_operator_code_text__v" />
+            <vault:field reference="manufactured_dose_form2__v" />
+            <vault:field reference="manufactured_dose_form_term__v" />
+            <vault:field reference="manufactured_dose_form_term_text__v" />
+            <vault:field reference="manufactured_dose_form_code__v" />
+            <vault:field reference="manufactured_dose_form_code_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="IDMP Manufactured Item Descriptions" name="idmp_manufactured_item_descriptions__c">
+        <vault:relatedObject relationship="idmp_manufactured_item_descriptions__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="manufactured_item_description__v" width="200px" />
+            <vault:field reference="language__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="IDMP Manufactured Item Ingredient" name="idmp_manufactured_item_ingredient__c">
+        <vault:relatedObject relationship="idmp_manufactured_item_ingredient__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="idmp_manufactured_item__v" width="200px" />
+            <vault:field reference="registration__v" width="200px" />
+            <vault:field reference="product_variant__v" width="200px" />
+            <vault:field reference="product_variant_active_substance__v" width="200px" />
+            <vault:field reference="product_variant_inactive_ingredient__v" width="200px" />
+            <vault:field reference="substance_code__v" width="200px" />
+            <vault:field reference="ingredient_role__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="applicable_product_type__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

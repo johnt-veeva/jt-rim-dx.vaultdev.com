@@ -1,0 +1,36 @@
+RECREATE Picklist applicable_product_type__v (
+   label('Applicable Product Type'),
+   active(true),
+   Picklistentry drug__v(
+      value('Drug'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry medical_device__v(
+      value('Medical Device'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry vet_drug__v(
+      value('Vet Drug'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry drug_led_combination__v(
+      value('Drug-Led Combination'),
+      order(3),
+      active(false)
+   ),
+   Picklistentry device_led_combination__v(
+      value('Device-Led Combination'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry vet_device__v(
+      value('Vet Device'),
+      order(5),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

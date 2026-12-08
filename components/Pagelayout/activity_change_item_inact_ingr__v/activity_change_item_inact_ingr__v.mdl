@@ -1,0 +1,8 @@
+RECREATE Pagelayout activity_change_item_inact_ingr__v (
+   active(false),
+   default_layout(false),
+   description('Activity Inactive Ingredient Change'),
+   display_lifecycle_stages(false),
+   label('Activity Inactive Ingredient Change Layout'),
+   page_markup(@page_markup.xml)
+);

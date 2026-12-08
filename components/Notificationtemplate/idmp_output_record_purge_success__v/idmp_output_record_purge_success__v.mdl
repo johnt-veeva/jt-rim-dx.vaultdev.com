@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate idmp_output_record_purge_success__v (
+   label('IDMP Output Record Purge Success'),
+   active(true),
+   description('Message template for communicating results of the IDMP Output Record Purge job'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${Custom.actionLabel} Results'),
+   notification('${Custom.resultsSummary}<ul><li><a href="${Custom.resultFileUrl}">${Custom.resultFileName}</a></li></ul>'),
+   email_body('${Custom.resultsSummary}<ul><li><a href="${Custom.resultFileUrl}">${Custom.resultFileName}</a></li></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

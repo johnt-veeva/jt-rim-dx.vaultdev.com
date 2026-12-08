@@ -1,0 +1,26 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.submission_pharmaceutical_product__rim.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="pharmaceutical_product__rim" />
+            <vault:field reference="submission__rim" />
+            <vault:field reference="product_detail__rim" />
+            <vault:field reference="manufacturer__rim" />
+            <vault:field reference="use_for_content_planning__rim" />
+            <vault:field reference="xml_drug_product_dosageform__v" />
+            <vault:field reference="xml_drug_product_manufacturer__v" />
+            <vault:field reference="xml_drug_product__v" />
+            <vault:field reference="withdrawal_period__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="systeminfo__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

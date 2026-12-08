@@ -1,0 +1,142 @@
+RECREATE Messagegroup record_creation_result_file_messages__v (
+   label('Record Creation Result File Message'),
+   active(true),
+   Message description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message error__v(
+      label(),
+      active(true),
+      default_value('Error'),
+      system_managed(true)
+   ),
+   Message errors__v(
+      label(),
+      active(true),
+      default_value('Errors'),
+      system_managed(true)
+   ),
+   Message job_id__v(
+      label(),
+      active(true),
+      default_value('Job ID'),
+      system_managed(true)
+   ),
+   Message object_name__v(
+      label(),
+      active(true),
+      default_value('Object Name'),
+      system_managed(true)
+   ),
+   Message object_name_source_id__v(
+      label(),
+      active(true),
+      default_value('Source ${object_name} ID'),
+      system_managed(true)
+   ),
+   Message object_name_source_name__v(
+      label(),
+      active(true),
+      default_value('Source ${object_name} Name'),
+      system_managed(true)
+   ),
+   Message record_id__v(
+      label(),
+      active(true),
+      default_value('Record ID'),
+      system_managed(true)
+   ),
+   Message record_name__v(
+      label(),
+      active(true),
+      default_value('Record Name'),
+      system_managed(true)
+   ),
+   Message request_date__v(
+      label(),
+      active(true),
+      default_value('Request Date'),
+      system_managed(true)
+   ),
+   Message requesting_user__v(
+      label(),
+      active(true),
+      default_value('Requesting User'),
+      system_managed(true)
+   ),
+   Message result_details__v(
+      label(),
+      active(true),
+      default_value('Result Details'),
+      system_managed(true)
+   ),
+   Message result_summary__v(
+      label(),
+      active(true),
+      default_value('Result Summary'),
+      system_managed(true)
+   ),
+   Message source_object_name__v(
+      label(),
+      active(true),
+      default_value('Source Object Name'),
+      system_managed(true)
+   ),
+   Message source_record_id__v(
+      label(),
+      active(true),
+      default_value('Source Record ID'),
+      system_managed(true)
+   ),
+   Message source_record_name__v(
+      label(),
+      active(true),
+      default_value('Source Record Name'),
+      system_managed(true)
+   ),
+   Message status__v(
+      label(),
+      active(true),
+      default_value('Status'),
+      system_managed(true)
+   ),
+   Message success__v(
+      label(),
+      active(true),
+      default_value('Success'),
+      system_managed(true)
+   ),
+   Message successes__v(
+      label(),
+      active(true),
+      default_value('Successes'),
+      system_managed(true)
+   ),
+   Message target_object_name__v(
+      label(),
+      active(true),
+      default_value('Target Object Name'),
+      system_managed(true)
+   ),
+   Message target_record_id__v(
+      label(),
+      active(true),
+      default_value('Target Record ID'),
+      system_managed(true)
+   ),
+   Message warning__v(
+      label(),
+      active(true),
+      default_value('Warning'),
+      system_managed(true)
+   ),
+   Message warnings__v(
+      label(),
+      active(true),
+      default_value('Warnings'),
+      system_managed(true)
+   )
+);

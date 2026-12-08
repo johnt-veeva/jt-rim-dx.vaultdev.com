@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_reg_with_reg_pack_multipass__c (
+   label('eAF - Registration with Reg Pack - Multipass'),
+   active(false),
+   description('Registration with Registered Packaging (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate multidocument_workflow_rejection__c (
+   label('MDW-Approval-Rejected-Notification'),
+   active(true),
+   description('MDW Approval Rejected notification'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.envelope__sys'),
+   subject('${Object.name__v}: Documents Rejected'),
+   notification('<b>${Object.name__v}</b> has completed. One or more documents have been rejected. Please review the rejected documents and determine next steps: <p>${multiDocDocumentsList}</p>
+<p>${taskVerdicts}</p>
+<p>${taskComments}</p>
+'),
+   email_body('<p>${notificationMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

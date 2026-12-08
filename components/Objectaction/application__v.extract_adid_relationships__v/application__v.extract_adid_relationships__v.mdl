@@ -1,0 +1,8 @@
+RECREATE Objectaction application__v.extract_adid_relationships__v (
+   label('Extract Active Dossier Relationships'),
+   description('Bulk action to extract proposed active dossier item detail relationships'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.activedossier.tracking.ExtractAdidRelationshipsAction'),
+   active(true),
+   available_all_states(true)
+);

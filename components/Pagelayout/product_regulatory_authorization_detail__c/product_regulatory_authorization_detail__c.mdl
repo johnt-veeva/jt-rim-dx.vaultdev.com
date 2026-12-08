@@ -1,0 +1,8 @@
+RECREATE Pagelayout product_regulatory_authorization_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Product Regulatory Authorization Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

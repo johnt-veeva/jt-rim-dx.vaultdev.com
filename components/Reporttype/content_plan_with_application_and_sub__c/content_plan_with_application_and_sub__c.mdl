@@ -1,0 +1,9 @@
+RECREATE Reporttype content_plan_with_application_and_sub__c (
+   label('Content Plan with Application and Submis'),
+   active(true),
+   description('Content Plan with Application and Submission and EDL Items (Child)'),
+   primary_object('edl__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

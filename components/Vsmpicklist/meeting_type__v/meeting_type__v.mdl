@@ -1,0 +1,8 @@
+RECREATE Vsmpicklist meeting_type__v (
+   label('Meeting Type'),
+   active(true),
+   description('Defines meeting type categories used by ha_meeting__v.meeting_type__v, including Ad Hoc, Advisory Committee, End of Phase I, and End of Phase II, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.meeting_type__v'),
+   target_label('Meeting Type')
+);

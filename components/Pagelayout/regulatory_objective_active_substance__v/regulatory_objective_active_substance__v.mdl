@@ -1,0 +1,8 @@
+RECREATE Pagelayout regulatory_objective_active_substance__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Regulatory Objective Active Substance'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Three-Columns">
+    <vault:chart name="daily_user_login_average__c" label="Daily User Login Average by Month" type="column" featured="true" report="Report.daily_user_login_average__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Created Date (Month)" yaxislabel="Unique Login Count" />
+        <vault:series metric="perf_stats__v.unique_login_count__v">
+            <vault:grouping key="perf_stats__v.created_date__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="new_api_calls_per_day__c" label="New API Calls per Day" type="column" featured="false" report="Report.api_calls_per_day__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Day" yaxislabel="New API Calls" />
+        <vault:series metric="perf_stats__v.new_api_calls__v">
+            <vault:grouping key="perf_stats__v.created_date__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:spacer />
+    <vault:chart name="object_views_by_month_since_golive__c" label="Object Views by Month Since Go-Live" type="line" featured="false" report="Report.views_since_golive__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Month" yaxislabel="Object Detail View Count" />
+        <vault:series metric="perf_stats__v.object_detail_view_count__v">
+            <vault:grouping key="perf_stats__v.created_date__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="document_views_per_week_since_golive__c" label="Document Views by Month Since Go-Live" type="line" featured="false" report="Report.views_since_golive__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Month" yaxislabel="Doc View Count" />
+        <vault:series metric="perf_stats__v.doc_view_count__v">
+            <vault:grouping key="perf_stats__v.created_date__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="report_views_per_day__c" label="Report Views per Day" type="column" featured="false" report="Report.report_views_per_day__c">
+        <vault:format showlegend="false" showvalue="true" xaxislabel="Day" yaxislabel="Report Views" />
+        <vault:series metric="perf_stats__v.report_views__v">
+            <vault:grouping key="perf_stats__v.created_date__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="documents_uploaded_since_golive__c" label="Documents Uploaded Since Go-Live" type="number" featured="false" report="Report.documents_uploaded_since_golive__c">
+        <vault:format showmetrics="false" showgroupings="false" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="perf_stats__v.doc_upload_count__v" unitlabel="                Docs Since Go-Live">
+            <vault:grouping key="perf_stats__v.name__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+</vault:dashboard>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="wad" name="start__c">
+        <vwf:label>Start</vwf:label>
+        <vwf:controls>
+            <vwf:control name="you_are_about_to_stop_continuous_publish__c" label="You are about to stop Continuous Publishing. If you then restart Continuous Publishing, the entire submission will be republished. If you want to republish a portion of the Submission, use On-Demand Publishing on a specific section or item in the Content Plan. Click Start to continue." type="instructions">
+                <vwf:instructions>You are about to stop Continuous Publishing. If you then restart Continuous Publishing, the entire submission will be republished. If you want to republish a portion of the Submission, use On-Demand Publishing on a specific section or item in the Content Plan. Click Start to continue.</vwf:instructions>
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+</vwf:stepdetails>

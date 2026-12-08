@@ -1,0 +1,22 @@
+RECREATE Savedview submission_content_plans1__c (
+   label('Submission Content Plans'),
+   description('Displays content plan records that are specific to Submissions.'),
+   tab('Tab.content_plans__c'),
+   created_by('System'),
+   icon('FOLDER'),
+   search_criteria('{"facetOverride":"object_type__v,parent__v,last_matched_time__v,baseline_complete_date__rim,planned_complete_date__rim","searchString":"","facetFilters":"_adv.parent__v:#_adv.object_type__v::[\"Root Content Plan\"]","maxResults":"25","sortOrder":"asc","objectName":"edl__v","sortBy":"name__v","returnFields":"name__v#region__rim#section_country__rim#application__rim#submission__rim#primary_application__v#primary_submission__v#related_group_submission__v#product__v#state__v#section_owner__rim#planned_complete_date__rim#baseline_complete_date__rim#actual_complete_date__rim#related_binder__v"}'),
+   view_layout('{"viewColumns":{"related_binder__v":{"name":"related_binder__v","order":14.0,"width":160},"application__rim":{"name":"application__rim","order":3.0,"width":200},"submission__rim":{"name":"submission__rim","order":4.0,"width":200},"region__rim":{"name":"region__rim","order":1.0,"width":200},"name__v":{"name":"name__v","order":0.0,"width":200},"actual_complete_date__rim":{"name":"actual_complete_date__rim","order":13.0,"width":100},"related_group_submission__v":{"name":"related_group_submission__v","order":7.0,"width":200},"section_country__rim":{"name":"section_country__rim","order":2.0,"width":200},"baseline_complete_date__rim":{"name":"baseline_complete_date__rim","order":12.0,"width":100},"section_owner__rim":{"name":"section_owner__rim","order":10.0,"width":200},"state__v":{"name":"state__v","order":9.0,"width":100},"planned_complete_date__rim":{"name":"planned_complete_date__rim","order":11.0,"width":100},"product__v":{"name":"product__v","order":8.0,"width":200},"primary_submission__v":{"name":"primary_submission__v","order":6.0,"width":200},"primary_application__v":{"name":"primary_application__v","order":5.0,"width":200}},"truncateText":false}'),
+   mandatory(true),
+   view_layout_type('REPORTING'),
+   search_criteria_list(),
+   collection(),
+   report_layouts(),
+   vql_search_criteria(),
+   managed(true),
+   owner('System'),
+   status('active__v'),
+   grid_id(),
+   grid_location(),
+   object_public_key(),
+   view_type('tab')
+);

@@ -1,0 +1,105 @@
+RECREATE Objecttype edl_template__v.report_level_plan_clinical_study__v (
+   label('Report Level Plan Clinical Study'),
+   label_plural('Report Level Plan Clinical Studies'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield copied_from__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__c(
+      source('custom'),
+      required(false)
+   ),
+   Typefield exclude_from_automatching__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield external_id__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield folder_path__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield hierarchy_path__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield matching_fields__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield parent__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield rlcp_section_output_document_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield root_content_plan_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield section_merge_pol__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield vault_rim_uuid__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_title__v(
+      source('custom'),
+      required(false)
+   )
+);

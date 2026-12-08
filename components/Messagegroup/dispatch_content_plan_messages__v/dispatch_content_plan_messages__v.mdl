@@ -1,0 +1,178 @@
+RECREATE Messagegroup dispatch_content_plan_messages__v (
+   label('Dispatch Content Plan Messages'),
+   active(true),
+   Message all_initial_field_help_text__v(
+      label(),
+      active(true),
+      default_value('Dispatch to the initial ${relatedSubmissionFieldLabel} for each applicable ${activityLabel}.'),
+      system_managed(true)
+   ),
+   Message all_initial_field_label__v(
+      label(),
+      active(true),
+      default_value('All Initial ${pluralSubmissionLabel}'),
+      system_managed(true)
+   ),
+   Message banner_message__v(
+      label(),
+      active(true),
+      default_value('Please enter details for ${dispatchContentPlanLabel}. Once initiated, this action may take a while to complete.'),
+      system_managed(true)
+   ),
+   Message banner_message_error__v(
+      label(),
+      active(true),
+      default_value('You have insufficient permissions for this action.'),
+      system_managed(true)
+   ),
+   Message country_field_help_text__v(
+      label(),
+      active(true),
+      default_value('The ${globalContentPlanLabel} will be dispatched to ${pluralActivityLabel} with the selected ${pluralCountryLabel}.'),
+      system_managed(true)
+   ),
+   Message dialog_directions_text__v(
+      label(),
+      active(true),
+      default_value('This action will dispatch the ${globalContentPlanLabel} to the relevant ${pluralSubmissionLabel}. Please make the following selections:'),
+      system_managed(true)
+   ),
+   Message dialog_directions_text_with_populate_ad__v(
+      label(),
+      active(true),
+      default_value('This action will dispatch the ${globalContentPlanLabel} to the relevant ${pluralSubmissionLabel} and populate Active Dossier. Please make the following selections:'),
+      system_managed(true)
+   ),
+   Message dialog_must_select_one_option_direction__v(
+      label(),
+      active(true),
+      default_value('You must select at least one option to continue.'),
+      system_managed(true)
+   ),
+   Message directions__v(
+      label(),
+      active(true),
+      default_value('This action will dispatch the ${globalContentPlanLabel} to the relevant ${pluralActivityLabel}. Please make the following selections:'),
+      system_managed(true)
+   ),
+   Message directions_text__v(
+      label(),
+      active(true),
+      default_value('This action will dispatch the ${globalContentPlanLabel} to the relevant ${pluralActivityLabel}. Please make the following selections:'),
+      system_managed(true)
+   ),
+   Message dispatch_to__v(
+      label(),
+      active(true),
+      default_value('Dispatch To'),
+      system_managed(true)
+   ),
+   Message dispatch_to_submission_field_help_text__v(
+      label(),
+      active(true),
+      default_value('This action will dispatch the ${globalContentPlanLabel} to the relevant ${pluralSubmissionLabel} and create or update their ${edlLabel}. Active Dossier records will also be populated in the background based on the dispatch results.'),
+      system_managed(true)
+   ),
+   Message dispatch_to_submission_field_label__v(
+      label(),
+      active(true),
+      default_value('Dispatch to ${pluralSubmissionLabel} and populate Active Dossier'),
+      system_managed(true)
+   ),
+   Message document_set_field_help_text__v(
+      label(),
+      active(true),
+      default_value('The ${globalContentPlanLabel} scope will be filtered to the selected ${pluralDocumentSetLabel} and will only be dispatched to ${pluralActivityLabel} with at least one selected ${documentSetLabel}.'),
+      system_managed(true)
+   ),
+   Message initial__v(
+      label(),
+      active(true),
+      default_value(' (INITIAL)'),
+      system_managed(true)
+   ),
+   Message initial_by_country_field_help_text__v(
+      label(),
+      active(true),
+      default_value('Dispatch to the initial ${relatedSubmissionFieldLabel} on ${pluralActivityLabel} for the selected ${pluralCountryLabel}.'),
+      system_managed(true)
+   ),
+   Message initial_by_country_field_label__v(
+      label(),
+      active(true),
+      default_value('Initial ${pluralSubmissionLabel} by ${countryLabel}'),
+      system_managed(true)
+   ),
+   Message picklist_value_error__v(
+      label(),
+      active(true),
+      default_value('Unknown picklist value [${picklistValue}] specified.'),
+      system_managed(true)
+   ),
+   Message populate_ad_for_activities_field_label__v(
+      label(),
+      active(true),
+      default_value('Populate Active Dossier for ${pluralActivityLabel} that do not require a submission'),
+      system_managed(true)
+   ),
+   Message populate_ad_for_activities_help_text__v(
+      label(),
+      active(true),
+      default_value('This action will dispatch the ${globalContentPlanLabel} to Active Dossier for ${pluralActivityLabel} that do not require a submission. ${pluralEdlLabel} will not be created or updated for these ${pluralActivityLabel}.'),
+      system_managed(true)
+   ),
+   Message select_activities_field_help_text__v(
+      label(),
+      active(true),
+      default_value('Select ${pluralActivityLabel} to populate Active Dossier for.'),
+      system_managed(true)
+   ),
+   Message select_all__v(
+      label(),
+      active(true),
+      default_value('Select All'),
+      system_managed(true)
+   ),
+   Message select_all_activities_help_text__v(
+      label(),
+      active(true),
+      default_value('Include all ${pluralActivityLabel} applicable for Active Dossier population and do not require a submission.'),
+      system_managed(true)
+   ),
+   Message select_all_help_text__v(
+      label(),
+      active(true),
+      default_value('Dispatch to all valid ${pluralActivityLabel} for this ${eventLabel}.'),
+      system_managed(true)
+   ),
+   Message select_all_hover_text__v(
+      label(),
+      active(true),
+      default_value('Dispatch to all valid ${pluralActivityLabel} for this ${eventLabel}.'),
+      system_managed(true)
+   ),
+   Message submission_field_help_text__v(
+      label(),
+      active(true),
+      default_value('Only dispatch to the selected ${pluralSubmissionLabel}'),
+      system_managed(true)
+   ),
+   Message submission_field_label__v(
+      label(),
+      active(true),
+      default_value('Select ${pluralSubmissionLabel}'),
+      system_managed(true)
+   ),
+   Message submission_grouping_field_help_text__v(
+      label(),
+      active(true),
+      default_value('The ${globalContentPlanLabel} will be dispatched to ${pluralActivityLabel} with the selected ${submissionGroupingLabel}s.'),
+      system_managed(true)
+   ),
+   Message submission_grouping_field_hover_text__v(
+      label(),
+      active(true),
+      default_value('The ${globalContentPlanLabel} will be dispatched to ${pluralActivityLabel} with the selected ${submissionGroupingLabel}s.'),
+      system_managed(true)
+   )
+);

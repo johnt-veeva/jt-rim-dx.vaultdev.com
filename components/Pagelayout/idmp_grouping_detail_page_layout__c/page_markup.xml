@@ -1,0 +1,31 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_grouping__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="regulatory_objective__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="stage__sys" />
+            <vault:field reference="state_stage_id__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="IDMP Product Data Submissions" name="idmp_product_data_submissions__c">
+        <vault:relatedObject relationship="idmp_product_data_submissions__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="medicinal_product__v" width="200px" />
+            <vault:field reference="regulatory_objective__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

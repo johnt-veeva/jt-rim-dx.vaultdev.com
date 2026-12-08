@@ -1,0 +1,12 @@
+RECREATE Tab inactive_ingredients__c (
+   active(true),
+   all_view_label('All Inactive Ingredients'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Inactive Ingredients'),
+   my_view_label('My Inactive Ingredients'),
+   object('excipient__v'),
+   order(3000),
+   parent(),
+   recent_view_label('Recent Inactive Ingredients')
+);

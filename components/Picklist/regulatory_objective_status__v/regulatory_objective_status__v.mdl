@@ -1,0 +1,56 @@
+RECREATE Picklist regulatory_objective_status__v (
+   label('Related Regulatory Objective Status'),
+   active(true),
+   Picklistentry planned_state__c(
+      value('Planned'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry in_progress_state__c(
+      value('In Progress'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry health_authority_approved_state__c(
+      value('HA Approved/Authorized'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry on_hold_by_health_authority_state__c(
+      value('On Hold by Health Authority'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry on_hold_by_mah_state__c(
+      value('On Hold by MAH'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry withdrawn_state__c(
+      value('Withdrawn'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry active_state__c(
+      value('Active'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry inactive_state__c(
+      value('Inactive'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry procedure_end_opinion_state__c(
+      value('Procedure End/Opinion'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry rejected_state__c(
+      value('Rejected'),
+      order(9),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

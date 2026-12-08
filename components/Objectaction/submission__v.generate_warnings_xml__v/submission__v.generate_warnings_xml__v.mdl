@@ -1,0 +1,8 @@
+RECREATE Objectaction submission__v.generate_warnings_xml__v (
+   label('Generate Warnings XML'),
+   description('Action to generate warnings XML'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissionspublishing.au.GenerateWarningsXmlUserAction'),
+   active(true),
+   available_all_states(true)
+);

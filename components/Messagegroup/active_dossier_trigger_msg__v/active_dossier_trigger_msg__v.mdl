@@ -1,0 +1,64 @@
+RECREATE Messagegroup active_dossier_trigger_msg__v (
+   label('Active Dossier Trigger Message'),
+   active(true),
+   Message block_deletion_of_standard_adt__v(
+      label(),
+      active(true),
+      default_value('You may not delete a standard ${adtObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message block_display_section_name_token_changes__v(
+      label(),
+      active(true),
+      default_value('You may not add or remove tokens from the ${displaySectionNameFieldLabel}.'),
+      system_managed(true)
+   ),
+   Message block_record_creation_and_deletion__v(
+      label(),
+      active(true),
+      default_value('Records cannot be created or deleted for the object ${objectLabel}.'),
+      system_managed(true)
+   ),
+   Message block_record_operations__v(
+      label(),
+      active(true),
+      default_value('Records cannot be created, updated or deleted for the object ${objectLabel}.'),
+      system_managed(true)
+   ),
+   Message block_reparent_across_hierarchy__v(
+      label(),
+      active(true),
+      default_value('You may not reparent the ${adtObjectLabel} to a different hierarchy.'),
+      system_managed(true)
+   ),
+   Message block_reparent_adt_across_token_sections__v(
+      label(),
+      active(true),
+      default_value('This reparenting is not supported. This template can only be moved under the same token section or remain as a non-token section.'),
+      system_managed(true)
+   ),
+   Message block_reparent_standard_adt__v(
+      label(),
+      active(true),
+      default_value('You may not reparent a standard template.'),
+      system_managed(true)
+   ),
+   Message block_rm_update_on_standard_adt_msg__v(
+      label(),
+      active(true),
+      default_value('You may not update the ${referenceModelFieldLabel} for a standard template.'),
+      system_managed(true)
+   ),
+   Message limit_num_custom_adts_per_hierarchy__v(
+      label(),
+      active(true),
+      default_value('Limit reached. You may not have more than ${maxAdtsPerHierarchy} custom template records in a hierarchy.'),
+      system_managed(true)
+   ),
+   Message update_token_section_display_name_error__v(
+      label(),
+      active(true),
+      default_value('You may not update the display name for a token section.'),
+      system_managed(true)
+   )
+);

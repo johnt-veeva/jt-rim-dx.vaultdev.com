@@ -1,0 +1,16 @@
+RECREATE Tab submissions__c (
+   active(true),
+   all_view_label('All Submissions'),
+   enable_global_search(false),
+   filter_criteria('[{"filter":"submission_type__rim!=[\"Global Submission\"]"}]'),
+   global_search_placeholder(''),
+   label('Submissions'),
+   modal_create_record(false),
+   my_view_label('My Submissions'),
+   object('submission__v'),
+   order(1200),
+   parent(),
+   prevent_create(true),
+   recent_view_label('Recent Submissions'),
+   related_object_ids('regulatory_objective__rim,drug_product__v,drug_substance__v,excipient__v,packaging__rim,therapeutic_indication__v,clinical_study__v,nonclinical_study__v,country__v')
+);

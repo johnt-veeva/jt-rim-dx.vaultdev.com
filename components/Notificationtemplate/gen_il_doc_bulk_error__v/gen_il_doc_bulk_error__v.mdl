@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gen_il_doc_bulk_error__v (
+   label('Bulk Update Ingredient Lists Error'),
+   active(true),
+   description('Generate Ingredient List Document Completed with Errors'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Generate Ingredient List Document Completed with Errors'),
+   notification('<p>Generate Ingredient List Document has completed with errors. See <a href=${uiBaseExtUrl}${Custom.errorCsvPath}>results</a>.</p>'),
+   email_body('<p>Generate Ingredient List Document has completed with errors. See <a href=${uiBaseExtUrl}${Custom.errorCsvPath}>results</a>.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

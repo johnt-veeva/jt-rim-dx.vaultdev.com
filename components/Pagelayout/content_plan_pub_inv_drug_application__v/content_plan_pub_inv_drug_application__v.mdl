@@ -1,0 +1,8 @@
+RECREATE Pagelayout content_plan_pub_inv_drug_application__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Dossier (Investigational Drug)'),
+   page_markup(@page_markup.xml)
+);

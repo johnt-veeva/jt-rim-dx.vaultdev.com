@@ -1,0 +1,8 @@
+RECREATE Vsmpicklist requested_by__v (
+   label('Requested by'),
+   active(true),
+   description('Defines requested by values used by ha_meeting__v.requested_by__v, including HA, Sponsor, and Other, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.requested_by__v'),
+   target_label('Requested by')
+);

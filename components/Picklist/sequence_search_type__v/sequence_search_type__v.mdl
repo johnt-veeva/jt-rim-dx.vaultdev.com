@@ -1,0 +1,31 @@
+RECREATE Picklist sequence_search_type__v (
+   label('Sequence Search Type'),
+   active(true),
+   Picklistentry current_submission__v(
+      value('Current Submission'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry previous_submissions__v(
+      value('Previous Submissions'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry recent_5_submissions__v(
+      value('Recent 5 Submissions'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry cross_application__v(
+      value('Cross Application'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry regulatory_objective__v(
+      value('Regulatory Objective'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

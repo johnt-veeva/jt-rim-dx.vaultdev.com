@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate bulk_link_packaging_mpreg__v (
+   label('Bulk Link Pack to MP-Reg Results'),
+   active(true),
+   description('Results message for Bulk Link Packaging to MP-Registration results.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Bulk Link Packaging to MP-Registration Results'),
+   notification('<p>The ${Custom.actionLabel} for ${Custom.bulkActionId} has been completed.</p> <p>Details: <ul> <li> <a href="${Custom.bulkLinkPackToMpregResults}">Bulk Link Packaging to MP-Registration Result</a></li> </ul></p>'),
+   email_body('<p>The ${Custom.actionLabel} for ${Custom.bulkActionId} has been completed.</p> <p>Details: <ul> <li> <a href="${Custom.bulkLinkPackToMpregResults}">Bulk Link Packaging to MP-Registration Result</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

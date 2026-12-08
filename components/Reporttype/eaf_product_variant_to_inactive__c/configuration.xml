@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:downRelationships>
+        <vrt:downRelationship key="product_detail_inactive_ingredient__rim.product_detail__rim">
+            <vrt:upRelationships>
+                <vrt:upRelationship key="product_detail_inactive_ingredient__rim.inactive_ingredient__rim" />
+            </vrt:upRelationships>
+        </vrt:downRelationship>
+    </vrt:downRelationships>
+</vrt:reportType>

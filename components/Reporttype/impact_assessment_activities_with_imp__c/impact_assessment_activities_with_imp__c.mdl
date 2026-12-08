@@ -1,0 +1,9 @@
+RECREATE Reporttype impact_assessment_activities_with_imp__c (
+   label('Impact Assessment - Activities with Impact Identified'),
+   active(true),
+   description(),
+   primary_object('impact_assessment_registration_with_a__c.registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

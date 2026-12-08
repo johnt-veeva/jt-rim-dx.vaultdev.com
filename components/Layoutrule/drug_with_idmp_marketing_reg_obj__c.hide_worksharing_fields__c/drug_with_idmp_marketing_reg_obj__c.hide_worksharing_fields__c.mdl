@@ -1,0 +1,16 @@
+RECREATE Layoutrule drug_with_idmp_marketing_reg_obj__c.hide_worksharing_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('worksharing__v!=true'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('reviewing_country__v',
+      'worksharing_tracking_number__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Worksharing Fields'),
+   order(500)
+);

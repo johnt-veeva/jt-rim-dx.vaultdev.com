@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_reg_clin_stud__v (
+   label('Impact Assessment - Clinical Study'),
+   active(true),
+   description('Registration with Registered Clinical Studies (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

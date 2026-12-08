@@ -1,0 +1,21 @@
+RECREATE Picklist submission_grouping__v (
+   label('Document Set'),
+   active(true),
+   Picklistentry group_a__c(
+      value('Group A'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry group_b__c(
+      value('Group B'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry group_c__c(
+      value('Group C'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

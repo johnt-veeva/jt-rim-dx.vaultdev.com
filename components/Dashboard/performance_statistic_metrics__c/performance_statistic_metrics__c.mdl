@@ -1,0 +1,11 @@
+RECREATE Dashboard performance_statistic_metrics__c (
+   active(true),
+   label('Performance Statistic Metrics'),
+   description('15 components addressing some performance statistics metrics of the system.
+Metrics calculated daily but grouped by month (average, maximum or sum).'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

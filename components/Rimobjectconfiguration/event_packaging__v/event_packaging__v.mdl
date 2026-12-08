@@ -1,0 +1,33 @@
+RECREATE Rimobjectconfiguration event_packaging__v (
+   label(),
+   active(true),
+   object('Object.event_packaging__rim'),
+   Rimfieldconfig registered_site_role__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.registered_site_role__v'),
+      object('Object.event_packaging__rim'),
+      unique_across_applications(),
+      unique_across_events(),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig site_registration__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.site_registration__v'),
+      object('Object.event_packaging__rim'),
+      unique_across_applications(),
+      unique_across_events(),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   )
+);

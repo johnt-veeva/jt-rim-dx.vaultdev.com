@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate generate_submission_ingredients_error__v (
+   label('Generate Submission Ingredients Error'),
+   active(true),
+   description('Generate Submission Ingredients job encountered an error'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Generate Submission Ingredients Job has encountered an error'),
+   notification('Error generating ${Custom.SubmissionIngredientPluralLabel} for ${Custom.SubmissionLabel} <a href="${uiBaseExtUrl}/${Custom.submissionUrl}">${Custom.submissionName}</a>: <p>${Custom.message}</p>'),
+   email_body('Error generating ${Custom.SubmissionIngredientPluralLabel} for ${Custom.SubmissionLabel} <a href="${uiBaseExtUrl}/${Custom.submissionUrl}">${Custom.submissionName}</a>: <p>${Custom.message}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

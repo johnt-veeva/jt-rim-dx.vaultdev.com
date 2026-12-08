@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_human_variation_report__c (
+   label('eAF - Human Variation Report'),
+   active(true),
+   description('The report for use in preparing the eAF form for human variations.'),
+   primary_object('eaf_human_variation_product_data__c.registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

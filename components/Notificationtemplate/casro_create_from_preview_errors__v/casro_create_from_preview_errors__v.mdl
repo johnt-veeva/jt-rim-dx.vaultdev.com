@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate casro_create_from_preview_errors__v (
+   label('CASRO - Create from Preview - Errors'),
+   active(true),
+   description('Message template for communicating the results of Create Related Records when errors occur.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Create Related Records for ${Custom.eventName} Completed with Errors'),
+   notification('<p>Create Related Records has completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> with one or more errors.</p><p>See results file for details: <a href="${Custom.fileInfo}">Results</a></p>'),
+   email_body('<p>Create Related Records has completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> with one or more errors.</p><p>See results file for details: <a href="${Custom.fileInfo}">Results</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

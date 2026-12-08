@@ -1,0 +1,84 @@
+RECREATE Objecttype event_product_characteristic__v.device_production_identification_meth__v (
+   label('Device PI Method (Deprecated)'),
+   label_plural('Device Production Identification Methods'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield autoname_calculation_evt__c(
+      source('custom'),
+      required(false),
+      default_value('Concat( If(IsBlank(product_variant__vr.name__v), Left(product__vr.name__v,84), Left(product_variant__vr.name__v,84) ), "-", Left(characteristic_type__vr.name__v,12), "-", Left(production_identification_method__vr.name__v,30) )')
+   ),
+   Typefield characteristic_type__v(
+      source('custom'),
+      required(true),
+      relationship_criteria([controlled_vocabulary_type__rim = 'product_characteristic_type__v' AND cv_value_filter__rimr.name__v = 'Device PI Method' AND status__v != 'inactive__v'])
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield product_variant__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield production_identification_method__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield unique_combination_check_evt__c(
+      source('custom'),
+      required(false),
+      default_value('Concat( If(IsBlank(product_variant__vr.name__v), product__vr.global_id__sys, product_variant__vr.global_id__sys ), "-", characteristic_type__vr.global_id__sys, "-", production_identification_method__vr.global_id__sys )')
+   )
+);

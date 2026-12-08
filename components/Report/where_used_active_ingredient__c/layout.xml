@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>default</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>default</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="registration__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="registration__rim.registration_number__rim" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="registration__rim.registration_holder__rim" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="registration__rim.pharmaceutical_product__rim" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="registration__rim.presentation__rim" type="documentProperty" index="4" columnWidth="155" />
+        <vrp:column key="registration__rim.marketing_status__rim" type="documentProperty" index="5" columnWidth="155" />
+        <vrp:column key="registered_active_ingredient__rim___registration__rim.name__v" type="documentProperty" index="6" columnWidth="200" />
+        <vrp:column key="registered_active_ingredient__rim___registration__rim.active_substance__rim" type="documentProperty" index="7" columnWidth="155" />
+        <vrp:column key="registered_active_ingredient__rim___registration__rim.manufacturer_name__rim" type="documentProperty" index="8" columnWidth="155" />
+        <vrp:column key="registered_active_ingredient__rim___registration__rim.state__v" type="documentProperty" index="9" columnWidth="155" />
+    </vrp:columns>
+    <vrp:relationshipObjectJoinTypes>
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1490130946853" vobjectJoinType="COMPLEX" />
+    </vrp:relationshipObjectJoinTypes>
+</vrp:reportFormat>

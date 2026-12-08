@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate cmed_preview_couldnt_generate__v (
+   label('CMED - Preview Could Not Be Generated'),
+   active(true),
+   description('Message template for communicating the inability to generate a data preview from Create and Manage Event Details.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Preview Could Not Be Generated for Event: ${Custom.eventName}'),
+   notification('<p>A preview could not be generated for event <a href="${Custom.eventUrl}">${Custom.eventName}</a>. Another user might have already generated a preview for this event, it may not have been possible to transition the lifecycle state of the event, or there may have been another reason such as a configuration issue. Please check the event and try again if necessary.</p>'),
+   email_body('<p>A preview could not be generated for event <a href="${Custom.eventUrl}">${Custom.eventName}</a>. Another user might have already generated a preview for this event, it may not have been possible to transition the lifecycle state of the event, or there may have been another reason such as a configuration issue. Please check the event and try again if necessary.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

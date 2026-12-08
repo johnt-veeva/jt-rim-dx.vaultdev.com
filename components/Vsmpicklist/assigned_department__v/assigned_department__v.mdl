@@ -1,0 +1,64 @@
+RECREATE Vsmpicklist assigned_department__v (
+   label('Assigned Department'),
+   active(true),
+   description('Defines assigned department values used by health_authority_question__rim.assigned_department__rim, including Regulatory, Safety, Quality, and Clinical, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.assigned_department__rim'),
+   target_label('Assigned Department'),
+   Vsmvalue clinical__v(
+      label('Clinical'),
+      active(true),
+      description('Department responsible for initiation, design, execution, and output of a clinical study / clinical trial. This department advises on protocol design and can answer queries related to medical considerations. Clinical may include clinicians, clinical operations leads, clinical data specialists, and statisticians.'),
+      synonyms('clinical development',
+         'clinical operations',
+         'investigational',
+         'medical'),
+      target('clinical__rim'),
+      target_label('Clinical')
+   ),
+   Vsmvalue nonclinical__v(
+      label('Nonclinical'),
+      active(true),
+      description('Department responsible for designing, executing, and managing output of preclinical studies. Can provide insights around pharmacodynamics and pharmacokinetics of certain drugs, as well as early efficacy signals derived from animal/in-vitro studies.'),
+      synonyms('preclinical',
+         'pk/pd',
+         'pharmacokinetics',
+         'pharmacodynamics',
+         'dosing'),
+      target('nonclinical__rim'),
+      target_label('Nonclinical')
+   ),
+   Vsmvalue quality_assurance__v(
+      label('Quality'),
+      active(true),
+      description('Department responsible for product and manufacturing information and change management.'),
+      synonyms('manufacturing',
+         'CMC',
+         'chemistry manufacturing and controls',
+         'quality assurance'),
+      target('quality_assurance__rim'),
+      target_label('Quality')
+   ),
+   Vsmvalue regulatory__v(
+      label('Regulatory'),
+      active(true),
+      description('Team responsible for defining the regulatory filing strategy, advising on regulatory compliance, and official communications with the health authority.'),
+      synonyms('Regulatory Affairs',
+         'Regulatory Strategy',
+         'RA',
+         'regulatory team'),
+      target('regulatory__rim'),
+      target_label('Regulatory')
+   ),
+   Vsmvalue safety__v(
+      label('Safety'),
+      active(true),
+      description('Department responsible for identifying, managing, assessing, and reporting on safety signals and outcomes. They identify the risks to patient safety and may advise on risk mitigation strategies.'),
+      synonyms('drug safety',
+         'pharmacovigilance',
+         'PV',
+         'medical safety'),
+      target('safety__rim'),
+      target_label('Safety')
+   )
+);

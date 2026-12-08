@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.dispatch_global_content_plan__v (
+   label('Dispatch Global Content Plan'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissions.globalcontentplan.actions.DispatchGlobalContentPlan'),
+   active(true),
+   available_all_states(false)
+);

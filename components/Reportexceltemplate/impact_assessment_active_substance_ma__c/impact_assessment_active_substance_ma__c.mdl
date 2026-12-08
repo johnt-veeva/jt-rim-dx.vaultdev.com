@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impact_assessment_active_substance_ma__c (
+   label(),
+   active(true),
+   filename('Impact Assessment - Active Substance, Manufacturer and Site Role Prompts.xlsx'),
+   template_file('86460106556d1ed22e279939e4a935e7')
+);

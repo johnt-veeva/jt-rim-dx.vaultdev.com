@@ -1,0 +1,16 @@
+RECREATE Picklist local_concept_disposition__v (
+   label('Local Concept Disposition'),
+   active(true),
+   Picklistentry accepted__v(
+      value('Accepted'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry rejected__v(
+      value('Deviated'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,1168 @@
+RECREATE Messagegroup jp_validation_messages__v (
+   label('Japan Validation Related Message'),
+   active(true),
+   Message jp_first_sub_not_found_details__v(
+      label(),
+      active(true),
+      default_value('Unable to locate Submission 1 to properly perform validation. Ensure there is a submission with an Actual Submission Date set and a sequence ID of 1 within the application.'),
+      system_managed(true)
+   ),
+   Message jp_invalid_code_details__v(
+      label(),
+      active(true),
+      default_value('The ${element} provided is not a valid code from the ${code_type} list ${unknown_code}'),
+      system_managed(true)
+   ),
+   Message jp_invalid_oids_details__v(
+      label(),
+      active(true),
+      default_value('The ${element} provided contains invalid OID (${invalid_oids}) for ${oid_list_name}. Ensure the OID on the Controlled Vocabulary CV Reference is valid'),
+      system_managed(true)
+   ),
+   Message jp_other_details__v(
+      label(),
+      active(true),
+      default_value('${element} is jp_other. This check can be ignored if consultation with the regulatory authority has taken place and is agreed the value can be submitted'),
+      system_managed(true)
+   ),
+   Message jp_previous_xml_not_found_details__v(
+      label(),
+      active(true),
+      default_value('Failed to read submissionunit.xml for one or more previous submissions in the application: (${sequence_number})'),
+      system_managed(true)
+   ),
+   Message rule_001_details__v(
+      label(),
+      active(true),
+      default_value('The first level folder ${expected_application_number} does not match the submission.id.item@extension ${actual_application_number}. Verify the XML Application Number value.'),
+      system_managed(true)
+   ),
+   Message rule_002_details__v(
+      label(),
+      active(true),
+      default_value('The second level folder ${expected_sequence_id} does not match the sequenceNumber@value ${actual_sequence_id}'),
+      system_managed(true)
+   ),
+   Message rule_004_details__v(
+      label(),
+      active(true),
+      default_value('Folder path ${src_file_path} exceeds maximum folder length. Ensure folder length is no deeper then ${max_folder_depth} levels from the first level folder.'),
+      system_managed(true)
+   ),
+   Message rule_005_details__v(
+      label(),
+      active(true),
+      default_value('No files were found within folder ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_006_details__v(
+      label(),
+      active(true),
+      default_value('Invalid folder (${src_file_path}) found for categoryEvent.code@code jp_initial_b. For submissions with Category Event of Initial B the only acceptable third level folder is "m5" and "m1/jp/cover.pdf"'),
+      system_managed(true)
+   ),
+   Message rule_007_details__v(
+      label(),
+      active(true),
+      default_value('The "jp" folder can not be found. Directly under m1 a "jp" folder must exist'),
+      system_managed(true)
+   ),
+   Message rule_008_details__v(
+      label(),
+      active(true),
+      default_value('File referenced by CoU ${cou_uuid} referenced a module 1 CTD Heading ${code} but does not exist under the m1/jp folder ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_010_details__v(
+      label(),
+      active(true),
+      default_value('File referenced by CoU ${cou_uuid} referenced a module 2 CTD Heading ${code} but does not exist under the "m2" folder ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_011_details__v(
+      label(),
+      active(true),
+      default_value('File referenced by CoU ${cou_uuid} referenced a module 3 CTD Heading ${code} but does not exist under the "m3" folder ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_012_details__v(
+      label(),
+      active(true),
+      default_value('File referenced by CoU ${cou_uuid} referenced a module 4 CTD Heading ${code} but does not exist under the "m4" folder ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_013_details__v(
+      label(),
+      active(true),
+      default_value('File referenced by CoU ${cou_uuid} referenced a module 5 CTD Heading ${code} but does not exist under the "m5" folder ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_014_details__v(
+      label(),
+      active(true),
+      default_value('Folder does not contain study report ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_015_details__v(
+      label(),
+      active(true),
+      default_value('A Context of Use ${src_file_path} was identified associated electronic study data and is not place under "m5/datasets/" . CoU was found with JP Study Data Category, JP Analysis Type keywords associated.'),
+      system_managed(true)
+   ),
+   Message rule_016_details__v(
+      label(),
+      active(true),
+      default_value('Invalid characters [${invalid_characters}] found in file ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_018_details__v(
+      label(),
+      active(true),
+      default_value('File path exceeds 180 characters ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_019_details__v(
+      label(),
+      active(true),
+      default_value('File path for electronic study data exceeds 160 characters ${src_file_path}. Total character count is ${path_length}. Counting starts at the module folder.'),
+      system_managed(true)
+   ),
+   Message rule_021_details__v(
+      label(),
+      active(true),
+      default_value('Folder for electronic study data ${src_file_path} exceeds 32 characters ${invalid_folders}'),
+      system_managed(true)
+   ),
+   Message rule_022_details__v(
+      label(),
+      active(true),
+      default_value('Filename exceeds 64 characters ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_023_details__v(
+      label(),
+      active(true),
+      default_value('Filename for electronic study data exceeds ${max_filename_length} characters ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_024_details__v(
+      label(),
+      active(true),
+      default_value('Each file must have exactly one file extension ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_025_details__v(
+      label(),
+      active(true),
+      default_value('File extension must be 3 or 4 characters long ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_026_details__v(
+      label(),
+      active(true),
+      default_value('A ZIP file was found ${src_file_path}. ZIP files are not supported in Module 2 through 5'),
+      system_managed(true)
+   ),
+   Message rule_027_details__v(
+      label(),
+      active(true),
+      default_value('File ${src_file_path} is not a PDF (.pdf) or Excel (.xlsx). If permission for alternative file formats was provided by the agency this rule can be ignored.'),
+      system_managed(true)
+   ),
+   Message rule_028_details__v(
+      label(),
+      active(true),
+      default_value('File size ${file_size}MB exceeds ${max_file_size}MB: ${xlink_href}'),
+      system_managed(true)
+   ),
+   Message rule_029_details__v(
+      label(),
+      active(true),
+      default_value('File ${src_file_path} contains annotations'),
+      system_managed(true)
+   ),
+   Message rule_031_details__v(
+      label(),
+      active(true),
+      default_value('Unreferenced files found: ${unreferenced_files}'),
+      system_managed(true)
+   ),
+   Message rule_035_details__v(
+      label(),
+      active(true),
+      default_value('The following xml attributes are missing values (${attributes})'),
+      system_managed(true)
+   ),
+   Message rule_036_details__v(
+      label(),
+      active(true),
+      default_value('Invalid XML element/attribute (${element_or_attribute})'),
+      system_managed(true)
+   ),
+   Message rule_037_details__v(
+      label(),
+      active(true),
+      default_value('Filepath contains a folder separator that is not a forward slash ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_072_details__v(
+      label(),
+      active(true),
+      default_value('The submissionUnit.id@root is not unique within the application ${su_uuid}. Another sequence with sequence number ${sequence_number} has the same UUID'),
+      system_managed(true)
+   ),
+   Message rule_075_details__v(
+      label(),
+      active(true),
+      default_value('submissionUnit.code@code is invalid. Ensure the Submission Subtype has a valid eCTD 4 Code Name populated'),
+      system_managed(true)
+   ),
+   Message rule_075_other_details__v(
+      label(),
+      active(true),
+      default_value('submissionUnit.code@code is jp_other. This check can be ignored if consultation with the regulatory authority has taken place and is agreed the value can be submitted'),
+      system_managed(true)
+   ),
+   Message rule_077_details__v(
+      label(),
+      active(true),
+      default_value('submissionUnit.code@codeSystem is not valid ${invalid_oid}. Ensure the CV Value Filter Controlled Vocabulary record populated on the Submission Subtype contains a valid eCTD 4 OID'),
+      system_managed(true)
+   ),
+   Message rule_078_details__v(
+      label(),
+      active(true),
+      default_value('submissionUnit.title@value exceeds 1000 character limit. Ensure the Submission Description on the submission record is less then 1000 characters'),
+      system_managed(true)
+   ),
+   Message rule_085_details_cpi__v(
+      label(),
+      active(true),
+      default_value('The Context of Use ${leafId} has a duplicate priority number ${priorityNumber} within the context group. Republish or update the Priority Number of the Context of Use ${xlink_href}. If there are parallel submissions, set the Actual Submission Date on on submission and republish the Content Plan Item of the other submission this rule is reporting on. This result will not be able to be cleared from the current submission. Other CoU IDs with same Priority Number are: ${cou_uuid}'),
+      system_managed(true)
+   ),
+   Message rule_085_details_xml__v(
+      label(),
+      active(true),
+      default_value('Context of Use (${cou_uuid}) with Priority Number ${priorityNumber} is a duplicate'),
+      system_managed(true)
+   ),
+   Message rule_088_details1__v(
+      label(),
+      active(true),
+      default_value('Priority Number with updateMode was found for a CoU (${cou_uuid})'),
+      system_managed(true)
+   ),
+   Message rule_088_details2__v(
+      label(),
+      active(true),
+      default_value('Priority Number with updateMode was found for a CoU (${cou_uuid}) with statusCode@code of "suspended"'),
+      system_managed(true)
+   ),
+   Message rule_093_details__v(
+      label(),
+      active(true),
+      default_value('CoU (${uuid}) in the current submission has a contextOfUse.id@root that is not unique (${src_file_path})'),
+      system_managed(true)
+   ),
+   Message rule_094_details__v(
+      label(),
+      active(true),
+      default_value('CoU ${cou_uuid} was found with no contextOfUse.code@code ${src_file_path}. Ensure the CTD Heading for the Content Plan is populated and the eCTD 4 Code Name on the record is populated'),
+      system_managed(true)
+   ),
+   Message rule_097_details__v(
+      label(),
+      active(true),
+      default_value('Invalid Context of Use contextOfUse.code@code ${code} found for CoU ${cou_uuid}. associated with document ${src_file_path}. Verify the CTD Heading on the Content Plan is populated with a valid eCTD 4 Code Name'),
+      system_managed(true)
+   ),
+   Message rule_098_details__v(
+      label(),
+      active(true),
+      default_value('Invalid Context of Use contextOfUse.code@code ${code} found for CoU ${cou_uuid} for submission method B (jp_initial_b) associated with document ${src_file_path}. Only 5.3.X sections can be used in Method B submissions. Verify the Category Event on the Submission or remove the CoUs not associated with a 5.3.X section'),
+      system_managed(true)
+   ),
+   Message rule_100_details__v(
+      label(),
+      active(true),
+      default_value('Invalid or expired contextOfUse.code@codeSystem ${object_identifier_code} found for CoU ${src_file_path}. Ensure the CV Value Filter on the CTD Heading has a valid eCTD 4 OID'),
+      system_managed(true)
+   ),
+   Message rule_102_details__v(
+      label(),
+      active(true),
+      default_value('contextOfUse.code.originalText@value ${src_file_path} attribute contains invalid characters [${invalid_characters}]'),
+      system_managed(true)
+   ),
+   Message rule_103_details__v(
+      label(),
+      active(true),
+      default_value('contextOfUse.code.originalText@value "${original_text_value}" for CoU ${src_file_path} exceeds 128 characters (Total characters ${actual_character_count}). Update Abbreviated Name on the Content Plan Item'),
+      system_managed(true)
+   ),
+   Message rule_105_details__v(
+      label(),
+      active(true),
+      default_value('contextOfUse.statusCode@code not provided for CoU ${src_file_path}. Verify XML Operation of Content Plan Item'),
+      system_managed(true)
+   ),
+   Message rule_107_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${src_file_path} with id@root ${cou_uuid} is provided for the first time and does not have a statusCode@code attribute of "active". The first time a CoU is submitted it must be Active. Verify the XML Operation of the Content Plan Item'),
+      system_managed(true)
+   ),
+   Message rule_108_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${src_file_path} with id@root ${cou_uuid} has already been ${operation}. If the Context of Use needs to be provided again provide the document as a new COU or use Set Leaf Operation to reactivate the previous CoU if suspended.'),
+      system_managed(true)
+   ),
+   Message rule_109_details1__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${cpi_title} is being provided for the first time and there are other CoUs in the current submission performing lifecycle operations against it (${cou_uuid})'),
+      system_managed(true)
+   ),
+   Message rule_109_details2__v(
+      label(),
+      active(true),
+      default_value('Context of Use with id ${cou_uuid} is performing a suspend in the current submission and its Priority number contains Update Mode = R'),
+      system_managed(true)
+   ),
+   Message rule_110_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${src_file_path} is attempting to perform a lifecycle operation in the first submission within the application. Lifecycling is not supported within the first submission.'),
+      system_managed(true)
+   ),
+   Message rule_116_details__v(
+      label(),
+      active(true),
+      default_value('Invalid replace target for Context of Use ${src_file_path}. Target ${cou_uuid} is not a valid CoU within the Application'),
+      system_managed(true)
+   ),
+   Message rule_117_details__v(
+      label(),
+      active(true),
+      default_value('Target ${cou_uuid} of replace operation is not active for CoU ${src_file_path}. Ensure the Cou being replaced is active and not suspended.'),
+      system_managed(true)
+   ),
+   Message rule_118_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${src_file_path} is not in the same Context Group as target ${target_cou_id} that is trying to be replaced. Ensure replace operation is only done on CoUs in the same Context Group. The current Context of Use has the following keyword codes (${keyword_codes}) and CTD Heading ${ctd_heading}. Ensure the target belongs to the same keyword code and heading combination.'),
+      system_managed(true)
+   ),
+   Message rule_119_details__v(
+      label(),
+      active(true),
+      default_value('The path of the Context of Use ${src_file_path} does not match the path of the CoU it is replacing ${cou_uuid} - ${target_src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_120_details1__v(
+      label(),
+      active(true),
+      default_value('A CoU ${src_file_path} referencing electronic study data is performing a lifecycle operation that is not 1-1. Ensure when replacing study data the replace operation is 1-1. Multiple targets are referenced in the eCTD 4 Modified File ${modifiedFile}'),
+      system_managed(true)
+   ),
+   Message rule_120_details2__v(
+      label(),
+      active(true),
+      default_value('Multiple CoUs (${src_file_path}) within the current submission are performing replace operations against the same target ${modifiedFile}. Replace operations must be 1-1 for electronic study data.'),
+      system_managed(true)
+   ),
+   Message rule_121_details__v(
+      label(),
+      active(true),
+      default_value('CoU ${src_file_path} does not contain a documentReference'),
+      system_managed(true)
+   ),
+   Message rule_122_details__v(
+      label(),
+      active(true),
+      default_value('Missing required elements for context of use ${src_file_path} that is New or not a priority number update (${missing_elements})'),
+      system_managed(true)
+   ),
+   Message rule_123_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${src_file_path} indicates it is being suspended or has a priority number update occurring but contains (${invalid_elements})'),
+      system_managed(true)
+   ),
+   Message rule_127_details__v(
+      label(),
+      active(true),
+      default_value('The file referenced ${src_file_path} by the Content of Use ${cou_uuid} already exists within the application. Electronic study data must have unique paths within the application. Either suspend the previously submitted CoU with the same path or change the path of this CoU'),
+      system_managed(true)
+   ),
+   Message rule_128_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${cou_uuid} documentReference.id@root does not exist in the current submission or any previous submissions in scope for reuse. The documentReference.id@root ${document_uuid} cannot be found within the: Current submission, Current Application, Other Applications with the same Lead Market and Procedure Type of JP Original and that is not older then 30 year retention period'),
+      system_managed(true)
+   ),
+   Message rule_129_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${cou_uuid} has an documentReference.id@root ${src_file_path} value that has been reused more then once. Do not reuse study documents. Match a new document or set Disable Automatic Reference Leaf to true'),
+      system_managed(true)
+   ),
+   Message rule_130_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${xlink_href} contains keywords when it is being suspended or the priority number is being updated.'),
+      system_managed(true)
+   ),
+   Message rule_135_details1__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${cou_uuid} has health authority defined keyword code@code ${code} with codeSystem ${code_system} that is invalid. Ensure the code is valid for the codeSystem.'),
+      system_managed(true)
+   ),
+   Message rule_135_details2__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${cou_uuid} sender defined keyword code@code (${code}) for codeSystem (${code_system}) do not exist within the application and are not defined within the current sequence.'),
+      system_managed(true)
+   ),
+   Message rule_137_details__v(
+      label(),
+      active(true),
+      default_value('For Context of Use ${cou_uuid}, the codeSystem ${code_system} is not a valid or active codeSystem for a Health Authority controlled vocabulary. Ensure the codeSystem is a valid and active OID for the keyword ${code}.'),
+      system_managed(true)
+   ),
+   Message rule_138_details__v(
+      label(),
+      active(true),
+      default_value('Missing required keyword ${keyword_type_names} for Context of Use ${cou_title}'),
+      system_managed(true)
+   ),
+   Message rule_139_details__v(
+      label(),
+      active(true),
+      default_value('Keyword ${keyword_type_names} is assigned to CoU ${cou_title} and is not allowed. Remove the keyword from the context of use.'),
+      system_managed(true)
+   ),
+   Message rule_142_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${cou_uuid} has the ICH Study Group Order keyword ${code} but does not contain the study id_study title keyword'),
+      system_managed(true)
+   ),
+   Message rule_143_details1__v(
+      label(),
+      active(true),
+      default_value('Context of Use with id ${cou_uuid} is for electronic study data but does not contain a keyword for ${missingKeywordType}. Use the Extended Leaf Attributes on the Content Plan or Content Plan item to add the relevant keyword.'),
+      system_managed(true)
+   ),
+   Message rule_143_details2__v(
+      label(),
+      active(true),
+      default_value('Keyword ${code} found on a CoU ${cou_uuid} that is not for electronic study data. Keyword must only be used for electronic study data ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_143_details3__v(
+      label(),
+      active(true),
+      default_value('Keyword ${code} is invalid for keyword type ${keywordType} on Context of Use ${cou_uuid}'),
+      system_managed(true)
+   ),
+   Message rule_144_details__v(
+      label(),
+      active(true),
+      default_value('Keyword ${keywordTypes} found on a CoU ${cou_uuid} that is not for electronic study data. Keyword must only be used for electronic study data'),
+      system_managed(true)
+   ),
+   Message rule_145_details__v(
+      label(),
+      active(true),
+      default_value('Submission for category event Initial B must contain JP Study Data Category. Context of Use ${cou_uuid}'),
+      system_managed(true)
+   ),
+   Message rule_146_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use with ID ${cou_uuid} has a JP Study Data Category Keyword ${keywordID} for Category Event Initial C. Initial C submissions shall not have JP Study Data Category Keyword. Remove the Extended Leaf Attribute from the Content Plan Item.'),
+      system_managed(true)
+   ),
+   Message rule_147_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use with ID ${cou_uuid} has JP Analysis Type keyword ${keyword_code} but does not contain a text.description@value. Populate the description on the content plan item ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_148_details__v(
+      label(),
+      active(true),
+      default_value('Context of use ${cou_uuid} for sdtm data must have the JP Terminology (Tabulation) keyword'),
+      system_managed(true)
+   ),
+   Message rule_149_details__v(
+      label(),
+      active(true),
+      default_value('Context of use ${cou_uuid} for adam data must have the JP Terminology (Analysis) keyword'),
+      system_managed(true)
+   ),
+   Message rule_150_details__v(
+      label(),
+      active(true),
+      default_value('The filepath ${filePath} for the document referenced in CoU ${cou_uuid} does not contain a folder that matches the Study ID ${studyId}. Update the filepath to contain a folder that matches the Study ID portion of the study id_study title keyword. The folder path is case insensitive'),
+      system_managed(true)
+   ),
+   Message rule_151_details__v(
+      label(),
+      active(true),
+      default_value('CoU ${dataset_cou_uuid} with CTD Heading ${ctd_heading} does not match the indication or ICH study Group Order of the CSR CoU ${cou_uuid} with the same heading'),
+      system_managed(true)
+   ),
+   Message rule_158_details__v(
+      label(),
+      active(true),
+      default_value('The sequence folder ${expected_sequence_id} of the submission does not match the sequenceNumber@value ${actual_sequence_id} for the submission'),
+      system_managed(true)
+   ),
+   Message rule_159_details__v(
+      label(),
+      active(true),
+      default_value('sequenceNumber@value should be 1 when the submitting with Category Event Initial A'),
+      system_managed(true)
+   ),
+   Message rule_160_details__v(
+      label(),
+      active(true),
+      default_value('sequenceNumber@value should be 1 when the submitting with Category Event Initial B'),
+      system_managed(true)
+   ),
+   Message rule_161_details__v(
+      label(),
+      active(true),
+      default_value('sequenceNumber@value should be 2 when the submitting with Category Event Initial C'),
+      system_managed(true)
+   ),
+   Message rule_162_details__v(
+      label(),
+      active(true),
+      default_value('The current submission has a sequenceNumber@value that is not directly incremented by 1 from the previous sequence that has an actual submission date set.'),
+      system_managed(true)
+   ),
+   Message rule_170_details__v(
+      label(),
+      active(true),
+      default_value('The submission.id.item@root ${uuid} was used in another application. Provide a new unique UUID in the Submission UUID.'),
+      system_managed(true)
+   ),
+   Message rule_171_details__v(
+      label(),
+      active(true),
+      default_value('submission.id.item@root ${currentSubVal} does not match the value provided for the original submission in the application ${firstSubVal}. Verify the Submission UUID field on the current submission record is the same as the first submission in the application. Or add the first submission in this application as a related submission to the current submission (ensuring the first submission has the sequence number populated as 1).'),
+      system_managed(true)
+   ),
+   Message rule_172_details__v(
+      label(),
+      active(true),
+      default_value('The submission.id.item@extension was not populated. Ensure the XML Application Number on the Application record ${application_name} is populated'),
+      system_managed(true)
+   ),
+   Message rule_174_details__v(
+      label(),
+      active(true),
+      default_value('The eCTD Reception Number is not provided. Ensure the XML Application Number is populated'),
+      system_managed(true)
+   ),
+   Message rule_175_details__v(
+      label(),
+      active(true),
+      default_value('The submission.id.item@extension ${currentSubVal} provided in the current submission does not match the value provided in previous submissions. Ensure the value is the same across submissions.'),
+      system_managed(true)
+   ),
+   Message rule_177_details__v(
+      label(),
+      active(true),
+      default_value('submission.code@code is not provided or is null'),
+      system_managed(true)
+   ),
+   Message rule_178_details1__v(
+      label(),
+      active(true),
+      default_value('submission.code@code ${code} is not a valid JP Submission CV'),
+      system_managed(true)
+   ),
+   Message rule_178_details2__v(
+      label(),
+      active(true),
+      default_value('submission.code@code is jp_other. This check can be ignored if consultation with the regulatory authority has taken place and is agreed the value can be submitted'),
+      system_managed(true)
+   ),
+   Message rule_178_details3__v(
+      label(),
+      active(true),
+      default_value('submission.code@code is required. Populate the Procedure Type on the Application with a value representing the "JP Submission" code list'),
+      system_managed(true)
+   ),
+   Message rule_179_details__v(
+      label(),
+      active(true),
+      default_value('The submission.code@code ${currentSubVal} for the current submission does not match the code previously submitted ${firstSubVal}.'),
+      system_managed(true)
+   ),
+   Message rule_180_details__v(
+      label(),
+      active(true),
+      default_value('The submission.code@code in the current submission ${currentSubVal} does not match the value submitted in the initial submission ${firstSubVal}. Verify the Application Procedure Type for this submission matched that of the value from the submission with sequence ID of 1'),
+      system_managed(true)
+   ),
+   Message rule_182_details__v(
+      label(),
+      active(true),
+      default_value('The submission.code@codeSystem ${code_system} is invalid for the submission unit. Verify the eCTD 4 OID associated with the CV Value Filter on the Application Procedure Type is valid'),
+      system_managed(true)
+   ),
+   Message rule_183_details__v(
+      label(),
+      active(true),
+      default_value('submission.code@codeSystem of current submission ${currentSubVal} does not match the submission.code@codeSystem of the original value in this application.'),
+      system_managed(true)
+   ),
+   Message rule_184_details__v(
+      label(),
+      active(true),
+      default_value('There are no submission.subject2.review elements. Use the Update Administrative Information action on the Submission record ${sequence_name} to launch and populate review information'),
+      system_managed(true)
+   ),
+   Message rule_188_details__v(
+      label(),
+      active(true),
+      default_value('The review.id@root has not a valid UUID ${uuid}. In the Update Administrative Information page, ensure the Review UUID is a valid ISO UUID'),
+      system_managed(true)
+   ),
+   Message rule_189_details__v(
+      label(),
+      active(true),
+      default_value('The id@root ${review_uuid} for the review with review.subject1.manufacturedProduct.manufacturedProduct.name.part.@value of ${manufacturedProductName} is not unique within the application. Update the Review UUID in Update Submission Administrative Information.'),
+      system_managed(true)
+   ),
+   Message rule_193_details__v(
+      label(),
+      active(true),
+      default_value('statusCode@code of a Review ${review_uuid} marked as Include in Submission of Yes has a status code of Suspended for the first time it is being submitted. Either mark the Review as Include in Submission No or update the status to Active.'),
+      system_managed(true)
+   ),
+   Message rule_194_details__v(
+      label(),
+      active(true),
+      default_value('The id@root ${review_uuid} for the review with review.subject1.manufacturedProduct.manufacturedProduct.name.part.@value of ${manufacturedProductName} has been previously suspended and the UUID is being used again in this submission. Ensure the UUID of a suspended review element is not used.'),
+      system_managed(true)
+   ),
+   Message rule_195_details__v(
+      label(),
+      active(true),
+      default_value('A review with the same UUID ${review_uuid} is performing multiple operations in the same submission. No two reviews can have the same UUID.'),
+      system_managed(true)
+   ),
+   Message rule_196_details__v(
+      label(),
+      active(true),
+      default_value('There is no active review elements for the application. Activate a review or create a new review element.'),
+      system_managed(true)
+   ),
+   Message rule_197_details__v(
+      label(),
+      active(true),
+      default_value('The review with UUID ${review_uuid} was previously submitted and is in the current submission with no changes. Either provide new review element information or mark the review element as Include in Submission to No.'),
+      system_managed(true)
+   ),
+   Message rule_205_details__v(
+      label(),
+      active(true),
+      default_value('No manufacturedProduct.name.part@value for review with UUID ${review_uuid}. Populate the Drug Product Brand Name in Update Submission Administrative Information on the Submission record'),
+      system_managed(true)
+   ),
+   Message rule_206_details__v(
+      label(),
+      active(true),
+      default_value('Invalid characters found for the manufacturedProduct.name.part@value (${invalid_characters})'),
+      system_managed(true)
+   ),
+   Message rule_207_details__v(
+      label(),
+      active(true),
+      default_value('manufacturedProduct.name.part@value exceeds 240 chars. Current count is ${character_count}. Update Drug Product Brand Name in Update Submission Administrative Information'),
+      system_managed(true)
+   ),
+   Message rule_216_details__v(
+      label(),
+      active(true),
+      default_value('No ingredientSubstance.name.part@value for review with UUID ${uuid}. Populate the Active Substance Ingredient in Update Submission Administrative Information on the Submission record'),
+      system_managed(true)
+   ),
+   Message rule_217_details__v(
+      label(),
+      active(true),
+      default_value('Invalid characters found for the ingredientSubstance.name.part@value (${invalid_characters}) for review with UUID ${uuid}'),
+      system_managed(true)
+   ),
+   Message rule_218_details__v(
+      label(),
+      active(true),
+      default_value('ingredientSubstance.name.part@value exceeds 240 chars. Active Substance names that exceed maximum length are (${invalid_names}) for review with UUID ${uuid}. Update Active Substance Ingredient in Update Submission Administrative Information'),
+      system_managed(true)
+   ),
+   Message rule_221_details__v(
+      label(),
+      active(true),
+      default_value('No ingredientSubstance.name.part@code for review with UUID ${uuid}. Populate the Active Substance Ingredient Code in Update Submission Administrative Information on the Submission record'),
+      system_managed(true)
+   ),
+   Message rule_222_details__v(
+      label(),
+      active(true),
+      default_value('No codeSystem provided for ingredientSubstance.name.part@codeSystem. Ensure the eCTD 4 OID is populated on the on the CV Value Filter field for the selected Active Substance Ingredient Code'),
+      system_managed(true)
+   ),
+   Message rule_231_details__v(
+      label(),
+      active(true),
+      default_value('No applicant.sponsorOrganization.name.part@value for review with UUID ${review_uuid}. Populate the Sponsor Organization in Update Submission Administrative Information on the Submission record'),
+      system_managed(true)
+   ),
+   Message rule_232_details__v(
+      label(),
+      active(true),
+      default_value('Invalid characters found for the applicant.sponsorOrganization.name.part@value (${invalid_characters})'),
+      system_managed(true)
+   ),
+   Message rule_233_details__v(
+      label(),
+      active(true),
+      default_value('The applicant.sponsorOrganization.name.part@value ${partValue} exceeds 240 characters. Current number of characters is ${character_count} '),
+      system_managed(true)
+   ),
+   Message rule_239_details__v(
+      label(),
+      active(true),
+      default_value('No productCategory.code@code for review with UUID ${uuid}. Populate the Product Category Code in Update Submission Administrative Information on the Submission record'),
+      system_managed(true)
+   ),
+   Message rule_241_details__v(
+      label(),
+      active(true),
+      default_value('No codeSystem provided for productCategory.code@codeSystem. Ensure the eCTD 4 OID is populated on the on the CV Value Filter field for the selected Product Category Code'),
+      system_managed(true)
+   ),
+   Message rule_249_details__v(
+      label(),
+      active(true),
+      default_value('application.id.item@root ${failed_uuid} is not a valid UUID'),
+      system_managed(true)
+   ),
+   Message rule_250_details__v(
+      label(),
+      active(true),
+      default_value('The application.id.item@root ${uuid} was used in another application. Provide a new unique UUID in the Application UUID.'),
+      system_managed(true)
+   ),
+   Message rule_251_details__v(
+      label(),
+      active(true),
+      default_value('application.id.item@root ${currentSubVal} does not match the value provided initially for this application ${firstSubVal} '),
+      system_managed(true)
+   ),
+   Message rule_252_details__v(
+      label(),
+      active(true),
+      default_value('application.id.item@extension exceed 1000 characters. Current count is ${failed_length}. Shorten the Application Name field on the application ${failed_application} '),
+      system_managed(true)
+   ),
+   Message rule_255_details__v(
+      label(),
+      active(true),
+      default_value('Invalid application.code@code value ${failed_code}. Confirm the CV referenced on the Application Type field on the application has a valid eCTD 4 Code Name from the "JP Application" code list '),
+      system_managed(true)
+   ),
+   Message rule_255_details_other__v(
+      label(),
+      active(true),
+      default_value('application.code@code is jp_other. This check can be ignored if consultation with the regulatory authority has taken place and is agreed the value can be submitted '),
+      system_managed(true)
+   ),
+   Message rule_256_details__v(
+      label(),
+      active(true),
+      default_value('application.code@code ${currentSubVal} does not match the value originally provided for this application ${firstSubVal} '),
+      system_managed(true)
+   ),
+   Message rule_258_details__v(
+      label(),
+      active(true),
+      default_value('Invalid application.code@codeSystem value ${invalid_oid}. Confirm the CV referenced on the Application Type CV Value Filter has a valid eCTD 4 OID field.'),
+      system_managed(true)
+   ),
+   Message rule_259_details__v(
+      label(),
+      active(true),
+      default_value('application.code@codeSystem ${currentSubVal} does not match the value originally provided for this application ${firstSubVal}. Verify that the eCTD 4 OID of the CV Value Filter on the Application Type is a valid OID as defined by the OID of "JP Application" code list.'),
+      system_managed(true)
+   ),
+   Message rule_262_details__v(
+      label(),
+      active(true),
+      default_value('applicationReference.id@root not provided. Ensure the Related Submission of type Related Application has the XML Application Number populated.'),
+      system_managed(true)
+   ),
+   Message rule_264_details__v(
+      label(),
+      active(true),
+      default_value('XML Application Numbers (applicationReference.id@root) ${application_number} were related to the current application but there were no submission with an Actual Submission Date on the related Application. Ensure the Actual Submission Date of the related application is set to ensure it has been received by the agency and exists in their database.'),
+      system_managed(true)
+   ),
+   Message rule_266_details__v(
+      label(),
+      active(true),
+      default_value('The applicationReference.id@root of the related application ${application_number} matches the current applications XML Application Number ${currentAppNumber}. Ensure they are different.'),
+      system_managed(true)
+   ),
+   Message rule_267_details__v(
+      label(),
+      active(true),
+      default_value('There are multiple applicationReference.id@root of the same value in the submission. The following applications have the same XML Application Number. Ensure the XML Application Number of the related application is unique: ${application_name}'),
+      system_managed(true)
+   ),
+   Message rule_268_details1__v(
+      label(),
+      active(true),
+      default_value('The applicationReference.id@root is not provided for the related Application ${application_number}. Ensure the XML Application Number field is populated on the related Application'),
+      system_managed(true)
+   ),
+   Message rule_268_details2__v(
+      label(),
+      active(true),
+      default_value('A document for section 1.13.1 must be provided if there is a related application. Ensure there is a document in the Content Plan Item that is not a placeholder or remove the related application'),
+      system_managed(true)
+   ),
+   Message rule_271_details__v(
+      label(),
+      active(true),
+      default_value('For each applicationReference element, the code attribute of the applicationReference.reasonCode.item element must be present'),
+      system_managed(true)
+   ),
+   Message rule_272_details__v(
+      label(),
+      active(true),
+      default_value('applicationReference.reasonCode.item@code ${code} for related application ${application_number} is not a valid code from the JP Application Reference Reason code list'),
+      system_managed(true)
+   ),
+   Message rule_273_details__v(
+      label(),
+      active(true),
+      default_value('No codeSystem provided for reasonCode.item@codeSystem. Ensure the eCTD 4 OID is populated on the on the CV Value Filter field for the selected Related Application Reference field on the related submission of type related application'),
+      system_managed(true)
+   ),
+   Message rule_274_details__v(
+      label(),
+      active(true),
+      default_value('Invalid reasonCode.item@codeSystem value ${invalidCodeSystem}. Confirm the CV referenced on the Related Application Reference CV Value Filter has a valid eCTD 4 OID field.'),
+      system_managed(true)
+   ),
+   Message rule_283_details__v(
+      label(),
+      active(true),
+      default_value('document.title@value ${src_file_path} attribute contains invalid characters [${invalid_characters}]'),
+      system_managed(true)
+   ),
+   Message rule_284_details__v(
+      label(),
+      active(true),
+      default_value('document.title@value exceeds 1000 characters ${title}. Number of characters is ${character_count}'),
+      system_managed(true)
+   ),
+   Message rule_285_details__v(
+      label(),
+      active(true),
+      default_value('Document ${document_uuid} has a title different than its previous title (${document_title}) and is missing updateMode=R. Add the updateMode attribute or update the title.'),
+      system_managed(true)
+   ),
+   Message rule_287_details1__v(
+      label(),
+      active(true),
+      default_value('Document ${document_uuid} has updateMode=R and the title is the same as the previous title. Update the title or remove the updateMode attribute.'),
+      system_managed(true)
+   ),
+   Message rule_287_details2__v(
+      label(),
+      active(true),
+      default_value('Document ${document_uuid} is a new document within the application and cannot contain updateMode=R.'),
+      system_managed(true)
+   ),
+   Message rule_288_details__v(
+      label(),
+      active(true),
+      default_value('Document ${document_uuid} is performing a title update against a file in a different application. Title updates must only be done against documents submitted within the current application.'),
+      system_managed(true)
+   ),
+   Message rule_289_details__v(
+      label(),
+      active(true),
+      default_value('Document ${failed_doc} is performing multiple operations within the same submissionunit.xml.'),
+      system_managed(true)
+   ),
+   Message rule_294_details__v(
+      label(),
+      active(true),
+      default_value('XPT file ${src_file_path} for Context of Use ${document_uuid} does not contain the text@charset. Set the value on the Content Plan Item'),
+      system_managed(true)
+   ),
+   Message rule_295_details__v(
+      label(),
+      active(true),
+      default_value('The value set for the text@charset for document ${document_uuid} with title ${title} is not a valid character code from the "JP Japanese Character Code" code list'),
+      system_managed(true)
+   ),
+   Message rule_295_second_details__v(
+      label(),
+      active(true),
+      default_value('document.text@charset is jp_other. This check can be ignored if consultation with the regulatory authority has taken place and is agreed the value can be submitted'),
+      system_managed(true)
+   ),
+   Message rule_300_details__v(
+      label(),
+      active(true),
+      default_value('The Category Event for the submission is jp_initial_b and there are document.text.reference@value that do not point to datasets: ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_301_details__v(
+      label(),
+      active(true),
+      default_value('The Category Event for the submission is jp_initial_c and there are document.text.reference@value that point to datasets: ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_302_details__v(
+      label(),
+      active(true),
+      default_value('The file being submitted ${src_file_path} is not part of the same Application. If wanting to perform document reuse ensure the Title of the Content Plan Item matches the previously submitted Title. If you do not want to file reuse this document set the Disable Automatic Reference Leaf on the Content Plan Item.'),
+      system_managed(true)
+   ),
+   Message rule_303_details__v(
+      label(),
+      active(true),
+      default_value('The file being submitted ${src_file_path} has been reused more then once. Do not reuse study documents. Match a new document or set Disable Automatic Reference Leaf to true.'),
+      system_managed(true)
+   ),
+   Message rule_305_details__v(
+      label(),
+      active(true),
+      default_value('Checksum for document ${document_uuid} - ${src_file_path} does not match generated checksum ${xml_checksum} for document ${document_checksum} '),
+      system_managed(true)
+   ),
+   Message rule_307_details__v(
+      label(),
+      active(true),
+      default_value('document.text.thumbnail@value exceed 1000 characters. Current count is ${character_count}'),
+      system_managed(true)
+   ),
+   Message rule_308_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use with ID ${cou_uuid} has JP Analysis Type keyword ${keyword_code} but does not contain a text.description@value. Populate the XML Description on the Content Plan Item ${publishedOutputLocation}'),
+      system_managed(true)
+   ),
+   Message rule_310_details__v(
+      label(),
+      active(true),
+      default_value('document.text.description@value ${src_file_path} attribute contains invalid characters [${invalid_characters}]'),
+      system_managed(true)
+   ),
+   Message rule_311_details__v(
+      label(),
+      active(true),
+      default_value('document.text.description@value is longer then 100 characters [${character_count}]'),
+      system_managed(true)
+   ),
+   Message rule_312_details__v(
+      label(),
+      active(true),
+      default_value('A document definition exists in the submission ${document_uuid} that is not referenced in any Context of Use.'),
+      system_managed(true)
+   ),
+   Message rule_318_details__v(
+      label(),
+      active(true),
+      default_value('Invalid keywordDefinition.code@codeSystem value (${invalid_code_systems})'),
+      system_managed(true)
+   ),
+   Message rule_327_details__v(
+      label(),
+      active(true),
+      default_value('keywordDefinition.value.item@code exceeds 128 characters. Codes that exceed maximum length are ${code_values_exceeding_length}'),
+      system_managed(true)
+   ),
+   Message rule_328_details__v(
+      label(),
+      active(true),
+      default_value('No keywordDefinition.value.item@codeSystem provided for a keyword definition. For sender defined keywords ensure the Sender Code System is populated on the Application. For Health Authority defined keywords ensure the coded list referenced has the eCTD 4 OID field populated on the CV referenced in the CV Value Filter field'),
+      system_managed(true)
+   ),
+   Message rule_329_details__v(
+      label(),
+      active(true),
+      default_value('Invalid characters found in the following keywordDefinition.value.item@codeSystem values (${code_system}): (${invalid_characters}). Remove invalid characters from the codeSystem'),
+      system_managed(true)
+   ),
+   Message rule_330_details__v(
+      label(),
+      active(true),
+      default_value('keywordDefinition.value.item@codeSystem exceeds 256 characters. codeSystems that exceed maximum length are ${code_system_values_exceeding_length}'),
+      system_managed(true)
+   ),
+   Message rule_331_details__v(
+      label(),
+      active(true),
+      default_value('Multiple keywords with the same value.item@code and value.item@codeSytem exist. Ensure that for every sender defined keyword the code (XML field) and codeSystem (Sender Code System on the Application) is unique. The following duplicates were found: '),
+      system_managed(true)
+   ),
+   Message rule_331_details_list__v(
+      label(),
+      active(true),
+      default_value('Code: ${code} CodeSystem: ${code_system}'),
+      system_managed(true)
+   ),
+   Message rule_334_details__v(
+      label(),
+      active(true),
+      default_value('Invalid characters found in the following keywordDefinition.value.item.displayName@value values (${display_name_value}): (${invalid_characters}) . Remove invalid characters from the displayName '),
+      system_managed(true)
+   ),
+   Message rule_335_details__v(
+      label(),
+      active(true),
+      default_value('keywordDefinition.value.item.displayName@value exceeds 1000 characters. Values that exceed maximum length are ${display_name_values_exceeding_length}'),
+      system_managed(true)
+   ),
+   Message rule_344_details__v(
+      label(),
+      active(true),
+      default_value('componentOf2.categoryEvent.code@code was not provided. Populate the Submission Type'),
+      system_managed(true)
+   ),
+   Message rule_345_details__v(
+      label(),
+      active(true),
+      default_value('componentOf2.categoryEvent.code@code is invalid ${code}. Ensure the Submission Type has a valid eCTD 4 Code Name populated'),
+      system_managed(true)
+   ),
+   Message rule_346_details__v(
+      label(),
+      active(true),
+      default_value('This sequence ${sequence_number} - ${sequence_name} is the first version and the componentOf2.categoryEvent.code@code is not "Initial Submission of eCTD (jp_initial)". Ensure the Submission Type is set to Initial Submission of eCTD'),
+      system_managed(true)
+   ),
+   Message rule_347_details__v(
+      label(),
+      active(true),
+      default_value('This sequence ${sequence_number} - ${sequence_name} is not a first version submission. Only first version sequences can have a componentOf2.categoryEvent.code@code of "Initial Submission of eCTD (jp_initial)". Change the Submission Type field on the submission. If this is a first version submission ensure the Category Event is populated correctly and sequence ID'),
+      system_managed(true)
+   ),
+   Message rule_348_details__v(
+      label(),
+      active(true),
+      default_value('The componentOf2.categoryEvent.code@code is ${categoryEventCode}. The code can only be used once within an Application. Please select a different Submission Type value for this submission. This value was already used in Sequence ID ${sequence_number}'),
+      system_managed(true)
+   ),
+   Message rule_349_details__v(
+      label(),
+      active(true),
+      default_value('Ensure the eCTD 4 OID is populated on the on the CV Value Filter field for the selected Submission Type'),
+      system_managed(true)
+   ),
+   Message rule_350_details__v(
+      label(),
+      active(true),
+      default_value('componentOf2.categoryEvent.code@codeSystem is not valid ${invalid_oid}. Ensure the CV Value Filter Controlled Vocabulary record populated on the Submission Type contains a valid eCTD 4 OID'),
+      system_managed(true)
+   ),
+   Message rule_351_details__v(
+      label(),
+      active(true),
+      default_value('The categoryEvent.component.categoryEvent element must appear when submitting the first version.'),
+      system_managed(true)
+   ),
+   Message rule_352_details__v(
+      label(),
+      active(true),
+      default_value('In the first version submission, the categoryEvent.component.categoryEvent element must appear only once in one XML message.'),
+      system_managed(true)
+   ),
+   Message rule_353_details__v(
+      label(),
+      active(true),
+      default_value('The categoryEvent.component.categoryEvent element must not exist for submissions outside of the first versions. Remove the Category Event field on the Submission'),
+      system_managed(true)
+   ),
+   Message rule_355_details_one__v(
+      label(),
+      active(true),
+      default_value('Sequence ID 1 ${sequence_name} requires a componentOf2.categoryEvent.code@code. Populate the Category Event on the Submission record. For submissions of Method 1 the sequence ID must be 1 and Category Event of Initial A. For Submissions of Method 2 the Category Event must be Initial B for sequence 1 and Initial C for sequence 2'),
+      system_managed(true)
+   ),
+   Message rule_355_details_three__v(
+      label(),
+      active(true),
+      default_value('Sequence ID 2 ${sequence_name} has a Category Event populated when the first submission was not done via Method 2. Remove the Category Event'),
+      system_managed(true)
+   ),
+   Message rule_355_details_two__v(
+      label(),
+      active(true),
+      default_value('Sequence ID 2 ${sequence_name} requires componentOf2.categoryEvent.code@code for Method 2 submissions. An initial sequence was found with Category Event of Initial B for sequence 1. Submission 2 must have Category Event Initial C'),
+      system_managed(true)
+   ),
+   Message rule_356_details__v(
+      label(),
+      active(true),
+      default_value('component.categoryEvent.code@code is invalid ${unknown_code}. Ensure the Category Event has a valid eCTD 4 Code Name populated'),
+      system_managed(true)
+   ),
+   Message rule_357_details1__v(
+      label(),
+      active(true),
+      default_value('Category Event is ${category_event} and the Sequence ID is not set to ${sequence_number}. Set the Sequence ID to ${sequence_number} or remove the Category Event'),
+      system_managed(true)
+   ),
+   Message rule_357_details2__v(
+      label(),
+      active(true),
+      default_value('Category Event must be populated for Sequence ID of 1. Set the Category Event to either Initial A or Initial B'),
+      system_managed(true)
+   ),
+   Message rule_359_details1__v(
+      label(),
+      active(true),
+      default_value('Category Event is Initial C and the sequence ID is not set to 2. Set the sequence ID to 2 or remove the Category Event'),
+      system_managed(true)
+   ),
+   Message rule_359_details2__v(
+      label(),
+      active(true),
+      default_value('Sequence 1 was done as jp_initial_b, this sequence must have the category event populated as jp_initial_c (Initial C). Populate the Category Event on the Submission record'),
+      system_managed(true)
+   ),
+   Message rule_360_details__v(
+      label(),
+      active(true),
+      default_value('component.categoryEvent.code@codeSystem is not provided. Ensure the CV Value Filter Controlled Vocabulary record populated on the Category Event contains a value for eCTD 4 OID'),
+      system_managed(true)
+   ),
+   Message rule_361_details__v(
+      label(),
+      active(true),
+      default_value('component.categoryEvent.code@codeSystem is not valid ${invalid_oid}. Ensure the CV Value Filter Controlled Vocabulary record populated on the Category Event contains a valid eCTD 4 OID'),
+      system_managed(true)
+   ),
+   Message rule_362_details__v(
+      label(),
+      active(true),
+      default_value('There are multiple reviews with the same Drug Product Brand Name (manufacturedProduct.name.part@value). The following reviews exist with the same Drug Product Brand Name (${drugProdBrandName})'),
+      system_managed(true)
+   )
+);

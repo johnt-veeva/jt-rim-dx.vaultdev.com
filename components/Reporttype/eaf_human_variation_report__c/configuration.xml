@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="eaf_human_variation_product_data__c.registration__rim.id" joinKey="eaf_registration_to_regulatory_object__c.registration__rim.id" nameRef="join_ref_1__v" joinType="inner">
+            <vrt:joinRelationships>
+                <vrt:joinRelationship key="eaf_registration_to_regulatory_object__c.registration_regulatory_objective__rim___regulatory_objective__rim.id" joinKey="eaf_human_variation_types_of_changes__c.regulatory_objective__rim.id" nameRef="join_ref_2__v" joinType="inner">
+                    <vrt:joinRelationships>
+                        <vrt:joinRelationship key="eaf_human_variation_types_of_changes__c.regulatory_objective__rim.id" joinKey="eaf_human_variation_report_procedura__c.regulatory_objective__rim.id" nameRef="join_ref_3__v" joinType="inner" />
+                    </vrt:joinRelationships>
+                </vrt:joinRelationship>
+            </vrt:joinRelationships>
+        </vrt:joinRelationship>
+    </vrt:joinRelationships>
+</vrt:reportType>

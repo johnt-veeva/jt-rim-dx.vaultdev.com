@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="boolean">
+                <value>Object.edl__v.parent_is_draft__c</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>false</value>
+            </expression>
+        </expression>
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.edl__v.status__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>active__v</value>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.runWorkflow" objectWorkflow="Objectworkflow.event_action_activate_parent__c" />
+    </actions>
+</rule>

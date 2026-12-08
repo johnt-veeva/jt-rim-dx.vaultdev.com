@@ -1,0 +1,76 @@
+RECREATE Objecttype regulatory_objective_regulatory_text__v.device_marketing_substatus_details__v (
+   label('Device Marketing Substatus Details'),
+   label_plural('Device Marketing Substatus Details'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield application_source__v(
+      source('custom'),
+      required(false),
+      relationship_criteria([object_type__vr.api_name__v = 'device_marketing_substatus_details__v'])
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield packaging__v(
+      source('custom'),
+      required(false),
+      relationship_criteria([id IN (SELECT id FROM regulatory_objective_packaging__vr WHERE regulatory_objective__v = {{this.regulatory_objective__v}})])
+   ),
+   Typefield regulatory_objective__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield regulatory_text__v(
+      source('custom'),
+      required(true),
+      relationship_criteria([id IN (SELECT id FROM packaging_regulatory_text__vr WHERE packaging__v = {{this.packaging__v}}) AND object_type__vr.api_name__v = 'device_marketing_substatus_details__v'])
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_udi__v(
+      source('custom'),
+      required(false)
+   )
+);

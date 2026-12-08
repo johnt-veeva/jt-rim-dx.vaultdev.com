@@ -1,0 +1,16 @@
+RECREATE Picklist contact_record_type__v (
+   label('Contact Record Type'),
+   active(true),
+   Picklistentry standard__v(
+      value('Standard'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry telecom__v(
+      value('Telecom'),
+      order(1),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('order_asc__sys')
+);

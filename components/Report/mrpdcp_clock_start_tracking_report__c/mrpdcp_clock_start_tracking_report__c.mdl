@@ -1,0 +1,21 @@
+RECREATE Report mrpdcp_clock_start_tracking_report__c (
+   label('MRP/DCP Clock Start Tracking Report'),
+   active(true),
+   description('Works similarly to Process Trigger Flash Report, but enables triggering at the country level for MRP and DCP procedure types by surfacing the Country Decision Detail object.'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.regulatory_objective_with_country_dec__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('regulatory_objective__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

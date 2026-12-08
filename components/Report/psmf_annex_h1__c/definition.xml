@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_with_application1__c.registration__rim.pharmaceutical_product__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.drug_product__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registration__rim___pharmaceutical_product__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registration__rim___pharmaceutical_product__rim.presentation__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registration__rim___pharmaceutical_product__rim.region__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registration__rim___pharmaceutical_product__rim.country__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registration__rim___pharmaceutical_product__rim.root_marketing_authorisation_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registration__rim___pharmaceutical_product__rim.idmp_procedure_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registration__rim___pharmaceutical_product__rim.registration_holder__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.registered_active_ingredient__rim___registration__rim.AGG_LIST_name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="registration_with_application1__c.registration__rim.state__v" rightValue="Approved/Authorized" labelValues="Approved/Authorized" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="registration_with_application1__c.registration__rim.pharmaceutical_product__rim" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

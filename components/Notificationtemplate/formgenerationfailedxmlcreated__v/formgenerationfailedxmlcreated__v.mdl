@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate formgenerationfailedxmlcreated__v (
+   label('formGenerationFailedXMLCreated'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: "${docNameNoLink}" Form Generation failed'),
+   notification('PDF form generation failed for <b>${formName}</b> from <b>${docName}</b>.
+<br /><br />
+We exported your binder content into an XML file which you can import into the ${formName} form manually using Adobe Acrobat, or you can try again later.'),
+   email_body('<p>${notificationMessage}</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

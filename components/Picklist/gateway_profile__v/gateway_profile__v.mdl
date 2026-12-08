@@ -1,0 +1,16 @@
+RECREATE Picklist gateway_profile__v (
+   label('Gateway Profile'),
+   active(true),
+   Picklistentry us_fda_esg__v(
+      value('us_fda_esg__v'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry us_fda_async_esg__v(
+      value('us_fda_async_esg__v'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

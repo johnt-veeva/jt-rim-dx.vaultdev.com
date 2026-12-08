@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport" advancedFilterLogic="1 AND (4 OR 5) AND 2 AND 3">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_regulatory_objective__rim___regulatory_objective__rim.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="registration__rim.in_xevmpd_scope__v" rightValue="true" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" filterNumber="1" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="registration_regulatory_objective__rim___regulatory_objective__rim.state__v" rightValue="HA Approved/Authorized" labelValues="HA Approved/Authorized" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" filterNumber="2" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="ISNOTNULL" leftValue="registration__rim.regulatory_objective__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="false" filterNumber="3" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="registration_regulatory_objective__rim___regulatory_objective__rim.xevmpd_submission_needed__v" rightValue="yes__v" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" filterNumber="4" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="registration_regulatory_objective__rim___regulatory_objective__rim.xevmpd_submission_needed__v" rightValue="submission_ongoing__v" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" filterNumber="5" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="registration__rim.pharmaceutical_product__rim" groupBySortOn="registration__rim.pharmaceutical_product__rim" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="registration__rim.country__rim" groupBySortOn="registration__rim.country__rim" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="registration__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

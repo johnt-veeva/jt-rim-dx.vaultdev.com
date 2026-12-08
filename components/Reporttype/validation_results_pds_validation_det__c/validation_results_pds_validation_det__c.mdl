@@ -1,0 +1,9 @@
+RECREATE Reporttype validation_results_pds_validation_det__c (
+   label('Validation Result + PDS + Validation Results Details'),
+   active(true),
+   description('Product Report Validation Result with Product Data Submission and Validation Result Details (Child)'),
+   primary_object('product_report_validation_result__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

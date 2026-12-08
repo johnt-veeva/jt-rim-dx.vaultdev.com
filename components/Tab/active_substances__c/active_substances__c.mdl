@@ -1,0 +1,12 @@
+RECREATE Tab active_substances__c (
+   active(true),
+   all_view_label('All Active Substances'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Active Substances'),
+   my_view_label('My Active Substances'),
+   object('drug_substance__v'),
+   order(2800),
+   parent(),
+   recent_view_label('Recent Active Substances')
+);

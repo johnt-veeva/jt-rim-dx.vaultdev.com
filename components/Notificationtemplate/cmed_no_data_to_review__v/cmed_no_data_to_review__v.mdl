@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate cmed_no_data_to_review__v (
+   label('CMED - No Data To Review'),
+   active(true),
+   description('Message template for communicating Create and Manage Event Details preview generation has completed successfully but without any data to review.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('No Data to Review for Event: ${Custom.eventName}'),
+   notification('<p>Preview generation has completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> without any data to review.</p>
+    <p>See the <a href="${Custom.fileInfo}">results file</a> for details and any errors.</p>'),
+   email_body('<p>Preview generation has completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> without any data to review.</p>
+    <p>See the <a href="${Custom.fileInfo}">results file</a> for details and any errors.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,47 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.regulatory_text__v.drug_trade_name__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="text__v" />
+            <vault:field reference="language__v" />
+            <vault:field reference="promomats_status__v" />
+            <vault:field reference="deleted_in_promomats__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Regulatory Text Translations" name="regulatory_text_translations__c">
+        <vault:relatedObject relationship="regulatory_text_translations__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="object_type__v" width="200px" />
+            <vault:field reference="full_text__v" width="200px" />
+            <vault:field reference="language__v" width="200px" />
+            <vault:field reference="primary_regulatory_text__v" width="200px" />
+            <vault:field reference="text__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Products" name="products__c">
+        <vault:relatedObject relationship="product_regulatory_text__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="product__vr.name__v" width="200px" />
+            <vault:field reference="product__vr.object_type__v" width="200px" />
+            <vault:field reference="product__vr.product__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Registered Regulatory Text" name="registered_regulatory_text__c">
+        <vault:relatedObject relationship="registered_regulatory_text__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="product__v" width="200px" />
+            <vault:field reference="product_variant__v" width="200px" />
+            <vault:field reference="registration__vr.name__v" width="200px" />
+            <vault:field reference="registration__vr.country__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

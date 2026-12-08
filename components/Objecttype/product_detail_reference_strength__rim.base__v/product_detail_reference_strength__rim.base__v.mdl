@@ -1,0 +1,145 @@
+RECREATE Objecttype product_detail_reference_strength__rim.base__v (
+   label('Base Product Detail Reference Strength'),
+   label_plural('Base Product Detail Reference Strengths'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield active_substance__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield active_substance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield active_substance_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield active_substance_strength__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_lower_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_lower_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_upper_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_upper_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inactive_ingredient__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inactive_ingredient_strength__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_lower_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_lower_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_upper_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_upper_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_inactive_ingredient__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_strength_lower_range_unit__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_strength_lower_range_value__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_strength_upper_range_unit__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_strength_upper_range_value__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_substance__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield substance_strength__rim(
+      source('standard'),
+      required(false)
+   )
+);

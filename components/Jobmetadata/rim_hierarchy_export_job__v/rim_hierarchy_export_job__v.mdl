@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_hierarchy_export_job__v (
+   label('RIM Hierarchy Export'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job is responsible for RIM hierarchy export, mainly for submission exports.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.common.export.HierarchyExportJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

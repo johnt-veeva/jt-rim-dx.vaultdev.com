@@ -1,0 +1,22 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.event__rim.manufacturing__rim">
+    <vault:page label="Event Details" name="event_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="applicable_product_type__v" />
+                <vault:field reference="impacted_product__rim" />
+                <vault:field reference="planned_start_date__rim" />
+                <vault:field reference="planned_completion_date__rim" />
+                <vault:field reference="related_change_control_number__rim" />
+                <vault:field reference="description__v" />
+                <vault:field reference="assessment_summary__v" />
+                <vault:field reference="labeling_impact__v" />
+                <vault:field reference="ccds_to_be_updated__v" />
+                <vault:field reference="ccds_with_changes_reflected__v" />
+                <vault:field reference="safety_category__v" />
+                <vault:field reference="trigger_date__v" />
+                <vault:field reference="due_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

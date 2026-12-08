@@ -1,0 +1,41 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.regulatory_objective_active_substance__v.active_substance_strength_name_detail__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="regulatory_objective__v" />
+            <vault:field reference="active_substance__v" />
+            <vault:field reference="active_substance_name__v" />
+            <vault:field reference="substance_classification__v" />
+            <vault:field reference="information_classification__v" />
+            <vault:field reference="application_source__v" />
+            <vault:field reference="related_change_type__v" />
+            <vault:field reference="use_for_registrations__v" />
+            <vault:field reference="use_for_udi__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Strength Details" name="strength_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="active_substance_strength__v" />
+            <vault:field reference="presentation_strength_lower_range_value__v" />
+            <vault:field reference="presentation_strength_lower_range_unit__v" />
+            <vault:field reference="presentation_strength_upper_range_value__v" />
+            <vault:field reference="presentation_strength_upper_range_unit__v" />
+            <vault:spacer />
+            <vault:field reference="concentration_strength_lower_range_value__v" />
+            <vault:field reference="concentration_strength_lower_range_unit__v" />
+            <vault:field reference="concentration_strength_upper_range_value__v" />
+            <vault:field reference="concentration_strength_upper_range_unit__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="site_product_type__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:control reference="originating_event_roas__v" name="originating_event_roas__c" />
+            <vault:field reference="originating_event_id__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

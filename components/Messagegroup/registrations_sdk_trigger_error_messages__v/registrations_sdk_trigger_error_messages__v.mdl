@@ -1,0 +1,10 @@
+RECREATE Messagegroup registrations_sdk_trigger_error_messages__v (
+   label('Registrations SDK Trigger Error Message'),
+   active(true),
+   Message change_item_record_update_failure_msg__v(
+      label(),
+      active(true),
+      default_value('One or more ${change_item_label} detail records could not be updated.'),
+      system_managed(true)
+   )
+);

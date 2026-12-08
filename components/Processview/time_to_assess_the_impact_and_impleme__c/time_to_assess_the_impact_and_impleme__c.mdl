@@ -1,0 +1,55 @@
+RECREATE Processview time_to_assess_the_impact_and_impleme__c (
+   label('1.b. Time to assess the impact and implement regulatory activities in specific market(s)'),
+   description('Measures local activity lead time. Use this view to assess market-level performance, from the local impact assessment to the implementation of all related activities, and compare performance across impacted markets, products and local disposition.'),
+   process('Objectlifecycle.activity_lifecycle__c'),
+   subprocess(),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   settings(@settings.xml),
+   Chart cycle_time_trend__sys(
+      label('Cycle Time Trend'),
+      type('line'),
+      metrics('Processmetric.cycle_time_average__sys,Processmetric.cycle_time_median__sys,Processmetric.cycle_time_1st_quartile__sys,Processmetric.cycle_time_3rd_quartile__sys'),
+      grouping_field('pm_entered_end_date__sys'),
+      sort('asc'),
+      sort_field('grouping.pm_entered_end_date__sys'),
+      order(1)
+   ),
+   Chart cycle_time_distribution__sys(
+      label('Cycle Time Distribution'),
+      type('distribution'),
+      metrics('Processmetric.cycle_time_average__sys,Processmetric.cycle_time_median__sys,Processmetric.cycle_time_1st_quartile__sys,Processmetric.cycle_time_3rd_quartile__sys'),
+      grouping_field('pm_cycle_time__sys'),
+      sort('asc'),
+      sort_field('grouping.pm_cycle_time__sys'),
+      order(2)
+   ),
+   Chart impacted_market_distribution__c(
+      label('Cycle time distribution by Impacted Market'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('impacted_market__rim'),
+      sort('asc'),
+      sort_field('grouping.impacted_market__rim'),
+      order(3)
+   ),
+   Chart local_disposition_distribution__c(
+      label('Cycle time distribution by Local Disposition'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('local_disposition__rim'),
+      sort('asc'),
+      sort_field('grouping.local_disposition__rim'),
+      order(4)
+   ),
+   Chart product_family_distribution__c(
+      label('Cycle time distribution by Product Family'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('product_family__v'),
+      sort('asc'),
+      sort_field('grouping.product_family__v'),
+      order(5)
+   )
+);

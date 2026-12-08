@@ -1,0 +1,384 @@
+RECREATE Messagegroup ich_validation_messages__v (
+   label('ICH4.0 Validation Related Message'),
+   active(true),
+   Message checksum_file_not_found_details__v(
+      label(),
+      active(true),
+      default_value('Checksum file sha256.txt could not be found'),
+      system_managed(true)
+   ),
+   Message failed_to_read_document_details__v(
+      label(),
+      active(true),
+      default_value('Failed to read document ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message info_rule_102_details__v(
+      label(),
+      active(true),
+      default_value('Size of all ${numberOfFiles} files combined ${totalSize} MB'),
+      system_managed(true)
+   ),
+   Message rim_rule_104_details__v(
+      label(),
+      active(true),
+      default_value('The ZIP file (${src_file_path}) is password protected.'),
+      system_managed(true)
+   ),
+   Message rule_004_details__v(
+      label(),
+      active(true),
+      default_value('submissionUnit.id@root is not a UUID ${submission_unit_uuid}'),
+      system_managed(true)
+   ),
+   Message rule_006_details__v(
+      label(),
+      active(true),
+      default_value('submissionUnit.code@code is missing. Ensure the Submission Subtype is populated on the Submission record.'),
+      system_managed(true)
+   ),
+   Message rule_007_details__v(
+      label(),
+      active(true),
+      default_value('submissionUnit.code@code is invalid. Ensure the Submission Subtype has a valid eCTD 4 Code Name populated'),
+      system_managed(true)
+   ),
+   Message rule_008_details__v(
+      label(),
+      active(true),
+      default_value('submissionUnit.code@codeSystem is missing. Ensure the CV Value Filter Controlled Vocabulary record populated on the Submission Subtype contains a eCTD 4 OID'),
+      system_managed(true)
+   ),
+   Message rule_009_details__v(
+      label(),
+      active(true),
+      default_value('submissionUnit.code@codeSystem is not valid ${invalid_oid}. Ensure the CV Value Filter Controlled Vocabulary record populated on the Submission Subtype contains a valid eCTD 4 OID'),
+      system_managed(true)
+   ),
+   Message rule_013_details__v(
+      label(),
+      active(true),
+      default_value('sequenceNumber@value ${sequence_number} is not a valid number between 1-999999.'),
+      system_managed(true)
+   ),
+   Message rule_013_grouped_details__v(
+      label(),
+      active(true),
+      default_value('sequenceNumber@value ${sequence_number} for Submission ${submission_uuid} is not a valid number between 1-999999.'),
+      system_managed(true)
+   ),
+   Message rule_014_details__v(
+      label(),
+      active(true),
+      default_value('Unable to retrieve the XML for the initial eCTD 4.0 submission. The check for Rule eCTD4-014 could not be performed against the historical data. Please ensure the historical submission files are present and were imported correctly.'),
+      system_managed(true)
+   ),
+   Message rule_014_grouped_details__v(
+      label(),
+      active(true),
+      default_value('sequenceNumber@value ${sequence_number} for Submission ${submission_uuid} must be "1" for the Initial submission unit for Application ${application_number}'),
+      system_managed(true)
+   ),
+   Message rule_015_grouped_details__v(
+      label(),
+      active(true),
+      default_value('sequenceNumber@value ${sequence_number} for Submission ${submission_uuid} must be unique within Application ${application_number}'),
+      system_managed(true)
+   ),
+   Message rule_017_details__v(
+      label(),
+      active(true),
+      default_value('priorityNumber@value was not provided for ${xlink_href} - ${cou_uuid}'),
+      system_managed(true)
+   ),
+   Message rule_020_details__v(
+      label(),
+      active(true),
+      default_value('A CoU was found without an contextOfUse.id@root ${xml_titles}. Verify the Leaf ID is populated on the Content Plan Item'),
+      system_managed(true)
+   ),
+   Message rule_021_details__v(
+      label(),
+      active(true),
+      default_value('CoU ${xml_leaf_id} is not a valid UUID ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_025_details_fc_1__v(
+      label(),
+      active(true),
+      default_value('CTD Headings and Attributes for ${cou_uuid} is not in the same Context Group as the target being replaced. The current Context of Use has the following keyword values (${keyword_display_names}) and CTD Heading ${ectd_heading}.'),
+      system_managed(true)
+   ),
+   Message rule_025_details_fc_2__v(
+      label(),
+      active(true),
+      default_value('The target ${target_identifier} has the following keyword values (${keyword_display_names}) and CTD Heading ${ectd_heading}.'),
+      system_managed(true)
+   ),
+   Message rule_026_details__v(
+      label(),
+      active(true),
+      default_value('Target ${cou_uuid} of replace operation is not active for CoU ${src_file_path}. Ensure the Cou being replaced is active and not suspended.'),
+      system_managed(true)
+   ),
+   Message rule_028_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${cou_uuid} indicates it is being suspended but contains ${invalid_elements}'),
+      system_managed(true)
+   ),
+   Message rule_029_details__v(
+      label(),
+      active(true),
+      default_value('The context of Use ${xlink_href} has an empty keyword.code@code. Ensure the relevant XML field for the code is populated on the Submission relationship.'),
+      system_managed(true)
+   ),
+   Message rule_030_details__v(
+      label(),
+      active(true),
+      default_value('No keyword.code@codeSystem provided for keyword ${code}. For sender defined keywords ensure the Sender Code System is populated on the Application. For Health Authority defined keywords ensure the coded list referenced has the eCTD 4 OID field populated on the CV referenced in the CV Value Filter field.'),
+      system_managed(true)
+   ),
+   Message rule_031_details_ha__v(
+      label(),
+      active(true),
+      default_value('The codeSystem ${code_system} is not a valid or active codeSystem for a Health Authority controlled vocabulary. Ensure the codeSystem is a valid or active OID, and is within the effective period.'),
+      system_managed(true)
+   ),
+   Message rule_031_details_sender__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${cou_uuid} sender defined keyword code@code ${code} for codeSystem ${code_system} do not exist within the application and are not defined within the current sequence.'),
+      system_managed(true)
+   ),
+   Message rule_032_details_ha__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${cou_uuid} has health authority defined keyword code@code ${code} with codeSystem ${code_system} that is invalid. Ensure the code is valid for the codeSystem.'),
+      system_managed(true)
+   ),
+   Message rule_032_details_sender__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${cou_uuid} sender defined keyword code@code (${code}) for codeSystem (${code_system}) do not exist within the application and are not defined within the current sequence.'),
+      system_managed(true)
+   ),
+   Message rule_035_details__v(
+      label(),
+      active(true),
+      default_value('controlActProcess.subject.submissionUnit.componentOf1.submission.code@code is invalid. Ensure the Submission type has a valid eCTD 4 Code Name populated.'),
+      system_managed(true)
+   ),
+   Message rule_035_grouped_details__v(
+      label(),
+      active(true),
+      default_value('controlActProcess.subject.submissionUnit.componentOf1.submission.code@code is invalid. Ensure the Submission type for Submission ${submission_uuid} has a valid eCTD 4 Code Name populated.'),
+      system_managed(true)
+   ),
+   Message rule_037_details__v(
+      label(),
+      active(true),
+      default_value('The submission.code@codeSystem ${code_system} is invalid for the submission unit. Verify the eCTD 4 OID associated with the CV Value Filter on the SubmissionType is valid'),
+      system_managed(true)
+   ),
+   Message rule_037_grouped_details__v(
+      label(),
+      active(true),
+      default_value('The submission.code@codeSystem ${code_system} is invalid for the Submission ${submission_uuid}. Verify the eCTD 4 OID associated with the CV Value Filter on the SubmissionType is valid'),
+      system_managed(true)
+   ),
+   Message rule_038_details__v(
+      label(),
+      active(true),
+      default_value('application.id.item@root is not provided. Populate the Application UUID on the Application record ${application_name}'),
+      system_managed(true)
+   ),
+   Message rule_039_details__v(
+      label(),
+      active(true),
+      default_value('application.code@code was not provided. Populate the Application Type on the application ${application_name}'),
+      system_managed(true)
+   ),
+   Message rule_040_details__v(
+      label(),
+      active(true),
+      default_value('controlActProcess.subject.submissionUnit.componentOf1.submission.componentOf.application.code@code is invalid. Ensure the Submission type has a valid eCTD 4 Code Name populated.'),
+      system_managed(true)
+   ),
+   Message rule_040_grouped_details__v(
+      label(),
+      active(true),
+      default_value('application.code@code is invalid. Ensure the Application type has a valid eCTD 4 Code Name populated for Application ${application_number}'),
+      system_managed(true)
+   ),
+   Message rule_041_details__v(
+      label(),
+      active(true),
+      default_value('application.code@codeSystem is not provided. Populate the Application Type on the application ${application_name}'),
+      system_managed(true)
+   ),
+   Message rule_042_details__v(
+      label(),
+      active(true),
+      default_value('Invalid application.code@codeSystem value ${invalid_oid}. Confirm the CV referenced on the Application Type CV Value Filter has a valid eCTD 4 OID field'),
+      system_managed(true)
+   ),
+   Message rule_042_grouped_details__v(
+      label(),
+      active(true),
+      default_value('Invalid application.code@codeSystem value:${invalid_oid}
+
+Confirm the CV referenced on the Application Type CV Value Filter has a valid eCTD 4 OID field'),
+      system_managed(true)
+   ),
+   Message rule_047_details__v(
+      label(),
+      active(true),
+      default_value('document.title@value is empty populate the XML Title on the Content Plan Item ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_051_details__v(
+      label(),
+      active(true),
+      default_value('The file referenced for document ${document_uuid} has a path outside of the application ${src_file_path}. File reuse must be within the current application. If required to reuse a document, ensure the Title of the document matches exactly as what was submitted in a different application. Or enable the Disable Automatic Reference Leaf field on the Content Plan Item to not have this file treated as document reuse.'),
+      system_managed(true)
+   ),
+   Message rule_054_details__v(
+      label(),
+      active(true),
+      default_value('keywordDefinition.value.item@code is missing a code. Populate the XML field on the related submission join(s)'),
+      system_managed(true)
+   ),
+   Message rule_055_details__v(
+      label(),
+      active(true),
+      default_value('Invalid characters found in the following keywordDefinition.value.item@code values (${code_values}): (${invalid_characters}). Update the XML field on the related submission join(s)'),
+      system_managed(true)
+   ),
+   Message rule_058_details__v(
+      label(),
+      active(true),
+      default_value('A keywordDefinition.value.item.displayName@value was not provided. Populate the Display Name value of the submission join. '),
+      system_managed(true)
+   ),
+   Message rule_059_details__v(
+      label(),
+      active(true),
+      default_value('Unable to find file: submissionunit.xml'),
+      system_managed(true)
+   ),
+   Message rule_060_details1__v(
+      label(),
+      active(true),
+      default_value('Folder (${folders_missing_files}) exists with no files. Only provide third level folders that contain files.'),
+      system_managed(true)
+   ),
+   Message rule_060_details2__v(
+      label(),
+      active(true),
+      default_value('Invalid file or folder found under second level folder (${invalid_third_element})'),
+      system_managed(true)
+   ),
+   Message rule_060_details3__v(
+      label(),
+      active(true),
+      default_value('Unable to find file (${missing_files})'),
+      system_managed(true)
+   ),
+   Message rule_062_details__v(
+      label(),
+      active(true),
+      default_value('Checksum of sha256.txt ${sha256_text_checksum} does not match checksum of submissionunit.xml ${computed_checksum}'),
+      system_managed(true)
+   ),
+   Message rule_064_details__v(
+      label(),
+      active(true),
+      default_value('Checksum for document ${document_uuid} - ${src_file_path} does not match generated checksum ${xml_checksum} for document ${document_checksum}'),
+      system_managed(true)
+   ),
+   Message rule_065_details__v(
+      label(),
+      active(true),
+      default_value('Filename exceeds 64 characters ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_066_details__v(
+      label(),
+      active(true),
+      default_value('Folder for ${src_file_path} exceeds 64 characters ${invalid_folders}'),
+      system_managed(true)
+   ),
+   Message rule_067_details__v(
+      label(),
+      active(true),
+      default_value('File path exceeds 180 characters ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_069_details__v(
+      label(),
+      active(true),
+      default_value('Unreferenced files found: ${unreferenced_files}'),
+      system_managed(true)
+   ),
+   Message rule_071_details__v(
+      label(),
+      active(true),
+      default_value('Keyword ${keyword_type_names} is assigned to CoU ${cou_title} and is not allowed. Remove the keyword from the context of use.'),
+      system_managed(true)
+   ),
+   Message rule_073_details__v(
+      label(),
+      active(true),
+      default_value('The display name for ich_keyword_type_8 ${display_name} does not contain a "_$" delimiter. For study id_study title keyword the display name must contain the study ID and study title and must be seperated with a _$. Update the display name for the keyword'),
+      system_managed(true)
+   ),
+   Message rule_074_details__v(
+      label(),
+      active(true),
+      default_value('Invalid characters [${invalid_characters}] found in file ${src_file_path}'),
+      system_managed(true)
+   ),
+   Message rule_075_details__v(
+      label(),
+      active(true),
+      default_value('Invalid contextOfUse.code@code ${code} for a given codeSystem ${oid}  for the CoU ${src_file_path}. Ensure that the CTD heading code is valid for the associated codeSystem'),
+      system_managed(true)
+   ),
+   Message rule_076_details__v(
+      label(),
+      active(true),
+      default_value('Context of Use ${cou_uuid} documentReference.id@root does not exist in the current submission or any previous submissions in scope for reuse. The documentReference.id@root ${document_uuid} cannot be found within the: Current submission, Current Application, Other Applications with the same Lead Market and Health Authority Division'),
+      system_managed(true)
+   ),
+   Message rule_077_details__v(
+      label(),
+      active(true),
+      default_value('The following Submission UUID(s) are not valid: ${submission_uuid}'),
+      system_managed(true)
+   ),
+   Message rule_078_details__v(
+      label(),
+      active(true),
+      default_value('The displayName ${keyword_display_name} with type ${keyword_definition_type} for CoU ${cou_uuid} does not match the value ${ectd_32_keyword_code} from the previous eCTD v3.2.2 submission ${ectd_32_tag_id}'),
+      system_managed(true)
+   ),
+   Message rule_080_details__v(
+      label(),
+      active(true),
+      default_value('The submission is attempting to suspend a Context of Use that could not be found or is no longer active. The identifier ${target_identifier} does not exist in the application''s history of active content.'),
+      system_managed(true)
+   ),
+   Message rule_081_details__v(
+      label(),
+      active(true),
+      default_value('Invalid or expired contextOfUse.code@codeSystem ${oid} found for CoU ${src_file_path}. Ensure the CV Value Filter on the CTD Heading has a valid eCTD 4 OID'),
+      system_managed(true)
+   ),
+   Message rule_083_details__v(
+      label(),
+      active(true),
+      default_value('Invalid keywordDefinition.code@codeSystem value ${code_system}.'),
+      system_managed(true)
+   )
+);

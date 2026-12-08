@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype inactive__v (
+   label('Inactive'),
+   active(true),
+   description('This state type is used to indicate the Inactive state of a lifecycle.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

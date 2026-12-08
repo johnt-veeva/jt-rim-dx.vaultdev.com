@@ -1,0 +1,26 @@
+RECREATE Picklist phpid_level__rim (
+   label('PhPID Level'),
+   active(true),
+   Picklistentry level_1__rim(
+      value('Level 1'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry level_2__rim(
+      value('Level 2'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry level_3__rim(
+      value('Level 3'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry level_4__rim(
+      value('Level 4'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

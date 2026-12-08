@@ -1,0 +1,10 @@
+RECREATE Messagegroup update_gcp_action_messages__v (
+   label('Update Global Content Plan Action Message'),
+   active(true),
+   Message banner_message__v(
+      label(),
+      active(true),
+      default_value('Processing ${updateGlobalContentPlanActionLabel} action. This action may take a while to complete.'),
+      system_managed(true)
+   )
+);

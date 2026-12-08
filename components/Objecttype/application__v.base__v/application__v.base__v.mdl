@@ -1,0 +1,231 @@
+RECREATE Objecttype application__v.base__v (
+   label('Base Application'),
+   label_plural('Base Applications'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield active_dossier_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield applicant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_legal_basis__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_procedure__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_type__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield application_uuid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield content_plan_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield create_node_extension__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield domain__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dossier_format__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield enable_active_dossier_generation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield expected_acknowledgments__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield folder_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield gateway_format__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority_division__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lead_market__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield licensee_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield notified_body__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield primary_risk_class__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_date_end__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield procedure_date_start__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_subtype__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield region__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield regulatory_activity_lead__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sender_codesystem__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission_grouping__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield validation_criteria_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_application_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_ich_dtd_xsd_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_reg_dtd_xsd_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_stf_dtd_xsd_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction application_chronology__v(
+      action('application__v.application_chronology__v')
+   ),
+   Typeaction bulk_export_from_submissions_archive__v(
+      action('application__v.bulk_export_from_submissions_archive__v')
+   ),
+   Typeaction create_registrations__v(
+      action('application__v.create_registrations__v')
+   ),
+   Typeaction extract_adid_relationships__v(
+      action('application__v.extract_adid_relationships__v')
+   ),
+   Typeaction submission_wizard__v(
+      action('application__v.submission_wizard__v')
+   ),
+   Typeaction view__v(
+      action('application__v.view__v')
+   )
+);

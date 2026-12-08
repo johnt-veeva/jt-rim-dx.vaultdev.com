@@ -1,0 +1,202 @@
+RECREATE Objecttype udi_attribute_set__v.udi_attributes__v (
+   label('UDI Attributes'),
+   label_plural('UDI Attributes'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield autoname_calculation__v(
+      source('custom'),
+      required(false),
+      default_value('''UDI''')
+   ),
+   Typefield basic_udidi__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield catalog_or_reference_number__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield cleared_approved_as_an_ivd__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_human_tissues_or_cells__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield contains_natural_latex_or_dry_rubber__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_is_a_combination_product__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_is_a_kit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield direct_mark_di__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield direct_mark_di_different_from_primary_di__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield exempt_from_direct_marking__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield exempt_from_premarket_submission__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield for_single_use__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield labeled_as_not_made_with_natural_latex__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield labeler__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield labeler_duns_number__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield make_product_designer_details_public__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield maximum_number_of_reuses__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield model_or_version__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mri_safety_status__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield new_device_according_to_eu_ivdr__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield nonmedical_purposes__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield over_the_counter__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield packaged_as_sterile__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield pi_types__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield prescription_use__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield previous_di__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_designer__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_information_url__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield reprocessed_singleuse_device__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield requires_sterilization_prior_to_use__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield secondary_di__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield sterilization_methods__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield unformatted_duns_number__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield unit_of_use_di__v(
+      source('custom'),
+      required(false)
+   )
+);

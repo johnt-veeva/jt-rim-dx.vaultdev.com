@@ -1,0 +1,10 @@
+RECREATE Messagegroup multiple_gateway_support_messages__v (
+   label('Multiple Gateway Support Messages'),
+   active(true),
+   Message gateway_profiles__v(
+      label(),
+      active(true),
+      default_value('Gateway Profiles'),
+      system_managed(true)
+   )
+);

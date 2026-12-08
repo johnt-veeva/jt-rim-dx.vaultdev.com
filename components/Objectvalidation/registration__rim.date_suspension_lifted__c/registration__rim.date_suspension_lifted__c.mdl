@@ -1,0 +1,8 @@
+RECREATE Objectvalidation registration__rim.date_suspension_lifted__c (
+   label('Date Suspension Lifted'),
+   active(true),
+   expression('if(isNull(date_suspension_lifted__v), true, dateDiff(dateAdd(today("user"), days(1)), date_suspension_lifted__v) >= 0 && dateDiff(registration_start_date__rim, date_suspension_lifted__v) <= 0)'),
+   description(),
+   error_message('Date Suspension Lifted must be today or in the past and after Registration Start Date'),
+   error_location('date_suspension_lifted__v')
+);

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.country__rim" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.pharmaceutical_product__rim" type="documentProperty" index="2" columnWidth="200" />
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.presentation__rim" type="documentProperty" index="3" columnWidth="200" />
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.application__rim" type="documentProperty" index="4" columnWidth="200" />
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.state__v" type="documentProperty" index="5" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registered_drug_product__rim.name__v" type="documentProperty" index="6" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registered_drug_product__rim.drug_product__rim" type="documentProperty" index="7" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registered_drug_product__rim.product_detail__rim" type="documentProperty" index="8" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registered_drug_product__rim.manufacturer__rim" type="documentProperty" index="9" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registered_drug_product__rim.manufacturing_site_role__v" type="documentProperty" index="10" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registered_drug_product__rim.state__v" type="documentProperty" index="11" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registered_drug_product__rim.regulatory_objective__rim" type="documentProperty" index="12" columnWidth="200" />
+    </vrp:columns>
+</vrp:reportFormat>

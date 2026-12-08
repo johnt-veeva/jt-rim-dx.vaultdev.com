@@ -1,0 +1,16 @@
+RECREATE Layoutrule device_packaging_detail_page_layout__c.hide_nonssu_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('smallest_salable_unit__v != false'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('packaging_contained_within__v',
+      'package_type__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Non-SSU Fields'),
+   order(200)
+);

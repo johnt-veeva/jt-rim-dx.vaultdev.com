@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="documentLifecycleEventAction.all.updateDocumentFieldEventAction">
+                <expression>null</expression>
+                <docAttr>Document.approved_date__c</docAttr>
+            </action>
+        </actions>
+    </rule>
+</rules>

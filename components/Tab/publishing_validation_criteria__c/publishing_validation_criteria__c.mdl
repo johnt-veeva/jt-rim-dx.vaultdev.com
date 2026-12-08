@@ -1,0 +1,15 @@
+RECREATE Tab publishing_validation_criteria__c (
+   active(true),
+   all_view_label('All Validation Criteria'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Validation Criteria'),
+   modal_create_record(false),
+   my_view_label('My Validation Criteria'),
+   object('publishing_validation_criteria__v'),
+   order(5900),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Validation Criteria')
+);

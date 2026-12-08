@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate submissionsarchivectdmuexportfailed__v (
+   label('eCTD Metadata Updates Export Failed'),
+   active(true),
+   description('Notifies the initiating user when an eCTD Metadata Updates export fails from the Submissions Archive Viewer.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: eCTD Metadata Updates: Export Failed for ${Custom.applicationName}'),
+   notification('<p>eCTD Metadata Updates: Export Failed for ${Custom.applicationName} from Submissions Archive. Contact Veeva Support.</p>'),
+   email_body('<p>An issue occurred while processing the eCTD Metadata Updates for ${Custom.applicationName}, requested at this time: ${Custom.requestDateTime}.</p><p>Contact Veeva Support.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <expression operator="isNotBlank">
+            <expression operator="field" type="string">
+                <value>Document.medicinal_product__v</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="isNotBlank">
+                        <expression operator="field" type="string">
+                            <value>Document.language_for_submission__v</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="isNotBlank">
+                        <expression operator="field" type="string">
+                            <value>Document.attachment_version_for_submission__v</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="isNotBlank">
+                        <expression operator="field" type="date">
+                            <value>Document.attachment_version_date_for_submission__v</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+        </actions>
+    </rule>
+</rules>

@@ -1,0 +1,8 @@
+RECREATE Pagelayout application_drug_packaging_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Application Drug Packaging Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout container_administration_device_detail_p__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Container Administration Device Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

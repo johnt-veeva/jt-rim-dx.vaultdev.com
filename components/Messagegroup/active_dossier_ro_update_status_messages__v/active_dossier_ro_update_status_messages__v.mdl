@@ -1,0 +1,16 @@
+RECREATE Messagegroup active_dossier_ro_update_status_messages__v (
+   label('Active Dossier in RO Update Status Action Message'),
+   active(true),
+   Message approval_type__v(
+      label(),
+      active(true),
+      default_value('Approval Type'),
+      system_managed(true)
+   ),
+   Message decision_status__v(
+      label(),
+      active(true),
+      default_value('Decision/Status'),
+      system_managed(true)
+   )
+);

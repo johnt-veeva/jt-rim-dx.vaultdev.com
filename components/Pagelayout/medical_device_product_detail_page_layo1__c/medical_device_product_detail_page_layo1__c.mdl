@@ -1,0 +1,8 @@
+RECREATE Pagelayout medical_device_product_detail_page_layo1__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Medical Device Product Detail Page Layout1'),
+   page_markup(@page_markup.xml)
+);

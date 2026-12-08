@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate registration_wizard_job_in_progress__v (
+   label('Registration Wizard Job In Progress'),
+   active(true),
+   description('Message for conflicting updates of same records'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${wizardName} for ${Object.name__v} Already in Progress'),
+   notification('<p>There is another thread processing a ${wizardName} update for ${Object.name__v}. To avoid duplicate data creation, please wait for the other process to finish and verify the update is still required.</p>'),
+   email_body('<p>There is another thread processing a ${wizardName} update for ${Object.name__v}. To avoid duplicate data creation, please wait for the other process to finish and verify the update is still required.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

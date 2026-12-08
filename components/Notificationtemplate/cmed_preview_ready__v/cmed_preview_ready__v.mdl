@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate cmed_preview_ready__v (
+   label('CMED Data Preview Ready'),
+   active(true),
+   description('Message template for communicating Create and Manage Event Details preview generation has completed.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Event Details Ready to Review for Event: ${Custom.eventName}'),
+   notification('<p>A preview of event details for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> is ready to review.</p>
+    <p>See the <a href="${Custom.fileInfo}">results file</a> for details and any warnings.</p>'),
+   email_body('<p>A preview of event details for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> is ready to review.</p>
+    <p>See the <a href="${Custom.fileInfo}">results file</a> for details and any warnings.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

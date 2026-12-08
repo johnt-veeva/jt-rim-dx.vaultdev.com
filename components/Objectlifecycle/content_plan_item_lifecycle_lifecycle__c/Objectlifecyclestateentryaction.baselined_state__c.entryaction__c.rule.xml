@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.edl_item__v.baseline_complete_date__rim</targetField>
+            <expression>planned_complete_date__rim</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+    </actions>
+</rule>

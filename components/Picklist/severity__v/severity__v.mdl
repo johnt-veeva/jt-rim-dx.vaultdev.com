@@ -1,0 +1,26 @@
+RECREATE Picklist severity__v (
+   label('Severity'),
+   active(true),
+   Picklistentry high__v(
+      value('High / Fail / Error'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry medium__v(
+      value('Medium / Warning'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry low__v(
+      value('Low / Best Practice / Informational'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout container_physical_characteristics_detai__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Container Physical Characteristics Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

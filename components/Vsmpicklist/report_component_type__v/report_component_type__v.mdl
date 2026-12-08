@@ -1,0 +1,8 @@
+RECREATE Vsmpicklist report_component_type__v (
+   label('Report Component Type'),
+   active(true),
+   description('Defines report component type categories used by edl_item__v.report_component_type__v, including Adverse Event Listings, Audit Certificates Report, Case Report Forms, and Compliance and Drug Concentration Data, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.report_component_type__v'),
+   target_label('Report Component Type')
+);

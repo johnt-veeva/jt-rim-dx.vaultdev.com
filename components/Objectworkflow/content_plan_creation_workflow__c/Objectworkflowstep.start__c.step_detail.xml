@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="wad" name="start__c">
+        <vwf:label>Start</vwf:label>
+        <vwf:controls>
+            <vwf:control name="field_31_0__c" type="field">
+                <vwf:field reference="Object.submission__v.plan_template__rim" required="true" />
+                <vwf:field reference="Object.submission__v.dossier_format__v" required="true" />
+            </vwf:control>
+            <vwf:control name="please_select_whether_you_would_like_to__c" label="Please select whether you would like to create the Content Plan as Inactive.&#xD;&#xA;If selected, the Content Plan Items for Cover Letter, Publishing XML Files and their ascendant records will still be created as active while other nodes will be inactive." type="instructions">
+                <vwf:instructions>Please select whether you would like to create the Content Plan as Inactive.&#xD;
+If selected, the Content Plan Items for Cover Letter, Publishing XML Files and their ascendant records will still be created as active while other nodes will be inactive.</vwf:instructions>
+            </vwf:control>
+            <vwf:control name="variable_172_1__c" type="variable">
+                <vwf:variable reference="create_content_plan_as_inactive__c" required="true" />
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+</vwf:stepdetails>

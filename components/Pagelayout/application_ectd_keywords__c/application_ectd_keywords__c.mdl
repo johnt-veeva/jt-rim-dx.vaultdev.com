@@ -1,0 +1,8 @@
+RECREATE Pagelayout application_ectd_keywords__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Application eCTD Keywords'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype pds_with_mp__v (
+   label('PDS with Medicinal Product, XEVMPD Validation and PDM'),
+   active(true),
+   description('Report type connecting Product Data Submission with Medicinal Product, Validation Results and Product Data Messages. Users with XEVMPD Bulk Submit permission using reports of this type have the option to bulk submit XEVPMD messages through the gateway.'),
+   primary_object('product_data_submission__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

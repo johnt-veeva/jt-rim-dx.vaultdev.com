@@ -1,0 +1,9 @@
+RECREATE Reporttype connection_with_connection_stats__c (
+   label('Connection with Connection Stats'),
+   active(true),
+   description('Connection with Connection Stats (Child)'),
+   primary_object('connection__sys'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

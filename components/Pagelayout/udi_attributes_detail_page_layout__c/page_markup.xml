@@ -1,0 +1,70 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.udi_attribute_set__v.udi_attributes__v">
+    <vault:section title="General UDI Information" name="general__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="catalog_or_reference_number__v" />
+            <vault:field reference="model_or_version__v" />
+            <vault:field reference="device_is_a_combination_product__v" />
+            <vault:field reference="device_is_a_kit__v" />
+            <vault:field reference="exempt_from_premarket_submission__v" />
+            <vault:field reference="device_type__v" />
+            <vault:field reference="new_device_according_to_eu_ivdr__v" />
+            <vault:field reference="product_information_url__v" />
+            <vault:field reference="pi_types__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Use Information" name="use_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="prescription_use__v" />
+            <vault:field reference="over_the_counter__v" />
+            <vault:field reference="nonmedical_purposes__v" />
+            <vault:field reference="for_single_use__v" />
+            <vault:field reference="reprocessed_singleuse_device__v" />
+            <vault:field reference="maximum_number_of_reuses__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Materials Information" name="materials__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="contains_natural_latex_or_dry_rubber__v" />
+            <vault:field reference="labeled_as_not_made_with_natural_latex__v" />
+            <vault:field reference="contains_human_tissues_or_cells__v" />
+            <vault:field reference="mri_safety_status__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Sterilization Information" name="sterilization__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="packaged_as_sterile__v" />
+            <vault:field reference="requires_sterilization_prior_to_use__v" />
+            <vault:field reference="sterilization_methods__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Related Identifiers" name="related_identifiers__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="basic_udidi__v" />
+            <vault:field reference="secondary_di__v" />
+            <vault:field reference="previous_di__v" />
+            <vault:spacer />
+            <vault:field reference="unit_of_use_di__v" />
+            <vault:field reference="exempt_from_direct_marking__v" />
+            <vault:field reference="direct_mark_di__v" />
+            <vault:field reference="direct_mark_di_different_from_primary_di__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Related Organizations" name="organizations__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="labeler__v" />
+            <vault:field reference="labeler_duns_number__v" />
+            <vault:field reference="product_designer__v" />
+            <vault:field reference="make_product_designer_details_public__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_date__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="status__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

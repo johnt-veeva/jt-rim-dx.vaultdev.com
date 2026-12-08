@@ -1,0 +1,12 @@
+RECREATE Jobmetadata active_dossier_processing__v (
+   label('Active Dossier Processing'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Creates and updates Active Dossier records'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.activedossier.task.job.ActiveDossierProcessingJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

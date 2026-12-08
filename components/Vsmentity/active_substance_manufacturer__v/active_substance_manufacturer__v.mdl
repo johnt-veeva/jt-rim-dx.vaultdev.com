@@ -1,0 +1,53 @@
+RECREATE Vsmentity active_substance_manufacturer__v (
+   label('Active Substance Manufacturer'),
+   active(true),
+   description('Represents a manufacturing site or organization responsible for producing an active substance (drug substance or API) used in medicinal products. Captures the supply chain relationship between a substance and its production source and constrains the manufacturers applicable to an active substance. Common use cases include tracking approved manufacturers per substance, supporting CMC (Chemistry, Manufacturing, and Controls) documentation, and managing changes to manufacturing sites.'),
+   synonyms('drug substance manufacturer',
+      'API manufacturer',
+      'active ingredient manufacturer'),
+   target('Object.active_substance_manufacturer__rim'),
+   target_label('Active Substance Manufacturer'),
+   Vsmfield active_substance__v(
+      label('Active Substance'),
+      active(true),
+      description('Reference to the active pharmaceutical ingredient (API) or drug substance associated with this manufacturer relationship. Use this field to identify which substance a given manufacturer is approved or registered to produce.'),
+      example_values(),
+      synonyms('substance',
+         'API',
+         'active ingredient',
+         'drug substance'),
+      target('active_substance__rim'),
+      target_label('Active Substance'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield manufacturer__v(
+      label('Manufacturer'),
+      active(true),
+      description('Reference to the organization or site responsible for manufacturing the associated active substance. Use this field to look up which manufacturers are linked to a specific substance or to find all substances produced by a given manufacturer.'),
+      example_values(),
+      synonyms('CMO',
+         'contract manufacturer',
+         'manufacturing site',
+         'maker',
+         'producer'),
+      target('manufacturer__rim'),
+      target_label('Manufacturer'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmrelationship registered_active_ingredients__v(
+      label('Registered Active Ingredients'),
+      active(true),
+      cardinality('MANY_TO_MANY'),
+      description('Inbound relationship from Registered Active Ingredient records that reference this Active Substance Manufacturer. Use to identify which registered active ingredients are associated with this manufacturer-substance combination within regulatory submissions.'),
+      join_object('registered_active_ingredient__rim'),
+      synonyms('registered ingredients',
+         'RAI',
+         'registered API',
+         'active ingredient registrations'),
+      target('registered_active_ingredients__rimr'),
+      target_label('Registered Active Substances'),
+      target_object('registration__rim')
+   )
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout activity_change_item_packaging__v (
+   active(false),
+   default_layout(false),
+   description('Activity Packaging Change'),
+   display_lifecycle_stages(false),
+   label('Activity Packaging Change Layout'),
+   page_markup(@page_markup.xml)
+);

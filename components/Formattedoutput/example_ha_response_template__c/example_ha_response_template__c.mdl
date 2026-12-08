@@ -1,0 +1,9 @@
+RECREATE Formattedoutput example_ha_response_template__c (
+   label('Example HA Response Template'),
+   active(true),
+   input_file_type('MS_WORD'),
+   output_format('MS_WORD'),
+   root_object('Object.health_authority_response__v'),
+   root_object_type('Objecttype.health_authority_response__v.base__v'),
+   template_file('a25cf6c1744b122814b3af864ba9a8c6')
+);

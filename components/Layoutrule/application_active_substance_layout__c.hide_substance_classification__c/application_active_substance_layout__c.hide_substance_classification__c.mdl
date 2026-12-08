@@ -1,0 +1,15 @@
+RECREATE Layoutrule application_active_substance_layout__c.hide_substance_classification__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('use_for_udi__v=false'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('substance_classification__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Substance Classification'),
+   order(400)
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction edl__v.create_child__v (
+   label('Create Child'),
+   description('Create Child Content Plan or Content Plan Item record in the hierarchy viewer'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.EdlCreateChild'),
+   active(true),
+   available_all_states(true)
+);

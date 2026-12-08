@@ -1,0 +1,8 @@
+RECREATE Pagelayout change_item_container__v (
+   active(false),
+   default_layout(false),
+   description('Container Change Item'),
+   display_lifecycle_stages(false),
+   label('Container Change Layout'),
+   page_markup(@page_markup.xml)
+);

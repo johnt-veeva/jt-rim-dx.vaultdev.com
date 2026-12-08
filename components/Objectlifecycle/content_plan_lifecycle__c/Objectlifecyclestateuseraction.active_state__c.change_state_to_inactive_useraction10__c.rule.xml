@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleUserAction.rim_v.cpHierarchyStateChangeAction">
+            <nextState key="inactive_state__c" />
+            <excludeStates />
+            <activeTasksCheck key="true" />
+        </action>
+    </actions>
+</rule>

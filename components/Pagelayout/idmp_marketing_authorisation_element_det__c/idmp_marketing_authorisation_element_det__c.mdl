@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_marketing_authorisation_element_det__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP Marketing Authorisation Element Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

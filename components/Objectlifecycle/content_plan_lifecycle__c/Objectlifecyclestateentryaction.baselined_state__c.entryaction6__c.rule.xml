@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.edl__v.primary_submission__v</value>
+            </expression>
+        </expression>
+        <expression operator="isBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.edl__v.parent__v</value>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.edl__v.submission__rim</relationshipField>
+            <targetLifecycle>Objectlifecycle.submission_lifecycle_lifecycle__c.in_progress_state__c</targetLifecycle>
+            <direction>OUTBOUND</direction>
+            <relatedRecordCriteriaSection>
+                <relatedRecordCriteriaOperator>include</relatedRecordCriteriaOperator>
+                <relatedRecordLifecycleStates>
+                    <value>submission_lifecycle_lifecycle__c.planned_state__c</value>
+                </relatedRecordLifecycleStates>
+            </relatedRecordCriteriaSection>
+        </action>
+    </actions>
+</rule>

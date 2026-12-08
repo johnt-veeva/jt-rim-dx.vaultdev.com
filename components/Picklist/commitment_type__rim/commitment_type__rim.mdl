@@ -1,0 +1,71 @@
+RECREATE Picklist commitment_type__rim (
+   label('Commitment Type'),
+   active(true),
+   Picklistentry regulatory__c(
+      value('Regulatory'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry efficacy__rim(
+      value('Efficacy'),
+      order(1),
+      active(false)
+   ),
+   Picklistentry safety__rim(
+      value('Safety'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry quality__c(
+      value('Quality'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry clinical__c(
+      value('Clinical'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry manufacturing__rim(
+      value('Manufacturing'),
+      order(5),
+      active(false)
+   ),
+   Picklistentry nonclinical__c(
+      value('Nonclinical'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry labeling__rim(
+      value('Labeling'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry other__rim(
+      value('Other'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry regulatory__v(
+      value('Regulatory'),
+      order(9),
+      active(false)
+   ),
+   Picklistentry quality__v(
+      value('Quality'),
+      order(10),
+      active(false)
+   ),
+   Picklistentry clinical__v(
+      value('Clinical'),
+      order(11),
+      active(false)
+   ),
+   Picklistentry nonclinical__v(
+      value('Nonclinical'),
+      order(12),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

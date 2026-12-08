@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_qual_change_item_out_job__v (
+   label('Change Item Outbound Job (RIM to Quality)'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Deliver Enhanced Change Control outbound messages where the Change Item has changed in RIM'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimqms.enhancedchangecontrol.RimQualityChangeItemOutboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

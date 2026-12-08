@@ -1,0 +1,16 @@
+RECREATE Tab medtech_product_variants__c (
+   active(true),
+   all_view_label('All Product Variants'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Product Variants'),
+   modal_create_record(false),
+   my_view_label('My Product Variants'),
+   object_type('Objecttype.product_detail__v.device_product_variant__v'),
+   order(2600),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Product Variants'),
+   related_object_ids('packaging__rim')
+);

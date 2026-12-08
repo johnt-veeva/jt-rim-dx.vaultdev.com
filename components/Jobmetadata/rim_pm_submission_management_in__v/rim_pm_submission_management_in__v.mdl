@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_pm_submission_management_in__v (
+   label('RIM to PromoMats Submission Management Inbound'),
+   active(true),
+   chunk_size(10),
+   continue_on_error(true),
+   description('Process Submission Management Integration inbound messages'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionspublishing.rimpromomats.jobs.SubmissionManagementInboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

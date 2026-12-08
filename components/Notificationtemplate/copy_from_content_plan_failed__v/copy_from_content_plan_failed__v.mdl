@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate copy_from_content_plan_failed__v (
+   label('Copy from Content Plan Failed'),
+   active(true),
+   description('Message template for use with the unsuccessful completion of copying content plan from another content plan.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Copy of ${edlObjectLabel} ${hierarchyRootName} from ${copiedHierarchyRootName} has failed to complete.'),
+   notification('<p>An error occurred while trying to copy ${hierarchyRootName} from ${copiedHierarchyRootName}. Please see notification email for details.</p>'),
+   email_body('<p>An error occurred while trying to copy ${hierarchyRootName} from ${copiedHierarchyRootName}. Please contact your Vault Administrator.</p><p>${copyFromContentPlanErrorMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,431 @@
+RECREATE Objectlifecycle submission_lifecycle_lifecycle__c (
+   label('Submission Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.planned_state__c'),
+   description('Lifecycle for Submission'),
+   Objectlifecyclestate archived_state__c(
+      label('Archived'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the Submission has been archived'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate deferred_state__c(
+      label('Deferred'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the Submission has been deferred to a later date'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate distributed_state__c(
+      label('Distributed'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the Submission has been distributed, i.e. to an affiliate or Local Operating Company'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate ha_received_state__c(
+      label('Health Authority Received'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates that the Submission has been received by the Health Authority'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_progress_state__c(
+      label('In Progress'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates that the Submission is being actively worked on, in preparation for submitting to a Health Authority'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__c(
+      label('Canceled (Inactive)'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description('Indicates the Submission has been canceled and is not longer applicable'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate planned_state__c(
+      label('Planned'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the Submission is planned but work has not yet started'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate ready_for_submission_state__c(
+      label('Ready for Submission'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates that the Submission is ready to be submitted or distributed, all content has been finalized'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate sent_to_health_authority_state__c(
+      label('Sent to Health Authority'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates that the Submission has been sent to the health authority'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentrycriterion ha_received_state__c.entrycriteria1__c(
+      rule(@Objectlifecyclestateentrycriterion.ha_received_state__c.entrycriteria1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentrycriterion ha_received_state__c.entrycriteria9__c(
+      rule(@Objectlifecyclestateentrycriterion.ha_received_state__c.entrycriteria9__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateentrycriterion in_progress_state__c.entrycriteria16__c(
+      rule(@Objectlifecyclestateentrycriterion.in_progress_state__c.entrycriteria16__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentrycriterion ready_for_submission_state__c.entrycriteria4__c(
+      rule(@Objectlifecyclestateentrycriterion.ready_for_submission_state__c.entrycriteria4__c.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentrycriterion ready_for_submission_state__c.entrycriteria5__c(
+      rule(@Objectlifecyclestateentrycriterion.ready_for_submission_state__c.entrycriteria5__c.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentrycriterion sent_to_health_authority_state__c.entrycriteria__c(
+      rule(@Objectlifecyclestateentrycriterion.sent_to_health_authority_state__c.entrycriteria__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentrycriterion sent_to_health_authority_state__c.entrycriteria8__c(
+      rule(@Objectlifecyclestateentrycriterion.sent_to_health_authority_state__c.entrycriteria8__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateentryaction archived_state__c.entryaction32__c(
+      rule(@Objectlifecyclestateentryaction.archived_state__c.entryaction32__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction deferred_state__c.entryaction18__c(
+      rule(@Objectlifecyclestateentryaction.deferred_state__c.entryaction18__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction ha_received_state__c.entryaction5__c(
+      rule(@Objectlifecyclestateentryaction.ha_received_state__c.entryaction5__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction ha_received_state__c.entryaction55__c(
+      rule(@Objectlifecyclestateentryaction.ha_received_state__c.entryaction55__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateentryaction ha_received_state__c.entryaction67__c(
+      rule(@Objectlifecyclestateentryaction.ha_received_state__c.entryaction67__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateentryaction inactive_state__c.entryaction26__c(
+      rule(@Objectlifecyclestateentryaction.inactive_state__c.entryaction26__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction ready_for_submission_state__c.entryaction19__c(
+      rule(@Objectlifecyclestateentryaction.ready_for_submission_state__c.entryaction19__c.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction sent_to_health_authority_state__c.entryaction23__c(
+      rule(@Objectlifecyclestateentryaction.sent_to_health_authority_state__c.entryaction23__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction archived_state__c.view_all_validation_results_useraction5__c(
+      label('View All Validation Results'),
+      rule(@Objectlifecyclestateuseraction.archived_state__c.view_all_validation_results_useraction5__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction archived_state__c.regenerate_active_dossier_records_usera1__c(
+      label('Regenerate Active Dossier Records'),
+      rule(@Objectlifecyclestateuseraction.archived_state__c.regenerate_active_dossier_records_usera1__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction deferred_state__c.change_state_to_canceled_inactive_user2__c(
+      label('Change State to Canceled (Inactive)'),
+      rule(@Objectlifecyclestateuseraction.deferred_state__c.change_state_to_canceled_inactive_user2__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction deferred_state__c.change_state_to_planned_useraction6__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.deferred_state__c.change_state_to_planned_useraction6__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction distributed_state__c.change_state_to_ha_received_useraction1__c(
+      label('Change State to HA Received'),
+      rule(@Objectlifecyclestateuseraction.distributed_state__c.change_state_to_ha_received_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction distributed_state__c.view_all_validation_results_useraction2__c(
+      label('View All Validation Results'),
+      rule(@Objectlifecyclestateuseraction.distributed_state__c.view_all_validation_results_useraction2__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction ha_received_state__c.change_state_to_archived_useraction__c(
+      label('Change State to Archived'),
+      rule(@Objectlifecyclestateuseraction.ha_received_state__c.change_state_to_archived_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction ha_received_state__c.change_state_to_in_progress_useraction6__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.ha_received_state__c.change_state_to_in_progress_useraction6__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction ha_received_state__c.regenerate_active_dossier_records_userac__c(
+      label('Regenerate Active Dossier Records'),
+      rule(@Objectlifecyclestateuseraction.ha_received_state__c.regenerate_active_dossier_records_userac__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction ha_received_state__c.view_all_validation_results_useraction__c(
+      label('View All Validation Results'),
+      rule(@Objectlifecyclestateuseraction.ha_received_state__c.view_all_validation_results_useraction__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_ready_for_submission_use__c(
+      label('Change State to Ready for Submission'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_ready_for_submission_use__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_deferred_useraction1__c(
+      label('Change State to Deferred'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_deferred_useraction1__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_canceled_inactive_user1__c(
+      label('Change State to Canceled (Inactive)'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_canceled_inactive_user1__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.enable_continuous_publishing_useraction__c(
+      label('Enable Continuous Publishing'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.enable_continuous_publishing_useraction__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.disable_continuous_publishing_useraction__c(
+      label('Disable Continuous Publishing'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.disable_continuous_publishing_useraction__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.update_content_plan_useraction1__c(
+      label('Update Content Plan'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.update_content_plan_useraction1__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.create_content_plan_useraction1__c(
+      label('Create Content Plan'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.create_content_plan_useraction1__c.rule.xml),
+      order(5000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.copy_from_content_plan_useraction1__c(
+      label('Copy from Content Plan'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.copy_from_content_plan_useraction1__c.rule.xml),
+      order(5001)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.view_all_validation_results_useraction1__c(
+      label('View All Validation Results'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.view_all_validation_results_useraction1__c.rule.xml),
+      order(6000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.compare_and_merge_scps_useraction1__c(
+      label('Compare and Merge SCPs'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.compare_and_merge_scps_useraction1__c.rule.xml),
+      order(7000)
+   ),
+   Objectlifecyclestateuseraction inactive_state__c.change_state_to_planned_useraction8__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.inactive_state__c.change_state_to_planned_useraction8__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction inactive_state__c.change_state_to_in_progress_useraction7__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.inactive_state__c.change_state_to_in_progress_useraction7__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_in_progress_useraction4__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_in_progress_useraction4__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_deferred_useraction__c(
+      label('Change State to Deferred'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_deferred_useraction__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_canceled_inactive_user__c(
+      label('Change State to Canceled (Inactive)'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_canceled_inactive_user__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.create_content_plan_useraction__c(
+      label('Create Content Plan'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.create_content_plan_useraction__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.copy_from_content_plan_useraction__c(
+      label('Copy from Content Plan'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.copy_from_content_plan_useraction__c.rule.xml),
+      order(2001)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.update_content_plan_useraction__c(
+      label('Update Content Plan'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.update_content_plan_useraction__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.compare_and_merge_scps_useraction__c(
+      label('Compare and Merge SCPs'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.compare_and_merge_scps_useraction__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateuseraction ready_for_submission_state__c.change_state_to_distributed_useraction__c(
+      label('Change State to Distributed'),
+      rule(@Objectlifecyclestateuseraction.ready_for_submission_state__c.change_state_to_distributed_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction ready_for_submission_state__c.change_state_to_sent_to_health_authority__c(
+      label('Change State to Sent to Health Authority'),
+      rule(@Objectlifecyclestateuseraction.ready_for_submission_state__c.change_state_to_sent_to_health_authority__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction ready_for_submission_state__c.change_state_to_ha_received_useraction__c(
+      label('Change State to HA Received'),
+      rule(@Objectlifecyclestateuseraction.ready_for_submission_state__c.change_state_to_ha_received_useraction__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction ready_for_submission_state__c.change_state_to_in_progress_useraction5__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.ready_for_submission_state__c.change_state_to_in_progress_useraction5__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction ready_for_submission_state__c.sync_grouped_submissions_useraction__c(
+      label('Sync Grouped Submissions'),
+      rule(@Objectlifecyclestateuseraction.ready_for_submission_state__c.sync_grouped_submissions_useraction__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction ready_for_submission_state__c.view_all_validation_results_useraction3__c(
+      label('View All Validation Results'),
+      rule(@Objectlifecyclestateuseraction.ready_for_submission_state__c.view_all_validation_results_useraction3__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction ready_for_submission_state__c.submis_to_gateway_useraction__c(
+      label('Submit to Gateway'),
+      rule(@Objectlifecyclestateuseraction.ready_for_submission_state__c.submis_to_gateway_useraction__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateuseraction sent_to_health_authority_state__c.change_state_to_ha_received_useraction2__c(
+      label('Change State to HA Received'),
+      rule(@Objectlifecyclestateuseraction.sent_to_health_authority_state__c.change_state_to_ha_received_useraction2__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction sent_to_health_authority_state__c.view_all_validation_results_useraction4__c(
+      label('View All Validation Results'),
+      rule(@Objectlifecyclestateuseraction.sent_to_health_authority_state__c.view_all_validation_results_useraction4__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclerole submission_owner__v(
+      active(true),
+      application_role('Applicationrole.submission_owner__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.archived_state__c',
+         'Objectlifecyclestate.deferred_state__c',
+         'Objectlifecyclestate.distributed_state__c',
+         'Objectlifecyclestate.ha_received_state__c',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.ready_for_submission_state__c',
+         'Objectlifecyclestate.sent_to_health_authority_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.archived_state__c',
+         'Objectlifecyclestate.deferred_state__c',
+         'Objectlifecyclestate.distributed_state__c',
+         'Objectlifecyclestate.ha_received_state__c',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.ready_for_submission_state__c',
+         'Objectlifecyclestate.sent_to_health_authority_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.archived_state__c',
+         'Objectlifecyclestate.deferred_state__c',
+         'Objectlifecyclestate.distributed_state__c',
+         'Objectlifecyclestate.ha_received_state__c',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.ready_for_submission_state__c',
+         'Objectlifecyclestate.sent_to_health_authority_state__c'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

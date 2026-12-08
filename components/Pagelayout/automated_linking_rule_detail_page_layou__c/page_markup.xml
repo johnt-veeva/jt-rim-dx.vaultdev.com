@@ -1,0 +1,39 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.automated_linking_rule__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="allowed_clarifier_pattern__v" />
+            <vault:field reference="target_search_phrase__v" />
+            <vault:field reference="target_search_type__v" />
+            <vault:field reference="sequence_search_type__v" />
+            <vault:field reference="target_search_folder__v" />
+            <vault:field reference="target_uniqueness_policy__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Automated Linking Rule Groups" name="automated_linking_rule_groups__c">
+        <vault:relatedObject relationship="automated_linking_rule_groups__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="automated_linking_group__v" width="200px" />
+            <vault:field reference="automated_linking_rule__v" width="200px" />
+            <vault:field reference="automated_linking_group__vr.name__v" width="200px" />
+            <vault:field reference="automated_linking_group__vr.quit_on_failed_match__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Automated Linking Destination Types" name="automated_linking_destination_types__c">
+        <vault:relatedObject relationship="automated_linking_rule_destination_types__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="automated_linking_destination_type__vr.name__v" width="200px" />
+            <vault:field reference="automated_linking_destination_type__vr.target_destination_search_type__v" width="200px" />
+            <vault:field reference="automated_linking_destination_type__vr.target_destination_search_phrase__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,16 @@
+RECREATE Layoutrule create_region_specific_entry_layout__c.hide_cv_1__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('Not(IsBlank(organization__v))'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('cv_1__rim',
+      'cv1_type__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide CV_1'),
+   order(200)
+);

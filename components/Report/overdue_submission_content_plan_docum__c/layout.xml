@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="COMPLEX" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>default</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>default</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="edl_item__v.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="edl_item__v.progress_icon__v" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="edl_item__v.edl__v" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="edl_item__v.deliverable_owner__rim" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="edl_item__v.planned_complete_date__rim" type="documentProperty" index="4" columnWidth="158" />
+        <vrp:column key="edl_item__v.actual_complete_date__rim" type="documentProperty" index="5" columnWidth="155" />
+        <vrp:column key="edl_item__v___application__rim.name__v" type="documentProperty" index="6" columnWidth="200" />
+        <vrp:column key="matched_documents___matching_doc_id__v.name__v" type="documentProperty" index="7" columnWidth="200" />
+        <vrp:column key="matched_documents___matching_doc_id__v.doc_version__v" type="documentProperty" index="8" columnWidth="155" />
+    </vrp:columns>
+    <vrp:relationshipObjectJoinTypes>
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1509640731638" vobjectJoinType="COMPLEX" />
+    </vrp:relationshipObjectJoinTypes>
+</vrp:reportFormat>

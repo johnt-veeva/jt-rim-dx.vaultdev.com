@@ -1,0 +1,34 @@
+RECREATE Rimeventchangedetail udi_attribute_set_details__v (
+   label('UDI Attribute Set Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Packaging Characteristic records with the UDI Attributes object type.'),
+   detail_object('Object.event_packaging_characteristic__v'),
+   detail_object_type('Objecttype.event_packaging_characteristic__v.udi_attributes__v'),
+   Rimeventchangedetailfield characteristic_type__v(
+      label('Characteristic Type'),
+      active(true),
+      detail_field('Field.characteristic_type__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_packaging_characteristic__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield packaging__v(
+      label('Packaging'),
+      active(true),
+      detail_field('Field.packaging__v'),
+      detail_field_is_required(true),
+      detail_field_order(2),
+      detail_object('Object.event_packaging_characteristic__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield udi_attribute_set__v(
+      label('UDI Attribute Set'),
+      active(true),
+      detail_field('Field.udi_attribute_set__v'),
+      detail_field_is_required(true),
+      detail_field_order(3),
+      detail_object('Object.event_packaging_characteristic__v'),
+      detail_suppress_special_records()
+   )
+);

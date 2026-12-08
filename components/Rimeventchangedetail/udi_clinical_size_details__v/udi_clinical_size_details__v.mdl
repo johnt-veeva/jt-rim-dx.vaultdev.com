@@ -1,0 +1,52 @@
+RECREATE Rimeventchangedetail udi_clinical_size_details__v (
+   label('UDI Clinical Size Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Packaging Characteristic records with the UDI Clinical Size object type.'),
+   detail_object('Object.event_packaging_characteristic__v'),
+   detail_object_type('Objecttype.event_packaging_characteristic__v.udi_clinical_size__v'),
+   Rimeventchangedetailfield characteristic_type__v(
+      label('Characteristic Type'),
+      active(true),
+      detail_field('Field.characteristic_type__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_packaging_characteristic__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield global_size__v(
+      label('Global Size'),
+      active(true),
+      detail_field('Field.global_size__v'),
+      detail_field_is_required(true),
+      detail_field_order(5),
+      detail_object('Object.event_packaging_characteristic__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield packaging__v(
+      label('Packaging'),
+      active(true),
+      detail_field('Field.packaging__v'),
+      detail_field_is_required(true),
+      detail_field_order(4),
+      detail_object('Object.event_packaging_characteristic__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield product__v(
+      label('Product'),
+      active(true),
+      detail_field('Field.product__v'),
+      detail_field_is_required(true),
+      detail_field_order(2),
+      detail_object('Object.event_packaging_characteristic__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield product_variant__v(
+      label('Product Variant'),
+      active(true),
+      detail_field('Field.product_variant__v'),
+      detail_field_is_required(true),
+      detail_field_order(3),
+      detail_object('Object.event_packaging_characteristic__v'),
+      detail_suppress_special_records()
+   )
+);

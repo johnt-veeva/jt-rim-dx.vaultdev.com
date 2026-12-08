@@ -1,0 +1,34 @@
+RECREATE Rimeventchangedetail basic_udi_attribute_set_details__v (
+   label('Basic UDI Attribute Set Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Product Characteristic records with the Basic UDI Attributes object type.'),
+   detail_object('Object.event_product_characteristic__v'),
+   detail_object_type('Objecttype.event_product_characteristic__v.basic_udi_attributes__v'),
+   Rimeventchangedetailfield basic_udi_attribute_set__v(
+      label('Basic UDI Attribute Set'),
+      active(true),
+      detail_field('Field.basic_udi_attribute_set__v'),
+      detail_field_is_required(true),
+      detail_field_order(3),
+      detail_object('Object.event_product_characteristic__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield characteristic_type__v(
+      label('Characteristic Type'),
+      active(true),
+      detail_field('Field.characteristic_type__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_product_characteristic__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield product__v(
+      label('Product'),
+      active(true),
+      detail_field('Field.product__v'),
+      detail_field_is_required(true),
+      detail_field_order(2),
+      detail_object('Object.event_product_characteristic__v'),
+      detail_suppress_special_records()
+   )
+);

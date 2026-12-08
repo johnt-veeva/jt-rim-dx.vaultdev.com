@@ -1,0 +1,90 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.country__v">
+    <vault:page label="Country Details" name="country_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="region__v" />
+                <vault:field reference="country_code__rim" />
+                <vault:field reference="ectd_country_code__v" />
+                <vault:field reference="ectd_4_code_name__v" />
+                <vault:field reference="ectd_4_oid__v" />
+                <vault:field reference="alternative_country_code__v" />
+                <vault:field reference="primary_applicant__v" />
+                <vault:field reference="primary_health_authority__v" />
+                <vault:field reference="country_tel_code__v" />
+                <vault:field reference="allow_cross_application_linking__v" />
+                <vault:field reference="exclude_from_active_dossier_generation__v" />
+                <vault:field reference="match_on_procedure_type_countries__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="SPOR Details" name="spor_details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="spor_status__v" />
+                <vault:field reference="spor_term__v" />
+                <vault:field reference="spor_rms_id__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Health Authorities" name="health_authorities__c">
+        <vault:section title="Health Authorities" name="health_authorities__c">
+            <vault:relatedObject relationship="health_authorities__rimr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="abbreviation__rim" width="200px" />
+                <vault:field reference="health_authority_code__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Health Authority Roles" name="constraints__c" helpContent="After creating the Health Authorities for this country, create records here to specify if a Health Authority and, optionally, Center regulates Drugs and/or Medical Devices. Optionally specify which Center regulates a particular submission type (CV_1).">
+            <vault:relatedObject relationship="constraints__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'health_authority__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="applicable_product_type__v" width="200px" />
+                <vault:field reference="health_authority__v" width="200px" />
+                <vault:field reference="health_authority_division__v" width="200px" />
+                <vault:field reference="cv_1__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Other Related Core Data" name="other_related_core_data__c">
+        <vault:section title="Product Type Jurisdictions" name="product_type_jurisdictions__c" helpContent="These records determine to which applications this country can be added based on the lead market's region and the applicable product type. For example, while Switzerland is located in Europe (Non-EU), its jurisdiction for medical devices is the EU.">
+            <vault:relatedObject relationship="constraints__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'product_type_jurisdiction__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="applicable_product_type__v" width="200px" />
+                <vault:field reference="region__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Medical Device Risk Classes" name="risk_class__c" helpContent="Add records here to specify which medical device risk classes are recognized by this country. Countries in the European Union region do not require any records here, because the risk classes for EU countries are defined at the region level.">
+            <vault:relatedObject relationship="constraints__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'risk_class__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="risk_class__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Registration Scopes" name="registration_scopes__c" helpContent="Registration scopes determine how the Vault Registrations wizards create and maintain registration data for this country depending upon the type of registration.">
+            <vault:relatedObject relationship="registration_scopes__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="registration_object_type_name__v" width="200px" />
+                <vault:field reference="registration_scope__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Languages" name="country_languages__c" helpContent="The country language records related here default auto-creation of submission language records upon submission creation. These languages may drive creation of language sections in the submission content plan.">
+            <vault:relatedObject relationship="country_languages__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="language__vr.name__v" width="200px" />
+                <vault:field reference="language__vr.language_code__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="page__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="vault_rim_uuid__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

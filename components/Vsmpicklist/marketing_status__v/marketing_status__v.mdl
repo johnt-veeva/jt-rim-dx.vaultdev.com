@@ -1,0 +1,18 @@
+RECREATE Vsmpicklist marketing_status__v (
+   label('Marketing Status'),
+   active(true),
+   description('Defines marketing status values used by registration__rim.marketing_status__rim, including Marketed, Not Marketed, and Withdrawn, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.marketing_status__rim'),
+   target_label('Marketing Status'),
+   Vsmvalue marketed__v(
+      label('Marketed'),
+      active(true),
+      description('Indicates that a product is available commercially in a given country.'),
+      synonyms('commercialized',
+         'launched',
+         'commercially available'),
+      target('marketed__rim'),
+      target_label('Marketed')
+   )
+);

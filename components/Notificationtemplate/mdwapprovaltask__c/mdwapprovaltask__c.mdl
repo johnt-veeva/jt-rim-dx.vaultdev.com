@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate mdwapprovaltask__c (
+   label('MDW-Approval-Task'),
+   active(true),
+   description('MDW Approval task notification'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.envelope__sys'),
+   subject('${Object.name__v}: Approve or Reject documents'),
+   notification('You have been sent a task to approve documents by ${workflowInitiatorName} to be completed by the due date ${taskDueDate}. As part of the <b>${Object.name__v}</b>, please approve or reject the document(s):
+<p>${multiDocDocumentsList}</p>
+
+<p>Additional task instructions (if applicable):</p>
+<p>${taskInstructionsByInitiator}</p>'),
+   email_body('<p>${notificationMessage}</p><br><p>You can see all of your tasks on your Vault home page under <a href="${uiBaseExtUrl}/#home/tasks">Tasks</a>.</p>'),
+   entity_type('object'),
+   notification_category('tasks__sys')
+);

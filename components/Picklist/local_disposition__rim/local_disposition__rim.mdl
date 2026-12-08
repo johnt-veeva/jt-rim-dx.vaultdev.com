@@ -1,0 +1,31 @@
+RECREATE Picklist local_disposition__rim (
+   label('Local Disposition'),
+   active(true),
+   Picklistentry not_applicable__rim(
+      value('Not applicable'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry no_action__rim(
+      value('No Regulatory Action Required to Implement'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry prior_approval_required__rim(
+      value('Prior Approval Required to Implement'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry implement_then_file__rim(
+      value('Implement then file'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry previously_implemented__rim(
+      value('Previously implemented'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

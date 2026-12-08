@@ -1,0 +1,37 @@
+<local_disposition__vs>
+    <value_overrides>
+        <value_override>
+            <name>not_applicable__rim</name>
+            <label>Not applicable</label>
+            <description>Indicates that an activity is not relevant in this market.</description>
+            <synonyms>
+                <synonym>n/a</synonym>
+                <synonym>not relevant</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>no_action__rim</name>
+            <label>No Regulatory Action Required to Implement</label>
+            <description>Indicates that a regulatory filing is not required in order to implement a change in this market.</description>
+            <synonyms>
+                <synonym>no filing required</synonym>
+                <synonym>no submission required</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>prior_approval_required__rim</name>
+            <label>Prior Approval Required to Implement</label>
+            <description>Indicates that a change requires health authority approval in order to implement in that market.</description>
+        </value_override>
+        <value_override>
+            <name>implement_then_file__rim</name>
+            <label>Implement then file</label>
+            <description>Indicates that a change can be implemented prior to filing a notification with the health authority.</description>
+        </value_override>
+        <value_override>
+            <name>previously_implemented__rim</name>
+            <label>Previously implemented</label>
+            <description>Indicates that the change has already been implemented in this market.</description>
+        </value_override>
+    </value_overrides>
+</local_disposition__vs>

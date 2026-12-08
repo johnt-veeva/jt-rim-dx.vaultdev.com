@@ -1,0 +1,34 @@
+RECREATE Messagegroup rim_sequence_id_validation_msg__v (
+   label('RIM Sequence ID validation messages'),
+   active(true),
+   Message conflict_sequence_id__v(
+      label(),
+      active(true),
+      default_value('Unable to generate Sequence ID ${sequenceId} for submission ${submissionName}. A submission with the same sequence ID but with a different ${xmlIchDtdXsdVersionLabel} value exists on application ${applicationId}.'),
+      system_managed(true)
+   ),
+   Message empty_sequence_warning__v(
+      label(),
+      active(true),
+      default_value('The ${XmlSubmissionId} field needs to be populated while Continuous Publishing is Enabled.'),
+      system_managed(true)
+   ),
+   Message invalid_xml_ich_dtd_xsd_version_value__v(
+      label(),
+      active(true),
+      default_value('Unable to generate Sequence ID for submission ${submissionName}. Submission does not have ICH 3.2 ${xmlIchDtdXsdVersionLabel}.'),
+      system_managed(true)
+   ),
+   Message save_submission_failure_msg__v(
+      label(),
+      active(true),
+      default_value('Unable to generate Sequence ID for submission [${submissionName}]. ${message}.'),
+      system_managed(true)
+   ),
+   Message sequence_id_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Unable to generate Sequence ID for submission ${submissionName}. Sequence ID limit ${sequenceId} was reached for application ${applicationId}.'),
+      system_managed(true)
+   )
+);

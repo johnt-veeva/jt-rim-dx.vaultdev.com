@@ -1,0 +1,100 @@
+RECREATE Messagegroup global_content_plan_messages__v (
+   label('Global Content Plan Message'),
+   active(true),
+   Message cannot_create_global_submission_join__v(
+      label(),
+      active(true),
+      default_value('You may not create a new relationship for a Global Submission sourced from an Event.'),
+      system_managed(true)
+   ),
+   Message cannot_delete_global_submission__v(
+      label(),
+      active(true),
+      default_value('You may not delete a Global Submission sourced from an Event.'),
+      system_managed(true)
+   ),
+   Message cannot_delete_global_submission_join__v(
+      label(),
+      active(true),
+      default_value('You may not delete relationships for a Global Submission sourced from an Event.'),
+      system_managed(true)
+   ),
+   Message cannot_edit_global_submission_join__v(
+      label(),
+      active(true),
+      default_value('You may not edit relationships for a Global Submission sourced from an Event.'),
+      system_managed(true)
+   ),
+   Message cannot_reparent_global_content_plans__v(
+      label(),
+      active(true),
+      default_value('Cannot re-parent a section into a different ${globalContentPlanFieldLabel} hierarchy.'),
+      system_managed(true)
+   ),
+   Message cannot_save_global_submission__v(
+      label(),
+      active(true),
+      default_value('You may not edit Content Plan fields for a Global Submission sourced from an Event.'),
+      system_managed(true)
+   ),
+   Message copy_relationships__v(
+      label(),
+      active(true),
+      default_value('Copy Relationships'),
+      system_managed(true)
+   ),
+   Message copy_relationships_help_text__v(
+      label(),
+      active(true),
+      default_value('When enabled, the dispatch will copy relationships which are used for content planning from the event to the target submissions. When disabled, the dispatch will copy only the content plan records that match the target submissions'' relationships.'),
+      system_managed(true)
+   ),
+   Message dispatch_documents_only__v(
+      label(),
+      active(true),
+      default_value('Dispatch Documents Only'),
+      system_managed(true)
+   ),
+   Message dispatch_documents_only_help_text__v(
+      label(),
+      active(true),
+      default_value('When enabled, dispatch to a target ${submissionLabel} will only compare & dispatch documents even when the ${contentPlanTemplateLabel} match.'),
+      system_managed(true)
+   ),
+   Message excluded_document_set_states__v(
+      label(),
+      active(true),
+      default_value('Excluded ${documentSetLabel} Lifecycle States'),
+      system_managed(true)
+   ),
+   Message excluded_document_set_states_help_text__v(
+      label(),
+      active(true),
+      default_value('Users cannot select ${pluralDocumentSetLabel} in these states when they run this action. Leave blank to apply no state restriction.'),
+      system_managed(true)
+   ),
+   Message ignore_constraints_help_text__v(
+      label(),
+      active(true),
+      default_value('Content Plan is copied without enforcing content plan template constraints, while preserving records in the Inactive Status'),
+      system_managed(true)
+   ),
+   Message ignore_content_plan_template_constraints__v(
+      label(),
+      active(true),
+      default_value('Ignore Content Plan Template Constraints'),
+      system_managed(true)
+   ),
+   Message validate_matched_docs_locked_help_text__v(
+      label(),
+      active(true),
+      default_value('The system will validate that Matched Documents are Locked to the Global Content Plan.'),
+      system_managed(true)
+   ),
+   Message validate_matched_documents_are_locked__v(
+      label(),
+      active(true),
+      default_value('Validate Matched Documents are Locked'),
+      system_managed(true)
+   )
+);

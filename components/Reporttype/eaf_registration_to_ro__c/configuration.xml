@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:downRelationships>
+        <vrt:downRelationship key="registration_regulatory_objective__rim.registration__rim">
+            <vrt:upRelationships>
+                <vrt:upRelationship key="registration_regulatory_objective__rim.regulatory_objective__rim" />
+            </vrt:upRelationships>
+        </vrt:downRelationship>
+    </vrt:downRelationships>
+</vrt:reportType>

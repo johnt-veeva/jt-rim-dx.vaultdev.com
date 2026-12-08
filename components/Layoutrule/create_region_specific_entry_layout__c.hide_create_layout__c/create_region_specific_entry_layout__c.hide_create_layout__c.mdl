@@ -1,0 +1,15 @@
+RECREATE Layoutrule create_region_specific_entry_layout__c.hide_create_layout__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('Not(IsBlank(created_date__v))'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(true),
+   label('Hide Create Layout'),
+   order(300)
+);

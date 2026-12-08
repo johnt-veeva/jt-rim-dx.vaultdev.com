@@ -1,0 +1,202 @@
+RECREATE Messagegroup dadi_result_file_messages__v (
+   label('DADI Output Report Result File Message'),
+   active(true),
+   Message csv_file_name__v(
+      label(),
+      active(true),
+      default_value('dadi_results'),
+      system_managed(true)
+   ),
+   Message csv_title__v(
+      label(),
+      active(true),
+      default_value('Generate DADI Report Results'),
+      system_managed(true)
+   ),
+   Message date__v(
+      label(),
+      active(true),
+      default_value('Date'),
+      system_managed(true)
+   ),
+   Message default_error__v(
+      label(),
+      active(true),
+      default_value('Report was not created'),
+      system_managed(true)
+   ),
+   Message default_error_plural__v(
+      label(),
+      active(true),
+      default_value('Reports were not created'),
+      system_managed(true)
+   ),
+   Message details__v(
+      label(),
+      active(true),
+      default_value('Details'),
+      system_managed(true)
+   ),
+   Message eaf_csv_file_name__v(
+      label(),
+      active(true),
+      default_value('eaf_results'),
+      system_managed(true)
+   ),
+   Message eaf_csv_title__v(
+      label(),
+      active(true),
+      default_value('Generate eAF Report Results'),
+      system_managed(true)
+   ),
+   Message eaf_human_variation_error_message__v(
+      label(),
+      active(true),
+      default_value('eAF Output report was not able to generate Human Variation report for Regulatory Objective: ${regulatory_objective_id}, ${error_message}'),
+      system_managed(true)
+   ),
+   Message eaf_product_report_error_message__v(
+      label(),
+      active(true),
+      default_value('eAF Output report was not able to generate for report type retrieved from admin setting ${admin_setting} for Medicinal Product: ${medicinal_product_id}, ${error_message}'),
+      system_managed(true)
+   ),
+   Message error__v(
+      label(),
+      active(true),
+      default_value('Error'),
+      system_managed(true)
+   ),
+   Message errors__v(
+      label(),
+      active(true),
+      default_value('Errors'),
+      system_managed(true)
+   ),
+   Message human_variation_error_message__v(
+      label(),
+      active(true),
+      default_value('DADI Output report was not able to generate Human Variation report for Regulatory Objective: ${regulatory_objective_id}, ${error_message}'),
+      system_managed(true)
+   ),
+   Message job_id__v(
+      label(),
+      active(true),
+      default_value('Job ID'),
+      system_managed(true)
+   ),
+   Message label_dadi_human_variation_report__v(
+      label(),
+      active(true),
+      default_value('DADI Human Variation Report'),
+      system_managed(true)
+   ),
+   Message label_dadi_product_report_administered__v(
+      label(),
+      active(true),
+      default_value('DADI Product Report - Administered Product'),
+      system_managed(true)
+   ),
+   Message label_dadi_product_report_indication__v(
+      label(),
+      active(true),
+      default_value('DADI Product Report - Indication'),
+      system_managed(true)
+   ),
+   Message label_dadi_product_report_manufacturers__v(
+      label(),
+      active(true),
+      default_value('DADI Product Report - Manufacturers'),
+      system_managed(true)
+   ),
+   Message label_dadi_product_report_packaging__v(
+      label(),
+      active(true),
+      default_value('DADI Product Report - Packaging'),
+      system_managed(true)
+   ),
+   Message label_dadi_product_report_prod_variant__v(
+      label(),
+      active(true),
+      default_value('DADI Product Report - Product Variant'),
+      system_managed(true)
+   ),
+   Message label_dadi_product_report_product__v(
+      label(),
+      active(true),
+      default_value('DADI Product Report - Product'),
+      system_managed(true)
+   ),
+   Message label_eaf_human_variation_report__v(
+      label(),
+      active(true),
+      default_value('eAF Human Variation Report'),
+      system_managed(true)
+   ),
+   Message label_eaf_product_report_administered__v(
+      label(),
+      active(true),
+      default_value('eAF Product Report - Administered Product'),
+      system_managed(true)
+   ),
+   Message label_eaf_product_report_indication__v(
+      label(),
+      active(true),
+      default_value('eAF Product Report - Indication'),
+      system_managed(true)
+   ),
+   Message label_eaf_product_report_manufacturers__v(
+      label(),
+      active(true),
+      default_value('eAF Product Report - Manufacturers'),
+      system_managed(true)
+   ),
+   Message label_eaf_product_report_packaging__v(
+      label(),
+      active(true),
+      default_value('eAF Product Report - Packaging'),
+      system_managed(true)
+   ),
+   Message label_eaf_product_report_prod_variant__v(
+      label(),
+      active(true),
+      default_value('eAF Product Report - Product Variant'),
+      system_managed(true)
+   ),
+   Message label_eaf_product_report_product__v(
+      label(),
+      active(true),
+      default_value('eAF Product Report - Product'),
+      system_managed(true)
+   ),
+   Message product_report_error_message__v(
+      label(),
+      active(true),
+      default_value('DADI Output report was not able to generate for report type retrieved from admin setting ${admin_setting} for Medicinal Product: ${medicinal_product_id}, ${error_message}'),
+      system_managed(true)
+   ),
+   Message report__v(
+      label(),
+      active(true),
+      default_value('Report'),
+      system_managed(true)
+   ),
+   Message requested_by__v(
+      label(),
+      active(true),
+      default_value('Requested By'),
+      system_managed(true)
+   ),
+   Message status__v(
+      label(),
+      active(true),
+      default_value('Status'),
+      system_managed(true)
+   ),
+   Message success__v(
+      label(),
+      active(true),
+      default_value('Success'),
+      system_managed(true)
+   )
+);

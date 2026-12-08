@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate registration_history_request_failure__v (
+   label('Registration History Request Failed'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Registration history request for ${startDate} through ${endDate} failed.'),
+   notification('<p>An error occurred while trying to prepare registration history extract. Please see notification email for details.</p>'),
+   email_body('<p>An error occurred while trying to prepare registration history extract. Please see the detailed error messages below:</p><p>${regHistoryErrorMessage}</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

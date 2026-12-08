@@ -1,0 +1,21 @@
+<default_status__vs>
+    <value_overrides>
+        <value_override>
+            <name>active__v</name>
+            <label>Active</label>
+            <description>Indicates that the commitment record is active.</description>
+            <synonyms>
+                <synonym>live</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>inactive__v</name>
+            <label>Inactive</label>
+            <description>Indicates that the commitment record is not active.</description>
+            <synonyms>
+                <synonym>obsolete</synonym>
+                <synonym>not active</synonym>
+            </synonyms>
+        </value_override>
+    </value_overrides>
+</default_status__vs>

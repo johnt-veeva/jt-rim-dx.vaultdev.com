@@ -1,0 +1,8 @@
+RECREATE Objectvalidation manufacturer__v.manufacturer_invalid_special_record__c (
+   label(' Manufacturer - Invalid Special Record'),
+   active(true),
+   expression('special_record_classification__v != Picklist.special_record_classification__v.compendial__v && special_record_classification__v != Picklist.special_record_classification__v.noncompendial__v'),
+   description(),
+   error_message('Compendial and Non-Compendial are not valid for Manufacturer.'),
+   error_location('special_record_classification__v')
+);

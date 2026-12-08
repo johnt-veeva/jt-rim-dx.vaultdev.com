@@ -1,0 +1,8 @@
+RECREATE Rimdoctypeconfig regulatory__c.correspondence__c (
+   label('Correspondence'),
+   active(true),
+   document_type('Doctype.regulatory__c.correspondence__c'),
+   enable_commitment_extraction(true),
+   enable_haq_panel(true),
+   response_document_type()
+);

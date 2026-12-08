@@ -1,0 +1,13 @@
+RECREATE Docfielddependency integratedsummar_therapeuticindic__c (
+   doctype('Doctype.clinical__c.summaries__c.integrated_summary_of_efficacy_ise__c'),
+   docfield(),
+   docfield_multi_value(),
+   docfield_value(),
+   deprule_docfield('Docfield.therapeutic_indication__v'),
+   deprule_docfield_action('isRequired'),
+   deprule_docfield_multi_values(),
+   deprule_docfield_values(),
+   lifecycle(),
+   state(),
+   role()
+);

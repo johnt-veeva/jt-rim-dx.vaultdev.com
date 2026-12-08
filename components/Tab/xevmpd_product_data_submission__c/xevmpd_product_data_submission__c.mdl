@@ -1,0 +1,15 @@
+RECREATE Tab xevmpd_product_data_submission__c (
+   active(true),
+   all_view_label('All XEVMPD Product Data Submission'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('XEVMPD Product Data Submission'),
+   modal_create_record(false),
+   my_view_label('My XEVMPD Product Data Submission'),
+   object('product_data_submission__v'),
+   order(4900),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent XEVMPD Product Data Submission')
+);

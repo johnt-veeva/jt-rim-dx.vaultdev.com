@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="full_indication_text_idmp__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="full_indication_text_idmp__v.full_indication_text__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="full_indication_text_idmp__v___therapeutic_indication__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="indication_grouping__v___full_indication_text__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="indication_grouping__v___full_indication_text__v.disease_symptom_procedure__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="indication_grouping__v___full_indication_text__v.comorbidity__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="indication_grouping__v___full_indication_text__v.intended_effect1__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="full_indication_text_idmp__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

@@ -1,0 +1,22 @@
+RECREATE Messagegroup sa_viewer_document_messages__v (
+   label('Submissions Archive Viewer Document Messages'),
+   active(true),
+   Message 200000004984__v(
+      label(),
+      active(true),
+      default_value('Confidential'),
+      system_managed(true)
+   ),
+   Message 200000004985__v(
+      label(),
+      active(true),
+      default_value('Public'),
+      system_managed(true)
+   ),
+   Message 200000004986__v(
+      label(),
+      active(true),
+      default_value('Restricted'),
+      system_managed(true)
+   )
+);

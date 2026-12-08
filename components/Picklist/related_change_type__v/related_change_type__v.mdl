@@ -1,0 +1,466 @@
+RECREATE Picklist related_change_type__v (
+   label('Related Change Type'),
+   active(true),
+   Picklistentry add_product_details__v(
+      value('Add Product Details'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry update_product_details__v(
+      value('Update Product Details'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry replacing_product_details__v(
+      value('Replacing (Add) Product Details'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry replaced_by_product_details__v(
+      value('Replaced By (Withdraw) Product Details'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry withdraw_product_details__v(
+      value('Withdraw Product Details'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry add_pv_details__v(
+      value('Add Product Variant Details'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry update_pv_details__v(
+      value('Update Product Variant Details'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry replacing_pv_details__v(
+      value('Replacing (Add) Product Variant Details'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry replaced_by_pv_details__v(
+      value('Replaced By (Withdraw) Product Variant Details'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry withdraw_pv_details__v(
+      value('Withdraw Product Variant Details'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry add_dp_manuf_details__v(
+      value('Add Drug Product Manufacturer Details'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry update_dp_manuf_details__v(
+      value('Update Drug Product Manufacturer Details'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry replacing_dp_manuf_details__v(
+      value('Replacing (Add) Drug Product Manufacturer Details'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry replaced_dp_manuf_details__v(
+      value('Replaced By (Withdraw) Drug Product Manufacturer Details'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry withdraw_dp_manuf_details__v(
+      value('Withdraw Drug Product Manufacturer Details'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry add_device_manuf_details__v(
+      value('Add Device Product Manufacturer Details'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry update_device_manuf_details__v(
+      value('Update Device Product Manufacturer Details'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry replacing_device_manuf_details__v(
+      value('Replacing (Add) Device Product Manufacturer Details'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry replaced_device_manuf_details__v(
+      value('Replaced By (Withdraw) Device Product Manufacturer Details'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry withdraw_device_manuf_details__v(
+      value('Withdraw Device Product Manufacturer Details'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry add_packaging_details__v(
+      value('Add Packaging Details'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry replacing_packaging_details__v(
+      value('Replacing (Add) Packaging Details'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry replaced_by_packaging_details__v(
+      value('Replaced By (Withdraw) Packaging Details'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry withdraw_packaging_details__v(
+      value('Withdraw Packaging Details'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry add_drugpack_manuf_details__v(
+      value('Add Drug Packaging Site Details'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry replacing_drugpack_manuf_details__v(
+      value('Replacing (Add) Drug Packaging Site Details'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry replaced_drugpack_manuf_details__v(
+      value('Replaced By (Withdraw) Drug Packaging Site Details'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry withdraw_drugpack_manuf_details__v(
+      value('Withdraw Drug Packaging Site Details'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry add_devpack_manuf_details__v(
+      value('Add Device Packaging Site Details'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry replacing_devpack_manuf_details__v(
+      value('Replacing (Add) Device Packaging Site Details'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry replaced_devpack_manuf_details__v(
+      value('Replaced By (Withdraw) Device Packaging Site Details'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry withdraw_devpack_manuf_details__v(
+      value('Withdraw Device Packaging Site Details'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry add_active_substance_details__v(
+      value('Add Active Substance Details'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry replacing_active_substance_details__v(
+      value('Replacing (Add) Active Substance Details'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry update_as_details__v(
+      value('Update Active Substance Details'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry replaced_by_active_substance_details__v(
+      value('Replaced By (Withdraw) Active Substance Details'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry withdraw_active_substance_details__v(
+      value('Withdraw Active Substance Details'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry add_as_manuf_details__v(
+      value('Add Active Substance Manufacturer Details'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry update_as_manuf_details__v(
+      value('Update Active Substance Manufacturer Details'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry replacing_as_manuf_details__v(
+      value('Replacing (Add) Active Substance Manufacturer Details'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry replaced_as_manuf_details__v(
+      value('Replaced By (Withdraw) Active Substance Manufacturer Details'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry withdraw_as_manuf_details__v(
+      value('Withdraw Active Substance Manufacturer Details'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry add_inactive_ingredient_details__v(
+      value('Add Inactive Ingredient Details'),
+      order(42),
+      active(true)
+   ),
+   Picklistentry update_ii_details__v(
+      value('Update Inactive Ingredient Details'),
+      order(43),
+      active(true)
+   ),
+   Picklistentry replacing_inactive_ingredient_details__v(
+      value('Replacing (Add) Inactive Ingredient Details'),
+      order(44),
+      active(true)
+   ),
+   Picklistentry replaced_by_inactive_ingredient_details__v(
+      value('Replaced By (Withdraw) Inactive Ingredient Details'),
+      order(45),
+      active(true)
+   ),
+   Picklistentry withdraw_inactive_ingredient_details__v(
+      value('Withdraw Inactive Ingredient Details'),
+      order(46),
+      active(true)
+   ),
+   Picklistentry add_ii_manuf_details__v(
+      value('Add Inactive Ingredient Manufacturer Details'),
+      order(47),
+      active(true)
+   ),
+   Picklistentry update_ii_manuf_details__v(
+      value('Update Inactive Ingredient Manufacturer Details'),
+      order(48),
+      active(true)
+   ),
+   Picklistentry replacing_ii_manuf_details__v(
+      value('Replacing (Add) Inactive Ingredient Manufacturer Details'),
+      order(49),
+      active(true)
+   ),
+   Picklistentry replaced_ii_manuf_details__v(
+      value('Replaced By (Withdraw) Inactive Ingredient Manufacturer Details'),
+      order(50),
+      active(true)
+   ),
+   Picklistentry withdraw_ii_manuf_details__v(
+      value('Withdraw Inactive Ingredient Manufacturer Details'),
+      order(51),
+      active(true)
+   ),
+   Picklistentry add_indication_details__v(
+      value('Add Indication Details'),
+      order(52),
+      active(true)
+   ),
+   Picklistentry update_indication_details__v(
+      value('Update Indication Details'),
+      order(53),
+      active(true)
+   ),
+   Picklistentry replacing_indication_details__v(
+      value('Replacing (Add) Indication Details'),
+      order(54),
+      active(true)
+   ),
+   Picklistentry replaced_by_indication_details__v(
+      value('Replaced By (Withdraw) Indication Details'),
+      order(55),
+      active(true)
+   ),
+   Picklistentry withdraw_indication_details__v(
+      value('Withdraw Indication Details'),
+      order(56),
+      active(true)
+   ),
+   Picklistentry add_shelf_life_details__v(
+      value('Add Shelf Life Details'),
+      order(57),
+      active(true)
+   ),
+   Picklistentry replacing_shelf_life_details__v(
+      value('Replacing (Add) Shelf Life Details'),
+      order(58),
+      active(true)
+   ),
+   Picklistentry replaced_by_shelf_life_details__v(
+      value('Replaced By (Withdraw) Shelf Life Details'),
+      order(59),
+      active(true)
+   ),
+   Picklistentry withdraw_shelf_life_details__v(
+      value('Withdraw Shelf Life Details'),
+      order(60),
+      active(true)
+   ),
+   Picklistentry add_clinical_study_details__v(
+      value('Add Clinical Study Details'),
+      order(61),
+      active(true)
+   ),
+   Picklistentry update_clinical_study_details__v(
+      value('Update Clinical Study Details'),
+      order(62),
+      active(true)
+   ),
+   Picklistentry replacing_clinical_study_details__v(
+      value('Replacing (Add) Clinical Study Details'),
+      order(63),
+      active(true)
+   ),
+   Picklistentry replaced_by_clinical_study_details__v(
+      value('Replaced By (Withdraw) Clinical Study Details'),
+      order(64),
+      active(true)
+   ),
+   Picklistentry withdraw_clinical_study_details__v(
+      value('Withdraw Clinical Study Details'),
+      order(65),
+      active(true)
+   ),
+   Picklistentry add_nonclinical_study_details__v(
+      value('Add Nonclinical Study Details'),
+      order(66),
+      active(true)
+   ),
+   Picklistentry update_nonclin_study_details__v(
+      value('Update Nonclinical Study Details'),
+      order(67),
+      active(true)
+   ),
+   Picklistentry replacing_nonclinical_study_details__v(
+      value('Replacing (Add) Nonclinical Study Details'),
+      order(68),
+      active(true)
+   ),
+   Picklistentry replaced_by_nonclinical_study_details__v(
+      value('Replaced By (Withdraw) Nonclinical Study Details'),
+      order(69),
+      active(true)
+   ),
+   Picklistentry withdraw_nonclinical_study_details__v(
+      value('Withdraw Nonclinical Study Details'),
+      order(70),
+      active(true)
+   ),
+   Picklistentry add_authorization_details__v(
+      value('Add Authorization Details'),
+      order(71),
+      active(true)
+   ),
+   Picklistentry replacing_authorization_details__v(
+      value('Replacing (Add) Authorization Details'),
+      order(72),
+      active(true)
+   ),
+   Picklistentry replaced_by_authorization_details__v(
+      value('Replaced By (Withdraw) Authorization Details'),
+      order(73),
+      active(true)
+   ),
+   Picklistentry withdraw_authorization_details__v(
+      value('Withdraw Authorization Details'),
+      order(74),
+      active(true)
+   ),
+   Picklistentry add_regulatory_text_details__v(
+      value('Add Regulatory Text Details'),
+      order(75),
+      active(true)
+   ),
+   Picklistentry replacing_regulatory_text_details__v(
+      value('Replacing (Add) Regulatory Text Details'),
+      order(76),
+      active(true)
+   ),
+   Picklistentry replaced_by_regulatory_text_details__v(
+      value('Replaced By (Withdraw) Regulatory Text Details'),
+      order(77),
+      active(true)
+   ),
+   Picklistentry withdraw_regulatory_text_details__v(
+      value('Withdraw Regulatory Text Details'),
+      order(78),
+      active(true)
+   ),
+   Picklistentry add_udi_details__v(
+      value('Add UDI Details'),
+      order(79),
+      active(true)
+   ),
+   Picklistentry replacing_udi_details__v(
+      value('Replacing (Add) UDI Details'),
+      order(80),
+      active(true)
+   ),
+   Picklistentry replaced_by_udi_details__v(
+      value('Replaced By (Withdraw) UDI Details'),
+      order(81),
+      active(true)
+   ),
+   Picklistentry withdraw_udi_details__v(
+      value('Withdraw UDI Details'),
+      order(82),
+      active(true)
+   ),
+   Picklistentry add_site_details__v(
+      value('Add Site Details'),
+      order(83),
+      active(true)
+   ),
+   Picklistentry replacing_site_details__v(
+      value('Replacing (Add) Site Details'),
+      order(84),
+      active(true)
+   ),
+   Picklistentry replaced_by_site_details__v(
+      value('Replaced By (Withdraw) Site Details'),
+      order(85),
+      active(true)
+   ),
+   Picklistentry withdraw_site_details__v(
+      value('Withdraw Site Details'),
+      order(86),
+      active(true)
+   ),
+   Picklistentry add_details__v(
+      value('Add Details'),
+      order(87),
+      active(true)
+   ),
+   Picklistentry update_details__v(
+      value('Update Details'),
+      order(88),
+      active(true)
+   ),
+   Picklistentry replacing_details__v(
+      value('Replacing (Add) Details'),
+      order(89),
+      active(true)
+   ),
+   Picklistentry replaced_by_details__v(
+      value('Replaced By (Withdraw) Details'),
+      order(90),
+      active(true)
+   ),
+   Picklistentry withdraw_details__v(
+      value('Withdraw Details'),
+      order(91),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

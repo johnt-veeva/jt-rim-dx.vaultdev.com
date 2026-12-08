@@ -1,0 +1,33 @@
+RECREATE Rimeventchangetype drug_manufacturer_change__v (
+   label('Drug Product Manufacturer Change'),
+   active(true),
+   primary_event_change_detail('Rimeventchangedetail.drug_product_details__v'),
+   related_change_type_add('Picklistentry.add_dp_manuf_details__v'),
+   related_change_type_picklist('Picklist.related_change_type__v'),
+   related_change_type_replaced_by('Picklistentry.replaced_dp_manuf_details__v'),
+   related_change_type_replacing('Picklistentry.replacing_dp_manuf_details__v'),
+   related_change_type_update('Picklistentry.update_dp_manuf_details__v'),
+   related_change_type_withdraw('Picklistentry.withdraw_dp_manuf_details__v'),
+   type_description('Can be used to add details to an event for a change related to drug product manufacturer.'),
+   Rimeventchangetypedetail copack_integral_device_product_details__v(
+      label('Co-Pack/Integral Device Product Details'),
+      active(true),
+      detail_is_required(false),
+      detail_order(2),
+      type_detail('Rimeventchangedetail.copack_integral_device_product_details__v')
+   ),
+   Rimeventchangetypedetail drug_product_details__v(
+      label('Drug Product Details'),
+      active(true),
+      detail_is_required(true),
+      detail_order(1),
+      type_detail('Rimeventchangedetail.drug_product_details__v')
+   ),
+   Rimeventchangetypedetail product_changes__c(
+      label('Product Changes'),
+      active(true),
+      detail_is_required(false),
+      detail_order(3),
+      type_detail('Rimeventchangedetail.product_changes__v')
+   )
+);

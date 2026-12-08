@@ -1,0 +1,101 @@
+RECREATE Picklist constraint_scope__v (
+   label('Constraint Scope'),
+   active(true),
+   Picklistentry content_plan_template__v(
+      value('Content Plan Template'),
+      order(0),
+      active(false)
+   ),
+   Picklistentry product_type_jurisdiction__v(
+      value('Product Type Jurisdiction'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry risk_class__v(
+      value('Risk Class'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry investigational__c(
+      value('Investigational (Old)'),
+      order(3),
+      active(false)
+   ),
+   Picklistentry investigational__v(
+      value('Investigational'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry marketing__c(
+      value('Marketing (Old)'),
+      order(5),
+      active(false)
+   ),
+   Picklistentry marketing__v(
+      value('Marketing'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry site_registration__c(
+      value('Site Registration (Old)'),
+      order(7),
+      active(false)
+   ),
+   Picklistentry manufacturing_site__v(
+      value('Manufacturing Site'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry substance__c(
+      value('Substance (Old)'),
+      order(9),
+      active(false)
+   ),
+   Picklistentry procedure_type_country__v(
+      value('Procedure Type Country'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry substance__v(
+      value('Substance'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry dossier_format__c(
+      value('Dossier Format (Old)'),
+      order(12),
+      active(false)
+   ),
+   Picklistentry dossier_format__v(
+      value('Dossier Format'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry certification_body__v(
+      value('Certification Body'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry product_type__v(
+      value('Product Type'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry product_subtype__v(
+      value('Product Subtype'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry category_event__v(
+      value('Category Event'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry character_code__v(
+      value('Character Code'),
+      order(18),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,34 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.upd_withdrawal_period__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="product_data_submission__v" />
+            <vault:field reference="upd_route_of_administration__v" />
+            <vault:field reference="withdrawal_period__v" />
+            <vault:field reference="period_value__v" />
+            <vault:field reference="period_value_text__v" />
+            <vault:field reference="period_unit_of_measure__v" />
+            <vault:field reference="period_unit_of_measure_term__v" />
+            <vault:field reference="period_unit_of_measure_term_text__v" />
+            <vault:field reference="period_unit_of_measure_code__v" />
+            <vault:field reference="period_unit_of_measure_code_text__v" />
+            <vault:field reference="tissue__v" />
+            <vault:field reference="tissue_term__v" />
+            <vault:field reference="tissue_term_text__v" />
+            <vault:field reference="tissue_code__v" />
+            <vault:field reference="tissue_code_text__v" />
+            <vault:field reference="note__v" />
+            <vault:field reference="note_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="applicable_product_type__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

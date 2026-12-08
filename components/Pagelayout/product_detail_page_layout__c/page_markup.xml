@@ -1,0 +1,70 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.product__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="abbreviation__v" />
+            <vault:field reference="product_category__v" />
+            <vault:field reference="therapeutic_area__v" />
+            <vault:field reference="internal_name__v" />
+            <vault:field reference="scientific_name__v" />
+            <vault:field reference="generic_name__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Products" name="drug_products__c">
+        <vault:relatedObject relationship="product_pharmaceutical_products__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="drug_product__rimr.name__v" width="200px" />
+            <vault:field reference="drug_product__rimr.object_type__v" width="200px" />
+            <vault:field reference="drug_product__rimr.manufactured_dosage_form__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Applications" name="applications__c">
+        <vault:relatedObject relationship="product_applications__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="application__rimr.name__v" width="190px" />
+            <vault:field reference="application__rimr.region__v" width="190px" />
+            <vault:field reference="application__rimr.application_procedure__rim" width="190px" />
+            <vault:field reference="application__rimr.application_type__rim" width="190px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Clinical Studies" name="clinical_studies__c">
+        <vault:relatedObject relationship="product_clinical_studies__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="clinical_study__rimr.name__v" width="200px" />
+            <vault:field reference="clinical_study__rimr.study_type__rim" width="200px" />
+            <vault:field reference="clinical_study__rimr.study_subtype__rim" width="200px" />
+            <vault:field reference="clinical_study__rimr.clinical_study_description__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Nonclinical Studies" name="nonclinical_studies__c">
+        <vault:relatedObject relationship="product_nonclinical_studies__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="nonclinical_study__rimr.name__v" width="200px" />
+            <vault:field reference="nonclinical_study__rimr.study_type__rim" width="200px" />
+            <vault:field reference="nonclinical_study__rimr.study_subtype__rim" width="200px" />
+            <vault:field reference="nonclinical_study__rimr.nonclinical_study_description__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Active Substances" name="active_substances__c">
+        <vault:relatedObject relationship="product_active_substances__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="drug_substance__rimr.name__v" width="190px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Complex Reports" name="complex_reports__c">
+        <vault:relatedObject relationship="report_level_plan_product_families__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'report__v'" applyOnCreate="true" />
+            <vault:field reference="report_level_content_plan__vr.name__v" width="196px" />
+            <vault:field reference="report_level_content_plan__vr.content_plan__v" width="196px" />
+            <vault:field reference="report_level_content_plan__vr.content_plan_template__v" width="196px" />
+            <vault:field reference="report_level_content_plan__vr.published_content_owner__v" width="196px" />
+            <vault:field reference="report_level_content_plan__vr.product__v" width="196px" />
+            <vault:field reference="report_level_content_plan__vr.last_published_date__v" width="196px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,15 @@
+RECREATE Tab change_items__c (
+   active(true),
+   all_view_label('All Change Items'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Change Items'),
+   modal_create_record(false),
+   my_view_label('My Change Items'),
+   object('change_item__v'),
+   order(6950),
+   parent(),
+   prevent_create(true),
+   recent_view_label('Recent Change Items')
+);

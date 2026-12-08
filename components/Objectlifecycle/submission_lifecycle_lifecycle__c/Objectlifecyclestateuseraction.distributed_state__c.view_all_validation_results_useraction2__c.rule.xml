@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="in" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.submission__v.dossier_status__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>publishing_active__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>publishing_inactive__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_CUSTOM_ACTION_ACTION" customAction="Link.submission_publishing_validation_results__c" />
+    </actions>
+</rule>

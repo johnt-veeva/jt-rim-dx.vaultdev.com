@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.view_active_dossier__v (
+   label('View Active Dossier'),
+   description('Action to redirect to Active Dossier viewer'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.EventViewActiveDossier'),
+   active(true),
+   available_all_states(true)
+);

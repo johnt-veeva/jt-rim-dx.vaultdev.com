@@ -1,0 +1,42 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.packaging_product_detail__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="packaging__rim" />
+            <vault:field reference="product_detail__rim" />
+            <vault:field reference="parent_container__rim" />
+            <vault:field reference="physical_characteristics__rim" />
+            <vault:field reference="concentration_type__v" />
+            <vault:field reference="quantity__rim" />
+            <vault:field reference="quantity_unit__v" />
+            <vault:field reference="unit_of_presentation__v" />
+            <vault:field reference="copackaged_or_integral_device__v" />
+            <vault:field reference="type_of_combination__v" />
+            <vault:field reference="device_type__v" />
+            <vault:field reference="device_classification__v" />
+            <vault:field reference="device_identifier__v" />
+            <vault:field reference="packaging_type__v" />
+            <vault:field reference="product_variant_type__v" />
+            <vault:field reference="primary_copackaged_product__v" />
+            <vault:spacer />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Product Variant Descriptions" name="product_variant_descriptions__c">
+        <vault:relatedObject relationship="product_variant_descriptions__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="description__v" width="200px" />
+            <vault:field reference="language__v" width="200px" />
+            <vault:field reference="packaging__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

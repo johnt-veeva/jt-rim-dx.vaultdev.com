@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_enable_svf_job_complete__v (
+   label('Submissions Archive Filter Update Complete'),
+   active(true),
+   description('Submissions Archive Filter Updates are complete and metadata mapping is removed from the Submission Metadata object.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Submissions Archive Filter Updates are complete'),
+   notification('<p>Submissions Archive Filter Updates are complete and available for use within the Viewer advanced submission search. </p>'),
+   email_body('<p>Submissions Archive Filter Updates are complete and available for use within the Viewer advanced submission search. </p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

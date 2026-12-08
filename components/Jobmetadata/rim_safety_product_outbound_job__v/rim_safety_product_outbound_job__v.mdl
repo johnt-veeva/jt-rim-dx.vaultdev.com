@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_safety_product_outbound_job__v (
+   label('Safety/RIM Product Outbound job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Adds messages to the Safety/RIM Product Outbound Queue'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimsafety.jobs.ProductOutboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

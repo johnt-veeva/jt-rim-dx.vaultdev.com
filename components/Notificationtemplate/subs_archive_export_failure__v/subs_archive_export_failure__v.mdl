@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate subs_archive_export_failure__v (
+   label('Subs Archive Single Export Failed'),
+   active(true),
+   description('Provides a Failure Reason when Submissions Archive Export does not complete'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Submissions Archive Export Failed - ${Custom.appName} - ${Custom.sequenceId} - ${Custom.subName}'),
+   notification('<p>Submissions Archive Export Failed: Submission: <a href="${Custom.subURL}">${Custom.sequenceId} - ${Custom.subName}</a> of Application: <a href="${Custom.appURL}">${Custom.appName}</a>.</p>
+                 <p><b>Failure Reason: </b>${Custom.reason}</p>'),
+   email_body('<p>The Submissions Archive export request for Submission: <a href="${Custom.subURL}">${Custom.sequenceId} - ${Custom.subName}</a> of Application: <a href="${Custom.appURL}">${Custom.appName}</a> could not be completed.</p>
+               <p><b>Failure Reason: </b></p>
+               <p>${Custom.reason}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

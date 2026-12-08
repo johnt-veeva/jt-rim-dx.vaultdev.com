@@ -1,0 +1,49 @@
+RECREATE Searchcollection events_activities_registrations_and_re__c (
+   label('Events, Activities, Registrations and Reg Objectives'),
+   active(true),
+   description('Searches Events, Activities, Registrations and Regulatory Objectives'),
+   Searchcollectionsection osy000000000607__c(
+      label(),
+      active(true),
+      document_type(),
+      include_on_tab(true),
+      object('Object.event__rim'),
+      object_relationships(),
+      object_type(),
+      tab_assignments(),
+      vql_criteria()
+   ),
+   Searchcollectionsection osy000000000629__c(
+      label(),
+      active(true),
+      document_type(),
+      include_on_tab(false),
+      object('Object.activity__rim'),
+      object_relationships(),
+      object_type(),
+      tab_assignments(),
+      vql_criteria()
+   ),
+   Searchcollectionsection osy000000000647__c(
+      label(),
+      active(true),
+      document_type(),
+      include_on_tab(false),
+      object('Object.registration__rim'),
+      object_relationships(),
+      object_type(),
+      tab_assignments(),
+      vql_criteria()
+   ),
+   Searchcollectionsection osy000000000r02__c(
+      label(),
+      active(true),
+      document_type(),
+      include_on_tab(false),
+      object('Object.regulatory_objective__rim'),
+      object_relationships(),
+      object_type(),
+      tab_assignments(),
+      vql_criteria()
+   )
+);

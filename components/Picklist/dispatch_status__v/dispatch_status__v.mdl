@@ -1,0 +1,61 @@
+RECREATE Picklist dispatch_status__v (
+   label('Dispatch Status'),
+   active(true),
+   Picklistentry comparison_in_progress__v(
+      value('Comparison in Progress'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry complete__v(
+      value('Complete'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry complete_no_changes__v(
+      value('Complete - No Changes'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry complete_with_errors__v(
+      value('Complete – With Errors'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry error__v(
+      value('Error'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry in_queue__v(
+      value('In Queue'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry updates_in_progress__v(
+      value('Updates in Progress'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry ready_for_review__v(
+      value('Ready for Review'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry rejected__v(
+      value('Rejected'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry superseded__v(
+      value('Superseded'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry not_applicable__v(
+      value('Not Applicable'),
+      order(10),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

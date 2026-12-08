@@ -1,0 +1,19 @@
+RECREATE Queue qual_rim_enhanced_cc_inbound_queue__v (
+   label('Quality to RIM Regulatory Enhanced CC Inbound queue'),
+   active(true),
+   description('Processes messages from Quality Enhanced Change Control Outbound Queue'),
+   message_delivery_event_handler(),
+   message_delivery_event_handler_user(),
+   message_processor('Messageprocessor.com.veeva.vault.app.regulatory.connectors.rimqms.processors.RimQualityEnhancedChangeControlMessageProcessor'),
+   message_processor_user('User.vault_app_owner'),
+   rollback_on_error(true),
+   sequential(false),
+   type('inbound'),
+   Queueconnection qms_to_rim_connection__v(
+      label('QMS to RIM Connection'),
+      active(true),
+      connection_name('qms_rim_connection__v'),
+      connection_type('vault_to_vault__sys'),
+      deliver_to_queue()
+   )
+);

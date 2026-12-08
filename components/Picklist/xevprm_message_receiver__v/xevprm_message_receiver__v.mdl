@@ -1,0 +1,16 @@
+RECREATE Picklist xevprm_message_receiver__v (
+   label('XEVPRM Message Receiver'),
+   active(true),
+   Picklistentry evtest__v(
+      value('EVTEST'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry evhuman__v(
+      value('EVHUMAN'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

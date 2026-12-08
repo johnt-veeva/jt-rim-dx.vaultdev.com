@@ -1,0 +1,14 @@
+RECREATE Securityprofile submission_manager__c (
+   label('Submission Manager'),
+   active(true),
+   description('Users with this profile can create and edit application-, regulatory objective-, and submission-related object records. They can create all documents based on group assignment (e.g. Submission Managers). Applicable to: Submissions, Archive.'),
+   permission_sets('document_user_admin__c',
+      'ha_interaction_contributor__c',
+      'report_and_dashboard_contributors__c',
+      'report_level_content_planning__c',
+      'study_data__c',
+      'submissions_archive_contributor__c',
+      'submissions_foundational_data_manager__c',
+      'submission_content_planing_contributor__c',
+      'submission_planning_tracking_contrib__c')
+);

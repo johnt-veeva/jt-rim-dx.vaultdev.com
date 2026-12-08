@@ -1,0 +1,9 @@
+RECREATE Objectvalidation application_inactive_ingredient__v.strength_and_name_validation__c (
+   label('Strength and Name Validation'),
+   active(true),
+   expression('If(object_type__vr.api_name__v = ''inactive_ingredient_strength_name_det__v'' && IsBlank(inactive_ingredient_name__v) && IsBlank(inactive_ingredient_strength__v), false, true)'),
+   description(),
+   error_message('Inactive Ingredient Name and/or Inactive Ingredient Strength must be populated.'),
+   error_location('inactive_ingredient_name__v',
+      'inactive_ingredient_strength__v')
+);

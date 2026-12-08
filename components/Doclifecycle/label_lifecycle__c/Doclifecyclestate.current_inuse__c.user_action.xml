@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="historical__c" label="Change state to Historical" publicKey="change_state_to_historical__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="in">
+            <expression operator="field" type="string">
+                <value>Document.classification__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>labeling__c.prescribing_information__c.patient_information_leaflet_pil__c</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>labeling__c.prescribing_information__c.summary_of_product_characteristics_smpc__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="Documentaction.com.veeva.vault.app.regulatory.registrations.idmp.attachmentonlysubmission.action.AttachmentOnlySubmissionAction" name="Documentaction.com.veeva.vault.app.regulatory.registrations.idmp.attachmentonlysubmission.action.AttachmentOnlySubmissionAction" configuredLabel="Submit Attachment Only XEVPRM">
+                <publicKey>sdkDocLifecycleUA1rdh93s9l2ipy__c</publicKey>
+            </action>
+        </actions>
+    </rule>
+</rules>

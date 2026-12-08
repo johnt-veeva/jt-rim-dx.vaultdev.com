@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.edl_item__v.xml_leaf_id__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.updateReferencedDocumentState">
+            <relationshipField>Object.edl_item__v.published_document__v</relationshipField>
+            <stateType>base:general:steady</stateType>
+            <skipDocument>true</skipDocument>
+        </action>
+    </actions>
+</rule>

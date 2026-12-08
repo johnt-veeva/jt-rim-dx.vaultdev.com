@@ -1,0 +1,112 @@
+RECREATE Messagegroup rimobjectconfiguration_messages__v (
+   label('RIM Object Configuration UI Messages'),
+   active(true),
+   Message rfc_create_dislay_order__v(
+      label(),
+      active(true),
+      default_value('Create Display Order'),
+      system_managed(false)
+   ),
+   Message rfc_editable_application_detail__v(
+      label(),
+      active(true),
+      default_value('Editable Application Detail'),
+      system_managed(false)
+   ),
+   Message rfc_editable_registered_detail__v(
+      label(),
+      active(true),
+      default_value('Editable Registered Detail'),
+      system_managed(false)
+   ),
+   Message rfc_field__v(
+      label(),
+      active(true),
+      default_value('Field'),
+      system_managed(false)
+   ),
+   Message rfc_label__v(
+      label(),
+      active(true),
+      default_value('RIM Field Configuration'),
+      system_managed(false)
+   ),
+   Message rfc_object__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(false)
+   ),
+   Message rfc_plural_label__v(
+      label(),
+      active(true),
+      default_value('RIM Field Configurations'),
+      system_managed(false)
+   ),
+   Message rfc_registrations__v(
+      label(),
+      active(true),
+      default_value('Registrations Settings'),
+      system_managed(false)
+   ),
+   Message rfc_submissions__v(
+      label(),
+      active(true),
+      default_value('Submissions Settings'),
+      system_managed(false)
+   ),
+   Message rfc_unique_across_applications__v(
+      label(),
+      active(true),
+      default_value('Unique Across Applications'),
+      system_managed(false)
+   ),
+   Message rfc_unique_across_events__v(
+      label(),
+      active(true),
+      default_value('Unique Across Events'),
+      system_managed(false)
+   ),
+   Message rfc_unique_within_application__v(
+      label(),
+      active(true),
+      default_value('Unique Within Application'),
+      system_managed(false)
+   ),
+   Message rfc_update_display_order__v(
+      label(),
+      active(true),
+      default_value('Update Display Order'),
+      system_managed(false)
+   ),
+   Message rfc_use_in_comparison__v(
+      label(),
+      active(true),
+      default_value('Use In Comparison'),
+      system_managed(false)
+   ),
+   Message roc_help_content__v(
+      label(),
+      active(true),
+      default_value('Use this page to view and manage RIM Object Configurations.'),
+      system_managed(false)
+   ),
+   Message roc_label__v(
+      label(),
+      active(true),
+      default_value('RIM Object Configuration'),
+      system_managed(false)
+   ),
+   Message roc_object__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(false)
+   ),
+   Message roc_plural_label__v(
+      label(),
+      active(true),
+      default_value('RIM Object Configurations'),
+      system_managed(false)
+   )
+);

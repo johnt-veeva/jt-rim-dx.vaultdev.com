@@ -1,0 +1,13 @@
+RECREATE Notificationtemplate formgenerationcomplete__v (
+   label('formGenerationComplete'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: "${docNameNoLink}" Form Generation completed'),
+   notification('${formName} is now available in <b>${docName}</b>.'),
+   email_body('<p>${notificationMessage}</p>
+'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

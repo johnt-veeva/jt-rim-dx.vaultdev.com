@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impact_assessment_packaging_manufactu__c (
+   label(),
+   active(true),
+   filename('Impact Assessment - Packaging, Manufacturer and Site Role.xlsx'),
+   template_file('2672f62919b172698dca564b4fd76dee')
+);

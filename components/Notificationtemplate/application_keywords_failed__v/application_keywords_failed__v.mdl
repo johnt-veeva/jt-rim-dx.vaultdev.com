@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate application_keywords_failed__v (
+   label('App eCTD Keyword Generation Failed'),
+   active(true),
+   description('Message template for failed completion of creating keyword in Application eCTD Keyword Table'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Failed to populate Application eCTD Keyword'),
+   notification('<p>The Application eCTD Keyword table has failed to be populated for submission <a href="${Custom.submissionUrl}">${Custom.submissionId}</a.</p>'),
+   email_body('<p>The Application eCTD Keyword table has failed to be populated for submission <a href="${Custom.submissionUrl}">${Custom.submissionId}</a.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

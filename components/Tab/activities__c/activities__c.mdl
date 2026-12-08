@@ -1,0 +1,13 @@
+RECREATE Tab activities__c (
+   active(true),
+   all_view_label('All Activities'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Activities'),
+   my_view_label('My Activities'),
+   object('activity__rim'),
+   order(900),
+   parent(),
+   recent_view_label('Recent Activities'),
+   related_object_ids('registration__rim')
+);

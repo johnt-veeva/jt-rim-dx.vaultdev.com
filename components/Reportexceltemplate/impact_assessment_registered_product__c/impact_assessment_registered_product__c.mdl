@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impact_assessment_registered_product__c (
+   label(),
+   active(true),
+   filename('Impact Assessment - Registered Product and Manufacturer.xlsx'),
+   template_file('fa6cf5e3bbef57c30c8dce1a918d947d')
+);

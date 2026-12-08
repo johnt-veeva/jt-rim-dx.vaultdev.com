@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_pm_contact_in__v (
+   label('RIM to PromoMats Contact Inbound'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Process Contact Integration inbound messages'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionspublishing.rimpromomats.jobs.ContactInboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

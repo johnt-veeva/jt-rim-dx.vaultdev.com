@@ -1,0 +1,89 @@
+RECREATE Objecttype administered_product__rim.base__v (
+   label('Base Administered Product'),
+   label_plural('Base Administered Products'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield administrable_dosage_form__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield administrable_dosage_form_lu__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medical_device_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity_of_administered_product__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity_of_administered_product_uom__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_drug_product__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_product_detail__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield unit_of_presentation__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_presentation_lu__rim(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_qual_documents_outbound_job__v (
+   label('RIM-Quality Documents Outbound Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Deliver Document Integration outbound messages to Quality Documents Outbound Queue'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimqms.jobs.DocumentTransferOutboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

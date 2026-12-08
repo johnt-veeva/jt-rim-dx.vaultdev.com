@@ -1,0 +1,51 @@
+RECREATE Rimobjectmapping evt_ro_nonclinical_study__v (
+   label(),
+   active(true),
+   source_object('Object.event_nonclinical_study__v'),
+   target_object('Object.regulatory_objective_nonclinical_study__v'),
+   Rimfieldmapping nonclinical_study__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.nonclinical_study__v'),
+      source_object('Object.event_nonclinical_study__v'),
+      target_field('Field.nonclinical_study__v'),
+      target_object('Object.regulatory_objective_nonclinical_study__v')
+   ),
+   Rimfieldmapping nonclinical_study_subtype__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.nonclinical_study_subtype__v'),
+      source_object('Object.event_nonclinical_study__v'),
+      target_field('Field.nonclinical_study_subtype__v'),
+      target_object('Object.regulatory_objective_nonclinical_study__v')
+   ),
+   Rimfieldmapping nonclinical_study_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.nonclinical_study_type__v'),
+      source_object('Object.event_nonclinical_study__v'),
+      target_field('Field.nonclinical_study_type__v'),
+      target_object('Object.regulatory_objective_nonclinical_study__v')
+   ),
+   Rimfieldmapping related_change_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(true),
+      source_field('Field.related_change_type__v'),
+      source_object('Object.event_nonclinical_study__v'),
+      target_field('Field.related_change_type__v'),
+      target_object('Object.regulatory_objective_nonclinical_study__v')
+   ),
+   Rimfieldmapping use_for_registrations__v(
+      label(),
+      active(true),
+      exclude_from_matching(true),
+      source_field('Field.use_for_registrations__v'),
+      source_object('Object.event_nonclinical_study__v'),
+      target_field('Field.use_for_registrations__v'),
+      target_object('Object.regulatory_objective_nonclinical_study__v')
+   )
+);

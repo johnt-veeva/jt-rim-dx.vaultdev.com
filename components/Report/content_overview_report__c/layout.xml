@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:includeRowGroupingTotals>true</vrp:includeRowGroupingTotals>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="documents.status__v" type="documentProperty" index="0" />
+        <vrp:column key="documents.type__v" type="documentProperty" index="0" />
+    </vrp:columns>
+</vrp:reportFormat>

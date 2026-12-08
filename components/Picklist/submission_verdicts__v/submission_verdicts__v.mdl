@@ -1,0 +1,31 @@
+RECREATE Picklist submission_verdicts__v (
+   label('Submission Verdicts'),
+   active(true),
+   Picklistentry approved__v(
+      value('Approved'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry approved_with_conditions__v(
+      value('Approved with Conditions'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry rejected__v(
+      value('Rejected'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry withdrawn__v(
+      value('Withdrawn'),
+      order(3),
+      active(false)
+   ),
+   Picklistentry study_may_proceed__v(
+      value('Study May Proceed'),
+      order(4),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

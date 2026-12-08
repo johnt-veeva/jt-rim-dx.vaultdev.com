@@ -1,0 +1,15 @@
+RECREATE Layoutrule dispatch_message_layout__c.hide_excluded_changes_if_blank__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(number_of_excluded_changes__v)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('number_of_excluded_changes__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Excluded Changes if blank'),
+   order(300)
+);

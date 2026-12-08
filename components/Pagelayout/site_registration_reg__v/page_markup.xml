@@ -1,0 +1,105 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.registration__rim.manufacturing_site_registration__v">
+    <vault:page label="Registration Details" name="registration_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="country__rim" />
+                <vault:field reference="region__v" />
+                <vault:field reference="health_authority__rim" />
+                <vault:field reference="certification_body__v" />
+                <vault:field reference="registration_holder__rim" />
+                <vault:field reference="registration_number__rim" />
+                <vault:field reference="manufacturing_site__v" />
+                <vault:field reference="site_product_type__v" />
+                <vault:field reference="application__rim" />
+                <vault:field reference="regulatory_objective__rim" />
+                <vault:field reference="submission__rim" />
+                <vault:field reference="renewal_required__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Registration Status Details" name="registration_status_details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="registration_status_date__rim" />
+                <vault:field reference="registration_start_date__rim" />
+                <vault:field reference="registration_end_date__rim" />
+                <vault:field reference="date_suspension_lifted__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Renewal Details" name="renewal_details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="expiration_date__v" />
+                <vault:field reference="renewal_due_date__v" />
+                <vault:field reference="eu_renewal_date__rim" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Transactions" name="related_transactions__c">
+        <vault:section title="Regulatory Objectives" name="regulatory_objectives__c">
+            <vault:relatedObject relationship="registration_regulatory_objectives__rimr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="regulatory_objective__rimr.name__v" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.actual_approval_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.application__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.description_of_change__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.expected_ha_response_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.initial_submission_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.target_approval_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.regulatory_objective_type__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rimr.state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Activities" name="activities__c">
+            <vault:relatedObject relationship="activity_registrations__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="activity__rimr.name__v" width="200px" />
+                <vault:field reference="activity__rimr.impacted_market__rim" width="200px" />
+                <vault:field reference="activity__rimr.impacted_manufacturing_site__v" width="200px" />
+                <vault:field reference="activity__rimr.related_application__rim" width="200px" />
+                <vault:field reference="activity__rimr.related_submission__rim" width="200px" />
+                <vault:field reference="activity__rimr.local_disposition__rim" width="200px" />
+                <vault:field reference="activity__rimr.regulatory_objective__rim" width="200px" />
+                <vault:field reference="activity__rimr.state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Registered Site Details" name="registered_site_details__c">
+        <vault:section title="Site Roles" name="site_roles__c">
+            <vault:relatedObject relationship="registered_site_roles__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="site_role__v" width="200px" />
+                <vault:field reference="manufacturing_site__v" width="200px" />
+                <vault:field reference="site_product_type__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Site Contacts" name="site_contacts__c">
+            <vault:relatedObject relationship="registered_site_contacts__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="contact__v" width="200px" />
+                <vault:field reference="contact_role__v" width="200px" />
+                <vault:field reference="manufacturing_site__v" width="200px" />
+                <vault:field reference="site_product_type__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Site Organizations" name="site_organizations__c">
+            <vault:relatedObject relationship="registered_site_organizations__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="organization__v" width="200px" />
+                <vault:field reference="organization_role__v" width="200px" />
+                <vault:field reference="manufacturing_site__v" width="200px" />
+                <vault:field reference="site_product_type__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="name__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

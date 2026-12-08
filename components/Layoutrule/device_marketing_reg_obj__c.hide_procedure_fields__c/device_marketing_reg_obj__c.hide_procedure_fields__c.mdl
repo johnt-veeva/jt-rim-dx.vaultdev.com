@@ -1,0 +1,15 @@
+RECREATE Layoutrule device_marketing_reg_obj__c.hide_procedure_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(application_procedure_type__vr.name__v)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('application_procedure_type__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Procedure Fields'),
+   order(300)
+);

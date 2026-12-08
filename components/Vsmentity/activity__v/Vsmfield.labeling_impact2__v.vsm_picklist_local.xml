@@ -1,0 +1,51 @@
+<local_disposition__vs>
+    <value_overrides>
+        <value_override>
+            <name>not_applicable__rim</name>
+            <label>Not applicable</label>
+            <description>Indicates that a change is not relevant in this market.</description>
+            <synonyms>
+                <synonym>n/a</synonym>
+                <synonym>not relevant</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>no_action__rim</name>
+            <label>No Regulatory Action Required to Implement</label>
+            <description>Indicates that a regulatory filing is not required in order to implement a change in this market.</description>
+            <synonyms>
+                <synonym>no submission required</synonym>
+                <synonym>ready to implement</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>prior_approval_required__rim</name>
+            <label>Prior Approval Required to Implement</label>
+            <description>Indicates that a change requires health authority approval in order to implement in that market.</description>
+            <synonyms>
+                <synonym>prior approval supplement</synonym>
+                <synonym>major variation</synonym>
+                <synonym>health authority approval required</synonym>
+                <synonym>PAS</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>implement_then_file__rim</name>
+            <label>Implement then file</label>
+            <description>Indicates that a change can be implemented prior to filing a notification with the health authority.</description>
+            <synonyms>
+                <synonym>do then tell</synonym>
+                <synonym>minor variation</synonym>
+                <synonym>annual reportable</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>previously_implemented__rim</name>
+            <label>Previously implemented</label>
+            <description>Indicates that the change has already been implemented in this market.</description>
+            <synonyms>
+                <synonym>already implemented</synonym>
+            </synonyms>
+        </value_override>
+    </value_overrides>
+</local_disposition__vs>

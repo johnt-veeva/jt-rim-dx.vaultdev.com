@@ -1,0 +1,51 @@
+RECREATE Vsmpicklist applicable_product_type__v (
+   label('Applicable Product Type'),
+   active(true),
+   description('Identifies the type of regulated product (e.g., drug, biologic, device) to which a regulatory item or requirement applies.'),
+   synonyms('product type',
+      'applicable product category',
+      'product classification',
+      'product kind',
+      'relevant product type'),
+   target('Picklist.applicable_product_type__v'),
+   target_label('Applicable Product Type'),
+   Vsmvalue drug__v(
+      label('Drug'),
+      active(true),
+      description('Applies to human pharmaceutical products, including small molecules, biologics, and over-the-counter medicines, that are subject to regulatory submissions and approvals for human use.'),
+      synonyms('pharmaceutical',
+         'medicine',
+         'medicinal product',
+         'biologic',
+         'small molecule',
+         'prescription drug',
+         'OTC drug'),
+      target('drug__v'),
+      target_label('Drug')
+   ),
+   Vsmvalue medical_device__v(
+      label('Medical Device'),
+      active(true),
+      description('Applies to medical devices and in vitro diagnostics intended for human use, including standalone devices and combination products that require regulatory oversight separate from pharmaceutical drugs.'),
+      synonyms('device',
+         'in vitro diagnostic',
+         'IVD',
+         'implant',
+         'combination product',
+         'equipment'),
+      target('medical_device__v'),
+      target_label('Medical Device')
+   ),
+   Vsmvalue vet_drug__v(
+      label('Vet Drug'),
+      active(true),
+      description('Applies to pharmaceutical products intended for use in animals, including companion animals and livestock, that are subject to veterinary regulatory submissions and approvals.'),
+      synonyms('veterinary medicine',
+         'animal drug',
+         'animal health product',
+         'veterinary pharmaceutical',
+         'livestock medicine'),
+      target('vet_drug__v'),
+      target_label('Vet Drug')
+   )
+);

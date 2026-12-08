@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate subs_archive_bulk_export_failure__v (
+   label('Subs Archive Bulk Export Failure'),
+   active(true),
+   description('Provides a Failure Reason when Submissions Archive Bulk Export does not complete.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Submissions Archive Bulk Export Failed'),
+   notification('<p><b>Submissions Archive Bulk Export Failed</b>: Job ID: ${Custom.jobId}</p>
+                 <p><b>Failure Reason: </b>${Custom.reason}</p>'),
+   email_body('<p>The Submissions Archive export request for Bulk Export Job ID: ${Custom.jobId} could not be completed.</p>
+               <p><b>Failure Reason: </b></p>
+               <p>${Custom.reason}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

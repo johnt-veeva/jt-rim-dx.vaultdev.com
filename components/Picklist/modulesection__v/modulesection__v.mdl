@@ -1,0 +1,31 @@
+RECREATE Picklist modulesection__v (
+   label('Module/Section'),
+   active(true),
+   Picklistentry module_1__v(
+      value('Module 1'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry module_2__v(
+      value('Module 2'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry module_3__v(
+      value('Module 3'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry module_4__v(
+      value('Module 4'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry module_5__v(
+      value('Module 5'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

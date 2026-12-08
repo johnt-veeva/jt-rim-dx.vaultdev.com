@@ -1,0 +1,21 @@
+RECREATE Report documents_in_translation__c (
+   label('Documents In Translation'),
+   active(true),
+   description('Documents in the ''In Translation'' status'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Document'),
+   report_type(),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('document__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

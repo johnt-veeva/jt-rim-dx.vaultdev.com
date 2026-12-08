@@ -1,0 +1,26 @@
+RECREATE Picklist term_code_status__rim (
+   label('Term Code Status'),
+   active(true),
+   Picklistentry current__rim(
+      value('Current'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry pending__rim(
+      value('Pending'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry non_current__v(
+      value('Non-Current'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry deprecated__rim(
+      value('Deprecated'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

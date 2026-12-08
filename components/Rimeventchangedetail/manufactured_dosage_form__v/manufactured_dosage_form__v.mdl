@@ -1,0 +1,25 @@
+RECREATE Rimeventchangedetail manufactured_dosage_form__v (
+   label('Manufactured Dosage Form'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Product Characteristic records for Manufactured Dosage Forms.'),
+   detail_object('Object.event_product_characteristic__v'),
+   detail_object_type('Objecttype.event_product_characteristic__v.manufactured_dosage_form__v'),
+   Rimeventchangedetailfield characteristic_type__v(
+      label('Characteristic Type'),
+      active(true),
+      detail_field('Field.characteristic_type__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_product_characteristic__v'),
+      detail_suppress_special_records(false)
+   ),
+   Rimeventchangedetailfield product__v(
+      label('Product'),
+      active(true),
+      detail_field('Field.product__v'),
+      detail_field_is_required(true),
+      detail_field_order(2),
+      detail_object('Object.event_product_characteristic__v'),
+      detail_suppress_special_records(false)
+   )
+);

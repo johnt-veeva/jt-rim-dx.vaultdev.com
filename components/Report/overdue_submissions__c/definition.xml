@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___application__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_regulatory_objective__v___regulatory_objective__v.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="submission__v.state__v" rightValue="Planned;;;Ready for Submission;;;In Progress" labelValues="Planned;;;Ready for Submission;;;In Progress" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="ISNULL" leftValue="submission__v.actual_submission_date__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="LT" leftValue="submission__v.planned_submission_date__rim" rightValue="today()" labelLanguage="en" type="PROPERTY" rightValueType="FUNCTION" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="IN" leftValue="submission__v___application__v.name__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" optional="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="submission__v.state__v" groupBySortOn="submission__v.state__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="submission__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation events_lifecycle_in_data_review__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.events_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.in_data_review_state__c'),
+   state_type('Lifecyclestatetype.in_data_review__v')
+);

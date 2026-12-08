@@ -1,0 +1,25 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.submission_packaging_characteristic__v.udi_clinical_size__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="submission__v" />
+            <vault:field reference="characteristic_type__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="product__v" />
+            <vault:field reference="product_variant__v" />
+            <vault:field reference="global_size__v" />
+            <vault:field reference="local_size__v" />
+            <vault:field reference="udidi__v" />
+            <vault:field reference="use_for_udi__v" />
+            <vault:field reference="related_change_type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

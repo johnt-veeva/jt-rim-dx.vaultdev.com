@@ -1,0 +1,97 @@
+RECREATE Objecttype udi_submission_error__v.base__v (
+   label('Base UDI Submission Error'),
+   label_plural('Base UDI Submission Errors'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield additional_error_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield correlation_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield error_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield error_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield error_message__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield item_with_error__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield message_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield message_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield section__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield udi_submission__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield udi_submission_group__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xpath__v(
+      source('standard'),
+      required(false)
+   )
+);

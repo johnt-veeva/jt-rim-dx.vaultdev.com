@@ -1,0 +1,16 @@
+RECREATE Layoutrule drug_with_idmp_marketing_submission__c.hide_procedure_type__c (
+   active(true),
+   description('This rule hides the Procedure Type field when the Region is not equal to European Union or Gulf Cooperation Council or EAEU, or the following Lead Markets: JO, UK, UK (excluding GB-NIR).'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('( application_region__rimr.name__v != ''European Union'' && application_region__rimr.name__v != ''Gulf Cooperation Council (GCC)'' && application_region__rimr.name__v != ''Eurasian Economic Union (EAEU)'' && application_lead_market__vr.name__v != ''Jordan'' &&
+application_lead_market__vr.name__v != ''Ukraine'' && application_lead_market__vr.name__v != ''United Kingdom'' && application_lead_market__vr.name__v != ''Bosnia and Herzegovina''&& application_lead_market__vr.name__v != ''United Kingdom (excluding Northern Ireland)'' && application_region__rimr.name__v != ''Economic Community of West African States (ECOWAS)'')'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('procedure_type__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Procedure Type'),
+   order(600)
+);

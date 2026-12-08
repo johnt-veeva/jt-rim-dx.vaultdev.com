@@ -1,0 +1,8 @@
+RECREATE Pagelayout change_item_inactive_ingredient__v (
+   active(false),
+   default_layout(false),
+   description('Inactive Ingredient Change Item'),
+   display_lifecycle_stages(false),
+   label('Inactive Ingredient Change Layout'),
+   page_markup(@page_markup.xml)
+);

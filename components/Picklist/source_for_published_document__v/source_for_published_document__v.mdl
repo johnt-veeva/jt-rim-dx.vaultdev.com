@@ -1,0 +1,46 @@
+RECREATE Picklist source_for_published_document__v (
+   label('Source for Published Document'),
+   active(true),
+   Picklistentry source_document__v(
+      value('Source Document'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry viewable_rendition__v(
+      value('Viewable Rendition'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry audio_rendition__v(
+      value('Audio Rendition'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry large_size_asset__v(
+      value('Large Size Asset'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry video_rendition__v(
+      value('Video Rendition'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry redacted__v(
+      value('Redacted Rendition'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry redaction_proposal__v(
+      value('Proposed Redaction Rendition'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry imported_rendition__c(
+      value('Imported Rendition'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

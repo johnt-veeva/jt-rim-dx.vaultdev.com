@@ -1,0 +1,73 @@
+RECREATE Tabcollection registration_management__c (
+   label('Registration Management'),
+   active(true),
+   help_content(),
+   Tabcollectionitem active_dossier__c(
+      label(),
+      active(true),
+      tabs(),
+      order(5),
+      tab('Tab.active_dossier__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem home__c(
+      label(),
+      active(true),
+      tabs(),
+      order(0),
+      tab('Tab.home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem packaging1__c(
+      label('Packaging'),
+      active(true),
+      tabs('Tab.packaging__c',
+         'Tab.containers__c',
+         'Tab.physical_characteristics__c',
+         'Tab.shelf_life__c',
+         'Tab.components__c'),
+      order(3),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem products__c(
+      label('Products'),
+      active(true),
+      tabs('Tab.products__c',
+         'Tab.drug_products__c',
+         'Tab.product_details__c',
+         'Tab.active_substances__c',
+         'Tab.inactive_ingredients__c',
+         'Tab.administered_products__c',
+         'Tab.manufacturers__c',
+         'Tab.organizations__c',
+         'Tab.indications__c',
+         'Tab.medicinal_products__c'),
+      order(2),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem registrations__c(
+      label('Registrations'),
+      active(true),
+      tabs('Tab.registrations__c',
+         'Tab.events__c',
+         'Tab.activities__c',
+         'Tab.change_items__c',
+         'Tab.regulatory_objective__v'),
+      order(1),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem xevmpd_idmp__c(
+      label('XEVMPD / IDMP'),
+      active(true),
+      tabs('Tab.product_data_message__c',
+         'Tab.xevmpd_product_report_validation_result__c',
+         'Tab.xevmpd_product_data_submission__c',
+         'Tab.idmp_product_data_submission__c'),
+      order(4),
+      tab(),
+      type('Menu')
+   )
+);

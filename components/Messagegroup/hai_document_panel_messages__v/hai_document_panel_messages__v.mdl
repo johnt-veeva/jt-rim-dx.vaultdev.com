@@ -1,0 +1,124 @@
+RECREATE Messagegroup hai_document_panel_messages__v (
+   label('RIM Health Authority Interactions Document Panel Message'),
+   active(true),
+   Message all_interactions__v(
+      label(),
+      active(true),
+      default_value('All Interactions'),
+      system_managed(true)
+   ),
+   Message all_interactions_disabled__v(
+      label(),
+      active(true),
+      default_value('Please select a specific object in the picklist in order to perform this action.'),
+      system_managed(true)
+   ),
+   Message commitment_stale__v(
+      label(),
+      active(true),
+      default_value('This commitment was extracted from another document version.'),
+      system_managed(true)
+   ),
+   Message dynamically_bound_crosslink_message__v(
+      label(),
+      active(true),
+      default_value('The CrossLink is dynamically bound. Dynamically bound CrossLinks do not allow annotations or Health Authority Interaction extraction.'),
+      system_managed(true)
+   ),
+   Message field_not_multi_valued__v(
+      label(),
+      active(true),
+      default_value('Unable to create ${object_label}. ${field_name} does not support multiple values.'),
+      system_managed(true)
+   ),
+   Message hac_delete_no_permission__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to delete commitments.'),
+      system_managed(true)
+   ),
+   Message hac_extract_no_permission__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to extract commitments.'),
+      system_managed(true)
+   ),
+   Message hac_update_no_permission__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to edit commitments.'),
+      system_managed(true)
+   ),
+   Message hai_extraction_disabled__v(
+      label(),
+      active(true),
+      default_value('This document type is no longer valid for health authority interaction extraction. Please reload the page.'),
+      system_managed(true)
+   ),
+   Message hai_panel_title__v(
+      label(),
+      active(true),
+      default_value('Health Authority Interactions'),
+      system_managed(true)
+   ),
+   Message haq_update_no_permission__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to edit questions.'),
+      system_managed(true)
+   ),
+   Message link_limit_multiple__v(
+      label(),
+      active(true),
+      default_value('No more than ${count} ${object_label} can be associated to the document. One or more created records were not set on the document.'),
+      system_managed(true)
+   ),
+   Message multiple_value_mapping_warn__v(
+      label(),
+      active(true),
+      default_value('The following fields are not set on extracted records due to multiple valid values: ${field_list}.'),
+      system_managed(true)
+   ),
+   Message no_data_placeholder_details__v(
+      label(),
+      active(true),
+      default_value('To start, please select which type to extract. Then, highlight the text in the document.'),
+      system_managed(true)
+   ),
+   Message prevent_source_edit__v(
+      label(),
+      active(true),
+      default_value('You may not change the ${source_field_label} or ${source_document_field_label} for a record created by extraction.'),
+      system_managed(true)
+   ),
+   Message rendition_unavailable_message__v(
+      label(),
+      active(true),
+      default_value('The document rendition is currently loading or unavailable. If the rendition has completed, please refresh the page.'),
+      system_managed(true)
+   ),
+   Message select_commitments__v(
+      label(),
+      active(true),
+      default_value('Select Commitments'),
+      system_managed(true)
+   ),
+   Message select_commitments_help__v(
+      label(),
+      active(true),
+      default_value('Highlight commitments in document to add'),
+      system_managed(true)
+   ),
+   Message update_record_confirmation__v(
+      label(),
+      active(true),
+      default_value('Highlight text and save.'),
+      system_managed(true)
+   ),
+   Message update_record_error__v(
+      label(),
+      active(true),
+      default_value('The record could not be edited. Please contact your Vault administrator if this issue persists.'),
+      system_managed(true)
+   )
+);

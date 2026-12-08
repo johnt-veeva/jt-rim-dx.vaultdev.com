@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_cp_pub_marketing_submission__c (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(true),
+   label('Dossier (Marketed Device)'),
+   page_markup(@page_markup.xml)
+);

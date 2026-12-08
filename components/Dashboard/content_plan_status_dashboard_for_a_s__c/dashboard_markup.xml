@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Two-Columns">
+    <vault:chart name="matched_document_status_by_module__c" label="Matched Document Status by Module" type="column" featured="false" report="Report.content_plan_item_matched_document_st__c">
+        <vault:format showlegend="true" showvalue="false" xaxislabel="Content Plan Item Type" yaxislabel="Record Count (Matched Document)" stacking="normal" />
+        <vault:series metric="RecordCount.matched_documents___edl_item_id__v">
+            <vault:grouping key="edl_item__v.object_type__v" value="" />
+            <vault:grouping key="matched_documents___matching_doc_id__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="overall_content_plan_status_by_module__c" label="Overall Content Plan Status by Module" type="column" featured="false" report="Report.content_plan_status_for_a_submission__c">
+        <vault:format showlegend="true" showvalue="false" xaxislabel="Content Plan Item Type" yaxislabel="Record Count (Content Plan Item)" stacking="normal" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="edl_item__v.object_type__v" value="" />
+            <vault:grouping key="matched_documents___matching_doc_id__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="module_2_status__c" label="Module 2 Status" type="pie" featured="false" report="Report.copy_of_content_plan_items_for_a_subm__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount.matched_documents___matching_doc_id__v">
+            <vault:grouping key="matched_documents___matching_doc_id__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="module_4_status__c" label="Module 4 Status" type="pie" featured="false" report="Report.content_plan_items_for_a_submission_2__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount.matched_documents___matching_doc_id__v">
+            <vault:grouping key="matched_documents___matching_doc_id__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:spacer />
+    <vault:chart name="content_plan_items_with_multiple_matc__c" label="Content Plan Items with Multiple Matched Documents" type="number" featured="false" report="Report.content_plan_items_with_multiple_matc__c">
+        <vault:format showmetrics="false" showgroupings="false" showpercentage="null">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="    ">
+            <vault:grouping key="edl_item__v.object_type__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="content_plan_items_without_matched_do__c" label="Content Plan Items without Matched Documents" type="column" featured="false" report="Report.content_plan_items_without_matched_do__c">
+        <vault:format showlegend="false" showvalue="false" xaxislabel="Content Plan Item Type" yaxislabel="Record Count (Content Plan Item)" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="edl_item__v.object_type__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="module_1_status__c" label="Module 1 Status" type="pie" featured="false" report="Report.content_plan_items_for_a_submission_m__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount.matched_documents___matching_doc_id__v">
+            <vault:grouping key="matched_documents___matching_doc_id__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="module_3_status__c" label="Module 3 Status" type="pie" featured="false" report="Report.content_plan_items_for_a_submission_1__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount.matched_documents___matching_doc_id__v">
+            <vault:grouping key="matched_documents___matching_doc_id__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="module_5_status__c" label="Module 5 Status" type="pie" featured="false" report="Report.content_plan_items_for_a_submission_3__c">
+        <vault:format showcategory="false" showpercentage="true" showlegend="true" />
+        <vault:series metric="RecordCount.matched_documents___matching_doc_id__v">
+            <vault:grouping key="matched_documents___matching_doc_id__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+</vault:dashboard>

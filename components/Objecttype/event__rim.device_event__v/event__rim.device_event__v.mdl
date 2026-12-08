@@ -1,0 +1,123 @@
+RECREATE Objecttype event__rim.device_event__v (
+   label('Device Event (deprecated)'),
+   label_plural('Device Events'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_status__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield event_type__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield impacted_product__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield planned_completion_date__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield planned_start_date__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield related_change_control_number__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typeaction assess_local_activities__v(
+      action('event__rim.assess_local_activities__v')
+   ),
+   Typeaction create_event_details__c(
+      action('event__rim.create_event_details__c')
+   ),
+   Typeaction create_global_content_plan_action__v(
+      action('event__rim.create_global_content_plan_action__v')
+   ),
+   Typeaction dispatch_global_content_plan__v(
+      action('event__rim.dispatch_global_content_plan__v')
+   ),
+   Typeaction manage_event_details__c(
+      action('event__rim.manage_event_details__c')
+   ),
+   Typeaction review_event_details__c(
+      action('event__rim.review_event_details__c')
+   ),
+   Typeaction review_related_records__c(
+      action('event__rim.review_related_records__c')
+   ),
+   Typeaction update_global_content_plan_action__v(
+      action('event__rim.update_global_content_plan_action__v')
+   ),
+   Typeaction update_local_regulatory_information__v(
+      action('event__rim.update_local_regulatory_information__v')
+   ),
+   Typeaction update_qms_impact_details__c(
+      action('event__rim.update_qms_impact_details__c')
+   )
+);

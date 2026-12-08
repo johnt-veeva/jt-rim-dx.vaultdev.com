@@ -1,0 +1,16 @@
+RECREATE Layoutrule classification_detail_page_layout__c.hide_nonus_fields_and_sections__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('device_classification_system__v = ''fda_product_classification__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('lowest_level__v',
+      'parent__v'),
+   hide_sections('child_codes__c'),
+   hide_layout(false),
+   label('Hide non-US fields and sections'),
+   order(100)
+);

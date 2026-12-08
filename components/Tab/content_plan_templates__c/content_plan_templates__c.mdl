@@ -1,0 +1,12 @@
+RECREATE Tab content_plan_templates__c (
+   active(true),
+   all_view_label('All Content Plan Templates'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Content Plan Templates'),
+   my_view_label('My Content Plan Templates'),
+   object('edl_template__v'),
+   order(5500),
+   parent(),
+   recent_view_label('Recent Content Plan Templates')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_shelf_life_storage_detail_pag__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Submission Shelf Life Storage Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

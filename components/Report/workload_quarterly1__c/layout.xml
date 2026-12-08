@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="COMPLEX" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enableMergeCells>false</vrp:enableMergeCells>
+    <vrp:mergeCellsWithinView>false</vrp:mergeCellsWithinView>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="regulatory_objective__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="regulatory_objective__rim.description_of_change__rim" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="regulatory_objective__rim.initial_submission_date__rim" type="documentProperty" index="2" columnWidth="156" />
+        <vrp:column key="regulatory_objective__rim.product_family__v" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="submission_regulatory_objective__v___regulatory_objective__v.name__v" type="documentProperty" index="4" columnWidth="200" />
+        <vrp:column key="submission_regulatory_objective__v___submission__v.name__v" type="documentProperty" index="5" columnWidth="200" />
+        <vrp:column key="submission_regulatory_objective__v___submission__v.application__v" type="documentProperty" index="6" columnWidth="155" />
+        <vrp:column key="submission_regulatory_objective__v___submission__v.application_region__rim" type="documentProperty" index="7" columnWidth="155" />
+        <vrp:column key="submission_regulatory_objective__v___submission__v.planned_submission_date__rim" type="documentProperty" index="8" columnWidth="170" />
+        <vrp:column key="submission_regulatory_objective__v___submission__v.submission_type__rim" type="documentProperty" index="9" columnWidth="155" />
+        <vrp:column key="submission_regulatory_objective__v___submission__v.submission_subtype__rim" type="documentProperty" index="10" columnWidth="155" />
+    </vrp:columns>
+    <vrp:relationshipObjectJoinTypes>
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1558678244452" vobjectJoinType="COMPLEX" />
+    </vrp:relationshipObjectJoinTypes>
+</vrp:reportFormat>

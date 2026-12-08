@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate sp_pp_download_failed__v (
+   label('Publishing Progress Download Failed'),
+   active(true),
+   description('Publishing Progress details failed while preparing for download'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Submissions Publishing Progress Download Failed'),
+   notification('An error occurred while trying to prepare the Publishing Progress details for download. The detailed exception is below: ${Custom.ProgressIndicatorFailure}'),
+   email_body('An error occurred while trying to prepare the Publishing Progress details for download. The detailed exception is below: ${Custom.ProgressIndicatorFailure}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

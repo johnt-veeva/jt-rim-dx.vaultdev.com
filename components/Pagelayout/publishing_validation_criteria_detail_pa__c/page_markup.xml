@@ -1,0 +1,26 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.publishing_validation_criteria__v">
+    <vault:section title="Details" name="details__v">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="severity__v" />
+            <vault:field reference="problem__v" />
+            <vault:field reference="corrective_action__v" />
+            <vault:field reference="guidance_source__v" />
+            <vault:field reference="validation_criteria_version__v" />
+            <vault:field reference="criteria_id__v" />
+            <vault:field reference="exclude_from_post_processing_on_failure__v" />
+            <vault:field reference="parameter__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__v">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

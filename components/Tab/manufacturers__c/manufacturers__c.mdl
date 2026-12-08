@@ -1,0 +1,13 @@
+RECREATE Tab manufacturers__c (
+   active(true),
+   all_view_label('All Manufacturers'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Manufacturers'),
+   my_view_label('My Manufacturers'),
+   object('manufacturer__v'),
+   order(3200),
+   parent(),
+   recent_view_label('Recent Manufacturers'),
+   related_object_ids('product_detail__v,drug_substance__v,excipient__v,packaging__rim,drug_product__v')
+);

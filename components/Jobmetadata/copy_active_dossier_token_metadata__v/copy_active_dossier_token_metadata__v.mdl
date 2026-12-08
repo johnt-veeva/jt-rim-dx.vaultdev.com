@@ -1,0 +1,14 @@
+RECREATE Jobmetadata copy_active_dossier_token_metadata__v (
+   label('Copy Active Dossier token metadata'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Pulls token metadata fields upwards from the ADIs to the ADSs.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.upgrades.tasks.r25._3._4.jobs.CopyActiveDossierTokenMetadataJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

@@ -1,0 +1,826 @@
+RECREATE Picklist controlled_vocabulary_type__rim (
+   label('Controlled Vocabulary Type'),
+   active(true),
+   Picklistentry additional_monitoring__rim(
+      value('Additional Monitoring'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry allergenicity_indicator__rim(
+      value('Allergenicity Indicator'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry atc_code_flag__v(
+      value('ATC Code Flag'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry eu_procedural_authority_role__v(
+      value('EU Procedural Authority Role'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry applicable_device_legislation__v(
+      value('Applicable Device Legislation'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry applicant_contact_type__rim(
+      value('Applicant Contact Type'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry application_type__rim(
+      value('Application Type'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry atc__v(
+      value('ATC Code'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry attachment_type__v(
+      value('Attachment Type'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry authorisation_type__v(
+      value('Authorisation Type'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry baid_type__rim(
+      value('BAID Type'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry certificate_type__v(
+      value('Certificate Type'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry classification_system__rim(
+      value('Classification System'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry clinical_size_precision__v(
+      value('Clinical Size Precision'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry clinical_study_subtype__rim(
+      value('Clinical Study Subtype'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry clinical_study_type__rim(
+      value('Clinical Study Type'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry clinically_relevant_size__v(
+      value('Clinically Relevant Size'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry color__rim(
+      value('Color'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry combination_package__v(
+      value('Combination Package'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry combined_dosage_form__rim(
+      value('Combined Dosage Form'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry combined_term__v(
+      value('Combined Term'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry comorbidity__rim(
+      value('Comorbidity'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry concentration_type__v(
+      value('Concentration Type'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry component_type__rim(
+      value('Component Type'),
+      order(23),
+      active(false)
+   ),
+   Picklistentry confidentiality_indicator__rim(
+      value('Confidentiality Indicator'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry contact_subtype__v(
+      value('Contact Subtype'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry confidentiality_indicator__v(
+      value('Confidentiality Indicator'),
+      order(26),
+      active(false)
+   ),
+   Picklistentry controlled_vocabulary_subtype__v(
+      value('Controlled Vocabulary Subtype'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry country_grouping__v(
+      value('Country Grouping'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry related_application_reference__v(
+      value('Related Application Reference'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry critical_warning__v(
+      value('Critical Warning'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry substance_type__v(
+      value('Substance Type'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry cross_reference_type__v(
+      value('Cross Reference Type'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry product_category__v(
+      value('Product Category'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry device_type__rim(
+      value('Device Type'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry study_data_category__v(
+      value('Study Data Category'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry device_unit_of_measure__v(
+      value('Device Unit of Measure'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry analysis_type__v(
+      value('Analysis Type'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry device_usage__rim(
+      value('Device Usage'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry terminology_tabulation__v(
+      value('Terminology Tabulation'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry disease_status__rim(
+      value('Disease Status'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry terminology_analysis__v(
+      value('Terminology Analysis'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry disease_symptom_procedure__v(
+      value('Disease Symptom Procedure'),
+      order(42),
+      active(true)
+   ),
+   Picklistentry character_code__v(
+      value('Character Code'),
+      order(43),
+      active(true)
+   ),
+   Picklistentry doc_reference_status__v(
+      value('Doc Reference Status'),
+      order(44),
+      active(true)
+   ),
+   Picklistentry document_type__v(
+      value('Document Type'),
+      order(45),
+      active(true)
+   ),
+   Picklistentry domain__v(
+      value('Domain'),
+      order(46),
+      active(true)
+   ),
+   Picklistentry dossier_format__v(
+      value('Dossier Format'),
+      order(47),
+      active(true)
+   ),
+   Picklistentry dtd_xsd_version__v(
+      value('DTD XSD Version'),
+      order(48),
+      active(true)
+   ),
+   Picklistentry duration__rim(
+      value('Duration'),
+      order(49),
+      active(true)
+   ),
+   Picklistentry ectd_doc_type__v(
+      value('eCTD Doc Type'),
+      order(50),
+      active(true)
+   ),
+   Picklistentry fhir_message_version__v(
+      value('FHIR Message Version'),
+      order(51),
+      active(true)
+   ),
+   Picklistentry extended_leaf_attributes__v(
+      value('Extended Leaf Attribute'),
+      order(52),
+      active(true)
+   ),
+   Picklistentry file_type__v(
+      value('File Type'),
+      order(53),
+      active(true)
+   ),
+   Picklistentry form_type__rim(
+      value('Form Type'),
+      order(54),
+      active(true)
+   ),
+   Picklistentry submission_format__v(
+      value('Gateway Format'),
+      order(55),
+      active(true)
+   ),
+   Picklistentry global_site_role__v(
+      value('Global Site Role'),
+      order(56),
+      active(true)
+   ),
+   Picklistentry global_submission_subtype__v(
+      value('Global Submission Subtype'),
+      order(57),
+      active(true)
+   ),
+   Picklistentry global_submission_type__rim(
+      value('Global Submission Type'),
+      order(58),
+      active(true)
+   ),
+   Picklistentry health_authority_doc_type__v(
+      value('Health Authority Doc Type'),
+      order(59),
+      active(true)
+   ),
+   Picklistentry idmp_authorisation_status__v(
+      value('IDMP/XEVMPD Authorisation Status'),
+      order(60),
+      active(true)
+   ),
+   Picklistentry id_source__v(
+      value('ID Source'),
+      order(61),
+      active(true)
+   ),
+   Picklistentry inci_name__v(
+      value('INCI Name'),
+      order(62),
+      active(true)
+   ),
+   Picklistentry ingredient_function__v(
+      value('Ingredient Function'),
+      order(63),
+      active(true)
+   ),
+   Picklistentry ingredient_role__rim(
+      value('Ingredient Role'),
+      order(64),
+      active(true)
+   ),
+   Picklistentry intended_effect__rim(
+      value('Intended Effect'),
+      order(65),
+      active(true)
+   ),
+   Picklistentry label_doc__v(
+      value('Label Doc'),
+      order(66),
+      active(true)
+   ),
+   Picklistentry legal_basis__v(
+      value('Legal Basis'),
+      order(67),
+      active(true)
+   ),
+   Picklistentry legal_status_of_supply__rim(
+      value('Legal Status of Supply'),
+      order(68),
+      active(true)
+   ),
+   Picklistentry licensee_type__v(
+      value('Licensee Type'),
+      order(69),
+      active(true)
+   ),
+   Picklistentry manufacturing_site_contact_role__v(
+      value('Manufacturing Site Contact Role'),
+      order(70),
+      active(true)
+   ),
+   Picklistentry manufacturing_site_role__v(
+      value('Manufacturing Site Role'),
+      order(71),
+      active(true)
+   ),
+   Picklistentry marketing_status__v(
+      value('Marketing Status'),
+      order(72),
+      active(true)
+   ),
+   Picklistentry marketing_substatus__v(
+      value('Marketing Substatus'),
+      order(73),
+      active(true)
+   ),
+   Picklistentry marketing_substatus_scope__v(
+      value('Marketing Substatus Scope'),
+      order(74),
+      active(true)
+   ),
+   Picklistentry master_file_type__v(
+      value('Master File Type'),
+      order(75),
+      active(true)
+   ),
+   Picklistentry material__rim(
+      value('Material'),
+      order(76),
+      active(true)
+   ),
+   Picklistentry device_classification__v(
+      value('Medical Device Classification'),
+      order(77),
+      active(true)
+   ),
+   Picklistentry medical_device_type__v(
+      value('Medical Device Type'),
+      order(78),
+      active(true)
+   ),
+   Picklistentry medicinal_product_category__v(
+      value('Medicinal Product Category'),
+      order(79),
+      active(true)
+   ),
+   Picklistentry medicinal_product_type__v(
+      value('Medicinal Product Type'),
+      order(80),
+      active(true)
+   ),
+   Picklistentry mri_safety_status__v(
+      value('MRI Safety Status'),
+      order(81),
+      active(false)
+   ),
+   Picklistentry name_part_type__v(
+      value('Name Part Type'),
+      order(82),
+      active(true)
+   ),
+   Picklistentry nonmedical_purpose__v(
+      value('Non-Medical Purpose'),
+      order(83),
+      active(false)
+   ),
+   Picklistentry nonclinical_study_subtype__rim(
+      value('Nonclinical Study Subtype'),
+      order(84),
+      active(true)
+   ),
+   Picklistentry nonclinical_study_type__rim(
+      value('Nonclinical Study Type'),
+      order(85),
+      active(true)
+   ),
+   Picklistentry operation_type__v(
+      value('Operation Type'),
+      order(86),
+      active(true)
+   ),
+   Picklistentry manufacturing_site_organization_role__v(
+      value('Organization Role'),
+      order(87),
+      active(true)
+   ),
+   Picklistentry orphan_designation__rim(
+      value('Orphan Designation'),
+      order(88),
+      active(true)
+   ),
+   Picklistentry orphan_designation_status__v(
+      value('Orphan Designation Status'),
+      order(89),
+      active(true)
+   ),
+   Picklistentry package_type__rim(
+      value('Package Type'),
+      order(90),
+      active(true)
+   ),
+   Picklistentry container_type__rim(
+      value('Packaging'),
+      order(91),
+      active(true)
+   ),
+   Picklistentry packaging_characteristic_type__v(
+      value('Packaging Characteristic Type'),
+      order(92),
+      active(true)
+   ),
+   Picklistentry packaging_characteristic_value__v(
+      value('Packaging Characteristic Value'),
+      order(93),
+      active(true)
+   ),
+   Picklistentry paediatric_use__v(
+      value('Paediatric Use'),
+      order(94),
+      active(true)
+   ),
+   Picklistentry dosage_form__rim(
+      value('Pharmaceutical Form'),
+      order(95),
+      active(true)
+   ),
+   Picklistentry pi_doc__rim(
+      value('PI Doc'),
+      order(96),
+      active(true)
+   ),
+   Picklistentry pil_doc__v(
+      value('PIL Doc'),
+      order(97),
+      active(true)
+   ),
+   Picklistentry production_identification_method__v(
+      value('Production Identification Method'),
+      order(98),
+      active(false)
+   ),
+   Picklistentry procedure_type__rim(
+      value('Procedure Type'),
+      order(99),
+      active(true)
+   ),
+   Picklistentry product_characteristic_type__v(
+      value('Product Characteristic Type'),
+      order(100),
+      active(true)
+   ),
+   Picklistentry product_characteristic_value__v(
+      value('Product Characteristic Value'),
+      order(101),
+      active(true)
+   ),
+   Picklistentry product_type__v(
+      value('Product Type'),
+      order(102),
+      active(true)
+   ),
+   Picklistentry promotional_material_audience_type__rim(
+      value('Promotional Material Audience Type'),
+      order(103),
+      active(true)
+   ),
+   Picklistentry product_subtype__v(
+      value('Product Subtype'),
+      order(104),
+      active(true)
+   ),
+   Picklistentry promotional_material_document_type__rim(
+      value('Promotional Material Document Type'),
+      order(105),
+      active(true)
+   ),
+   Picklistentry promotional_material_type__rim(
+      value('Promotional Material Type'),
+      order(106),
+      active(true)
+   ),
+   Picklistentry provenance__v(
+      value('Provenance'),
+      order(107),
+      active(true)
+   ),
+   Picklistentry record_status__v(
+      value('Record Status'),
+      order(108),
+      active(true)
+   ),
+   Picklistentry region__rim(
+      value('Region'),
+      order(109),
+      active(true)
+   ),
+   Picklistentry registration_status__rim(
+      value('Registration Status'),
+      order(110),
+      active(true)
+   ),
+   Picklistentry regulatory_activity_lead__v(
+      value('Regulatory Activity Lead'),
+      order(111),
+      active(true)
+   ),
+   Picklistentry regulatory_authorisation_type__v(
+      value('Regulatory Authorisation Type'),
+      order(112),
+      active(true)
+   ),
+   Picklistentry regulatory_objective_type__v(
+      value('Regulatory Objective Type'),
+      order(113),
+      active(true)
+   ),
+   Picklistentry risk_status_reason__v(
+      value('Risk Status Reason'),
+      order(114),
+      active(true)
+   ),
+   Picklistentry route_of_administration__rim(
+      value('Route of Administration'),
+      order(115),
+      active(true)
+   ),
+   Picklistentry shape__rim(
+      value('Shape'),
+      order(116),
+      active(true)
+   ),
+   Picklistentry shelf_life_type__rim(
+      value('Shelf Life Type'),
+      order(117),
+      active(true)
+   ),
+   Picklistentry spc_doc__v(
+      value('SPC Doc'),
+      order(118),
+      active(true)
+   ),
+   Picklistentry special_device_type__v(
+      value('Special Device Type'),
+      order(119),
+      active(true)
+   ),
+   Picklistentry species__rim(
+      value('Species'),
+      order(120),
+      active(true)
+   ),
+   Picklistentry specified_substance_group__rim(
+      value('Specified Substance Group'),
+      order(121),
+      active(true)
+   ),
+   Picklistentry sterility_indicator__rim(
+      value('Sterility Indicator'),
+      order(122),
+      active(true)
+   ),
+   Picklistentry sterilization_requirement_indicator__rim(
+      value('Sterilization Requirement Indicator'),
+      order(123),
+      active(true)
+   ),
+   Picklistentry stf_file_tag__rim(
+      value('STF File Tag'),
+      order(124),
+      active(true)
+   ),
+   Picklistentry storage_and_handling_type__v(
+      value('Storage and Handling Type'),
+      order(125),
+      active(true)
+   ),
+   Picklistentry substance_classification__v(
+      value('Substance Classification'),
+      order(126),
+      active(true)
+   ),
+   Picklistentry substance_origin__v(
+      value('Substance Origin'),
+      order(127),
+      active(true)
+   ),
+   Picklistentry storage_conditions__v(
+      value('Storage Conditions'),
+      order(128),
+      active(true)
+   ),
+   Picklistentry sterilization_method__v(
+      value('Sterilization Method'),
+      order(129),
+      active(false)
+   ),
+   Picklistentry sub_eff_data_type__v(
+      value('Submission Efficacy Data Type'),
+      order(130),
+      active(true)
+   ),
+   Picklistentry submission_subtype__rim(
+      value('Submission Subtype'),
+      order(131),
+      active(true)
+   ),
+   Picklistentry submission_type__rim(
+      value('Submission Type'),
+      order(132),
+      active(true)
+   ),
+   Picklistentry supplement_effective_date_type__rim(
+      value('Supplement Effective Date Type'),
+      order(133),
+      active(true)
+   ),
+   Picklistentry target_species__v(
+      value('Target Species'),
+      order(134),
+      active(true)
+   ),
+   Picklistentry telephone_number_type__rim(
+      value('Telephone Number Type'),
+      order(135),
+      active(true)
+   ),
+   Picklistentry tissue__v(
+      value('Tissue'),
+      order(136),
+      active(true)
+   ),
+   Picklistentry udi_submission_type__v(
+      value('UDI Submission Type'),
+      order(137),
+      active(false)
+   ),
+   Picklistentry type_of_combination__v(
+      value('Type of Combination'),
+      order(138),
+      active(true)
+   ),
+   Picklistentry premarket_submission_type__v(
+      value('Premarket Submission Type'),
+      order(139),
+      active(true)
+   ),
+   Picklistentry type_of_control__rim(
+      value('Type of Control'),
+      order(140),
+      active(true)
+   ),
+   Picklistentry unit_of_measurement__rim(
+      value('Unit of Measurement'),
+      order(141),
+      active(true)
+   ),
+   Picklistentry unit_of_presentation__rim(
+      value('Unit of Presentation'),
+      order(142),
+      active(true)
+   ),
+   Picklistentry variation_classification__v(
+      value('Variation Classification'),
+      order(143),
+      active(true)
+   ),
+   Picklistentry sender_defined_keyword__v(
+      value('Sender Defined Keyword'),
+      order(144),
+      active(true)
+   ),
+   Picklistentry study_group_order_type__v(
+      value('Study Group Order Type'),
+      order(145),
+      active(true)
+   ),
+   Picklistentry vet_variation_classification__v(
+      value('Vet Variation Classification'),
+      order(146),
+      active(true)
+   ),
+   Picklistentry sender_code_system__v(
+      value('Sender Code System'),
+      order(147),
+      active(true)
+   ),
+   Picklistentry ctd_heading__v(
+      value('CTD Heading'),
+      order(148),
+      active(true)
+   ),
+   Picklistentry worksharing_type__v(
+      value('Worksharing Type'),
+      order(149),
+      active(true)
+   ),
+   Picklistentry ctd_document_type__v(
+      value('CTD Document Type'),
+      order(150),
+      active(true)
+   ),
+   Picklistentry xevmpd_authorisation_status__v(
+      value('xEVMPD Authorisation Status'),
+      order(151),
+      active(false)
+   ),
+   Picklistentry xevmpd_denominator_unit__v(
+      value('XEVMPD Denominator Unit'),
+      order(152),
+      active(true)
+   ),
+   Picklistentry xevmpd_medical_device_type__v(
+      value('xEVMPD Medical Device Type'),
+      order(153),
+      active(true)
+   ),
+   Picklistentry xevmpd_numerator_unit__v(
+      value('XEVMPD Numerator Unit'),
+      order(154),
+      active(true)
+   ),
+   Picklistentry xevmpd_prefix_unit__v(
+      value('XEVMPD Prefix Unit'),
+      order(155),
+      active(true)
+   ),
+   Picklistentry submission_lead__v(
+      value('Submission Lead'),
+      order(156),
+      active(true)
+   ),
+   Picklistentry evaluation_path__v(
+      value('Evaluation Path'),
+      order(157),
+      active(true)
+   ),
+   Picklistentry document_registration_code__v(
+      value('Drug Registration Document Code'),
+      order(158),
+      active(true)
+   ),
+   Picklistentry scoring__v(
+      value('Scoring'),
+      order(159),
+      active(true)
+   ),
+   Picklistentry translation_status__v(
+      value('Translation Status'),
+      order(160),
+      active(true)
+   ),
+   Picklistentry master_file_identifier_type__v(
+      value('Master File Identifier Type'),
+      order(161),
+      active(true)
+   ),
+   Picklistentry category_event__v(
+      value('Category Event'),
+      order(162),
+      active(true)
+   ),
+   Picklistentry submission_mode__v(
+      value('Submission Mode'),
+      order(163),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

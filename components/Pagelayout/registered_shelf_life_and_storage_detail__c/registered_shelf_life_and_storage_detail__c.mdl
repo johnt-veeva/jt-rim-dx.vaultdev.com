@@ -1,0 +1,8 @@
+RECREATE Pagelayout registered_shelf_life_and_storage_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Registered Shelf Life and Storage Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

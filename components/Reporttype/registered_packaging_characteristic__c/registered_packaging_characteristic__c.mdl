@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_packaging_characteristic__c (
+   label('Registered Packaging Characteristic for Impact'),
+   active(true),
+   description('Registered Packaging Characteristic for Impact'),
+   primary_object('registered_packaging_characteristic__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

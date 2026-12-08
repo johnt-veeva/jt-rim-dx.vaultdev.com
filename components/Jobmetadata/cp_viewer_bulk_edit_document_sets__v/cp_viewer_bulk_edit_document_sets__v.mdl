@@ -1,0 +1,12 @@
+RECREATE Jobmetadata cp_viewer_bulk_edit_document_sets__v (
+   label('Content Plan Viewer Bulk Edit Document Sets'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Content Plan Viewer Bulk Edit Document Sets'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissions.documentsetmanagement.jobs.BulkEditDocumentSetsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

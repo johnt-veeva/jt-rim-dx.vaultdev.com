@@ -1,0 +1,36 @@
+RECREATE Picklist pi_types__v (
+   label('PI Types'),
+   active(true),
+   Picklistentry batch_or_lot_number__v(
+      value('Batch or Lot Number'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry donation_identification_number__v(
+      value('Donation Identification Number'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry expiration_date__v(
+      value('Expiration Date'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry manufacturing_date__v(
+      value('Manufacturing Date'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry serial_number__v(
+      value('Serial Number'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry software_id__v(
+      value('Software ID'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

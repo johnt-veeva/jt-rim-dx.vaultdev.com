@@ -1,0 +1,51 @@
+RECREATE Picklist meeting_type__v (
+   label('Meeting Type'),
+   active(true),
+   Picklistentry ad_hoc__c(
+      value('Ad Hoc'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry advisory_committee__c(
+      value('Advisory Committee'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry end_of_phase_i__c(
+      value('End of Phase I'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry end_of_phase_ii__c(
+      value('End of Phase II'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry expert_panel__c(
+      value('Expert Panel'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry other_agency_meetings__c(
+      value('Other Agency Meetings'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry postmarketing__c(
+      value('Post-Marketing'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry presubmission__c(
+      value('Pre-Submission'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry scientific_advice__c(
+      value('Scientific Advice'),
+      order(8),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

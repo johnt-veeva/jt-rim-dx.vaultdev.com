@@ -1,0 +1,21 @@
+RECREATE Job delete_orphaned_subsarchive_files__v (
+   active(false),
+   active_after_clone(false),
+   auto_complete_workflow_step(false),
+   day_of_month(0),
+   hourly_interval(),
+   label('Submissions Archive Delete Orphaned Files'),
+   month_repeat_type(),
+   owner('group:Group.vault_owners__v'),
+   priority('normal'),
+   repeat_on_days(),
+   schedule('daily'),
+   time('5:00'),
+   timezone('America/New_York'),
+   trigger_date(),
+   type('BaseJobType.delete_orphaned_subsarchive_files__v'),
+   usages(),
+   use_vault_time(false),
+   week_day(),
+   week_number(0)
+);

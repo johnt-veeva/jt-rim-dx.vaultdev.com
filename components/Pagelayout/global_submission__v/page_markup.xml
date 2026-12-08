@@ -1,0 +1,125 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.submission__v.global_submission__v">
+    <vault:page label="Submission Details" name="submission_details__c">
+        <vault:section title="Submission Details" name="submission_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="application__v" />
+                <vault:field reference="submission_type__rim" />
+                <vault:field reference="plan_template__rim" />
+                <vault:field reference="content_plan__rim" />
+                <vault:field reference="include_previously_matched_documents__v" />
+                <vault:field reference="applicable_product_type__v" />
+                <vault:field reference="dossier_format__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Countries" name="countries__c">
+            <vault:relatedObject relationship="submission_countries__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="country__rim" width="200px" />
+                <vault:field reference="country__rimr.region__v" width="200px" />
+                <vault:field reference="xml_country_code__v" width="200px" />
+                <vault:field reference="use_for_content_planning__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Languages" name="languages__c">
+            <vault:relatedObject relationship="submission_languages__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="country__rim" width="200px" />
+                <vault:field reference="language__rim" width="200px" />
+                <vault:field reference="language__rimr.language_code__rim" width="200px" />
+                <vault:field reference="xml_language_code__v" width="200px" />
+                <vault:field reference="use_for_content_planning__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+    </vault:page>
+    <vault:page label="Products" name="products__c">
+        <vault:section title="Products" name="products__c">
+            <vault:relatedObject relationship="submission_pharmaceutical_products__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="pharmaceutical_product__rim" width="200px" />
+                <vault:field reference="product_detail__rim" width="200px" />
+                <vault:field reference="manufacturer__rim" width="200px" />
+                <vault:field reference="manufacturing_site_role__v" width="200px" />
+                <vault:field reference="use_for_content_planning__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Submission Pharmaceutical Forms" name="submission_pharmaceutical_forms__c">
+            <vault:relatedObject relationship="submission_pharmaceutical_forms__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="pharmaceutical_form__v" width="200px" />
+                <vault:field reference="swissmedic_number__v" width="200px" />
+                <vault:field reference="translation__v" width="200px" />
+                <vault:field reference="translation_language__v" width="200px" />
+                <vault:field reference="use_for_content_planning__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Substances" name="substances__c">
+        <vault:section title="Active Substances" name="active_substances__c">
+            <vault:relatedObject relationship="submission_active_substances__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'active_substance_manufacturing_detail__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="active_substance__rim" width="200px" />
+                <vault:field reference="manufacturer__rim" width="200px" />
+                <vault:field reference="use_for_content_planning__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Inactive Ingredients" name="inactive_ingredients__c">
+            <vault:relatedObject relationship="submission_inactive_ingredients__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'inactive_ingredient_manufacturing_det__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="inactive_ingredient__rim" width="200px" />
+                <vault:field reference="manufacturer__rim" width="200px" />
+                <vault:field reference="submission_pharmaceutical_product__rim" width="200px" />
+                <vault:field reference="use_for_content_planning__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Indications &amp; Studies" name="indication_studies__c">
+        <vault:section title="Indications" name="therapeutic_indications__c">
+            <vault:relatedObject relationship="submission_indications__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'indication__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="indication__rim" width="200px" />
+                <vault:field reference="use_for_content_planning__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Clinical Studies" name="clinical_studies__c">
+            <vault:relatedObject relationship="submission_clinical_studies__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="clinical_study__rim" width="200px" />
+                <vault:field reference="clinical_study_type__rim" width="200px" />
+                <vault:field reference="clinical_study_subtype__rim" width="200px" />
+                <vault:field reference="submission_indication__rim" width="200px" />
+                <vault:field reference="use_for_content_planning__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Nonclinical Studies" name="nonclinical_studies__c">
+            <vault:relatedObject relationship="submission_nonclinical_studies__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="nonclinical_study__rim" width="200px" />
+                <vault:field reference="nonclinical_study_type__rim" width="200px" />
+                <vault:field reference="nonclinical_study_subtype__rim" width="200px" />
+                <vault:field reference="use_for_content_planning__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="state__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+    </vault:page>
+</vault:pages>

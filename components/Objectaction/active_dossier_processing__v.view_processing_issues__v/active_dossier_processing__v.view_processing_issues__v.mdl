@@ -1,0 +1,8 @@
+RECREATE Objectaction active_dossier_processing__v.view_processing_issues__v (
+   label('View Processing Issues'),
+   description('View Processing Issues'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.activedossier.issuetracking.actions.ViewActiveDossierProcessingIssues'),
+   active(true),
+   available_all_states(true)
+);

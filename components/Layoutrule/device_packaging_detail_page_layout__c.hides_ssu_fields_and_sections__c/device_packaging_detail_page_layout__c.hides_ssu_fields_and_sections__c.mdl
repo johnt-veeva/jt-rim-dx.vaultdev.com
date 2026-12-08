@@ -1,0 +1,23 @@
+RECREATE Layoutrule device_packaging_detail_page_layout__c.hides_ssu_fields_and_sections__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('smallest_salable_unit__v != true'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('catalog_or_reference_number__v'),
+   hide_sections('regulatory_text__c',
+      'regulatory_text1__c',
+      'packaging_shelf_life__c',
+      'packaging_shelf_life1__c',
+      'packaging_shelf_life2__c',
+      'udi_attribute_sets__c',
+      'product_nomenclature_codes__c',
+      'device_listings__c',
+      'premarket_submissions__c'),
+   hide_layout(false),
+   label('Hides SSU Fields and Sections'),
+   order(100)
+);

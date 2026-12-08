@@ -1,0 +1,17 @@
+RECREATE Layoutrule connection_stats_detail_page_layout__c.hide_rim_promomats_stats__c (
+   active(true),
+   description('Hides any stats specific to RIM-PromoMats Connection'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('connection__sysr.name__v != ''RIM to PromoMats'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('pm_submissions_created__v',
+      'contacts_created__v',
+      'contacts_updated__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide RIM-PromoMats Stats'),
+   order(100)
+);

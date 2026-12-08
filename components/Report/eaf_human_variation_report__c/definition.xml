@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="eaf_human_variation_product_data__c.medicinal_product_registration__v___medicinal_product__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="eaf_human_variation_product_data__c.medicinal_product_registration__v___medicinal_product__v.pms_id__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="eaf_human_variation_product_data__c.medicinal_product_registration__v___medicinal_product__v.mpid__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="eaf_human_variation_product_data__c.registration__rim.root_marketing_authorisation_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="eaf_human_variation_product_data__c.registration__rim.idmp_procedure_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="eaf_human_variation_product_data__c.registration__rim___application__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="eaf_human_variation_product_data__c.registration__rim.registration_holder__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="eaf_human_variation_product_data__c.registration__rim.country__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registration_regulatory_objective__rim___regulatory_objective__rim.variation_scope__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registration_regulatory_objective__rim___regulatory_objective__rim.regulatory_objective_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.regulatory_objective__rim___application__rim.domain__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.regulatory_objective__rim.regulatory_objective_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.regulatory_objective__rim___application__rim.application_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.regulatory_objective__rim.types_of_changes__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.regulatory_objective__rim.procedure_tracking_number__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.regulatory_objective__rim___application__rim.lead_market__rim" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="ISNOTNULL" leftValue="eaf_human_variation_product_data__c.medicinal_product_registration__v___medicinal_product__v.name__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="eaf_human_variation_product_data__c.registration__rim___application__rim.name__v" sortDirection="DESCENDING" />
+    </vrp:order>
+</vrp:query>

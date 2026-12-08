@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_shelf_life_and_storage__c (
+   label('Registered Shelf Life and Storage for Impact'),
+   active(true),
+   description('Registered Shelf Life and Storage for Impact'),
+   primary_object('registered_shelf_life_and_storage__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

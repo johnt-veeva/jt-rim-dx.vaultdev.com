@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate rim_cpi_splitting_success__v (
+   label('Split Content Plan Item Results'),
+   active(true),
+   description('Message template for communicating the results after content plan item splitting process has completed.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${actionLabel} action has completed'),
+   notification('<p>${actionLabel} for ${objectRecordName} has completed with following results:</p>
+<p>${splitContentPlanItemValidation}</p>
+<p>You can view the details in the results file: ${splitContentPlanItemResultsFile}</p>'),
+   email_body('<p>${actionLabel} for ${objectRecordName} has completed with following results:</p>
+<p>${splitContentPlanItemValidation}</p>
+<p>You can view the details in the results file: ${splitContentPlanItemResultsFile}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,15 @@
+RECREATE Layoutrule substance_submission__c.hide_submission_language__c (
+   active(true),
+   description('This rule hides the Languages section when the Region is not EU or GCC, and the Lead Market is not one of the following: UK,UK (excluding NIR), JO, CH, TH, CA'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('application_region__rimr.name__v != ''European Union'' && application_lead_market__vr.name__v != ''United Kingdom'' && application_lead_market__vr.name__v != ''United Kingdom (excluding Northern Ireland)'' && application_lead_market__vr.name__v != ''Jordan'' && application_lead_market__vr.name__v != ''Switzerland'' && application_lead_market__vr.name__v != ''Thailand'' && application_lead_market__vr.name__v != ''Canada'' && application_region__rimr.name__v != ''Eurasian Economic Union (EAEU)'' && application_region__rimr.name__v != ''Gulf Cooperation Council (GCC)'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('languages__c'),
+   hide_layout(false),
+   label('Hide Submission Language'),
+   order(600)
+);

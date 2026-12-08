@@ -1,0 +1,16 @@
+RECREATE Messagegroup rim_publishing_element_messages__v (
+   label('RIM Publishing Publishing Element Message'),
+   active(true),
+   Message return_bookmarks_change_dialog_content__v(
+      label(),
+      active(true),
+      default_value('Changing the Return Bookmark field will not update previously published content. Re-run publishing from the parent Content Plan that this Publishing Element is being referenced in to have return bookmarks generated.'),
+      system_managed(true)
+   ),
+   Message return_bookmarks_change_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Return Bookmark Field Change'),
+      system_managed(true)
+   )
+);

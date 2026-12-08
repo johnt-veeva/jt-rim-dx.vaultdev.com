@@ -1,0 +1,12 @@
+RECREATE Jobmetadata manage_data_viewers_job__v (
+   label('Manage Data Viewers Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job adds or deletes users that may access an IDMP Data View'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.job.ManageDataViewersJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

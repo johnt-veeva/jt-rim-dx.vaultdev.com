@@ -1,0 +1,15 @@
+RECREATE Layoutrule user_task_detail_page_layout__c.activity_notification__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('activity_notification__c = ''no__c'' || IsBlank(activity_notification__c)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('details1__c'),
+   hide_layout(false),
+   label('Activity Notification'),
+   order(100)
+);

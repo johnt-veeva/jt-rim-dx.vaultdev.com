@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.submission__v.enable_continuous_publishing__v</targetField>
+            <expression>false</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+    </actions>
+</rule>

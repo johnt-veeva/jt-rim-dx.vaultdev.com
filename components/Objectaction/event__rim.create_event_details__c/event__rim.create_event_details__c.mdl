@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.create_event_details__c (
+   label('Create Event Details'),
+   description('Launches bulk action tool to expedite data entry on the Event relationships.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.cmed.action.CreateEventDetailsAction'),
+   active(true),
+   available_all_states(false)
+);

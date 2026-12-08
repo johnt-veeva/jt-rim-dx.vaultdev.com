@@ -1,0 +1,25 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.constraint__rim.nonclinical_study_constraint__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:control reference="help_content_control__sys" name="cv_definitions__c" label="CV Definitions">
+                <vault:bind property="content" value="&lt;p&gt;&lt;i&gt;These fields determine the valid available nonclinical study type and subtype values.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;CV_1 = Nonclinical Study Type&lt;/p&gt;&lt;p&gt;CV_2 = Nonclinical Study Subtype&lt;/p&gt;" />
+                <vault:bind property="contentOnly" value="false" />
+            </vault:control>
+            <vault:field reference="cv_1__rim" />
+            <vault:field reference="cv_2__rim" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:spacer />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

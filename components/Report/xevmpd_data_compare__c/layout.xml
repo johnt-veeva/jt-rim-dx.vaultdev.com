@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="product_data_submission__v.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="product_data_submission__v.state__v" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="product_data_submission__v.medicinal_product__v" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="product_data_submission__v.most_recent_submitted__v" type="documentProperty" index="3" columnWidth="157" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.name__v" type="documentProperty" index="4" columnWidth="200" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.object_type__v" type="documentProperty" index="5" columnWidth="225" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.active_substance1__v" type="documentProperty" index="6" columnWidth="155" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.active_substance_code__v" type="documentProperty" index="7" columnWidth="157" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.active_substance_concentration_type__v" type="documentProperty" index="8" columnWidth="232" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.substance_low_range_presentation_value__v" type="documentProperty" index="9" columnWidth="254" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.substance_low_range_presentation_unit__v" type="documentProperty" index="10" columnWidth="246" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.substance_high_range_presentation_value__v" type="documentProperty" index="11" columnWidth="256" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.substance_high_range_presentation_unit__v" type="documentProperty" index="12" columnWidth="249" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.substance_low_range_conc_value__v" type="documentProperty" index="13" columnWidth="262" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.substance_low_concentration_unit__v" type="documentProperty" index="14" columnWidth="254" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.substance_high_amount_strength_value__v" type="documentProperty" index="15" columnWidth="264" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.substance_high_amount_strength_unit__v" type="documentProperty" index="16" columnWidth="257" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.inactive_ingredient1__v" type="documentProperty" index="17" columnWidth="155" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.inactive_ingredient_concentration_type__v" type="documentProperty" index="18" columnWidth="238" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_presentation_value__v" type="documentProperty" index="19" columnWidth="239" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_presentation_unit__v" type="documentProperty" index="20" columnWidth="232" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_presentation_value__v" type="documentProperty" index="21" columnWidth="242" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_presentation_unit__v" type="documentProperty" index="22" columnWidth="234" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_concentration_value__v" type="documentProperty" index="23" columnWidth="247" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.inactive_low_range_concentration_unit__v" type="documentProperty" index="24" columnWidth="240" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_concentration_value__v" type="documentProperty" index="25" columnWidth="250" />
+        <vrp:column key="ingredient_product_report_item__v___product_data_submission__v.inactive_high_range_concentration_unit__v" type="documentProperty" index="26" columnWidth="242" />
+        <vrp:column key="product_report__v___product_data_submission__v.name__v" type="documentProperty" index="27" columnWidth="200" />
+        <vrp:column key="product_report__v___product_data_submission__v.administered_pharmaceutical_form1__v" type="documentProperty" index="28" columnWidth="220" />
+        <vrp:column key="product_report__v___product_data_submission__v.administered_pharmaceutical_form_code__v" type="documentProperty" index="29" columnWidth="251" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.name__v" type="documentProperty" index="30" columnWidth="200" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.authorised_dosage_form__v" type="documentProperty" index="31" columnWidth="166" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.authorised_dosage_form_code__v" type="documentProperty" index="32" columnWidth="197" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.registration__v" type="documentProperty" index="33" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.intensive_monitoring_status__v" type="documentProperty" index="34" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.intensive_monitoring_status_code__v" type="documentProperty" index="35" columnWidth="179" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.authorisation_country__v" type="documentProperty" index="36" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.authorisation_country_code__v" type="documentProperty" index="37" columnWidth="182" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.authorisation_date_text__v" type="documentProperty" index="38" columnWidth="158" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.authorisation_number__v" type="documentProperty" index="39" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.authorisation_procedure__v" type="documentProperty" index="40" columnWidth="164" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.authorisation_procedure_code__v" type="documentProperty" index="41" columnWidth="194" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.authorisation_status__v" type="documentProperty" index="42" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.authorisation_status_code__v" type="documentProperty" index="43" columnWidth="174" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.eu_number__v" type="documentProperty" index="44" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.legal_basis__v" type="documentProperty" index="45" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.legal_basis_code__v" type="documentProperty" index="46" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.mrpdcp_number__v" type="documentProperty" index="47" columnWidth="165" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.orphan_drug_status__v" type="documentProperty" index="48" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.orphan_drug_status_code__v" type="documentProperty" index="49" columnWidth="170" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.withdrawn_date_text__v" type="documentProperty" index="50" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.comments__v" type="documentProperty" index="51" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.info_date_text__v" type="documentProperty" index="52" columnWidth="182" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.ev_code1__v" type="documentProperty" index="53" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.previous_ev_code1__v" type="documentProperty" index="54" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.mah__v" type="documentProperty" index="55" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.mah_code__v" type="documentProperty" index="56" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.mfl__v" type="documentProperty" index="57" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.mfl_code__v" type="documentProperty" index="58" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.qppv__v" type="documentProperty" index="59" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.qppv_code__v" type="documentProperty" index="60" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.enquiry_email__v" type="documentProperty" index="61" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.enquiry_phone__v" type="documentProperty" index="62" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.administered_product__v" type="documentProperty" index="63" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.administration_route__v" type="documentProperty" index="64" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.administration_route_code__v" type="documentProperty" index="65" columnWidth="177" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.attached_document_reference__v" type="documentProperty" index="66" columnWidth="195" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.attachment_code__v" type="documentProperty" index="67" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.attachment_version__v" type="documentProperty" index="68" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.attachment_version_date_text__v" type="documentProperty" index="69" columnWidth="190" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.language_code__v" type="documentProperty" index="70" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.atc_code__v" type="documentProperty" index="71" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.medicinal_product_type__v" type="documentProperty" index="72" columnWidth="158" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.medicinal_product_type_code__v" type="documentProperty" index="73" columnWidth="188" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.paediatric_use_text__v" type="documentProperty" index="74" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.product_company_name__v" type="documentProperty" index="75" columnWidth="216" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.product_generic_name__v" type="documentProperty" index="76" columnWidth="235" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.product_short_name__v" type="documentProperty" index="77" columnWidth="195" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.product_strength_name__v" type="documentProperty" index="78" columnWidth="211" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.product_form_name__v" type="documentProperty" index="79" columnWidth="193" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.product_name_text__v" type="documentProperty" index="80" columnWidth="188" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.product_name_1__v" type="documentProperty" index="81" columnWidth="185" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.package_description__v" type="documentProperty" index="82" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.meddra_term_code__v" type="documentProperty" index="83" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.meddra_term_name__v" type="documentProperty" index="84" columnWidth="155" />
+        <vrp:column key="product_report_item__v___product_data_submission__v.meddra_version__v" type="documentProperty" index="85" columnWidth="155" />
+    </vrp:columns>
+    <vrp:relationshipObjectJoinTypes>
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1709929328411" vobjectJoinType="NONE" />
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1709929328412" vobjectJoinType="NONE" />
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1709929328413" vobjectJoinType="NONE" />
+    </vrp:relationshipObjectJoinTypes>
+</vrp:reportFormat>

@@ -1,0 +1,8 @@
+RECREATE Objectvalidation classification_system__rim.check_atc_valu_and_field_are_the_same__c (
+   label('Check ATC Value and Field are the same'),
+   active(true),
+   expression('if(IsBlank(atc__v),true,classification_value__rim=atc__vr.name__v)'),
+   description(),
+   error_message('Please ensure ATC and Classification Value fields get the same value.'),
+   error_location('classification_value__rim')
+);

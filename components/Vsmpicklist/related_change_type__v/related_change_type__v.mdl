@@ -1,0 +1,923 @@
+RECREATE Vsmpicklist related_change_type__v (
+   label('Related Change Type'),
+   active(true),
+   description('Classifies the type of change associated with a related regulatory submission or variation, helping to categorize and track how linked changes are characterized within the regulatory information management process.'),
+   synonyms('change category',
+      'type of related change',
+      'associated change classification',
+      'linked change kind',
+      'related variation type'),
+   target('Picklist.related_change_type__v'),
+   target_label('Related Change Type'),
+   Vsmvalue add_active_substance_details__v(
+      label('Add Active Substance Details'),
+      active(true),
+      description('Applies when new active substance details are being added to a product registration or submission for the first time.'),
+      synonyms('new active substance',
+         'add API details',
+         'add drug substance'),
+      target('add_active_substance_details__v'),
+      target_label('Add Active Substance Details')
+   ),
+   Vsmvalue add_as_manuf_details__v(
+      label('Add Active Substance Manufacturer Detail'),
+      active(true),
+      description('Applies when a new manufacturer for an active substance is being added to the product registration or submission.'),
+      synonyms('new active substance manufacturer',
+         'add API manufacturer',
+         'add drug substance site'),
+      target('add_as_manuf_details__v'),
+      target_label('Add Active Substance Manufacturer Details')
+   ),
+   Vsmvalue add_authorization_details__v(
+      label('Add Authorization Details'),
+      active(true),
+      description('Indicates the related change involves adding new authorization details to a regulatory registration.'),
+      synonyms('new authorization',
+         'add approval details',
+         'include authorization record'),
+      target('add_authorization_details__v'),
+      target_label('Add Authorization Details')
+   ),
+   Vsmvalue add_clinical_study_details__v(
+      label('Add Clinical Study Details'),
+      active(true),
+      description('Indicates the related change involves adding new clinical study details to a regulatory submission or registration.'),
+      synonyms('new clinical study',
+         'include clinical trial',
+         'submit clinical data'),
+      target('add_clinical_study_details__v'),
+      target_label('Add Clinical Study Details')
+   ),
+   Vsmvalue add_details__v(
+      label('Add Details'),
+      active(true),
+      description('Indicates the related change involves adding general details to a regulatory submission or registration where a more specific detail type does not apply.'),
+      synonyms('new details',
+         'include additional information',
+         'add general details'),
+      target('add_details__v'),
+      target_label('Add Details')
+   ),
+   Vsmvalue add_device_manuf_details__v(
+      label('Add Device Product Manufacturer Details'),
+      active(true),
+      description('Indicates a change that introduces a new device product manufacturer or manufacturing site to a registration or submission.'),
+      synonyms('new device manufacturer',
+         'add device site',
+         'introduce device manufacturer'),
+      target('add_device_manuf_details__v'),
+      target_label('Add Device Product Manufacturer Details')
+   ),
+   Vsmvalue add_devpack_manuf_details__v(
+      label('Add Device Packaging Site Details'),
+      active(true),
+      description('Indicates a change that introduces a new device packaging site or packager to a registration or submission for the first time.'),
+      synonyms('new device packaging site',
+         'add device packager',
+         'introduce device packaging manufacturer'),
+      target('add_devpack_manuf_details__v'),
+      target_label('Add Device Packaging Site Details')
+   ),
+   Vsmvalue add_dp_manuf_details__v(
+      label('Add Drug Product Manufacturer Details'),
+      active(true),
+      description('Indicates a change that introduces a new drug product manufacturer or manufacturing site to a registration or submission.'),
+      synonyms('new drug product manufacturer',
+         'add drug manufacturer',
+         'introduce drug product site'),
+      target('add_dp_manuf_details__v'),
+      target_label('Add Drug Product Manufacturer Details')
+   ),
+   Vsmvalue add_drugpack_manuf_details__v(
+      label('Add Drug Packaging Site Details'),
+      active(true),
+      description('Indicates a change that introduces a new drug packaging site or packager to a registration or submission for the first time.'),
+      synonyms('new drug packaging site',
+         'add drug packager',
+         'introduce drug packaging manufacturer'),
+      target('add_drugpack_manuf_details__v'),
+      target_label('Add Drug Packaging Site Details')
+   ),
+   Vsmvalue add_ii_manuf_details__v(
+      label('Add Inactive Ingredient Manufacturer Det'),
+      active(true),
+      description('Applies when a new manufacturer for an inactive ingredient is being added to the product registration.'),
+      synonyms('new excipient manufacturer',
+         'add inactive ingredient manufacturer',
+         'add excipient site'),
+      target('add_ii_manuf_details__v'),
+      target_label('Add Inactive Ingredient Manufacturer Details')
+   ),
+   Vsmvalue add_inactive_ingredient_details__v(
+      label('Add Inactive Ingredient Details'),
+      active(true),
+      description('Applies when new inactive ingredient (excipient) details are being added to a product registration  or a submission for the first time.'),
+      synonyms('new excipient',
+         'add inactive ingredient',
+         'add excipient details'),
+      target('add_inactive_ingredient_details__v'),
+      target_label('Add Inactive Ingredient Details')
+   ),
+   Vsmvalue add_indication_details__v(
+      label('Add Indication Details'),
+      active(true),
+      description('Applies when a new therapeutic indication is being added to a product registration or submission.'),
+      synonyms('new indication',
+         'add therapeutic indication',
+         'add approved use'),
+      target('add_indication_details__v'),
+      target_label('Add Indication Details')
+   ),
+   Vsmvalue add_nonclinical_study_details__v(
+      label('Add Nonclinical Study Details'),
+      active(true),
+      description('Indicates the related change involves adding new nonclinical (preclinical) study details to a regulatory submission or registration.'),
+      synonyms('new nonclinical study',
+         'add preclinical data',
+         'include nonclinical trial'),
+      target('add_nonclinical_study_details__v'),
+      target_label('Add Nonclinical Study Details')
+   ),
+   Vsmvalue add_packaging_details__v(
+      label('Add Packaging Details'),
+      active(true),
+      description('Indicates a change that introduces new packaging details to a registration or submission for the first time.'),
+      synonyms('new packaging',
+         'introduce pack',
+         'packaging addition'),
+      target('add_packaging_details__v'),
+      target_label('Add Packaging Details')
+   ),
+   Vsmvalue add_product_details__v(
+      label('Add Product Details'),
+      active(true),
+      description('Indicates a change that introduces new product details to a registration or submission for the first time.'),
+      synonyms('new product',
+         'introduce product',
+         'product addition'),
+      target('add_product_details__v'),
+      target_label('Add Product Details')
+   ),
+   Vsmvalue add_pv_details__v(
+      label('Add Product Variant Details'),
+      active(true),
+      description('Indicates a change that introduces new product variant details to a registration or submission for the first time.'),
+      synonyms('new product variant',
+         'introduce variant',
+         'variant addition'),
+      target('add_pv_details__v'),
+      target_label('Add Product Variant Details')
+   ),
+   Vsmvalue add_regulatory_text_details__v(
+      label('Add Regulatory Text Details'),
+      active(true),
+      description('Indicates the related change involves adding new regulatory text details to a regulatory submission or registration.'),
+      synonyms('new regulatory text',
+         'add label text',
+         'include regulatory language'),
+      target('add_regulatory_text_details__v'),
+      target_label('Add Regulatory Text Details')
+   ),
+   Vsmvalue add_shelf_life_details__v(
+      label('Add Shelf Life Details'),
+      active(true),
+      description('Applies when new shelf life or expiry details are being added to a product registration for the first time.'),
+      synonyms('new shelf life',
+         'add expiry details',
+         'add stability period'),
+      target('add_shelf_life_details__v'),
+      target_label('Add Shelf Life Details')
+   ),
+   Vsmvalue add_site_details__v(
+      label('Add Site Details'),
+      active(true),
+      description('Indicates the related change involves adding new site (e.g., manufacturing or testing facility) details to a regulatory submission or registration.'),
+      synonyms('new site',
+         'add manufacturing site',
+         'include facility details'),
+      target('add_site_details__v'),
+      target_label('Add Site Details')
+   ),
+   Vsmvalue add_udi_details__v(
+      label('Add UDI Details'),
+      active(true),
+      description('Indicates the related change involves adding new Unique Device Identifier (UDI) details to a regulatory submission or registration.'),
+      synonyms('new UDI',
+         'add device identifier',
+         'include unique device identification'),
+      target('add_udi_details__v'),
+      target_label('Add UDI Details')
+   ),
+   Vsmvalue replaced_as_manuf_details__v(
+      label('Replaced By (Withdraw) Active Substance'),
+      active(true),
+      description('Applies when an active substance manufacturer record being withdrawn is linked to the new record that replaces it in a Registration.'),
+      synonyms('active substance manufacturer superseded',
+         'withdrawn API manufacturer replaced by',
+         'superseded API manufacturer'),
+      target('replaced_as_manuf_details__v'),
+      target_label('Replaced By (Withdraw) Active Substance Manufacturer Details')
+   ),
+   Vsmvalue replaced_by_active_substance_details__v(
+      label('Replaced By (Withdraw) Active Substance'),
+      active(true),
+      description('Applies when an active substance record being withdrawn is linked to the new record that replaces it in a Registration.'),
+      synonyms('active substance superseded',
+         'withdrawn active substance replaced by'),
+      target('replaced_by_active_substance_details__v'),
+      target_label('Replaced By (Withdraw) Active Substance Details')
+   ),
+   Vsmvalue replaced_by_authorization_details__v(
+      label('Replaced By (Withdraw) Authorization Det'),
+      active(true),
+      description('Indicates the related change involves withdrawing authorization details that are being replaced by a newer authorization record in a registration.'),
+      synonyms('authorization superseded',
+         'approval details withdrawn by replacement',
+         'old authorization record'),
+      target('replaced_by_authorization_details__v'),
+      target_label('Replaced By (Withdraw) Authorization Details')
+   ),
+   Vsmvalue replaced_by_clinical_study_details__v(
+      label('Replaced By (Withdraw) Clinical Study De'),
+      active(true),
+      description('Indicates the related change involves withdrawing clinical study details that are being replaced by a newer clinical study record in a Registration.'),
+      synonyms('clinical study superseded',
+         'clinical trial withdrawn by replacement',
+         'old clinical study'),
+      target('replaced_by_clinical_study_details__v'),
+      target_label('Replaced By (Withdraw) Clinical Study Details')
+   ),
+   Vsmvalue replaced_by_details__v(
+      label('Replaced By (Withdraw) Details'),
+      active(true),
+      description('Indicates that the related change captures registered details being withdrawn because it is replaced or superseded by another, linking the original record to its replacement withdrawal action.'),
+      synonyms('superseded by withdrawal',
+         'replacement withdrawal info',
+         'successor withdrawal details'),
+      target('replaced_by_details__v'),
+      target_label('Replaced By (Withdraw) Details')
+   ),
+   Vsmvalue replaced_by_inactive_ingredient_details__v(
+      label('Replaced By (Withdraw) Inactive Ingredie'),
+      active(true),
+      description('Applies when an inactive ingredient detail being withdrawn is linked to the new detail that replaces it in a Registration.'),
+      synonyms('excipient superseded',
+         'withdrawn inactive ingredient replaced by',
+         'replaced inactive ingredient'),
+      target('replaced_by_inactive_ingredient_details__v'),
+      target_label('Replaced By (Withdraw) Inactive Ingredient Details')
+   ),
+   Vsmvalue replaced_by_indication_details__v(
+      label('Replaced By (Withdraw) Indication Detail'),
+      active(true),
+      description('Applies when an indication record being withdrawn is linked to the new record that replaces it in a Registration.'),
+      synonyms('indication superseded',
+         'withdrawn indication replaced by'),
+      target('replaced_by_indication_details__v'),
+      target_label('Replaced By (Withdraw) Indication Details')
+   ),
+   Vsmvalue replaced_by_nonclinical_study_details__v(
+      label('Replaced By (Withdraw) Nonclinical Study'),
+      active(true),
+      description('Indicates the related change involves withdrawing nonclinical study details that are being replaced by a newer nonclinical study record in a registration.'),
+      synonyms('nonclinical study superseded',
+         'preclinical study withdrawn by replacement',
+         'old nonclinical study'),
+      target('replaced_by_nonclinical_study_details__v'),
+      target_label('Replaced By (Withdraw) Nonclinical Study Details')
+   ),
+   Vsmvalue replaced_by_packaging_details__v(
+      label('Replaced By (Withdraw) Packaging Details'),
+      active(true),
+      description('Indicates a change where a packaging detail is being withdrawn because it is being replaced by new successor packaging detail in a Registration.'),
+      synonyms('packaging substitution withdraw',
+         'superseded pack',
+         'packaging being replaced'),
+      target('replaced_by_packaging_details__v'),
+      target_label('Replaced By (Withdraw) Packaging Details')
+   ),
+   Vsmvalue replaced_by_product_details__v(
+      label('Replaced By (Withdraw) Product Details'),
+      active(true),
+      description('Indicates a change where a product detail is being withdrawn because it is being replaced by a successor product detail in a Registration.'),
+      synonyms('product substitution withdraw',
+         'superseded product',
+         'product being replaced'),
+      target('replaced_by_product_details__v'),
+      target_label('Replaced By (Withdraw) Product Details')
+   ),
+   Vsmvalue replaced_by_pv_details__v(
+      label('Replaced By (Withdraw) Product Variant D'),
+      active(true),
+      description('Indicates a change where a product variant detail is being withdrawn because it is being replaced by a successor product variant detail in a Registration.'),
+      synonyms('variant substitution withdraw',
+         'superseded variant',
+         'variant being replaced',
+         'superseded product variant',
+         'replaced PV'),
+      target('replaced_by_pv_details__v'),
+      target_label('Replaced By (Withdraw) Product Variant Details')
+   ),
+   Vsmvalue replaced_by_regulatory_text_details__v(
+      label('Replaced By (Withdraw) Regulatory Text D'),
+      active(true),
+      description('Indicates the related change involves withdrawing regulatory text details that are being replaced by newer regulatory text ina registration.'),
+      synonyms('regulatory text superseded',
+         'label text withdrawn by replacement',
+         'old regulatory language'),
+      target('replaced_by_regulatory_text_details__v'),
+      target_label('Replaced By (Withdraw) Regulatory Text Details')
+   ),
+   Vsmvalue replaced_by_shelf_life_details__v(
+      label('Replaced By (Withdraw) Shelf Life Detail'),
+      active(true),
+      description('Applies when a shelf life record being withdrawn is linked to the new record that replaces it in a Registration.'),
+      synonyms('shelf life superseded',
+         'withdrawn shelf life replaced by',
+         'expiry details replaced'),
+      target('replaced_by_shelf_life_details__v'),
+      target_label('Replaced By (Withdraw) Shelf Life Details')
+   ),
+   Vsmvalue replaced_by_site_details__v(
+      label('Replaced By (Withdraw) Site Details'),
+      active(true),
+      description('Indicates the related change involves withdrawing site details that are being replaced by a newer site record in a registration.'),
+      synonyms('site superseded',
+         'facility details withdrawn by replacement',
+         'old site record'),
+      target('replaced_by_site_details__v'),
+      target_label('Replaced By (Withdraw) Site Details')
+   ),
+   Vsmvalue replaced_by_udi_details__v(
+      label('Replaced By (Withdraw) UDI Details'),
+      active(true),
+      description('Indicates the related change involves withdrawing UDI details that are being replaced by a newer UDI record in a registration.'),
+      synonyms('UDI superseded',
+         'device identifier withdrawn by replacement',
+         'old UDI record'),
+      target('replaced_by_udi_details__v'),
+      target_label('Replaced By (Withdraw) UDI Details')
+   ),
+   Vsmvalue replaced_device_manuf_details__v(
+      label('Replaced By (Withdraw) Device Product Ma'),
+      active(true),
+      description('Indicates a change where a device manufacturer detail is being withdrawn because it is being replaced by a successor manufacturer detail in a Registration.'),
+      synonyms('superseded device site',
+         'device manufacturer being replaced'),
+      target('replaced_device_manuf_details__v'),
+      target_label('Replaced By (Withdraw) Device Product Manufacturer Details')
+   ),
+   Vsmvalue replaced_devpack_manuf_details__v(
+      label('Replaced By (Withdraw) Device Packaging'),
+      active(true),
+      description('Applies when a device packaging site manufacturer record is being replaced as part of a withdrawal change, linking the outgoing record to its successor in a Registration.'),
+      synonyms('device packaging site withdrawal replacement',
+         'superseded packaging manufacturer'),
+      target('replaced_devpack_manuf_details__v'),
+      target_label('Replaced By (Withdraw) Device Packaging Site Details')
+   ),
+   Vsmvalue replaced_dp_manuf_details__v(
+      label('Replaced By (Withdraw) Drug Product Manu'),
+      active(true),
+      description('Indicates a change where a drug product manufacturer detail is being withdrawn because it is being replaced by a successor manufacturer detail in a Registration.'),
+      synonyms('drug manufacturer substitution withdraw',
+         'superseded drug site',
+         'drug manufacturer being replaced'),
+      target('replaced_dp_manuf_details__v'),
+      target_label('Replaced By (Withdraw) Drug Product Manufacturer Details')
+   ),
+   Vsmvalue replaced_drugpack_manuf_details__v(
+      label('Replaced By (Withdraw) Drug Packaging Si'),
+      active(true),
+      description('Indicates a change where a drug packaging site is being withdrawn because it is being replaced by a successor packaging site in a Registration.'),
+      synonyms('drug packaging site substitution withdraw',
+         'superseded drug packager',
+         'drug packaging site being replaced'),
+      target('replaced_drugpack_manuf_details__v'),
+      target_label('Replaced By (Withdraw) Drug Packaging Site Details')
+   ),
+   Vsmvalue replaced_ii_manuf_details__v(
+      label('Replaced By (Withdraw) Inactive Ingredie'),
+      active(true),
+      description('Applies when an inactive ingredient manufacturer record being withdrawn is linked to the new record that replaces it in a Registration.'),
+      synonyms('excipient manufacturer superseded',
+         'withdrawn inactive ingredient manufacturer replaced by'),
+      target('replaced_ii_manuf_details__v'),
+      target_label('Replaced By (Withdraw) Inactive Ingredient Manufacturer Details')
+   ),
+   Vsmvalue replacing_active_substance_details__v(
+      label('Replacing (Add) Active Substance Details'),
+      active(true),
+      description('Applies when an active substance record is being added as a replacement for an existing active substance that is being withdrawn in a Registration.'),
+      synonyms('active substance addition replacement',
+         'new active substance replacing existing'),
+      target('replacing_active_substance_details__v'),
+      target_label('Replacing (Add) Active Substance Details')
+   ),
+   Vsmvalue replacing_as_manuf_details__v(
+      label('Replacing (Add) Active Substance Manufac'),
+      active(true),
+      description('Applies when an active substance manufacturer record is being added as a replacement for an existing manufacturer that is being withdrawn in a Registration.'),
+      synonyms('active substance manufacturer addition replacement',
+         'new API manufacturer replacing existing'),
+      target('replacing_as_manuf_details__v'),
+      target_label('Replacing (Add) Active Substance Manufacturer Details')
+   ),
+   Vsmvalue replacing_authorization_details__v(
+      label('Replacing (Add) Authorization Details'),
+      active(true),
+      description('Indicates the related change is adding authorization details that replace a previously submitted authorization record in a registration.'),
+      synonyms('substitute authorization',
+         'authorization replacement add',
+         'superseding approval details'),
+      target('replacing_authorization_details__v'),
+      target_label('Replacing (Add) Authorization Details')
+   ),
+   Vsmvalue replacing_clinical_study_details__v(
+      label('Replacing (Add) Clinical Study Details'),
+      active(true),
+      description('Indicates the related change is adding clinical study details that replace a previously submitted clinical study record.'),
+      synonyms('substitute clinical study',
+         'clinical study replacement add',
+         'superseding clinical trial'),
+      target('replacing_clinical_study_details__v'),
+      target_label('Replacing (Add) Clinical Study Details')
+   ),
+   Vsmvalue replacing_details__v(
+      label('Replacing (Add) Details'),
+      active(true),
+      description('Indicates the related change is adding general details that replace a previously registered  details record where a more specific type does not apply.'),
+      synonyms('substitute details',
+         'general replacement add',
+         'superseding details'),
+      target('replacing_details__v'),
+      target_label('Replacing (Add) Details')
+   ),
+   Vsmvalue replacing_device_manuf_details__v(
+      label('Replacing (Add) Device Product Manufactu'),
+      active(true),
+      description('Indicates a change where a device manufacturer detail is being added as the replacement for another device manufacturer detail being withdrawn in a Registration.'),
+      synonyms('superseding device site',
+         'replacement device manufacturer addition'),
+      target('replacing_device_manuf_details__v'),
+      target_label('Replacing (Add) Device Product Manufacturer Details')
+   ),
+   Vsmvalue replacing_devpack_manuf_details__v(
+      label('Replacing (Add) Device Packaging Site De'),
+      active(true),
+      description('Indicates a change where a device packaging site is being added as the replacement for another device packaging site being withdrawn in a Registration.'),
+      synonyms('device packaging site substitution add',
+         'superseding device packager',
+         'replacement device packaging site addition'),
+      target('replacing_devpack_manuf_details__v'),
+      target_label('Replacing (Add) Device Packaging Site Details')
+   ),
+   Vsmvalue replacing_dp_manuf_details__v(
+      label('Replacing (Add) Drug Product Manufacture'),
+      active(true),
+      description('Indicates a change where a drug product manufacturer detail is being added as the replacement for another manufacturer detail being withdrawn in a Registration.'),
+      synonyms('drug manufacturer substitution add',
+         'superseding drug site',
+         'replacement drug manufacturer addition'),
+      target('replacing_dp_manuf_details__v'),
+      target_label('Replacing (Add) Drug Product Manufacturer Details')
+   ),
+   Vsmvalue replacing_drugpack_manuf_details__v(
+      label('Replacing (Add) Drug Packaging Site Deta'),
+      active(true),
+      description('Indicates a change where a drug packaging site is being added as the replacement for another drug packaging site being withdrawn in a Registration.'),
+      synonyms('drug packaging site substitution add',
+         'superseding drug packager',
+         'replacement drug packaging site addition'),
+      target('replacing_drugpack_manuf_details__v'),
+      target_label('Replacing (Add) Drug Packaging Site Details')
+   ),
+   Vsmvalue replacing_ii_manuf_details__v(
+      label('Replacing (Add) Inactive Ingredient Manu'),
+      active(true),
+      description('Applies when an inactive ingredient manufacturer record is being added as a replacement for an existing manufacturer that is being withdrawn in a Registration.'),
+      synonyms('excipient manufacturer addition replacement',
+         'new inactive ingredient manufacturer replacing existing'),
+      target('replacing_ii_manuf_details__v'),
+      target_label('Replacing (Add) Inactive Ingredient Manufacturer Details')
+   ),
+   Vsmvalue replacing_inactive_ingredient_details__v(
+      label('Replacing (Add) Inactive Ingredient Deta'),
+      active(true),
+      description('Applies when an inactive ingredient detail is being added as a replacement for an existing inactive ingredient detail that is being withdrawn in a Registration.'),
+      synonyms('excipient addition replacement',
+         'new inactive ingredient replacing existing'),
+      target('replacing_inactive_ingredient_details__v'),
+      target_label('Replacing (Add) Inactive Ingredient Details')
+   ),
+   Vsmvalue replacing_indication_details__v(
+      label('Replacing (Add) Indication Details'),
+      active(true),
+      description('Applies when an indication record is being added as a replacement for an existing indication that is being withdrawn in a Registration.'),
+      synonyms('indication addition replacement',
+         'new indication replacing existing'),
+      target('replacing_indication_details__v'),
+      target_label('Replacing (Add) Indication Details')
+   ),
+   Vsmvalue replacing_nonclinical_study_details__v(
+      label('Replacing (Add) Nonclinical Study Detail'),
+      active(true),
+      description('Indicates the related change is adding nonclinical study details that replace a previously submitted nonclinical study record in a registration.'),
+      synonyms('substitute nonclinical study',
+         'nonclinical study replacement add',
+         'superseding preclinical study'),
+      target('replacing_nonclinical_study_details__v'),
+      target_label('Replacing (Add) Nonclinical Study Details')
+   ),
+   Vsmvalue replacing_packaging_details__v(
+      label('Replacing (Add) Packaging Details'),
+      active(true),
+      description('Indicates a change where a packaging detail is being added as the replacement for existing packaging detail that is being withdrawn in a Registration.'),
+      synonyms('packaging substitution add',
+         'superseding pack',
+         'replacement packaging addition'),
+      target('replacing_packaging_details__v'),
+      target_label('Replacing (Add) Packaging Details')
+   ),
+   Vsmvalue replacing_product_details__v(
+      label('Replacing (Add) Product Details'),
+      active(true),
+      description('Indicates a change where a product detail is being added as the replacement (successor) for another product detail being withdrawn in a Registration.'),
+      synonyms('product substitution add',
+         'superseding product',
+         'replacement product addition'),
+      target('replacing_product_details__v'),
+      target_label('Replacing (Add) Product Details')
+   ),
+   Vsmvalue replacing_pv_details__v(
+      label('Replacing (Add) Product Variant Details'),
+      active(true),
+      description('Indicates a change where a product variant detail is being added as the replacement (successor) for another product variant detail being withdrawn in a Registration.'),
+      synonyms('variant substitution add',
+         'superseding variant',
+         'replacement variant addition'),
+      target('replacing_pv_details__v'),
+      target_label('Replacing (Add) Product Variant Details')
+   ),
+   Vsmvalue replacing_regulatory_text_details__v(
+      label('Replacing (Add) Regulatory Text Details'),
+      active(true),
+      description('Indicates the related change is adding regulatory text details that replace previously submitted regulatory text in a registration.'),
+      synonyms('substitute regulatory text',
+         'regulatory text replacement add',
+         'superseding label text'),
+      target('replacing_regulatory_text_details__v'),
+      target_label('Replacing (Add) Regulatory Text Details')
+   ),
+   Vsmvalue replacing_shelf_life_details__v(
+      label('Replacing (Add) Shelf Life Details'),
+      active(true),
+      description('Applies when a shelf life record is being added as a replacement for an existing shelf life record that is being withdrawn in a Registration.'),
+      synonyms('shelf life addition replacement',
+         'new shelf life replacing existing',
+         'updated stability period'),
+      target('replacing_shelf_life_details__v'),
+      target_label('Replacing (Add) Shelf Life Details')
+   ),
+   Vsmvalue replacing_site_details__v(
+      label('Replacing (Add) Site Details'),
+      active(true),
+      description('Indicates the related change is adding site details that replace a previously submitted site record in a registration.'),
+      synonyms('substitute site',
+         'site replacement add',
+         'superseding facility details'),
+      target('replacing_site_details__v'),
+      target_label('Replacing (Add) Site Details')
+   ),
+   Vsmvalue replacing_udi_details__v(
+      label('Replacing (Add) UDI Details'),
+      active(true),
+      description('Indicates the related change is adding UDI details that replace a previously submitted UDI record in a registration.'),
+      synonyms('substitute UDI',
+         'UDI replacement add',
+         'superseding device identifier'),
+      target('replacing_udi_details__v'),
+      target_label('Replacing (Add) UDI Details')
+   ),
+   Vsmvalue update_as_details__v(
+      label('Update Active Substance Details'),
+      active(true),
+      description('Applies when existing active substance details require modification or update within a product submission. Can also be utilized on Use for Registration details to drive Impact Assessment Reports when no Registrations updates are required.'),
+      synonyms('modify active substance',
+         'edit drug substance details',
+         'change API information'),
+      target('update_as_details__v'),
+      target_label('Update Active Substance Details')
+   ),
+   Vsmvalue update_as_manuf_details__v(
+      label('Update Active Substance Manufacturer Det'),
+      active(true),
+      description('Applies when existing active substance manufacturer details require modification or update within a product submission. Can also be utilized on Use for Registration details to drive Impact Assessment Reports when no Registrations updates are required.'),
+      synonyms('modify active substance manufacturer',
+         'edit API manufacturer details',
+         'change drug substance site'),
+      target('update_as_manuf_details__v'),
+      target_label('Update Active Substance Manufacturer Details')
+   ),
+   Vsmvalue update_clinical_study_details__v(
+      label('Update Clinical Study Details'),
+      active(true),
+      description('Indicates the related change involves updating or modifying existing clinical study details within a regulatory submission. Can also be utilized on Use for Registration details to drive Impact Assessment Reports when no Registrations updates are required.'),
+      synonyms('modify clinical study',
+         'revise clinical trial data',
+         'amend clinical study'),
+      target('update_clinical_study_details__v'),
+      target_label('Update Clinical Study Details')
+   ),
+   Vsmvalue update_details__v(
+      label('Update Details'),
+      active(true),
+      description('Indicates the related change involves updating or modifying existing general details within a regulatory submission.'),
+      synonyms('modify details',
+         'revise information',
+         'amend general details'),
+      target('update_details__v'),
+      target_label('Update Details')
+   ),
+   Vsmvalue update_device_manuf_details__v(
+      label('Update Device Product Manufacturer Detai'),
+      active(true),
+      description('Indicates a change that modifies or amends existing device product manufacturer details within a registration or submission. Can also be utilized on Use for Registration details to drive Impact Assessment Reports when no Registrations updates are required'),
+      synonyms('modify device manufacturer',
+         'amend device site',
+         'device manufacturer change'),
+      target('update_device_manuf_details__v'),
+      target_label('Update Device Product Manufacturer Details')
+   ),
+   Vsmvalue update_dp_manuf_details__v(
+      label('Update Drug Product Manufacturer Details'),
+      active(true),
+      description('Indicates a change that modifies or amends existing drug product manufacturer details within a submission. Can also be utilized on Use for Registration details to drive Impact Assessment Reports when no Registrations updates are required'),
+      synonyms('modify drug manufacturer',
+         'amend drug product site'),
+      target('update_dp_manuf_details__v'),
+      target_label('Update Drug Product Manufacturer Details')
+   ),
+   Vsmvalue update_ii_details__v(
+      label('Update Inactive Ingredient Details'),
+      active(true),
+      description('Applies when existing inactive ingredient details require modification or update within a submission.Can also be utilized on Use for Registration details to drive Impact Assessment Reports when no Registrations updates are required.'),
+      synonyms('modify excipient details',
+         'edit inactive ingredient',
+         'change excipient information'),
+      target('update_ii_details__v'),
+      target_label('Update Inactive Ingredient Details')
+   ),
+   Vsmvalue update_ii_manuf_details__v(
+      label('Update Inactive Ingredient Manufacturer'),
+      active(true),
+      description('Applies when existing inactive ingredient manufacturer details require modification or update within a submission. Can also be utilized on Use for Registration details to drive Impact Assessment Reports when no Registrations updates are required.'),
+      synonyms('modify excipient manufacturer',
+         'edit inactive ingredient manufacturer details',
+         'change excipient site'),
+      target('update_ii_manuf_details__v'),
+      target_label('Update Inactive Ingredient Manufacturer Details')
+   ),
+   Vsmvalue update_indication_details__v(
+      label('Update Indication Details'),
+      active(true),
+      description('Applies when existing indication details require modification or update within a submission.Can also be utilized on Use for Registration details to drive Impact Assessment Reports when no Registrations updates are required.'),
+      synonyms('modify indication',
+         'edit therapeutic indication',
+         'change approved use'),
+      target('update_indication_details__v'),
+      target_label('Update Indication Details')
+   ),
+   Vsmvalue update_nonclin_study_details__v(
+      label('Update Nonclinical Study Details'),
+      active(true),
+      description('Indicates the related change involves updating or modifying existing nonclinical study details within a regulatory submission. Can also be utilized on Use for Registration details to drive Impact Assessment Reports when no Registrations updates are required.'),
+      synonyms('modify nonclinical study',
+         'revise preclinical data',
+         'amend nonclinical study'),
+      target('update_nonclin_study_details__v'),
+      target_label('Update Nonclinical Study Details')
+   ),
+   Vsmvalue update_product_details__v(
+      label('Update Product Details'),
+      active(true),
+      description('Indicates a change that modifies or amends existing product details within a submission. Can also be utilized on Use for Registration details to drive Impact Assessment Reports when no Registrations updates are required'),
+      synonyms('modify product',
+         'amend product',
+         'product change'),
+      target('update_product_details__v'),
+      target_label('Update Product Details')
+   ),
+   Vsmvalue update_pv_details__v(
+      label('Update Product Variant Details'),
+      active(true),
+      description('Indicates a change that modifies or amends existing product variant details within a submission. Can also be utilized on Use for Registration details to drive Impact Assessment Reports when no Registrations updates are required'),
+      synonyms('modify variant',
+         'amend product variant',
+         'variant change'),
+      target('update_pv_details__v'),
+      target_label('Update Product Variant Details')
+   ),
+   Vsmvalue withdraw_active_substance_details__v(
+      label('Withdraw Active Substance Details'),
+      active(true),
+      description('Applies when an existing active substance is being withdrawn or removed from the product registration.'),
+      synonyms('remove active substance',
+         'discontinue drug substance',
+         'delete API details'),
+      target('withdraw_active_substance_details__v'),
+      target_label('Withdraw Active Substance Details')
+   ),
+   Vsmvalue withdraw_as_manuf_details__v(
+      label('Withdraw Active Substance Manufacturer D'),
+      active(true),
+      description('Applies when an existing active substance manufacturer detail is being withdrawn or removed from the product registration.'),
+      synonyms('remove active substance manufacturer',
+         'discontinue API manufacturer',
+         'delete drug substance site'),
+      target('withdraw_as_manuf_details__v'),
+      target_label('Withdraw Active Substance Manufacturer Details')
+   ),
+   Vsmvalue withdraw_authorization_details__v(
+      label('Withdraw Authorization Details'),
+      active(true),
+      description('Indicates the related change involves withdrawing or removing authorization details from a regulatory registration.'),
+      synonyms('remove authorization',
+         'retract approval details',
+         'delete authorization record'),
+      target('withdraw_authorization_details__v'),
+      target_label('Withdraw Authorization Details')
+   ),
+   Vsmvalue withdraw_clinical_study_details__v(
+      label('Withdraw Clinical Study Details'),
+      active(true),
+      description('Indicates the related change involves withdrawing or removing clinical study details from a regulatory registration.'),
+      synonyms('remove clinical study',
+         'retract clinical trial',
+         'delete clinical study data'),
+      target('withdraw_clinical_study_details__v'),
+      target_label('Withdraw Clinical Study Details')
+   ),
+   Vsmvalue withdraw_details__v(
+      label('Withdraw Details'),
+      active(true),
+      description('Indicates that the related change captures the specific details of a withdrawal action, such as the reason, scope, or conditions under which anapproval is being withdrawn.'),
+      synonyms('withdrawal information',
+         'withdrawal specifics',
+         'retraction details'),
+      target('withdraw_details__v'),
+      target_label('Withdraw Details')
+   ),
+   Vsmvalue withdraw_device_manuf_details__v(
+      label('Withdraw Device Product Manufacturer Det'),
+      active(true),
+      description('Indicates a change that removes or discontinues an existing device product manufacturer detail from a registration.'),
+      synonyms('remove device manufacturer',
+         'discontinue device site',
+         'device manufacturer removal'),
+      target('withdraw_device_manuf_details__v'),
+      target_label('Withdraw Device Product Manufacturer Details')
+   ),
+   Vsmvalue withdraw_devpack_manuf_details__v(
+      label('Withdraw Device Packaging Site Details'),
+      active(true),
+      description('Applies when an existing device packaging site manufacturer is being withdrawn or removed from the product registration.'),
+      synonyms('remove device packaging site',
+         'discontinue packaging manufacturer'),
+      target('withdraw_devpack_manuf_details__v'),
+      target_label('Withdraw Device Packaging Site Details')
+   ),
+   Vsmvalue withdraw_dp_manuf_details__v(
+      label('Withdraw Drug Product Manufacturer Detai'),
+      active(true),
+      description('Indicates a change that removes or discontinues an existing drug product manufacturer detail from a registration or submission.'),
+      synonyms('remove drug manufacturer',
+         'discontinue drug product site',
+         'drug manufacturer removal'),
+      target('withdraw_dp_manuf_details__v'),
+      target_label('Withdraw Drug Product Manufacturer Details')
+   ),
+   Vsmvalue withdraw_drugpack_manuf_details__v(
+      label('Withdraw Drug Packaging Site Details'),
+      active(true),
+      description('Indicates a change that removes or discontinues an existing drug packaging site from a registration.'),
+      synonyms('remove drug packaging site',
+         'discontinue drug packager',
+         'drug packaging site removal'),
+      target('withdraw_drugpack_manuf_details__v'),
+      target_label('Withdraw Drug Packaging Site Details')
+   ),
+   Vsmvalue withdraw_ii_manuf_details__v(
+      label('Withdraw Inactive Ingredient Manufacture'),
+      active(true),
+      description('Applies when an existing inactive ingredient manufacturer is being withdrawn or removed from the product registration in a Registration.'),
+      synonyms('remove excipient manufacturer',
+         'discontinue inactive ingredient manufacturer',
+         'delete excipient site'),
+      target('withdraw_ii_manuf_details__v'),
+      target_label('Withdraw Inactive Ingredient Manufacturer Details')
+   ),
+   Vsmvalue withdraw_inactive_ingredient_details__v(
+      label('Withdraw Inactive Ingredient Details'),
+      active(true),
+      description('Applies when an existing inactive ingredient is being withdrawn or removed from the product registration.'),
+      synonyms('remove excipient',
+         'discontinue inactive ingredient',
+         'delete excipient details'),
+      target('withdraw_inactive_ingredient_details__v'),
+      target_label('Withdraw Inactive Ingredient Details')
+   ),
+   Vsmvalue withdraw_indication_details__v(
+      label('Withdraw Indication Details'),
+      active(true),
+      description('Applies when an existing therapeutic indication is being withdrawn or removed from the product registration.'),
+      synonyms('remove indication',
+         'discontinue therapeutic indication',
+         'delete approved use'),
+      target('withdraw_indication_details__v'),
+      target_label('Withdraw Indication Details')
+   ),
+   Vsmvalue withdraw_nonclinical_study_details__v(
+      label('Withdraw Nonclinical Study Details'),
+      active(true),
+      description('Indicates the related change involves withdrawing or removing nonclinical study details from a regulatory registration.'),
+      synonyms('remove nonclinical study',
+         'retract preclinical data',
+         'delete nonclinical study'),
+      target('withdraw_nonclinical_study_details__v'),
+      target_label('Withdraw Nonclinical Study Details')
+   ),
+   Vsmvalue withdraw_packaging_details__v(
+      label('Withdraw Packaging Details'),
+      active(true),
+      description('Indicates a change that removes or discontinues existing packaging details from a registration.'),
+      synonyms('remove packaging',
+         'discontinue pack',
+         'packaging removal'),
+      target('withdraw_packaging_details__v'),
+      target_label('Withdraw Packaging Details')
+   ),
+   Vsmvalue withdraw_product_details__v(
+      label('Withdraw Product Details'),
+      active(true),
+      description('Indicates a change that removes or discontinues existing product details from a registration.'),
+      synonyms('remove product',
+         'discontinue product',
+         'product removal'),
+      target('withdraw_product_details__v'),
+      target_label('Withdraw Product Details')
+   ),
+   Vsmvalue withdraw_pv_details__v(
+      label('Withdraw Product Variant Details'),
+      active(true),
+      description('Indicates a change that removes or discontinues existing product variant details from a registration.'),
+      synonyms('remove variant',
+         'discontinue variant',
+         'variant removal',
+         'withdraw PV',
+         'remove PV'),
+      target('withdraw_pv_details__v'),
+      target_label('Withdraw Product Variant Details')
+   ),
+   Vsmvalue withdraw_regulatory_text_details__v(
+      label('Withdraw Regulatory Text Details'),
+      active(true),
+      description('Indicates the related change involves withdrawing or removing regulatory text details from a registration.'),
+      synonyms('remove regulatory text',
+         'retract label text',
+         'delete regulatory language'),
+      target('withdraw_regulatory_text_details__v'),
+      target_label('Withdraw Regulatory Text Details')
+   ),
+   Vsmvalue withdraw_shelf_life_details__v(
+      label('Withdraw Shelf Life Details'),
+      active(true),
+      description('Indicates the related change involves withdrawing or removing previously submitted shelf life details from a regulatory registration.'),
+      synonyms('remove shelf life',
+         'delete shelf life info',
+         'retract shelf life data'),
+      target('withdraw_shelf_life_details__v'),
+      target_label('Withdraw Shelf Life Details')
+   ),
+   Vsmvalue withdraw_site_details__v(
+      label('Withdraw Site Details'),
+      active(true),
+      description('Indicates the related change involves withdrawing or removing site details from a registration.'),
+      synonyms('remove site',
+         'retract facility details',
+         'delete site record'),
+      target('withdraw_site_details__v'),
+      target_label('Withdraw Site Details')
+   ),
+   Vsmvalue withdraw_udi_details__v(
+      label('Withdraw UDI Details'),
+      active(true),
+      description('Indicates the related change involves withdrawing or removing UDI details from a registration.'),
+      synonyms('remove UDI',
+         'retract device identifier',
+         'delete unique device identification'),
+      target('withdraw_udi_details__v'),
+      target_label('Withdraw UDI Details')
+   )
+);

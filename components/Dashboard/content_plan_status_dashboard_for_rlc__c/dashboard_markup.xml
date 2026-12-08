@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Two-Columns">
+    <vault:chart name="overall_content_plan_status1__c" label="Overall Content Plan Status" type="column" featured="false" report="Report.rlcp_content_plan_status__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Document Status" yaxislabel="Record Count (Content Plan Item)" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="matched_documents___matching_doc_id__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="matched_document_status_by_module2__c" label="Matched Document Status" type="column" featured="false" report="Report.rlcp_content_plan_item_matched_docume__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Document Status" yaxislabel="Record Count (Matched Document)" stacking="normal" />
+        <vault:series metric="RecordCount.matched_documents___edl_item_id__v">
+            <vault:grouping key="matched_documents___matching_doc_id__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="content_plan_items_with_multiple_mat2__c" label="Content Plan Items with Multiple Matched Documents" type="number" featured="false" report="Report.rlcp_content_plan_items_with_many_mat__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="    ">
+            <vault:grouping key="edl_item__v.object_type__v" value="AllValues" labelLanguage="en" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="content_plan_items_without_matched_d2__c" label="Content Plan Items without Matched Documents" type="column" featured="false" report="Report.rlcp_content_plan_items_without_match__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Content Plan Item Type" yaxislabel="Record Count (Content Plan Item)" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="edl_item__v.object_type__v" value="" />
+        </vault:series>
+    </vault:chart>
+</vault:dashboard>

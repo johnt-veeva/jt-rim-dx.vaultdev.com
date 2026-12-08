@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.legal_status_of_supply__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.country__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.registration_holder__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_regulatory_objective__rim___regulatory_objective__rim.name__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="registration__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

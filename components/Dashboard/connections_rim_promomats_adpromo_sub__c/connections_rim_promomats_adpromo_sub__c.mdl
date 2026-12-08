@@ -1,0 +1,10 @@
+RECREATE Dashboard connections_rim_promomats_adpromo_sub__c (
+   active(true),
+   label('Connections: RIM-PromoMats Ad Promo Submissions Dashboard'),
+   description('RIM-PromoMats Connection data and documents transferred from Veeva PromoMats in scope of the Ad Promo Submission feature'),
+   editors(),
+   viewers(),
+   owners('Group.dashboard_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

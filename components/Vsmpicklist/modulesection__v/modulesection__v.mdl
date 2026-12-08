@@ -1,0 +1,59 @@
+RECREATE Vsmpicklist modulesection__v (
+   label('Module/Section'),
+   active(true),
+   description('Defines module/section classifications used by edl__v.modulesection__v, including Module 1, Module 2, Module 3, and Module 4, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.modulesection__v'),
+   target_label('Module/Section'),
+   Vsmvalue module_1__v(
+      label('Module 1'),
+      active(true),
+      description('eCTD module where region-specific documents like labels, forms, cover letters, and health authority interaction information reside.'),
+      synonyms('Regional Administrative module',
+         'regional information',
+         'm1'),
+      target('module_1__v'),
+      target_label('Module 1')
+   ),
+   Vsmvalue module_2__v(
+      label('Module 2'),
+      active(true),
+      description('eCTD module consisting of Summary documents including the Quality Overall Summary, Non-clinical, and Clinical Summary documents.'),
+      synonyms('summary module',
+         'm2',
+         'm2 summaries'),
+      target('module_2__v'),
+      target_label('Module 2')
+   ),
+   Vsmvalue module_3__v(
+      label('Module 3'),
+      active(true),
+      description('eCTD Module that contains documents pertaining to the drug product and active substance make-up and manufacturing process.'),
+      synonyms('quality module',
+         'CMC module',
+         'm3'),
+      target('module_3__v'),
+      target_label('Module 3')
+   ),
+   Vsmvalue module_4__v(
+      label('Module 4'),
+      active(true),
+      description('eCTD Module containing nonclinical studies, including animal studies, toxicology information, and in vitro studies.'),
+      synonyms('nonclinical module',
+         'nonclin module',
+         'm4',
+         'preclinical module',
+         'preclin module'),
+      target('module_4__v'),
+      target_label('Module 4')
+   ),
+   Vsmvalue module_5__v(
+      label('Module 5'),
+      active(true),
+      description('eCTD module containing clinical information, including Clinical Study reports, Integrated Analyses, clinical datasets, and literature supporting clinical findings and investigations.'),
+      synonyms('clin module',
+         'm5'),
+      target('module_5__v'),
+      target_label('Module 5')
+   )
+);

@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_pm_product_out__v (
+   label('Product Outbound Job (RIM to PromoMats)'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Deliver Product Integration outbound messages'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimpromomats.outbound.jobs.ProductOutboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

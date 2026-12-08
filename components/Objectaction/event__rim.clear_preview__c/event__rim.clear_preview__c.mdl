@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.clear_preview__c (
+   label('Clear Preview'),
+   description('Clears a preview that has been generated for an Event.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.preview.action.ClearPreviewRecordAction'),
+   active(true),
+   available_all_states(true)
+);

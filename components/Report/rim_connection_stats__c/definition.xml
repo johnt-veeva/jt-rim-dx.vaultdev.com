@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="connection__sys.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="connection__sys.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.studies_created__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.studies_updated__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.sites_created__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.sites_updated__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.product_studies_created__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.crosslink_versions_created__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.unique_crosslinks_created__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.document_metadata_updates__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="connection__sys.api_name__sys" rightValue="rim_to_clinical_connection__v" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="connection__sys.name__v" groupBySortOn="COUNT" groupBySortOrder="DESCENDING">
+            <vrp:function>
+                <vrp:selectItem type="FUNCTION" action="SUM" property="SUM" display="NUMBER">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.studies_created__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="SUM" property="SUM" display="NUMBER">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.studies_updated__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="SUM" property="SUM" display="NUMBER">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.sites_created__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="SUM" property="SUM" display="NUMBER">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.sites_updated__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="SUM" property="SUM" display="NUMBER">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.product_studies_created__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="SUM" property="SUM" display="NUMBER">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.crosslink_versions_created__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="SUM" property="SUM" display="NUMBER">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.unique_crosslinks_created__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+                <vrp:selectItem type="FUNCTION" action="SUM" property="SUM" display="NUMBER">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="connection_stats__sys___connection__sys.document_metadata_updates__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+            </vrp:function>
+        </vrp:groupItem>
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="connection__sys.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_registered_active_i__c (
+   label('Registered Active Ingredients'),
+   active(true),
+   description('Registration with Registered Active Ingredients (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

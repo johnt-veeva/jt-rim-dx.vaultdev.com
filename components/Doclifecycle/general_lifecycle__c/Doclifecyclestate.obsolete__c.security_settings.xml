@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<permissions>
+    <permission name="change_owner__v" roles="owner__c" />
+    <permission name="download_source__v" roles="owner__c" />
+    <permission name="edit_sharing_settings__v" roles="owner__c" />
+    <permission name="view_document_content__v" roles="owner__c" />
+    <permission name="view_documents__v" roles="owner__c" />
+</permissions>

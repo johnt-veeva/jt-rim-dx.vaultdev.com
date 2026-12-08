@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gather_and_order_error__v (
+   label('Gather and Order Error Notification'),
+   active(true),
+   description('Error Results for Gather and Order Formula Ingredients'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Gather and Order Formula Ingredients for ${Custom.ingredientListName} had errors'),
+   notification('<p>Gather and Order Formula Ingredients has completed with errors for <b>${Custom.ingredientListName}</b>. ${Custom.additionalErrorMessage}</p>'),
+   email_body('<p>Gather and Order Formula Ingredients has completed with errors for <b>${Custom.ingredientListName}</b>. ${Custom.additionalErrorMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

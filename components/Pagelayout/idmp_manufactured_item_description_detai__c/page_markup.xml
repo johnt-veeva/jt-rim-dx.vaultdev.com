@@ -1,0 +1,29 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_manufactured_item_description__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_manufactured_item__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="registered_packaging__v" />
+            <vault:field reference="packaging_product_variant__v" />
+            <vault:field reference="product_variant_description__v" />
+            <vault:field reference="manufactured_item_description__v" />
+            <vault:field reference="manufactured_item_description_text__v" />
+            <vault:field reference="language__v" />
+            <vault:field reference="language_term__v" />
+            <vault:field reference="language_term_text__v" />
+            <vault:field reference="language_code__v" />
+            <vault:field reference="language_code_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

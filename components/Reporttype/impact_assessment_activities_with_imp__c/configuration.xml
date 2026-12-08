@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="impact_assessment_registration_with_a__c.activity_registration__rim___activity__rim.name__v" joinKey="event_with_activity__c.activity__rim___event__rim.name__v" nameRef="join_ref_1__v" joinType="inner" />
+    </vrt:joinRelationships>
+</vrt:reportType>

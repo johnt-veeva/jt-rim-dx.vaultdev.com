@@ -1,0 +1,32 @@
+RECREATE Notificationtemplate dispatch_cp_results__v (
+   label('Dispatch Content Plan Results'),
+   active(true),
+   description('Message template for the results of content plan dispatch.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Dispatch ${globalCP} ${dispatchResult} for ${object} ${recordName}.'),
+   notification('<p>Dispatch ${globalCPLink} has ${dispatchResult} for ${object}: ${eventLink}.</p>
+<p><b>Dispatch Summary:</b></p>
+<ul>
+<li>Successful dispatch to ${dispatchSuccesses} Submissions</li>
+<li>Failed dispatch to ${dispatchFailures} Submissions</li>
+<li>Dispatch To: ${dispatchSubGroupings}</li>
+<li>Start Time: ${dispatchStartTime}</li>
+<li>Duration: ${dispatchDuration}</li>
+</ul>
+<p>${dispatchAddDetails}</p>
+<blockquote>${globalCPErrorsList}</blockquote>'),
+   email_body('<p>Dispatch ${globalCPLink} has ${dispatchResult} for ${object}: ${eventLink}.</p>
+<p><b>Dispatch Summary:</b></p>
+<ul>
+<li>Successful dispatch to ${dispatchSuccesses} Submissions</li>
+<li>Failed dispatch to ${dispatchFailures} Submissions</li>
+<li>Dispatch To: ${dispatchSubGroupings}</li>
+<li>Start Time: ${dispatchStartTime}</li>
+<li>Duration: ${dispatchDuration}</li>
+</ul>
+<p>${dispatchAddDetails}</p>
+<blockquote>${globalCPErrorsList}</blockquote>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

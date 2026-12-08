@@ -1,0 +1,169 @@
+RECREATE Objecttype controlled_vocabulary__rim.base__v (
+   label('Base Controlled Vocabulary'),
+   label_plural('Base Controlled Vocabularies'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield abbreviation__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield controlled_vocabulary_type__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cv_value_filter__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_4_code_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_4_display_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_4_oid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ev_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield exclude_from_active_dossier__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield filter_vault_rim_uuid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_term_label__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ha_code_source__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority_code__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority_status__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority_version__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield parameter__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield placeholder_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_to_new_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield requires_description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_domain__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_list_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_list_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_referential_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_rms_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield spor_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield udi_validation_criteria_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield valid_as_of__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield vault_rim_uuid__v(
+      source('standard'),
+      required(false)
+   )
+);

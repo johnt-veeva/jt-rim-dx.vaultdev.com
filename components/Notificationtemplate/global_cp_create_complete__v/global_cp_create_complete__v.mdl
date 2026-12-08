@@ -1,0 +1,64 @@
+RECREATE Notificationtemplate global_cp_create_complete__v (
+   label('Create Global Content Plan Complete'),
+   active(true),
+   description('Message template for successful completion of Global Content Plan Creation or Update'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${createOrUpdate} ${globalCP} complete for ${object} ${recordName}.'),
+   notification('${createOrUpdate} ${globalCP} has completed for ${object}: ${eventLink}.<p>Plan Name: ${globalCPLink}</p>
+<p><b>Details:</b></p>
+<ul>
+<li>${createGlobalCpSuccess} </li>
+<li>${createGlobalCpFailures}</li>
+<li>Start Time: ${createStartTime}</li>
+<li>Duration: ${createDuration}</li>
+</ul>
+<p><b>${createOrUpdate} Summary:</b></p>
+<ul>
+<li>Global Submission: ${globalSubmission}</li>
+<ul>
+<li>${numCreatedJoins} relationships created</li>
+<li>${numUpdatedJoins} relationships updated</li>
+<li>${numFailedJoins} relationships failed</li>
+</ul>
+<li>Plan Sections:</li>
+<ul>
+<li>${numCreatedPlans} successful</li>
+<li>${numFailedPlans} failed</li>
+</ul>
+<li>Plan Items:</li>
+<ul>
+<li>${numCreatedPlanItems} successful</li>
+<li>${numFailedPlanItems} failed</li>
+</ul>
+<p>${templateConstraints}</p>'),
+   email_body('${createOrUpdate} ${globalCP} has completed for ${object}: ${eventLink}.<p>Plan Name: ${globalCPLink}</p>
+<p><b>Details:</b></p>
+<ul>
+<li>${createGlobalCpSuccess} </li>
+<li>${createGlobalCpFailures}</li>
+<li>Start Time: ${createStartTime}</li>
+<li>Duration: ${createDuration}</li>
+</ul>
+<p><b>${createOrUpdate} Summary:</b></p>
+<ul>
+<li>Global Submission: ${globalSubmission}</li>
+<ul>
+<li>${numCreatedJoins} relationships created</li>
+<li>${numUpdatedJoins} relationships updated</li>
+<li>${numFailedJoins} relationships failed</li>
+</ul>
+<li>Plan Sections:</li>
+<ul>
+<li>${numCreatedPlans} successful</li>
+<li>${numFailedPlans} failed</li>
+</ul>
+<li>Plan Items:</li>
+<ul>
+<li>${numCreatedPlanItems} successful</li>
+<li>${numFailedPlanItems} failed</li>
+</ul>
+<p>${templateConstraints}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

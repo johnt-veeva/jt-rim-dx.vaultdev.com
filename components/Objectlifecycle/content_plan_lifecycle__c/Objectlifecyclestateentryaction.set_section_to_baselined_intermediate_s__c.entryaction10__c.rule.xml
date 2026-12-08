@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.edl__v.parent__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.content_plan_lifecycle__c.set_section_to_baselined_intermediate_s__c</targetLifecycle>
+            <direction>INBOUND</direction>
+            <relatedRecordCriteriaSection>
+                <relatedRecordCriteriaOperator>exclude</relatedRecordCriteriaOperator>
+                <relatedRecordLifecycleStates>
+                    <value>content_plan_lifecycle__c.inactive_state__c</value>
+                    <value>content_plan_lifecycle__c.baselined_state__c</value>
+                </relatedRecordLifecycleStates>
+            </relatedRecordCriteriaSection>
+        </action>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.edl_item__v.edl__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.content_plan_item_lifecycle_lifecycle__c.baselined_state__c</targetLifecycle>
+            <direction>INBOUND</direction>
+            <relatedRecordCriteriaSection>
+                <relatedRecordCriteriaOperator>exclude</relatedRecordCriteriaOperator>
+                <relatedRecordLifecycleStates>
+                    <value>content_plan_item_lifecycle_lifecycle__c.baselined_state__c</value>
+                    <value>content_plan_item_lifecycle_lifecycle__c.inactive_state__c</value>
+                </relatedRecordLifecycleStates>
+            </relatedRecordCriteriaSection>
+        </action>
+        <action type="objectLifecycleEntryAction.all.runWorkflow" objectWorkflow="Objectworkflow.change_cp_to_baselined__c" />
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.edl__v.parent__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.content_plan_lifecycle__c.set_parent_to_baselined_intermediate_sta__c</targetLifecycle>
+            <direction>OUTBOUND</direction>
+            <relatedRecordCriteriaSection>
+                <relatedRecordCriteriaOperator>exclude</relatedRecordCriteriaOperator>
+                <relatedRecordLifecycleStates>
+                    <value>content_plan_lifecycle__c.inactive_state__c</value>
+                    <value>content_plan_lifecycle__c.baselined_state__c</value>
+                    <value>content_plan_lifecycle__c.active_state__c</value>
+                </relatedRecordLifecycleStates>
+            </relatedRecordCriteriaSection>
+        </action>
+    </actions>
+</rule>

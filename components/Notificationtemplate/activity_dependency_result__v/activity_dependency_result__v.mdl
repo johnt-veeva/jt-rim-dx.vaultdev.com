@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate activity_dependency_result__v (
+   label('Activity Dependency Result'),
+   active(true),
+   description('Message template for communicating the results of Activity Dependency creation.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Activity Dependency record creation results for event ${Custom.eventName}'),
+   notification('<p>Activity Dependency record creation results for event <b>${Custom.eventName}</b> are available.</p>
+            <p>See results file for details, including any warnings: <a href="${Custom.fileInfo}">Results</a></p>'),
+   email_body('<p>Activity Dependency record creation results for event <b>${Custom.eventName}</b> are available.</p>
+                           <p>See results file for details, including any warnings: <a href="${Custom.fileInfo}">Results</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

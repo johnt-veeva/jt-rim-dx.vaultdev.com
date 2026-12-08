@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate meddra_import_failure__v (
+   label('MedDRA Import Failure'),
+   active(true),
+   description('Message template for MedDRA import failure.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: MedDRA ${medDRAAction} Failed'),
+   notification('<p>${medDRAAction} has failed for MedDRA version ${medDRAVersion} due to errors:</p><p>${errorMessage}</p>'),
+   email_body('<p>${medDRAAction} has failed for MedDRA version ${medDRAVersion} due to errors:</p><p>${errorMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

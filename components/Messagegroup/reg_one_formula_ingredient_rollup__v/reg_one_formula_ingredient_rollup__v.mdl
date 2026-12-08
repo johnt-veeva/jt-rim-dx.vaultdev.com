@@ -1,0 +1,40 @@
+RECREATE Messagegroup reg_one_formula_ingredient_rollup__v (
+   label('RegOne Formula Ingredient Rollup'),
+   active(true),
+   Message concentration_blank__v(
+      label(),
+      active(true),
+      default_value('One of the concentrations in your formula is blank. Please fill in all the concentrations to run this action.'),
+      system_managed(true)
+   ),
+   Message formula_ingredients_already_exist__v(
+      label(),
+      active(true),
+      default_value('The action could not be run because records already exist. The existing records need to be deleted before re-running the action.'),
+      system_managed(true)
+   ),
+   Message general_error__v(
+      label(),
+      active(true),
+      default_value('Something went wrong. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message insufficient_access_to_data__v(
+      label(),
+      active(true),
+      default_value('You do not have all the permissions needed to run this.'),
+      system_managed(true)
+   ),
+   Message pvrm_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('The number of raw material variants for this formula exceeds the maximum allowed for this action. Please contact your administrator.'),
+      system_managed(true)
+   ),
+   Message rmvas_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('The number of ingredients in one of the raw materials for this formula exceeds the maximum allowed for this action. Please contact your administrator.'),
+      system_managed(true)
+   )
+);

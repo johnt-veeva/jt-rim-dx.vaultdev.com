@@ -1,0 +1,14 @@
+RECREATE Jobmetadata active_dossier_display_update__v (
+   label('Active Dossier Display Update'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Assesses and updates the display_multiple__v field on Active Dossier Item Detail records when a valid relationship is created or deleted.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.activedossier.tracking.job.ActiveDossierDisplayUpdateJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

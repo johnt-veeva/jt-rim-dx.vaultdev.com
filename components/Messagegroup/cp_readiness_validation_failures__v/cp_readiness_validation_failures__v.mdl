@@ -1,0 +1,304 @@
+RECREATE Messagegroup cp_readiness_validation_failures__v (
+   label('CP Readiness Check Validation Message'),
+   active(true),
+   Message appr_not_ready_pub__v(
+      label(),
+      active(true),
+      default_value('Approved but Not ${readyForPubFieldLabel}'),
+      system_managed(true)
+   ),
+   Message appr_not_ready_pub_det__v(
+      label(),
+      active(true),
+      default_value('${cpiName}: ${docName} is approved, but ${readyForPubFieldLabel} is set to No. Set ${readyForPubFieldLabel} to Yes.'),
+      system_managed(true)
+   ),
+   Message appr_not_ready_pub_expl__v(
+      label(),
+      active(true),
+      default_value('An approved or final matched document has ${readyForPubFieldLabel} set to No.'),
+      system_managed(true)
+   ),
+   Message appr_not_ready_pub_fix__v(
+      label(),
+      active(true),
+      default_value('Set ${readyForPubFieldLabel} to Yes.'),
+      system_managed(true)
+   ),
+   Message archived_doc__v(
+      label(),
+      active(true),
+      default_value('Archived Document'),
+      system_managed(true)
+   ),
+   Message archived_doc_det__v(
+      label(),
+      active(true),
+      default_value('${cpiName}: ${docName} is archived. Unarchive the document, or match a version that is not archived.'),
+      system_managed(true)
+   ),
+   Message archived_doc_expl__v(
+      label(),
+      active(true),
+      default_value('A matched document is archived.'),
+      system_managed(true)
+   ),
+   Message archived_doc_fix__v(
+      label(),
+      active(true),
+      default_value('Unarchive the document or match a non-archived version.'),
+      system_managed(true)
+   ),
+   Message blank_pol__v(
+      label(),
+      active(true),
+      default_value('Blank ${polFieldLabel}'),
+      system_managed(true)
+   ),
+   Message blank_pol_det__v(
+      label(),
+      active(true),
+      default_value('${cpiName}: the ${polFieldLabel} is blank. Enter a ${polFieldLabel} on the ${cpiLabel}.'),
+      system_managed(true)
+   ),
+   Message blank_pol_expl__v(
+      label(),
+      active(true),
+      default_value('${polFieldLabel} is blank.'),
+      system_managed(true)
+   ),
+   Message blank_pol_fix__v(
+      label(),
+      active(true),
+      default_value('Enter a ${polFieldLabel} on the ${cpiLabel}.'),
+      system_managed(true)
+   ),
+   Message blank_title__v(
+      label(),
+      active(true),
+      default_value('Blank ${cpiLabel} ${xmlTitleFieldLabel}'),
+      system_managed(true)
+   ),
+   Message blank_title_det__v(
+      label(),
+      active(true),
+      default_value('${cpiName}: the ${cpiLabel} ${xmlTitleFieldLabel} is blank. Enter a ${xmlTitleFieldLabel} on the ${cpiLabel}.'),
+      system_managed(true)
+   ),
+   Message blank_title_expl__v(
+      label(),
+      active(true),
+      default_value('${cpiLabel} ${xmlTitleFieldLabel} is blank.'),
+      system_managed(true)
+   ),
+   Message blank_title_fix__v(
+      label(),
+      active(true),
+      default_value('Set the ${cpiLabel} ${xmlTitleFieldLabel}.'),
+      system_managed(true)
+   ),
+   Message cp_readiness_not_enabled__v(
+      label(),
+      active(true),
+      default_value('Content Plan readiness is not turned on in this vault. Ask your administrator to select Enable Content Plan Readiness in Application Settings and set the lifecycle states it applies to.'),
+      system_managed(true)
+   ),
+   Message doc_count__v(
+      label(),
+      active(true),
+      default_value('Document Count Issue'),
+      system_managed(true)
+   ),
+   Message doc_count_det__v(
+      label(),
+      active(true),
+      default_value('${cpiName}: ${matchedCount} documents are matched, but ${expectedCount} are expected. Match or unmatch documents so the counts agree, split the ${cpiLabel} if each document should have its own, or change the ${expectedCountFieldLabel} on the ${cpiLabel}.'),
+      system_managed(true)
+   ),
+   Message doc_count_expl__v(
+      label(),
+      active(true),
+      default_value('Matched document count differs from the ${cpiLabel}''s ${expectedCountFieldLabel}.'),
+      system_managed(true)
+   ),
+   Message doc_count_fix__v(
+      label(),
+      active(true),
+      default_value('Match or unmatch documents to reach the ${expectedCountFieldLabel}, split the ${cpiLabel}, or change the ${expectedCountFieldLabel}.'),
+      system_managed(true)
+   ),
+   Message doc_outdated__v(
+      label(),
+      active(true),
+      default_value('Matched Document Outdated'),
+      system_managed(true)
+   ),
+   Message doc_outdated_det__v(
+      label(),
+      active(true),
+      default_value('${cpiName}: ${docName} is locked to version ${lockedVersionNum}, but version ${latestVersionNum} is the latest. Update the version lock to ${latestVersionNum}, or confirm the locked version is the one you want.'),
+      system_managed(true)
+   ),
+   Message doc_outdated_expl__v(
+      label(),
+      active(true),
+      default_value('The matched document is not the latest version.'),
+      system_managed(true)
+   ),
+   Message doc_outdated_fix__v(
+      label(),
+      active(true),
+      default_value('Update the version lock to the latest version, or confirm the locked version is intended.'),
+      system_managed(true)
+   ),
+   Message doc_vers_not_locked__v(
+      label(),
+      active(true),
+      default_value('Matched Document Version Not Locked'),
+      system_managed(true)
+   ),
+   Message doc_vers_not_locked_det__v(
+      label(),
+      active(true),
+      default_value('${cpiName}: ${docName} is not locked to a version. Lock the document to the version you intend to send.'),
+      system_managed(true)
+   ),
+   Message doc_vers_not_locked_expl__v(
+      label(),
+      active(true),
+      default_value('A matched document is not locked to its intended steady-state version.'),
+      system_managed(true)
+   ),
+   Message doc_vers_not_locked_fix__v(
+      label(),
+      active(true),
+      default_value('Lock the matched document to the intended version.'),
+      system_managed(true)
+   ),
+   Message empty_doc_set__v(
+      label(),
+      active(true),
+      default_value('Empty ${docSetObjectLabel}'),
+      system_managed(true)
+   ),
+   Message empty_doc_set_det__v(
+      label(),
+      active(true),
+      default_value('${cpiName}: no ${docSetObjectLabel} is assigned, so this ${cpiLabel} will not dispatch to any ${submissionLabel}. Assign a ${docSetObjectLabel} to the ${cpiLabel}.'),
+      system_managed(true)
+   ),
+   Message empty_doc_set_expl__v(
+      label(),
+      active(true),
+      default_value('${docSetObjectLabel} is blank when Enforce Document Set Assignment is enabled.'),
+      system_managed(true)
+   ),
+   Message empty_doc_set_fix__v(
+      label(),
+      active(true),
+      default_value('Assign a ${docSetObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message general_error_message__v(
+      label(),
+      active(true),
+      default_value('An unexpected error occurred. Please try again. If the issue persists, please contact your Vault administrator, referencing this conversation.'),
+      system_managed(true)
+   ),
+   Message insufficient_trigger_permissions__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to initiate a readiness job.'),
+      system_managed(true)
+   ),
+   Message insufficient_view_permissions__v(
+      label(),
+      active(true),
+      default_value('You do not have sufficient permissions to view readiness results.'),
+      system_managed(true)
+   ),
+   Message invalid_chars__v(
+      label(),
+      active(true),
+      default_value('Invalid Characters in ${polFieldLabel}'),
+      system_managed(true)
+   ),
+   Message invalid_chars_det__v(
+      label(),
+      active(true),
+      default_value('${cpiName}: the ${polFieldLabel} contains characters that cannot be published: ${charactersFound}. Remove or replace them.'),
+      system_managed(true)
+   ),
+   Message invalid_chars_expl__v(
+      label(),
+      active(true),
+      default_value('A stored, token-free file or folder segment contains a character that cannot be published.'),
+      system_managed(true)
+   ),
+   Message invalid_chars_fix__v(
+      label(),
+      active(true),
+      default_value('Remove or replace the invalid characters.'),
+      system_managed(true)
+   ),
+   Message missing_event_read_access__v(
+      label(),
+      active(true),
+      default_value('Readiness cannot be checked for this ${contentPlanObjectLabel}. You do not have read access to the ${eventObjectLabel}. Ask your administrator for access, then try again.'),
+      system_managed(true)
+   ),
+   Message missing_field_read_permissions__v(
+      label(),
+      active(true),
+      default_value('Readiness cannot be checked for this ${contentPlanObjectLabel}. Your permission set does not grant read access to the ${fieldLabels} field(s) on the ${objectLabel} object. Ask your administrator to add that access, then try again.'),
+      system_managed(true)
+   ),
+   Message missing_global_submission_read_access__v(
+      label(),
+      active(true),
+      default_value('Readiness cannot be checked for this ${contentPlanObjectLabel}. You do not have read access to the ${globalSubmissionObjectTypeLabel}. Ask your administrator for access, then try again.'),
+      system_managed(true)
+   ),
+   Message missing_object_read_permissions__v(
+      label(),
+      active(true),
+      default_value('Readiness cannot be checked for this ${contentPlanObjectLabel}. Your permission set does not grant read access to the ${objectLabels} object(s). Ask your administrator to add that access, then try again.'),
+      system_managed(true)
+   ),
+   Message missing_primary_submission__v(
+      label(),
+      active(true),
+      default_value('Content Plan readiness is not supported for ${rlcpObjectPluralLabel} or where there is no primary ${submissionObjectLabel} populated.'),
+      system_managed(true)
+   ),
+   Message missing_root_cp_read_access__v(
+      label(),
+      active(true),
+      default_value('Readiness cannot be checked for this ${contentPlanObjectLabel}. You do not have read access to the root ${contentPlanObjectLabel}. Ask your administrator for access, then try again.'),
+      system_managed(true)
+   ),
+   Message no_longer_valid_for_cp_readiness__v(
+      label(),
+      active(true),
+      default_value('This ${eventObjectLabel} or ${contentPlanObjectLabel} is no longer valid for content plan readiness assessment.'),
+      system_managed(true)
+   ),
+   Message space_placeholder__v(
+      label(),
+      active(true),
+      default_value('(space)'),
+      system_managed(true)
+   ),
+   Message unsupported_content_plan_type__v(
+      label(),
+      active(true),
+      default_value('Content Plan readiness is not supported for ${submissionObjectLabel} ${contentPlanPluralObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message veeva_ai_not_enabled__v(
+      label(),
+      active(true),
+      default_value('Content Plan readiness requires ${veevaAiFeatureName}, which is not enabled in this vault. Ask your administrator to enable ${veevaAiFeatureName}.'),
+      system_managed(true)
+   )
+);

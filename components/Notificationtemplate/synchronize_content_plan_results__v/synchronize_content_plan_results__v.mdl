@@ -1,0 +1,18 @@
+RECREATE Notificationtemplate synchronize_content_plan_results__v (
+   label('Synchronize Content Plan Results'),
+   active(true),
+   description('Message template for the results of changes applied to a content plan after acceptance of those changes in the content plan comparison.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.submission__v'),
+   subject('Comparison changes ${synchronizeResult} for ${submissionLabel} ${applicationName}-${submissionName}'),
+   notification('<p>Comparison changes ${synchronizeResult} for ${submissionLabel} ${applicationLink}-${submissionLink}.</p>
+<p><b>Details:</b></p>
+<p>${comparisonDetails}</p>
+<p>${synchronizeResultDetails}</p>'),
+   email_body('<p>Comparison changes ${synchronizeResult} for ${submissionLabel} ${applicationLink}-${submissionLink}.</p>
+<p><b>Details:</b></p>
+<p>${comparisonDetails}</p>
+<p>${synchronizeResultDetails}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_generate_rsr_loader_failure__v (
+   label('Rim Generate RSR loader failure'),
+   active(true),
+   description('Failure notification for Rim Registered Site Role loader file generation job'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Registered Site Role Loader File Generation has failed.'),
+   notification('<p>Rim Registered Site Role loader file generation failure. Results: ${Custom.summaryCsvInfo}</p>'),
+   email_body('<p>Rim Registered Site Role loader file generation failure. Results: ${Custom.summaryCsvInfo}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

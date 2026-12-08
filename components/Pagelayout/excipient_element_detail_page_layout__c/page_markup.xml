@@ -1,0 +1,129 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.ingredient_product_report_item__v.excipient__v">
+    <vault:section title="Details" name="details__v">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="product_report__v" />
+            <vault:field reference="medicinal_product__v" />
+            <vault:field reference="administered_product__v" />
+            <vault:field reference="administered_product_inactive_ingredient__v" />
+            <vault:field reference="inactive_ingredient1__v" />
+            <vault:field reference="inactive_ingredient_code__v" />
+            <vault:field reference="inactive_ingredient_code_text__v" />
+            <vault:field reference="inactive_ingredient_concentration_type__v" />
+            <vault:field reference="concentration_type_code__v" />
+            <vault:field reference="concentration_type_code_text__v" />
+            <vault:field reference="inactive_low_range_presentation_value__v" />
+            <vault:field reference="inactive_low_range_presentation_unit__v" />
+            <vault:field reference="inactive_high_range_presentation_value__v" />
+            <vault:field reference="inactive_high_range_presentation_unit__v" />
+            <vault:field reference="inactive_low_range_concentration_value__v" />
+            <vault:field reference="inactive_low_range_concentration_unit__v" />
+            <vault:field reference="inactive_high_range_concentration_value__v" />
+            <vault:field reference="inactive_high_range_concentration_unit__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Strength Details" name="details1__v">
+        <vault:detailform type="Two-Columns">
+            <vault:spacer />
+            <vault:field reference="plr_numerator_unit_prefix__v" />
+            <vault:field reference="plr_numerator_unit__v" />
+            <vault:field reference="plr_numerator_unit_prefix_code__v" />
+            <vault:field reference="plr_numerator_unit_code__v" />
+            <vault:field reference="plr_denominator_value__v" />
+            <vault:field reference="plr_denominator_unit_prefix__v" />
+            <vault:field reference="plr_denominator_unit__v" />
+            <vault:field reference="plr_denominator_unit_prefix_code__v" />
+            <vault:field reference="plr_denominator_unit_code__v" />
+            <vault:spacer />
+            <vault:field reference="phr_numerator_unit_prefix__v" />
+            <vault:field reference="phr_numerator_unit__v" />
+            <vault:field reference="phr_numerator_unit_prefix_code__v" />
+            <vault:field reference="phr_numerator_unit_code__v" />
+            <vault:field reference="phr_denominator_value__v" />
+            <vault:field reference="phr_denominator_unit_prefix__v" />
+            <vault:field reference="phr_denominator_unit__v" />
+            <vault:field reference="phr_denominator_prefix_code__v" />
+            <vault:field reference="phr_denominator_unit_code__v" />
+            <vault:spacer />
+            <vault:field reference="clr_numerator_unit_prefix__v" />
+            <vault:field reference="clr_numerator_unit__v" />
+            <vault:field reference="clr_numerator_unit_prefix_code__v" />
+            <vault:field reference="clr_numerator_unit_code__v" />
+            <vault:field reference="clr_denominator_value__v" />
+            <vault:field reference="clr_denominator_unit_prefix__v" />
+            <vault:field reference="clr_denominator_unit__v" />
+            <vault:field reference="clr_denominator_unit_prefix_code__v" />
+            <vault:field reference="clr_denominator_unit_code__v" />
+            <vault:spacer />
+            <vault:field reference="chr_numerator_unit_prefix__v" />
+            <vault:field reference="chr_numerator_unit__v" />
+            <vault:field reference="chr_numerator_unit_prefix_code__v" />
+            <vault:field reference="chr_numerator_unit_code__v" />
+            <vault:field reference="chr_denominator_value__v" />
+            <vault:field reference="chr_denominator_unit_prefix__v" />
+            <vault:field reference="chr_denominator_unit__v" />
+            <vault:field reference="chr_denominator_unit_prefix_code__v" />
+            <vault:field reference="chr_denominator_unit_code__v" />
+            <vault:field reference="plr_numerator_value_text__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="plr_numerator_unit_prefix_code_text__v" />
+            <vault:field reference="plr_numerator_unit_code_text__v" />
+            <vault:field reference="plr_denominator_value_text__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="plr_denominator_unit_prefix_code_text__v" />
+            <vault:field reference="plr_denominator_unit_code_text__v" />
+            <vault:field reference="phr_numerator_value_text__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="phr_numerator_unit_prefix_code_text__v" />
+            <vault:field reference="phr_numerator_unit_code_text__v" />
+            <vault:field reference="phr_denominator_value_text__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="phr_denominator_unit_prefix_code_text__v" />
+            <vault:field reference="phr_denominator_unit_code_text__v" />
+            <vault:field reference="clr_numerator_value_text__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="clr_numerator_unit_prefix_code_text__v" />
+            <vault:field reference="clr_numerator_unit_code_text__v" />
+            <vault:field reference="clr_denominator_value_text__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="clr_denominator_unit_prefix_code_text__v" />
+            <vault:field reference="clr_denominator_unit_code_text__v" />
+            <vault:field reference="chr_numerator_value_text__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="chr_numerator_unit_prefix_code_text__v" />
+            <vault:field reference="chr_numerator_unit_code_text__v" />
+            <vault:field reference="chr_denominator_value_text__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="chr_denominator_unit_code_text__v" />
+            <vault:field reference="chr_denominator_unit_prefix_code_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details2__v">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="product_data_submission__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

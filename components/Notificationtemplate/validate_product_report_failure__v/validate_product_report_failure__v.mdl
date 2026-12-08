@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate validate_product_report_failure__v (
+   label('Validate Product Report Failed'),
+   active(true),
+   description('Failure message for validate product report, which provides the details of the failure.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${actionLabel} Failed'),
+   notification('<p>${actionLabel} for ${productDataSubmission} has failed to execute. Please contact your helpdesk for additional assistance. </p> <p>Details: <ul> <li> <a href="${fileInfo}">Error Log</a></li> </ul></p>'),
+   email_body('<p>${actionLabel} for ${productDataSubmission} has failed to execute. Please contact your helpdesk for additional assistance. </p> <p>Details: <ul> <li> <a href="${fileInfo}">Error Log</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

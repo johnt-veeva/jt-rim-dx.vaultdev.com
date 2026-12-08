@@ -1,0 +1,71 @@
+RECREATE Picklist active_dossier_status__v (
+   label('Active Dossier Status'),
+   active(true),
+   Picklistentry current__v(
+      value('Current'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry pending_current__v(
+      value('Pending Current'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry pending_superseded__v(
+      value('Pending Superseded'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry superseded__v(
+      value('Superseded'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry pending_deprecation__v(
+      value('Pending Deprecation'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry deprecated__v(
+      value('Deprecated'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry submitted__v(
+      value('Submitted'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry dispatched__v(
+      value('Dispatched'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry dispatched_not_submitted__v(
+      value('Dispatched, Not Submitted'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry rejected__v(
+      value('Rejected'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry withdrawn__v(
+      value('Withdrawn'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry no_decision__v(
+      value('No Decision'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry replaced__v(
+      value('Replaced'),
+      order(12),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

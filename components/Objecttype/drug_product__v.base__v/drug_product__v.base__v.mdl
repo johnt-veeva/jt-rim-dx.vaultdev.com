@@ -1,0 +1,229 @@
+RECREATE Objecttype drug_product__v.base__v (
+   label('Base Pharmaceutical Product'),
+   label_plural('Base Pharmaceutical Products'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield active_device__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield basic_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield catalog_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comparator_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_animal_tissue_or_cells__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_cmr_substances__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_dehp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_dry_natural_latex__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_endocrine_disrupting_substances__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_human_tissue_or_cells__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_humanderived_medicinal_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_medicinal_product_substances__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_natural_rubber_latex__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_substances_of_microbial_origin__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_model_or_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield direct_mark_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_4_code_name_dp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_4_display_name_dp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield eu_birthdate__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield eurd_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield idmp_applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield implantable_device__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield international_birthdate__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ivd_instrument__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ivd_reagent__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_dosage_form__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield measuring_device__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield model_or_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mri_safety_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield previous_primary_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield primary_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield product_stage__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield production_control_method__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registered_markets__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield safety_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield secondary_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield special_record_classification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield unit_of_presentation__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_use_udidi__v(
+      source('standard'),
+      required(false)
+   )
+);

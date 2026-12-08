@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype ready_for_implementation_state_type__v (
+   label('Ready For Implementation'),
+   active(true),
+   description('This state type will be assigned to the Event record when a manufacturing event is ready for implementation according to QMS. It is leveraged by the Quality to Regulatory Connection.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

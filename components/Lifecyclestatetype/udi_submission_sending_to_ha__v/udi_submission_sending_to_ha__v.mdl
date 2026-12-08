@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype udi_submission_sending_to_ha__v (
+   label('UDI Submission Sending to Health Authority'),
+   active(true),
+   description('This state type is to be used on the UDI Submission object lifecycle state that indicates a UDI Submission is in the process of being sent to the Health Authority UDI database.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_submit_gateway_success__v (
+   label('Submit to Gateway - Success'),
+   active(true),
+   description('Success message when submitting a final published output via the electronic submission gateway'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.submission__v'),
+   subject('Notification: ${applicationName}-${submissionName} Gateway Transmission Successful'),
+   notification('<p>Your Gateway Transmission, <b>${Object.xml_submission_id__v}</b> for <b>${applicationName}</b>, was successfully transmitted to the health authority.</p>'),
+   email_body('<p>Your Gateway Transmission, <b>${Object.xml_submission_id__v}</b> for <b>${applicationName}</b>, was successfully transmitted to the health authority.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

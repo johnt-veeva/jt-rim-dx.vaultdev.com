@@ -1,0 +1,20 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.product_component__rim.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="complex_product__rim" />
+            <vault:field reference="simple_drug_product__rim" />
+            <vault:field reference="product_detail__rim" />
+            <vault:field reference="primary_product_component__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

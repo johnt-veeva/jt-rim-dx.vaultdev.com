@@ -1,0 +1,24 @@
+RECREATE Rimobjectmapping sub_reg_clinical_study__v (
+   label(),
+   active(true),
+   source_object('Object.submission_clinical_study__rim'),
+   target_object('Object.registered_clinical_study__v'),
+   Rimfieldmapping clinical_study__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.clinical_study__rim'),
+      source_object('Object.submission_clinical_study__rim'),
+      target_field('Field.clinical_study__v'),
+      target_object('Object.registered_clinical_study__v')
+   ),
+   Rimfieldmapping use_for_udi__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.use_for_udi__v'),
+      source_object('Object.submission_clinical_study__rim'),
+      target_field('Field.use_for_udi__v'),
+      target_object('Object.registered_clinical_study__v')
+   )
+);

@@ -1,0 +1,160 @@
+RECREATE Messagegroup rim_wizard_page_messages__v (
+   label('Rim Wizard Page Message'),
+   active(true),
+   Message add_relationships__v(
+      label(),
+      active(true),
+      default_value('Add Relationships'),
+      system_managed(true)
+   ),
+   Message associated_records_2_objects__v(
+      label(),
+      active(true),
+      default_value('${count} ${objectNameA} and ${objectNameB} record(s) will be associated with the records: '),
+      system_managed(true)
+   ),
+   Message associated_records__v(
+      label(),
+      active(true),
+      default_value('${count} ${objectName} record(s) will be associated with the records: '),
+      system_managed(true)
+   ),
+   Message create_new_records__v(
+      label(),
+      active(true),
+      default_value('This wizard will facilitate creating a new ${objectName} and associated records.'),
+      system_managed(true)
+   ),
+   Message define_object__v(
+      label(),
+      active(true),
+      default_value('Define ${objectName}'),
+      system_managed(true)
+   ),
+   Message define_relationships__v(
+      label(),
+      active(true),
+      default_value('Define Relationships'),
+      system_managed(true)
+   ),
+   Message define_relationships_description__v(
+      label(),
+      active(true),
+      default_value('Select the relationships to split from the existing ${objectName}'),
+      system_managed(true)
+   ),
+   Message define_scope__v(
+      label(),
+      active(true),
+      default_value('Define Scope'),
+      system_managed(true)
+   ),
+   Message generate_preview__v(
+      label(),
+      active(true),
+      default_value('Generate Preview'),
+      system_managed(true)
+   ),
+   Message inactivate_relationships__v(
+      label(),
+      active(true),
+      default_value('Inactivate Relationships'),
+      system_managed(true)
+   ),
+   Message join_copied__v(
+      label(),
+      active(true),
+      default_value('${count} ${join_name} record(s) will be copied onto the new ${object_name} record'),
+      system_managed(true)
+   ),
+   Message join_copied_with_name__v(
+      label(),
+      active(true),
+      default_value('${count} ${join_name} record(s) will be copied onto the new ${object_name} record: ${record_name}'),
+      system_managed(true)
+   ),
+   Message marked_as_inactive__v(
+      label(),
+      active(true),
+      default_value('${count} ${objectName} record(s) will be marked as inactive'),
+      system_managed(true)
+   ),
+   Message marked_as_inactive_records__v(
+      label(),
+      active(true),
+      default_value('The following record(s) will be marked as inactive on ${count} existing ${objectName} records.'),
+      system_managed(true)
+   ),
+   Message no_records_are_valid_warning__v(
+      label(),
+      active(true),
+      default_value('No records will be created based on your selections. Please go back and adjust your records, or ensure your ${object1PluralLabel}, ${object2PluralLabel}, and ${object3PluralLabel} are valid'),
+      system_managed(true)
+   ),
+   Message object_records_with_count__v(
+      label(),
+      active(true),
+      default_value('${count} ${objectName} record(s)'),
+      system_managed(true)
+   ),
+   Message relationship_selection_required__v(
+      label(),
+      active(true),
+      default_value('A relationship must be selected to proceed.'),
+      system_managed(true)
+   ),
+   Message save_job_launch_success__v(
+      label(),
+      active(true),
+      default_value('Saving changes from ${wizardTitle}. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message select_object__v(
+      label(),
+      active(true),
+      default_value('Select ${objectName}'),
+      system_managed(true)
+   ),
+   Message select_or_create_description__v(
+      label(),
+      active(true),
+      default_value('Select an existing ${objectName} or define details for a new ${objectName}, or proceed without relating the new ${relatedObjectName} to a ${objectName}'),
+      system_managed(true)
+   ),
+   Message select_relationships__v(
+      label(),
+      active(true),
+      default_value('Select Relationships'),
+      system_managed(true)
+   ),
+   Message select_relationships_description__v(
+      label(),
+      active(true),
+      default_value('Select the relationships to split from the existing ${objectName}'),
+      system_managed(true)
+   ),
+   Message submit_failure__v(
+      label(),
+      active(true),
+      default_value('Error occurred while attempting to perform ${action}.'),
+      system_managed(true)
+   ),
+   Message submit_success__v(
+      label(),
+      active(true),
+      default_value('Performing ${action}. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message summary__v(
+      label(),
+      active(true),
+      default_value('Summary'),
+      system_managed(true)
+   ),
+   Message ui_request_size_error__v(
+      label(),
+      active(true),
+      default_value('Too many records have been selected to be updated or created. To proceed, please go back and deselect some records.'),
+      system_managed(true)
+   )
+);

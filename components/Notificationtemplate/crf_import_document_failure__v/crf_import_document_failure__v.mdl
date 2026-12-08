@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate crf_import_document_failure__v (
+   label('CRF Import Document Failure'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Error: CRF Import'),
+   notification('Errors occured when creating documents from the uploaded file <b>${batchImportFilename}</b>.  Please refer to your email for error details.'),
+   email_body('<p>Errors occurred when creating documents from the uploaded file ${batchImportFilename}.</p><p><BLOCKQUOTE>${dynamicMessage}</BLOCKQUOTE></p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

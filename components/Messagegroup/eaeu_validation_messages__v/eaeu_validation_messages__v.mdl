@@ -1,0 +1,112 @@
+RECREATE Messagegroup eaeu_validation_messages__v (
+   label('EAEU 1.1.0 Validation Related Message'),
+   active(true),
+   Message rule_10_details__v(
+      label(),
+      active(true),
+      default_value('Invalid hcsdo:RegistrationFileIndicator ${registration_file_indicator}. Value in XML Content Plan Item field Registration File Indicator'),
+      system_managed(true)
+   ),
+   Message rule_11_details1__v(
+      label(),
+      active(true),
+      default_value('cdso:DocID ${doc_id} is not unique across the application.'),
+      system_managed(true)
+   ),
+   Message rule_11_details2__v(
+      label(),
+      active(true),
+      default_value('cdso:DocID ${doc_id} exceeds the maximum allowed length of 50 characters.'),
+      system_managed(true)
+   ),
+   Message rule_11_details3__v(
+      label(),
+      active(true),
+      default_value('cdso:DocID ${doc_id} contains invalid whitespace characters (newline, carriage return, or tab).'),
+      system_managed(true)
+   ),
+   Message rule_12_details__v(
+      label(),
+      active(true),
+      default_value('csdo:DocName is not unique for (${title}). Ensure the filename in the Published Output Location is unique.'),
+      system_managed(true)
+   ),
+   Message rule_13_details1__v(
+      label(),
+      active(true),
+      default_value('Invalid hcsdo:DrugRegistrationDocCode ${drug_registration_doc_code}. Value exceeds 10 characters. Please correct the Health Authority Code on the Leaf Attribute Type field for Content Plan Item ${title}'),
+      system_managed(true)
+   ),
+   Message rule_13_details2__v(
+      label(),
+      active(true),
+      default_value('Invalid hcsdo:DrugRegistrationDocCode ${drug_registration_doc_code}. Value contains invalid characters (one of tab, newline, carriage return). Please correct the Health Authority Code on the Leaf Attribute Type field for Content Plan Item ${title}'),
+      system_managed(true)
+   ),
+   Message rule_13_details3__v(
+      label(),
+      active(true),
+      default_value('Invalid hcsdo:DrugRegistrationDocCode ${drug_registration_doc_code}. Value not provided. Please ensure the Leaf Attribute Type field for Content Plan Item ${title} is populated. '),
+      system_managed(true)
+   ),
+   Message rule_13_details4__v(
+      label(),
+      active(true),
+      default_value('Invalid hcsdo:DrugRegistrationDocCode ${drug_registration_doc_code}. Value contains non-number values. Please correct the Health Authority Code on the Leaf Attribute Type field for Content Plan Item ${title}. Value can only be digits.'),
+      system_managed(true)
+   ),
+   Message rule_21_details__v(
+      label(),
+      active(true),
+      default_value('Invalid value found for hcsdo:DrugAttributeEnumText@DrugAttributeKindEnumCode = 01. Value must be in format YYYY-MM-DD'),
+      system_managed(true)
+   ),
+   Message rule_33_details__v(
+      label(),
+      active(true),
+      default_value('Incorrect XML name ${xlink_href}. R22 must be named index-r-022.xml'),
+      system_managed(true)
+   ),
+   Message rule_39_details__v(
+      label(),
+      active(true),
+      default_value('The filename ${doc_name} contains invalid characters ${invalid_characters}'),
+      system_managed(true)
+   ),
+   Message rule_58_details1__v(
+      label(),
+      active(true),
+      default_value('${xlink_href} has an extension is not allowed. Only the following file extensions are accepted: xml, pdf, docx, jpeg.'),
+      system_managed(true)
+   ),
+   Message rule_58_details2__v(
+      label(),
+      active(true),
+      default_value('${xlink_href} must contain exactly one valid file extension.'),
+      system_managed(true)
+   ),
+   Message rule_61_details__v(
+      label(),
+      active(true),
+      default_value('No hccdo:RegistrationDossierDocDetails were found with the hcsdo:DrugRegistrationDocCode of "01001" ensure a Cover Letter file exists in the submission'),
+      system_managed(true)
+   ),
+   Message rule_62_details__v(
+      label(),
+      active(true),
+      default_value('No hccdo:RegistrationDossierDocDetails were found with the hcsdo:DrugRegistrationDocCode of "25001" ensure an overall Table of Contents file exists in the submission'),
+      system_managed(true)
+   ),
+   Message rule_7_details__v(
+      label(),
+      active(true),
+      default_value('Invalid csdo:UnifiedCountryCode ${unified_country_code} ensure the country code is valid for EAEU member states. Value is taken from Country Code of the Country (country__v) object.'),
+      system_managed(true)
+   ),
+   Message rule_8_details__v(
+      label(),
+      active(true),
+      default_value('Invalid hcsdo:RegistrationKindCode ${registration_kind_code}. Value is taken from the Health Authority Code field of the Controlled Vocabullary Record of type Procedure Type.'),
+      system_managed(true)
+   )
+);

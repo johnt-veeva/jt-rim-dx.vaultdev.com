@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gen_il_doc_general_error__v (
+   label('Generate Document Error Notification'),
+   active(true),
+   description('Results for Generate Ingredient List Document'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Generate Ingredient List Document for ${Custom.ingredientListName} had errors'),
+   notification('<p>Generate Ingredient List Document has completed with errors for <b>${Custom.ingredientListName}</b>. ${Custom.errorMsg}</p>'),
+   email_body('<p>Generate Ingredient List Document has completed with unknown errors for <b>${Custom.ingredientListName}</b>. ${Custom.errorMsg}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

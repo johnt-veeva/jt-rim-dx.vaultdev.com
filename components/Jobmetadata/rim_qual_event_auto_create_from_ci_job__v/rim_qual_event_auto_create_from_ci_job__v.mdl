@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_qual_event_auto_create_from_ci_job__v (
+   label('Event auto create from Change Item Job (Quality to RIM)'),
+   active(true),
+   chunk_size(100),
+   continue_on_error(true),
+   description('Auto create Events and Event Change Items from Change Items. Part of the Enhanced Change Control Integration'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimqms.enhancedchangecontrol.RimQualityAutoCreateEventWorkerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

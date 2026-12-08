@@ -1,0 +1,160 @@
+RECREATE Messagegroup active_dossier_loader__v (
+   label('Active Dossier Loader Message'),
+   active(true),
+   Message active_sub_inactive_ingredient_conflict__v(
+      label(),
+      active(true),
+      default_value('${active_substance_field_label} and ${inactive_ingredient_field_label} cannot both be populated.'),
+      system_managed(true)
+   ),
+   Message active_substance_required__v(
+      label(),
+      active(true),
+      default_value('${active_substance_field_label} must be populated when ${active_substance_manufacturer_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message app_required__v(
+      label(),
+      active(true),
+      default_value('${application_field_label} must be populated if the ${submissions_archive_document_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message clinical_nonclinical_study_conflict__v(
+      label(),
+      active(true),
+      default_value('${clinical_study_field_label} and ${nonclinical_study_field_label} cannot both be populated.'),
+      system_managed(true)
+   ),
+   Message inactive_ingredient_required__v(
+      label(),
+      active(true),
+      default_value('${inactive_ingredient_field_label} must be populated when ${inactive_ingredient_manufacturer_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message indication_metadata_conflict__v(
+      label(),
+      active(true),
+      default_value('${product_family_field_label}, ${product_field_label}, ${active_substance_field_label}, and ${nonclinical_study_field_label} cannot be populated if ${indication_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message invalid_country__v(
+      label(),
+      active(true),
+      default_value('This ${country_field_label} is not supported by Active Dossier. Please select a ${country_field_label} with an appropriate ${country_code_field_label}.'),
+      system_managed(true)
+   ),
+   Message invalid_study_type_for_adt__v(
+      label(),
+      active(true),
+      default_value('The selected ${study_type_field_label} and ${study_subtype_field_label} are not valid for the selected ${template_field_label}.'),
+      system_managed(true)
+   ),
+   Message invalid_template_for_selected_root__v(
+      label(),
+      active(true),
+      default_value('Invalid Template selected. This Template does not belong to the selected Root Template.'),
+      system_managed(true)
+   ),
+   Message metadata_required__v(
+      label(),
+      active(true),
+      default_value('At least one of the following fields must be populated: ${active_substance_field_label}, ${product_field_label}, ${inactive_ingredient_field_label}, ${product_family_field_label}, ${clinical_study_field_label}, ${nonclinical_study_field_label}, or ${indication_field_label}.'),
+      system_managed(true)
+   ),
+   Message multiple_hierarchies_within_same_load__v(
+      label(),
+      active(true),
+      default_value('You may not create Active Dossier records in different hierarchies within the same load job. Please split the hierarchies into separate requests.'),
+      system_managed(true)
+   ),
+   Message no_adt_matching_study_type__v(
+      label(),
+      active(true),
+      default_value('Invalid or blank ${study_type_field_label} or ${study_subtype_field_label}. Unable to determine the valid ${active_dossier_template_plural_object_label}.'),
+      system_managed(true)
+   ),
+   Message product_active_substance_conflict__v(
+      label(),
+      active(true),
+      default_value('${product_field_label} and ${active_substance_field_label} cannot both be populated.'),
+      system_managed(true)
+   ),
+   Message product_family_conflicts__v(
+      label(),
+      active(true),
+      default_value('${active_substance_field_label}, ${product_field_label}, and ${inactive_ingredient_field_label} cannot be populated if ${product_family_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message product_required__v(
+      label(),
+      active(true),
+      default_value('${product_field_label} must be populated when ${product_manufacturer_field_label}, ${product_variant_field_label}, or ${product_container_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message product_required_ii__v(
+      label(),
+      active(true),
+      default_value('${product_field_label} must be populated when ${inactive_ingredient_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message record_creation_failed__v(
+      label(),
+      active(true),
+      default_value('Failed to create ${object_label} record.'),
+      system_managed(true)
+   ),
+   Message record_update_failed__v(
+      label(),
+      active(true),
+      default_value('Failed to update ${object_label} record ${record_id}.'),
+      system_managed(true)
+   ),
+   Message study_metadata_conflict__v(
+      label(),
+      active(true),
+      default_value('${product_family_field_label}, ${product_field_label}, and ${active_substance_field_label} cannot be populated if ${study_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message study_type_invalid_for_study__v(
+      label(),
+      active(true),
+      default_value('${source_study_type_field_label} and ${source_study_subtype_field_label} are not valid for a ${study_field_label} record. Please clear these fields and set the ${target_study_type_field_label} and the ${target_study_subtype_field_label} instead.'),
+      system_managed(true)
+   ),
+   Message study_type_or_template_required__v(
+      label(),
+      active(true),
+      default_value('${study_type_field_label} or ${template_field_label} must be populated for a ${study_field_label} record. If populating the ${study_type_field_label}, please review that the ${study_subtype_field_label} is also set appropriately.'),
+      system_managed(true)
+   ),
+   Message sub_required__v(
+      label(),
+      active(true),
+      default_value('${submission_field_label} is required if the ${submissions_archive_document_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message submission_metadata_not_found__v(
+      label(),
+      active(true),
+      default_value('No Archive node found for the selected ${submissions_archive_document_field_label}, ${application_field_label}, and ${submission_field_label}. Please review the ${application_field_label} and ${submission_field_label}.'),
+      system_managed(true)
+   ),
+   Message submission_metadata_not_found_from_xml__v(
+      label(),
+      active(true),
+      default_value('No Archive node found for the selected ${submissions_archive_document_field_label} and XML details. Please review the XML details to ensure they exactly match what was submitted.'),
+      system_managed(true)
+   ),
+   Message template_not_found__v(
+      label(),
+      active(true),
+      default_value('Document Type is not mapped to a valid ${active_dossier_template_label} or ${rim_reference_model_label}.'),
+      system_managed(true)
+   ),
+   Message xml_fields_required__v(
+      label(),
+      active(true),
+      default_value('The selected ${submissions_archive_document_field_label} is present more than once in the selected eCTD submission. Please enter the relevant XML details to identify the correct Archive node.'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,14 @@
+RECREATE Page central_data_sync_settings__v (
+   label('Central RIM Standard Reference Data Sync'),
+   active(true),
+   client_distribution(),
+   default_client_code('central_data_sync_settings__v'),
+   description('Settings page to be used by administrators to modify Central Data Sync behaviour'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.centraldatasync.settings.CentralDataSyncSettingsController'),
+   url_path_name('central-data-sync-settings')
+);

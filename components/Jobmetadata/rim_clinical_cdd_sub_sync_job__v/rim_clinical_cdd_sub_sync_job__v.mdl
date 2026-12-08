@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_clinical_cdd_sub_sync_job__v (
+   label('Country Decision Detail Submission Sync Job'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Synchronizes submission information with Country Decision Detail objects'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimclinical.submissiontracking.CountryDecisionDetailSubmissionSyncJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

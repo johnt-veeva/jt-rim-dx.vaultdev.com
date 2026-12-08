@@ -1,0 +1,36 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.full_indication_text_idmp__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="product__v" />
+            <vault:field reference="therapeutic_indication__v" />
+            <vault:field reference="country__v" />
+            <vault:field reference="full_indication_text__v" />
+            <vault:field reference="language__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Indication Groupings" name="indication_groupings__c">
+        <vault:relatedObject relationship="indication_groupings__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="disease_symptom_procedure__v" width="200px" />
+            <vault:field reference="comorbidity__v" width="200px" />
+            <vault:field reference="intended_effect1__v" width="200px" />
+            <vault:field reference="full_indication_text__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Indication Translations" name="indication_translations__c">
+        <vault:relatedObject relationship="indication_translations__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="language__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,98 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.organization__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="organization_type__rim" />
+            <vault:field reference="master_file_type__v" />
+            <vault:field reference="parent_organization__rim" />
+            <vault:field reference="email_address__rim" />
+            <vault:field reference="telephone_country_code__rim" />
+            <vault:field reference="telephone_number__rim" />
+            <vault:field reference="ectd_4_display_name_org__v" />
+            <vault:field reference="ectd_4_code_name_org__v" />
+            <vault:field reference="ectd_4_oid__v" />
+            <vault:control reference="gateway_profiles__v" name="gateway_profiles__c" label="Gateway Profiles" helpContent="Select the gateway profiles applicable to this organization. Only one profile of each type may be selected." />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Address" name="details2__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="street_number__v" />
+            <vault:field reference="street__v" />
+            <vault:field reference="po_box__v" />
+            <vault:field reference="address_complement__v" />
+            <vault:field reference="address__rim" />
+            <vault:field reference="city__rim" />
+            <vault:field reference="state__rim" />
+            <vault:field reference="postcode__rim" />
+            <vault:field reference="country__rim" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Organization Identifiers" name="org_identifiers__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="organization_id__rim" />
+            <vault:field reference="duns_number__v" />
+            <vault:field reference="spor_location_id__v" />
+            <vault:field reference="spor_oms_id__v" />
+            <vault:field reference="ebs_client_id__v" />
+            <vault:field reference="ev_code__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="sme_number__rim" />
+            <vault:field reference="sme_status__rim" />
+            <vault:field reference="eudamed_manufacturer_srn__v" />
+            <vault:field reference="eudamed_spp_producer_srn__v" />
+            <vault:field reference="eudamed_authorised_representative_srn__v" />
+            <vault:field reference="eudamed_importer_srn__v" />
+            <vault:field reference="eudamed_notified_body_srn__v" />
+            <vault:field reference="eudamed_sender_id__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Issuing Agency Identifiers" name="details3__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="eudamed_code__v" />
+            <vault:field reference="gudid_code__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Contacts" name="contacts__c">
+        <vault:relatedObject relationship="contacts__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="193px" />
+            <vault:field reference="email_address__rim" width="193px" />
+            <vault:field reference="organization__rim" width="193px" />
+            <vault:field reference="contact_type__rim" width="193px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Manufacturers" name="manufacturers__c">
+        <vault:relatedObject relationship="manufacturers__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="198px" />
+            <vault:field reference="organization__rim" width="198px" />
+            <vault:field reference="country__rim" width="198px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Related Organizations" name="organizations__c">
+        <vault:relatedObject relationship="organizations__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="195px" />
+            <vault:field reference="organization_type__rim" width="195px" />
+            <vault:field reference="email_address__rim" width="195px" />
+            <vault:field reference="country__rim" width="195px" />
+            <vault:field reference="parent_organization__rim" width="195px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Health Authorities" name="health_authorities__c">
+        <vault:relatedObject relationship="health_authorities__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="198px" />
+            <vault:field reference="abbreviation__rim" width="198px" />
+            <vault:field reference="contact__rim" width="198px" />
+            <vault:field reference="country__rim" width="198px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

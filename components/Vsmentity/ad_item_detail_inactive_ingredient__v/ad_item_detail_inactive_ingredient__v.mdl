@@ -1,0 +1,38 @@
+RECREATE Vsmentity ad_item_detail_inactive_ingredient__v (
+   label('AD Item Detail Inactive Ingredient'),
+   active(true),
+   description('Represents an additional Inactive Ingredient associated with the Active Dossier Item Detail that is auto-populated based on the match between related registrations, the Inactive Ingredient field on the Active Dossier Item Detail, and the referenced document metadata. This allows users to track and identify where a specific excipient is relevant in the Active Dossier.'),
+   synonyms('active dossier item detail inactive ingredient',
+      'ADID excipient',
+      'ADID inactive ingredient'),
+   target('Object.ad_item_detail_inactive_ingredient__v'),
+   target_label('AD Item Detail Inactive Ingredient'),
+   Vsmfield active_dossier_item_detail__v(
+      label('Active Dossier Item Detail'),
+      active(true),
+      description('Reference to the parent Active Dossier Item Detail record that this inactive ingredient entry belongs to. Use this to navigate from an inactive ingredient back to its associated dossier item detail or to filter inactive ingredients by dossier item.'),
+      example_values(),
+      synonyms('dossier item detail',
+         'AD item detail',
+         'parent item detail',
+         'dossier detail'),
+      target('active_dossier_item_detail__v'),
+      target_label('Active Dossier Item Detail'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield inactive_ingredient__v(
+      label('Inactive Ingredient'),
+      active(true),
+      description('Reference to the specific inactive ingredient (excipient) associated with this dossier item detail. Inactive ingredients are non-active components of a drug product formulation; use this field to identify or filter by the specific excipient linked to a dossier item.'),
+      example_values(),
+      synonyms('ingredient',
+         'excipient',
+         'inactive component',
+         'non-active ingredient'),
+      target('inactive_ingredient__v'),
+      target_label('Inactive Ingredient'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

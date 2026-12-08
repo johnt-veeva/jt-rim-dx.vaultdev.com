@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype concept_rejected__v (
+   label('Concept Rejected'),
+   active(true),
+   description('This state type should be assigned to a state that indicates a Labeling Concept has been rejected for a particular market.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

@@ -1,0 +1,13 @@
+RECREATE Tab applications__c (
+   active(true),
+   all_view_label('All Applications'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Applications'),
+   my_view_label('My Applications'),
+   object('application__v'),
+   order(1000),
+   parent(),
+   recent_view_label('Recent Applications'),
+   related_object_ids('registration__rim,therapeutic_indication__v,country__v,product__v,drug_product__v,drug_substance__v,excipient__v,packaging__rim,clinical_study__v,nonclinical_study__v')
+);

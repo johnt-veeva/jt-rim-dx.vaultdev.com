@@ -1,0 +1,8 @@
+RECREATE Objectvalidation submission__v.sequence_id__c (
+   label('Sequence ID'),
+   active(true),
+   expression('if(xml_ich_dtd_xsd_version__vr.vault_rim_uuid__v = "9f5a19f6-437e-4f3f-8070-65681a7e3400",length(xml_submission_id__v)=4,if(xml_ich_dtd_xsd_version__vr.vault_rim_uuid__v = "366e1551-2faf-4d19-9827-f966ff6ddabf",Regex(xml_submission_id__v, "^[1-9][0-9]{0,5}$"),TRUE))|| IsBlank((xml_submission_id__v))'),
+   description('Validates that the sequence id is 4 digits for eCTD submissions.'),
+   error_message('Sequence ID for 3.2 Submissions must be 4 digits. Sequence ID for 4.0 submissions must be 1-999999 digits'),
+   error_location('xml_submission_id__v')
+);

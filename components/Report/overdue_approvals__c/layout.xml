@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enableMergeCells>false</vrp:enableMergeCells>
+    <vrp:mergeCellsWithinView>false</vrp:mergeCellsWithinView>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="workflow.workflow_name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="documents.name__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="workflow.workflow_status__v" type="documentProperty" index="2" columnWidth="200" />
+        <vrp:column key="workflow.workflow_dueDate__v" type="documentProperty" index="3" columnWidth="136" />
+        <vrp:column key="workflow.workflow_initiator__v" type="documentProperty" index="4" columnWidth="200" />
+    </vrp:columns>
+</vrp:reportFormat>

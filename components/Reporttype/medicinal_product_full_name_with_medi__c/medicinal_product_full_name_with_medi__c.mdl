@@ -1,0 +1,9 @@
+RECREATE Reporttype medicinal_product_full_name_with_medi__c (
+   label('Medicinal Product Full Name with Medicinal Product Name Part'),
+   active(true),
+   description('Medicinal Product Full Name with Medicinal Product Name Parts (Child)'),
+   primary_object('medicinal_product_full_name__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

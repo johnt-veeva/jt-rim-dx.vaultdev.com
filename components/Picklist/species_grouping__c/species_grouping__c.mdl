@@ -1,0 +1,91 @@
+RECREATE Picklist species_grouping__c (
+   label('Species Grouping'),
+   active(true),
+   Picklistentry amphibians__c(
+      value('Amphibians'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry aqua_culture_fish_cold_water__c(
+      value('Aqua Culture - Fish - Cold Water'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry aqua_culture_fish_warm_water__c(
+      value('Aqua Culture - Fish - Warm Water'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry aqua_culture_crustacean__c(
+      value('Aqua Culture - Crustacean'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry companion_animal_canine__c(
+      value('Companion Animal - Canine'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry companion_animal_feline__c(
+      value('Companion Animal - Feline'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry equine__c(
+      value('Equine'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry environmentalsafety_animal__c(
+      value('Environmental Safety Animal'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry nonhuman_primate__c(
+      value('Non-Human Primate'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry poultry__c(
+      value('Poultry'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry ruminants_bovine__c(
+      value('Ruminants - Bovine'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry ruminants_ovine__c(
+      value('Ruminants - Ovine'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry swine__c(
+      value('Swine'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry small_mammals_rabbits__c(
+      value('Small Mammals - Rabbits'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry small_mammals_rodents__c(
+      value('Small Mammals - Rodents'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry small_mammals_other__c(
+      value('Small Mammals - Other'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry not_classified_by_species__c(
+      value('Not Classified by Species'),
+      order(16),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

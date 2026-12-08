@@ -1,0 +1,24 @@
+RECREATE Rimobjectmapping application_sub_ext_ectd_keyword__v (
+   label(),
+   active(true),
+   source_object('Object.application_extended_ectd_keyword__v'),
+   target_object('Object.submission_extended_ectd_keyword__v'),
+   Rimfieldmapping extended_ectd_keyword__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.extended_ectd_keyword__v'),
+      source_object('Object.application_extended_ectd_keyword__v'),
+      target_field('Field.extended_ectd_keyword__v'),
+      target_object('Object.submission_extended_ectd_keyword__v')
+   ),
+   Rimfieldmapping output_name__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.output_name__v'),
+      source_object('Object.application_extended_ectd_keyword__v'),
+      target_field('Field.output_name__v'),
+      target_object('Object.submission_extended_ectd_keyword__v')
+   )
+);

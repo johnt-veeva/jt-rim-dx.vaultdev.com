@@ -1,0 +1,129 @@
+RECREATE Objecttype product_detail__v.base__v (
+   label('Base Product Variant'),
+   label_plural('Base Product Variants'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield build_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield catalog_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield color__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_trade_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield direct_mark_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_product__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_dosage_form__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield model_or_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield previous_primary_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield primary_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_detail_strength__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_stage__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield production_control_method__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield secondary_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield special_record_classification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield unit_of_presentation__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_use_udidi__v(
+      source('standard'),
+      required(false)
+   )
+);

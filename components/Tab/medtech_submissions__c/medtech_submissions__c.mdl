@@ -1,0 +1,16 @@
+RECREATE Tab medtech_submissions__c (
+   active(true),
+   all_view_label('All Submissions'),
+   enable_global_search(false),
+   filter_criteria('[{"filter":"applicable_product_type__v:[\"medical_device__v\",\"device_led_combination__v\"]"}]'),
+   global_search_placeholder(''),
+   label('Submissions'),
+   modal_create_record(false),
+   my_view_label('My Submissions'),
+   object_type('Objecttype.submission__v.marketed_device_submission__v,investigational_device_submission__v,manufacturing_site_submission__v'),
+   order(1300),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Submissions'),
+   related_object_ids('regulatory_objective__rim,drug_product__v,packaging__rim,drug_substance__v,clinical_study__v,nonclinical_study__v,country__v')
+);

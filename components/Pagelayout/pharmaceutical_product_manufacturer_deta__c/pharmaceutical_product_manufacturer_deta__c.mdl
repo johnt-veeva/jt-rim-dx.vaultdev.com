@@ -1,0 +1,8 @@
+RECREATE Pagelayout pharmaceutical_product_manufacturer_deta__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Pharmaceutical Product Manufacturer Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

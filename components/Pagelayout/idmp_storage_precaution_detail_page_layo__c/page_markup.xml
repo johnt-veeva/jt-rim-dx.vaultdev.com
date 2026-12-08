@@ -1,0 +1,25 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_storage_precautions__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_shelf_life__v" />
+            <vault:field reference="registration__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="storage_precaution__v" />
+            <vault:field reference="storage_precaution_term__v" />
+            <vault:field reference="storage_precaution_term_text__v" />
+            <vault:field reference="storage_precaution_code__v" />
+            <vault:field reference="storage_precaution_code_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

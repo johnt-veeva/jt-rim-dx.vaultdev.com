@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="active_dossier_template_with_document__c.active_dossier_template__v.reference_model__v" joinKey="rim_reference_model_mapping_with_rim__c.rim_reference_model__v.id" nameRef="join_ref_1__v" joinType="outer">
+            <vrt:joinRelationships>
+                <vrt:joinRelationship key="rim_reference_model_mapping_with_rim__c.rim_reference_model_mapping__v___rim_reference_model__v.id" joinKey="rim_reference_model_mapping_with_rim1__c.rim_reference_model_mapping__v.id" nameRef="join_ref_2__v" joinType="outer" />
+            </vrt:joinRelationships>
+        </vrt:joinRelationship>
+    </vrt:joinRelationships>
+</vrt:reportType>

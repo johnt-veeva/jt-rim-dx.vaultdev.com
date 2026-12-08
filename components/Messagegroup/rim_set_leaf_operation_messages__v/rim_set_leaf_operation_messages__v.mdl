@@ -1,0 +1,172 @@
+RECREATE Messagegroup rim_set_leaf_operation_messages__v (
+   label('Set Leaf Operation Dialog Message'),
+   active(true),
+   Message current_submission_warning_message__v(
+      label(),
+      active(true),
+      default_value('Invalid File Selected: Can not modify documents in the current Submission'),
+      system_managed(true)
+   ),
+   Message deleted_file_warning_message__v(
+      label(),
+      active(true),
+      default_value('Unable to modify deleted file: ${documentName}'),
+      system_managed(true)
+   ),
+   Message dialog_title__v(
+      label(),
+      active(true),
+      default_value('Select Leaf Operation Target'),
+      system_managed(true)
+   ),
+   Message docs_deleted_warning__v(
+      label(),
+      active(true),
+      default_value('WARNING: Some of the selected documents have already been deleted.'),
+      system_managed(true)
+   ),
+   Message docs_replaced_warning__v(
+      label(),
+      active(true),
+      default_value('WARNING: Some of the selected documents have already been replaced.'),
+      system_managed(true)
+   ),
+   Message ectd4_metadata_update_info__v(
+      label(),
+      active(true),
+      default_value('Select a document to perform a Document Metadata Update. The system will set the Node Type to Document Metadata Update and XML Operation to New upon successful Save'),
+      system_managed(true)
+   ),
+   Message ectd4_reactivate_32_leaf_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Operation: reactivation of a suspended 3.2 leaf is not supported within a 4.0 submission.'),
+      system_managed(true)
+   ),
+   Message ectd4_reactivate_grid_info__v(
+      label(),
+      active(true),
+      default_value('Select a single submission to locate a Suspended document to Reactivate or choose a non-new XML Operation'),
+      system_managed(true)
+   ),
+   Message ectd4_reactivate_info__v(
+      label(),
+      active(true),
+      default_value('Select a document to Reactivate. Only previously Suspended eCTD 4.X documents can be selected. Filter to a specific Submission to view Suspended documents.'),
+      system_managed(true)
+   ),
+   Message ectd4_reactivate_invalid_ctd_heading__v(
+      label(),
+      active(true),
+      default_value('Failed to save selection ${documentName}. Document is not under the same CTD heading as the current Context of Use ${currentCouCtdHeading}'),
+      system_managed(true)
+   ),
+   Message ectd4_reactivate_not_4x_error__v(
+      label(),
+      active(true),
+      default_value('Failed to save selection ${documentName}. Operation not valid for ${xmlOperation}. Only previously submitted eCTD 4.X documents can be Reactivated.'),
+      system_managed(true)
+   ),
+   Message ectd4_reactivate_not_suspended_error__v(
+      label(),
+      active(true),
+      default_value('Failed to save selection ${documentName}. Document is not Suspended. Select a Suspended document or change the XML Operation'),
+      system_managed(true)
+   ),
+   Message ectd4_replace_error__v(
+      label(),
+      active(true),
+      default_value('${numSelected} exceeds limit. Only ${limit} documents can be selected'),
+      system_managed(true)
+   ),
+   Message ectd4_replace_info__v(
+      label(),
+      active(true),
+      default_value('Select document(s) to Replace. Multiple documents can be selected. To unselect a document, re-select the already selected document. Limit ${limit}.'),
+      system_managed(true)
+   ),
+   Message ectd4_suspend_info__v(
+      label(),
+      active(true),
+      default_value('Select a document to Suspend. Single select only. Suspended Document can no longer be referenced in the current or future sequences unless Reactivated (XML Operation - New)'),
+      system_managed(true)
+   ),
+   Message invalid_file_selected_message__v(
+      label(),
+      active(true),
+      default_value('Invalid File Selected: ${documentName}'),
+      system_managed(true)
+   ),
+   Message leaf_operation_target_label__v(
+      label(),
+      active(true),
+      default_value('Leaf Operation Target'),
+      system_managed(true)
+   ),
+   Message lifecycle_warning_message__v(
+      label(),
+      active(true),
+      default_value('WARNING: The selected document has already been replaced.'),
+      system_managed(true)
+   ),
+   Message missing_index_xml_in_cp_message__v(
+      label(),
+      active(true),
+      default_value('Errors Encountered: Missing index XML file in Content Plan'),
+      system_managed(true)
+   ),
+   Message missing_r022_xml_in_cp_message__v(
+      label(),
+      active(true),
+      default_value('Errors Encountered: Missing r022 XML file in Content Plan'),
+      system_managed(true)
+   ),
+   Message missing_regional_xml_in_cp_message__v(
+      label(),
+      active(true),
+      default_value('Errors Encountered: Missing regional XML file in Content Plan'),
+      system_managed(true)
+   ),
+   Message new_xml_operation_selected_message__v(
+      label(),
+      active(true),
+      default_value('Choose a non-new XML Operation to select a Leaf Operation Target'),
+      system_managed(true)
+   ),
+   Message no_item_selected_message__v(
+      label(),
+      active(true),
+      default_value('No Item Selected'),
+      system_managed(true)
+   ),
+   Message no_items_found_message__v(
+      label(),
+      active(true),
+      default_value('No Items Found'),
+      system_managed(true)
+   ),
+   Message selected_file_name_label__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message set_leaf_operation_error_message__v(
+      label(),
+      active(true),
+      default_value('Error encountered, please try setting the operation again'),
+      system_managed(true)
+   ),
+   Message set_leaf_operation_success_message__v(
+      label(),
+      active(true),
+      default_value('${xmlOperation} operation successfully updated for ${documentName}'),
+      system_managed(true)
+   ),
+   Message xml_operation_success_message__v(
+      label(),
+      active(true),
+      default_value('XML Operation set to ${xmlOperation}'),
+      system_managed(true)
+   )
+);

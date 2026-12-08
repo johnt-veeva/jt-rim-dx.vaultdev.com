@@ -1,0 +1,8 @@
+RECREATE Objectvalidation submission__v.actual_submission_date__c (
+   label('Actual Submission Date'),
+   active(true),
+   expression('if(isNull(actual_submission_date__rim), true, dateDiff(today("user"), actual_submission_date__rim) > -1)'),
+   description(),
+   error_message('Actual Submission Date must be today or in the past.'),
+   error_location('actual_submission_date__rim')
+);

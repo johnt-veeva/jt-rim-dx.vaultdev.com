@@ -1,0 +1,16 @@
+RECREATE Rimeventchangedetail inactive_ingredient_strength_name_detail__v (
+   label('Inactive Ingredient Strength Name Detail'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Inactive Ingredient records for Strength & Name Details.'),
+   detail_object('Object.event_inactive_ingredient__rim'),
+   detail_object_type('Objecttype.event_inactive_ingredient__rim.inactive_ingredient_strength_name_det__v'),
+   Rimeventchangedetailfield inactive_ingredient__v(
+      label('Inactive Ingredient'),
+      active(true),
+      detail_field('Field.inactive_ingredient__rim'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_inactive_ingredient__rim'),
+      detail_suppress_special_records(true)
+   )
+);

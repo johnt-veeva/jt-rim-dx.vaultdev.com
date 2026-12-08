@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:upRelationships>
+        <vrt:upRelationship key="registration__rim.pharmaceutical_product__rim" />
+        <vrt:upRelationship key="registration__rim.presentation__rim" />
+        <vrt:upRelationship key="registration__rim.application__rim" />
+    </vrt:upRelationships>
+</vrt:reportType>

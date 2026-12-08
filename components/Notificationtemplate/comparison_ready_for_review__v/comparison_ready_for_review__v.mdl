@@ -1,0 +1,18 @@
+RECREATE Notificationtemplate comparison_ready_for_review__v (
+   label('Comparison Ready for Review'),
+   active(true),
+   description('Message sent to Submission Owners when a comparison for the submission is ready for review'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.submission__v'),
+   subject('Notification: A comparison for ${submissionLabel} ${applicationName}-${submissionName} is ready for review.'),
+   notification('<p>A ${viewComparison} for ${submissionLabel} ${applicationLink}-${submissionLink} is ready for review.</p>
+<p><b>Details:</b></p>
+<p>${comparisonDetails}</p>
+<p>You are receiving this notification because you are a ${submissionOwnerLabel} for this ${submissionLabel}. Please review the ${viewComparison} and accept or reject the changes.</p>'),
+   email_body('<p>A ${viewComparison} for ${submissionLabel} ${applicationLink}-${submissionLink} is ready for review.</p>
+<p><b>Details:</b></p>
+<p>${comparisonDetails}</p>
+<p>You are receiving this notification because you are a ${submissionOwnerLabel} for this ${submissionLabel}. Please review the ${viewComparison} and accept or reject the changes.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

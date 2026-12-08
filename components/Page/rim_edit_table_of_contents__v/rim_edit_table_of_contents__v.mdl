@@ -1,0 +1,14 @@
+RECREATE Page rim_edit_table_of_contents__v (
+   label('Edit Table of Contents'),
+   active(true),
+   client_distribution(),
+   default_client_code('edit_table_of_contents__v'),
+   description(),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.submissionspublishing.managetoc.RimEditTocPageController'),
+   url_path_name('rim-edit-table-of-contents')
+);

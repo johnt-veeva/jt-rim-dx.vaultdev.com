@@ -1,0 +1,9 @@
+RECREATE Reporttype product_data_submission_with_product__c (
+   label('Product Data Submission with Product Data Message'),
+   active(true),
+   description('Product Data Submission with Product Data Messages (Child)'),
+   primary_object('product_data_submission__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="published__v" label="Set to Published" publicKey="set_to_published__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

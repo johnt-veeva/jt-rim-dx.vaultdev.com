@@ -1,0 +1,21 @@
+RECREATE Job clean_up_toc_edit_info__v (
+   active(false),
+   active_after_clone(false),
+   auto_complete_workflow_step(false),
+   day_of_month(0),
+   hourly_interval(),
+   label('Clean Up TOC Edit Information'),
+   month_repeat_type(),
+   owner('user:User.System'),
+   priority('normal'),
+   repeat_on_days('Sun'),
+   schedule('weekly'),
+   time('5:00'),
+   timezone('America/New_York'),
+   trigger_date(),
+   type('JobType.clean_up_toc_edit_info__v'),
+   usages(),
+   use_vault_time(false),
+   week_day(),
+   week_number(0)
+);

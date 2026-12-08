@@ -1,0 +1,141 @@
+RECREATE Rimobjectmapping ro_app_packaging_characteristic__v (
+   label(),
+   active(true),
+   source_object('Object.reg_objective_packaging_characteristic__v'),
+   target_object('Object.application_packaging_characteristic__v'),
+   Rimfieldmapping characteristic_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.characteristic_type__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.characteristic_type__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping global_size__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.global_size__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.global_size__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping labeled_as_not_made_with_natural_latex__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.labeled_as_not_made_with_natural_latex__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.labeled_as_not_made_with_natural_latex__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping local_size__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.local_size__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.local_size__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping mri_safety_status__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.mri_safety_status__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.mri_safety_status__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping package_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.package_type__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.package_type__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping packaged_as_sterile__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.packaged_as_sterile__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.packaged_as_sterile__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping packaging__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.packaging__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.packaging__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.product__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping product_variant__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_variant__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.product_variant__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping reprocessed_singleuse_device__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.reprocessed_singleuse_device__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.reprocessed_singleuse_device__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping requires_sterilization_prior_to_use__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.requires_sterilization_prior_to_use__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.requires_sterilization_prior_to_use__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping sterilization_method__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.sterilization_method__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.sterilization_method__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping udi_attribute_set__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.udi_attribute_set__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.udi_attribute_set__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   ),
+   Rimfieldmapping use_for_udi__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.use_for_udi__v'),
+      source_object('Object.reg_objective_packaging_characteristic__v'),
+      target_field('Field.use_for_udi__v'),
+      target_object('Object.application_packaging_characteristic__v')
+   )
+);

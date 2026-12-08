@@ -1,0 +1,56 @@
+RECREATE Picklist global_regulatory_objective_type__v (
+   label('Global Regulatory Objective Type'),
+   active(true),
+   Picklistentry application_change__v(
+      value('Application Change'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry application_status_change__v(
+      value('Application Status Change'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry consultation_with_authorities__v(
+      value('Consultation with Authorities'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry initial_application__v(
+      value('Initial Application'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry license_transfer__v(
+      value('License Transfer'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry postapproval_activity__v(
+      value('Post-Approval Activity'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry promotional_activity__v(
+      value('Promotional Activity'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry renewal__v(
+      value('Renewal'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry report__v(
+      value('Report'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry administrative_correspondence__v(
+      value('Administrative / Correspondence'),
+      order(9),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

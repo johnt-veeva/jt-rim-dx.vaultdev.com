@@ -1,0 +1,21 @@
+RECREATE Picklist special_record_classification__v (
+   label('Special Record Classification'),
+   active(true),
+   Picklistentry all__v(
+      value('All'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry compendial__v(
+      value('Compendial'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry noncompendial__v(
+      value('Non-Compendial'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

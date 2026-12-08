@@ -1,0 +1,8 @@
+RECREATE Objectaction submission_validation_result__v.download_validation_results__v (
+   label('Download Validation Results'),
+   description('Allows the user to download the validation results for the selected Content Plan Item'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.DownloadValidationResultsAction'),
+   active(true),
+   available_all_states(true)
+);

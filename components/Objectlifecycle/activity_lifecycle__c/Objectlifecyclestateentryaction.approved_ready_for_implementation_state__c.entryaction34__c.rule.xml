@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.activity_dependency__v.reference_activity__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.activity_dependency_lifecycle__c.approved_state__c</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.activity_change_item__v.activity__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.activity_change_item_lifecycle__v.approved_ready_for_implementation_state__v</targetLifecycle>
+            <direction>INBOUND</direction>
+            <relatedRecordCriteriaSection>
+                <relatedRecordCriteriaOperator>include</relatedRecordCriteriaOperator>
+                <relatedRecordLifecycleStates>
+                    <value>activity_change_item_lifecycle__v.impact_identified_state__v</value>
+                </relatedRecordLifecycleStates>
+            </relatedRecordCriteriaSection>
+        </action>
+    </actions>
+</rule>

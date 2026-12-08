@@ -1,0 +1,16 @@
+RECREATE Picklist phpid_type__rim (
+   label('PhPID Type'),
+   active(true),
+   Picklistentry active_substance__rim(
+      value('Active Substance'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry specified_substance__rim(
+      value('Specified Substance'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

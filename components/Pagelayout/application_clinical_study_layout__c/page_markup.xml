@@ -1,0 +1,49 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.application_clinical_study__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="application__v" />
+            <vault:field reference="clinical_study__v" />
+            <vault:field reference="clinical_study_type__v" />
+            <vault:field reference="clinical_study_subtype__v" />
+            <vault:field reference="application_indication__v" />
+            <vault:field reference="indication__v" />
+            <vault:field reference="use_for_content_planning__v" />
+            <vault:field reference="use_for_registrations__v" />
+            <vault:field reference="use_for_udi__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Content Plan &amp; Publishing Details" name="content_plan_publishing_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="xml_clinical_study_id__v" />
+            <vault:field reference="xml_clinical_study_title__v" />
+            <vault:field reference="xml_type_of_control__v" />
+            <vault:field reference="output_name__v" />
+            <vault:field reference="study_group_order__v" />
+            <vault:field reference="clinical_study_id_title_display_name__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Regulatory Objective Clinical Studies" name="regulatory_objective_clinical_studies__c">
+        <vault:relatedObject relationship="regulatory_objective_clinical_studies__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="regulatory_objective__v" width="200px" />
+            <vault:field reference="related_change_type__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Submission Clinical Studies" name="submission_clinical_studies__c">
+        <vault:relatedObject relationship="submission_clinical_studies__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="submission__rim" width="200px" />
+            <vault:field reference="related_change_type__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,8 @@
+RECREATE Pagelayout event_shelf_life_and_storage_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Event Shelf Life and Storage Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

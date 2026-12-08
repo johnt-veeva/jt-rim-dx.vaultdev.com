@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate create_from_document_failure__v (
+   label('Content Plan Create from Document - Failure'),
+   active(true),
+   description('Message template for communicating the results of the Create from Document failure'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${actionLabel} action failed to complete'),
+   notification('<p>${actionLabel} action for ${objectLabel} failed for the following reasons:</p>
+<p>${failureMessage}</p>
+<p>Correct these errors and re-initiate the ${actionLabel} from the ${objectLabel} record.</p>'),
+   email_body('<p>${actionLabel} action for ${objectLabel} failed for the following reasons:</p>
+<p>${failureMessage}</p>
+<p>Correct these errors and re-initiate the ${actionLabel} from the ${objectLabel} record.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

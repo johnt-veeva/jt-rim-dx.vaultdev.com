@@ -1,0 +1,8 @@
+RECREATE Objectvalidation health_authority_question__rim.ctd_section_required_for_quality__c (
+   label('CTD Section Required for Quality'),
+   active(true),
+   expression('If(Includes(assigned_department__rim, ''quality_assurance__rim''), Not(IsBlank(ctd_sections_impacted__v)),true)'),
+   description(),
+   error_message('This field is required when Discipline(s) includes Quality.'),
+   error_location('ctd_sections_impacted__v')
+);

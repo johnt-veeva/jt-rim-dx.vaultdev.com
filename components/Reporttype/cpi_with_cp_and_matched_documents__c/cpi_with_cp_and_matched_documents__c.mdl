@@ -1,0 +1,9 @@
+RECREATE Reporttype cpi_with_cp_and_matched_documents__c (
+   label('CPI with CP and Matched Documents'),
+   active(true),
+   description(),
+   primary_object('content_plan_item_with_content_plan__c.edl_item__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

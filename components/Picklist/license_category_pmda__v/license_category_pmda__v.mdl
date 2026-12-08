@@ -1,0 +1,56 @@
+RECREATE Picklist license_category_pmda__v (
+   label('License Category (PMDA)'),
+   active(true),
+   Picklistentry approved_excluding_inv_pmda1__v(
+      value('Approved (excluding investigational drugs)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry not_applicable_registration_type_pmda1__v(
+      value('Not Applicable'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry post_market_study_pmda1__v(
+      value('Post Market Study'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry unapproved_registration_type_pmda1__v(
+      value('Unapproved'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry unapproved_excluding_inv_pmda1__v(
+      value('Unapproved (excluding investigational drugs)'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry under_eppv_pmda1__v(
+      value('Under EPPV'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry under_partial_change_trial_pmda1__v(
+      value('Under Partial Change Trial'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry under_partial_change_trial_tiken_pmda1__v(
+      value('Under Partial Change Trial (TIKEN)'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry under_reexamination_pmda1__v(
+      value('Under Re-examination'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry within_2years_after_approval_pmda1__v(
+      value('Within 2 Years After Approval'),
+      order(9),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

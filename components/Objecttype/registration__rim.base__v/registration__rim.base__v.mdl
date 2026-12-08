@@ -1,0 +1,278 @@
+RECREATE Objecttype registration__rim.base__v (
+   label('Base Registration'),
+   label_plural('Base Registrations'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield active_substance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield additional_monitoring_mp__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield certification_body__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_hold__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_hold_end_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_hold_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_study_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield date_suspension_lifted__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield eu_renewal_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield expiration_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield idmp_authorisation_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield idmp_procedure_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield in_xevmpd_scope__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield invented_name__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield labeler__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield legal_status_of_supply__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield license_category_pmda__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_end_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_start_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_status__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medicinal_product__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield orphan_designation_mp__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield packaging__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield parent_registration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pharmaceutical_product__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_family__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield region__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registered_as__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration_end_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration_holder__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration_number__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration_start_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration_status__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration_status_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_authorisation_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_objective__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield renewal_due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield renewal_required__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield root_marketing_authorisation_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield site_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sunset_clause_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield type_of_combination__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xevmpd_authorisation_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction generate_udi_submission__c(
+      action('registration__rim.generate_udi_submission__c')
+   ),
+   Typeaction registration_history_report__v(
+      action('registration__rim.registration_history_report__v')
+   ),
+   Typeaction udi_general_data_export__v(
+      action('registration__rim.udi_general_data_export__v')
+   )
+);

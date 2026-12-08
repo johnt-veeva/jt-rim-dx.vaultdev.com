@@ -1,0 +1,8 @@
+RECREATE Tab archive_viewer__v (
+   active(false),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Viewer'),
+   order(4500),
+   parent()
+);

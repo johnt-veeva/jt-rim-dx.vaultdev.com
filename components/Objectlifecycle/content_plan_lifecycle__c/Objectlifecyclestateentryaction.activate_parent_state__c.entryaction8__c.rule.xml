@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.edl__v.parent__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.content_plan_lifecycle__c.activate_parent_state__c</targetLifecycle>
+            <direction>OUTBOUND</direction>
+            <relatedRecordCriteriaSection>
+                <relatedRecordCriteriaOperator>exclude</relatedRecordCriteriaOperator>
+                <relatedRecordLifecycleStates>
+                    <value>content_plan_lifecycle__c.active_state__c</value>
+                </relatedRecordLifecycleStates>
+            </relatedRecordCriteriaSection>
+        </action>
+        <action type="objectLifecycleEntryAction.all.runWorkflow" objectWorkflow="Objectworkflow.change_cp_to_draft__c" />
+    </actions>
+</rule>

@@ -1,0 +1,29 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.unverified_registration_data__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="data_update_user__v" />
+            <vault:field reference="action_type__v" />
+            <vault:field reference="registration__v" />
+            <vault:field reference="regulatory_objective__v" />
+            <vault:field reference="impacted_record__v" />
+            <vault:field reference="impacted_field__v" />
+            <vault:field reference="proposed_value__v" />
+            <vault:field reference="new_record_fields__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="impacted_record_name__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

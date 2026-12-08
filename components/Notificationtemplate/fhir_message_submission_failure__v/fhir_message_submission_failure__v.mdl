@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate fhir_message_submission_failure__v (
+   label('FHIR Message Submission Failure'),
+   active(true),
+   description('Message template for communicating results of FHIR message submission'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${Custom.actionLabel} Results'),
+   notification('The ${Custom.actionLabel} action failed to be completed successfully. Access the error detail with the following link <a href="${Custom.resultFileUrl}">${Custom.resultFileName}</a>'),
+   email_body('The ${Custom.actionLabel} action failed to be completed successfully. Access the error detail with the following link <a href="${Custom.resultFileUrl}">${Custom.resultFileName}</a>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

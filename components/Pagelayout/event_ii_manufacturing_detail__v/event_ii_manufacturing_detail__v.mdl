@@ -1,0 +1,8 @@
+RECREATE Pagelayout event_ii_manufacturing_detail__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Event II Manufacturing Detail'),
+   page_markup(@page_markup.xml)
+);

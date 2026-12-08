@@ -1,0 +1,21 @@
+RECREATE Picklist clinical_trial_authorization_scope__v (
+   label('Clinical Trial Authorization Scope'),
+   active(true),
+   Picklistentry product__v(
+      value('Product Family'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry study__v(
+      value('Study'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry site__v(
+      value('Site'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

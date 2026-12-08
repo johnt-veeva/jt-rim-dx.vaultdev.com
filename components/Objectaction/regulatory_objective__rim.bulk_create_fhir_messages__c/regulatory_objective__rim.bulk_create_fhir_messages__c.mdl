@@ -1,0 +1,8 @@
+RECREATE Objectaction regulatory_objective__rim.bulk_create_fhir_messages__c (
+   label('Bulk create FHIR Messages'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.idmp.fhirmessagegeneration.action.BulkGenerateFhirMessagesUserAction'),
+   active(true),
+   available_all_states(false)
+);

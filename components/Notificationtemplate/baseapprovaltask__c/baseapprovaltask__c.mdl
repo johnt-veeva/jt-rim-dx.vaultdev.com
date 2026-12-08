@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate baseapprovaltask__c (
+   label('BASE-Approval-Task'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('New Task: Approve or reject "${docNameNoLink}"'),
+   notification('"<b>${docName}</b>" is ready for you to approve or reject.'),
+   email_body('<p>${notificationMessage}</p> Approval due date: ${taskDueDate}<br> Submitted for approval by: ${workflowInitiatorName}<br> Document owner: ${docOwnerName}<br> <p>You can see all of your tasks on your Vault home page under <a href="${taskHome}">Tasks</a>.</p>'),
+   entity_type('document'),
+   notification_category('tasks__sys')
+);

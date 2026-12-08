@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Eighteen-Columns" layoutVersion="V2">
+    <vault:chart name="overdue_commitments__c" label="Overdue Commitments" type="column" report="Report.overdue_commitments1__c">
+        <vault:position row="0" col="0" sizeX="9" sizeY="9" />
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Commitment Due Date (Month)" yaxislabel="Record Count (Application)" />
+        <vault:series metric="RecordCount.commitment__rim___applications__v">
+            <vault:grouping key="commitment__rim.commitment_due_date__rim" value="" />
+            <vault:grouping key="commitment__rim.applications__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="open_commitments_by_application__c" label="Open Commitments by Application" type="bar" report="Report.commitments_by_application1__c">
+        <vault:position row="9" col="0" sizeX="9" sizeY="9" />
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Related Application" yaxislabel="Record Count (Application)" stacking="normal" />
+        <vault:series metric="RecordCount.commitment__rim___applications__v">
+            <vault:grouping key="commitment__rim.applications__v" value="" />
+            <vault:grouping key="commitment__rim.commitment_type__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="commitments_due_in_next_6_months__c" label="Commitments Due in Next 6 Months" type="column" report="Report.commitments_due_in_next_6_months1__c">
+        <vault:position row="0" col="9" sizeX="9" sizeY="9" />
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Commitment Due Date (Month)" yaxislabel="Record Count (Application)" />
+        <vault:series metric="RecordCount.commitment__rim___applications__v">
+            <vault:grouping key="commitment__rim.commitment_due_date__rim" value="" />
+            <vault:grouping key="commitment__rim.applications__v" value="" />
+        </vault:series>
+    </vault:chart>
+</vault:dashboard>

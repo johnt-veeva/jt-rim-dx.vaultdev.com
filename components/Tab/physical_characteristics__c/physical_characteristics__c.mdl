@@ -1,0 +1,12 @@
+RECREATE Tab physical_characteristics__c (
+   active(true),
+   all_view_label('All Physical Characteristics'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Physical Characteristics'),
+   my_view_label('My Physical Characteristics'),
+   object('physical_characteristics__rim'),
+   order(3900),
+   parent(),
+   recent_view_label('Recent Physical Characteristics')
+);

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Eighteen-Columns" layoutVersion="V2">
+    <vault:chart name="submissions_forecast__c" label="Submissions Forecast" type="column" report="Report.submission_weekly_forecast__c">
+        <vault:position row="0" col="5" sizeX="8" sizeY="9" />
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Planned Submission Date (Month)" yaxislabel="Record Count (Submission)" stacking="normal" />
+        <vault:series metric="RecordCount">
+            <vault:grouping key="submission__v.planned_submission_date__rim" value="" />
+            <vault:grouping key="submission__v.submission_type__rim" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="open_haqs__c" label="Open HAQs" type="number" report="Report.active_health_authority_questions__c">
+        <vault:position row="9" col="0" sizeX="6" sizeY="5" />
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="      ">
+            <vault:grouping key="health_authority_question__rim.drug_product__rim" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="upcoming_commitments__c" label="Upcoming Commitments" type="number" report="Report.upcoming_commitments__c">
+        <vault:position row="9" col="6" sizeX="6" sizeY="5" />
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="   ">
+            <vault:grouping key="commitment__rim.commitment_owner__rim" value="AllValues" />
+            <vault:grouping key="commitment__rim.product__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="overdue_submissions__c" label="Overdue Submissions" type="number" report="Report.overdue_submissions__c">
+        <vault:position row="9" col="12" sizeX="6" sizeY="5" />
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#ff0000" min="0.0" max="10000.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.submission__v___application__v" unitlabel="       ">
+            <vault:grouping key="submission__v.state__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="commitments_missing_due_date__c" label="Commitments Missing Due Date" type="number" report="Report.commitments_missing_due_date__c">
+        <vault:position row="14" col="6" sizeX="6" sizeY="5" />
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#d9780d" min="0.0" max="10000.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="  ">
+            <vault:grouping key="commitment__rim.commitment_owner__rim" value="AllValues" />
+            <vault:grouping key="commitment__rim.product__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="submissions_missing_planned_date__c" label="Submissions Missing Planned Date" type="number" report="Report.submissions_missing_planned_date__c">
+        <vault:position row="14" col="12" sizeX="6" sizeY="5" />
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#d9780d" min="0.0" max="10000.0" />
+        </vault:format>
+        <vault:series metric="RecordCount" unitlabel="  ">
+            <vault:grouping key="submission__v.state__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+</vault:dashboard>

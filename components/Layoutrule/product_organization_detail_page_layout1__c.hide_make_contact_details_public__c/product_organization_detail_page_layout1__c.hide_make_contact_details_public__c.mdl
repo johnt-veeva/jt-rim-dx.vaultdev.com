@@ -1,0 +1,15 @@
+RECREATE Layoutrule product_organization_detail_page_layout1__c.hide_make_contact_details_public__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('organization_role__vr.name__v != ''Product Designer'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('make_contact_details_public__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Make Contact Details Public'),
+   order(100)
+);

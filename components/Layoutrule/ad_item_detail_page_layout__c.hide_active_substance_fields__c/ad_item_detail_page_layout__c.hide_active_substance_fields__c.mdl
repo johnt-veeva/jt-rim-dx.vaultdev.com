@@ -1,0 +1,16 @@
+RECREATE Layoutrule ad_item_detail_page_layout__c.hide_active_substance_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(active_substance__v)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('active_substance_manufacturer__v',
+      'active_substance__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Active Substance Fields'),
+   order(300)
+);

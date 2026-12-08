@@ -1,0 +1,20 @@
+RECREATE Report submissions_transferred_from_promomat__c (
+   label('Connection: RIM-PromoMats Ad Promo Submissions: Submissions Transferred and Submitted Successfully'),
+   active(true),
+   description(),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.submission__c'),
+   editors(),
+   viewers('Group.dashboard_owners__v'),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

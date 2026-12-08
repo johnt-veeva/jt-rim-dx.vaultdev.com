@@ -1,0 +1,16 @@
+RECREATE Picklist mapping_type__v (
+   label('Mapping Type'),
+   active(true),
+   Picklistentry content_type__v(
+      value('Content Type'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry document_type__v(
+      value('Document Type'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

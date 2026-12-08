@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate copy_into_global_content_plan_complete__v (
+   label('Copy Into Global Content Plan Complete'),
+   active(true),
+   description('Message template for successful completion of Copy Into Content Plan action for GCP to GCP'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Copy into ${hierarchyRootName} has completed.'),
+   notification('<p>Copy of ${sourceObject} ${contentPlanSource} into ${edlObjectLabel} ${hierarchyRootName} successfully completed.</p><p><b>Details:</b></p><ul><li>Source: ${edlNameHierarchyLink} ${contentPlanSource}</li><li>Target: ${hierarchyRootName} ${contentPlanTarget}</li><li>${copyIntoSuccess}</li><li>${copyIntoFailures}</li><li>${Warnings}</li><li>Start: ${copyIntoStartTime}</li><li>Duration: ${copyIntoDuration}</li></ul><p><b>Summary:</b></p><ul><li>Event Records: ${numEventJoin} Success, ${numFailedEventJoin} Fail</li><li>Document Sets: ${numDocSet} Success, ${numFailedDocSet} Fail</li><li>Plan Sections: ${numCopyFromPlans} Success, ${numFailedCopyFromPlans} Fail</li><li>Plan Items: ${numCopyFromPlanItems} Success, ${numFailedCopyFromPlanItems} Fail</li><li>Matched Docs: ${numMatchedDoc} Success, ${numFailedMatchedDoc} Fail</li></ul>'),
+   email_body('<p>Copy of ${sourceObject} ${contentPlanSource} into ${edlObjectLabel} ${hierarchyRootName} successfully completed.</p><p><b>Details:</b></p><ul><li>Source: ${edlNameHierarchyLink} ${contentPlanSource}</li><li>Target: ${hierarchyRootName} ${contentPlanTarget}</li><li>${copyIntoSuccess}</li><li>${copyIntoFailures}</li><li>${Warnings}</li><li>Start: ${copyIntoStartTime}</li><li>Duration: ${copyIntoDuration}</li></ul><p><b>Summary:</b></p><ul><li>Event Records: ${numEventJoin} Success, ${numFailedEventJoin} Fail</li><li>Document Sets: ${numDocSet} Success, ${numFailedDocSet} Fail</li><li>Plan Sections: ${numCopyFromPlans} Success, ${numFailedCopyFromPlans} Fail</li><li>Plan Items: ${numCopyFromPlanItems} Success, ${numFailedCopyFromPlanItems} Fail</li><li>Matched Docs: ${numMatchedDoc} Success, ${numFailedMatchedDoc} Fail</li></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

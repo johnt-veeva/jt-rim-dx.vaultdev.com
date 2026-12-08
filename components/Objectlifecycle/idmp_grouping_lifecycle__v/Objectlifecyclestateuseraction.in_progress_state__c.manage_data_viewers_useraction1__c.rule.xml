@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.idmp_grouping__v.manage_data_viewers__c">
+            <lcActionLabelXmlIdentifier>Manage Data Viewers</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

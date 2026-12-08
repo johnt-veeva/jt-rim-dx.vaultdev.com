@@ -1,0 +1,10 @@
+RECREATE Messagegroup edl_validation_messages__v (
+   label('Edl Validation Messages'),
+   active(true),
+   Message edl_pol_contains_control_character_error__v(
+      label(),
+      active(true),
+      default_value('${publishedOutputLocation} contains one or more control characters.'),
+      system_managed(true)
+   )
+);

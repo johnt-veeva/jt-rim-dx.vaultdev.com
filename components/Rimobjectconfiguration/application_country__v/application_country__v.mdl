@@ -1,0 +1,47 @@
+RECREATE Rimobjectconfiguration application_country__v (
+   label(),
+   active(true),
+   object('Object.application_country__rim'),
+   Rimfieldconfig application__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.application__rim'),
+      object('Object.application_country__rim'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig country__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.country__rim'),
+      object('Object.application_country__rim'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig xml_country_code__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.xml_country_code__v'),
+      object('Object.application_country__rim'),
+      unique_across_applications(),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   )
+);

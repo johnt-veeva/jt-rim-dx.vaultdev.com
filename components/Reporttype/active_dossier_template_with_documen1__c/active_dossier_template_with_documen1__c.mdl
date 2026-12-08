@@ -1,0 +1,9 @@
+RECREATE Reporttype active_dossier_template_with_documen1__c (
+   label('Active Dossier Template with Document Type Details'),
+   active(true),
+   description('Active Dossier Template with Document Type and Reference Model and Mapping with associated Detailed on Document Type'),
+   primary_object('active_dossier_template_with_document__c.active_dossier_template__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

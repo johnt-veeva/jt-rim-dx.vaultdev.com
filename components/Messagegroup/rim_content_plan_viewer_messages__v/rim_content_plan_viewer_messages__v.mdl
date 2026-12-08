@@ -1,0 +1,22 @@
+RECREATE Messagegroup rim_content_plan_viewer_messages__v (
+   label('RIM Content Plan Viewer Message'),
+   active(true),
+   Message match_document_mode_warning__v(
+      label(),
+      active(true),
+      default_value('Please launch ${matchDocumentModeActionLabel} from ${contentPlanLabel} viewer page.'),
+      system_managed(false)
+   ),
+   Message root_cp_for_cpi_unavailable__v(
+      label(),
+      active(true),
+      default_value('The root ${contentPlanLabel} for this ${contentPlanItemLabel} is not accessible. Please try again. If this issue persists, please contact your Vault administrator.'),
+      system_managed(true)
+   ),
+   Message warning__v(
+      label(),
+      active(true),
+      default_value('Warning'),
+      system_managed(false)
+   )
+);

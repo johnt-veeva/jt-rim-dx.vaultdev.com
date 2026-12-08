@@ -1,0 +1,16 @@
+RECREATE Picklist eaeu_reg_file_indicator__v (
+   label('Registration File Indicator'),
+   active(true),
+   Picklistentry 1_registration_dossier_document__v(
+      value('1 - Registration Dossier Document'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry 0_registration_document__v(
+      value('0 - Registration Document'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

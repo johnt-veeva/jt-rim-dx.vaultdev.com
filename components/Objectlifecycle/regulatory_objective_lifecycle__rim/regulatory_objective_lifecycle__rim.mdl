@@ -1,0 +1,448 @@
+RECREATE Objectlifecycle regulatory_objective_lifecycle__rim (
+   label('Regulatory Objective'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.planned_state__c'),
+   description('Indicates the status of the Regulatory Objective, either in the context of internal planning or Health Authority approval.'),
+   Objectlifecyclestate active_state__c(
+      label('Active'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Active; not used'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate health_authority_approved_state__rim(
+      label('HA Approved/Authorized'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the health authority has approved all or part of the scope of the regulatory objective.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_progress_state__c(
+      label('In Progress'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the initial submission in the objective has been filed and subsequent submissions or correspondence are expected.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__c(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description('Inactive; not used'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate on_hold_by_health_authority_state__c(
+      label('On Hold by Health Authority'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the decision for the Regulatory Objective is on hold by the Health Authority'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate on_hold_by_mah_state__c(
+      label('On Hold by MAH'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the decision for the Regulatory Objective is on hold by the Marketing Authorization Holder'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate planned_state__c(
+      label('Planned'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the regulatory objective is planned but not yet submitted.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate procedure_end_opinion_state__c(
+      label('Procedure End/Opinion'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates Approval/End at the Procedure level e.g. MRP/DCP, RMS Approval, CHMP Opinion, Scientific Opinion,  GCC Approval…'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate rejected_state__c(
+      label('Rejected'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the planned change was rejected in part or in total from the health authority.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate withdrawn_state__rim(
+      label('Withdrawn'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the planned change was withdrawn in part or in total from the sponsor.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentrycriterion health_authority_approved_state__rim.entrycriteria2__c(
+      rule(@Objectlifecyclestateentrycriterion.health_authority_approved_state__rim.entrycriteria2__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentrycriterion health_authority_approved_state__rim.entrycriteria7__c(
+      rule(@Objectlifecyclestateentrycriterion.health_authority_approved_state__rim.entrycriteria7__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateentrycriterion health_authority_approved_state__rim.entrycriteria13__c(
+      rule(@Objectlifecyclestateentrycriterion.health_authority_approved_state__rim.entrycriteria13__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateentrycriterion procedure_end_opinion_state__c.entrycriteria14__c(
+      rule(@Objectlifecyclestateentrycriterion.procedure_end_opinion_state__c.entrycriteria14__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentrycriterion procedure_end_opinion_state__c.entrycriteria25__c(
+      rule(@Objectlifecyclestateentrycriterion.procedure_end_opinion_state__c.entrycriteria25__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateentryaction health_authority_approved_state__rim.entryaction15__c(
+      rule(@Objectlifecyclestateentryaction.health_authority_approved_state__rim.entryaction15__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction health_authority_approved_state__rim.entryaction17__c(
+      rule(@Objectlifecyclestateentryaction.health_authority_approved_state__rim.entryaction17__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateentryaction health_authority_approved_state__rim.entryaction22__c(
+      rule(@Objectlifecyclestateentryaction.health_authority_approved_state__rim.entryaction22__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateentryaction health_authority_approved_state__rim.entryaction44__c(
+      rule(@Objectlifecyclestateentryaction.health_authority_approved_state__rim.entryaction44__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateentryaction health_authority_approved_state__rim.entryaction73__c(
+      rule(@Objectlifecyclestateentryaction.health_authority_approved_state__rim.entryaction73__c.rule.xml),
+      order(5000)
+   ),
+   Objectlifecyclestateentryaction in_progress_state__c.entryaction38__c(
+      rule(@Objectlifecyclestateentryaction.in_progress_state__c.entryaction38__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction on_hold_by_health_authority_state__c.entryaction40__c(
+      rule(@Objectlifecyclestateentryaction.on_hold_by_health_authority_state__c.entryaction40__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction on_hold_by_mah_state__c.entryaction41__c(
+      rule(@Objectlifecyclestateentryaction.on_hold_by_mah_state__c.entryaction41__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction planned_state__c.entryaction37__c(
+      rule(@Objectlifecyclestateentryaction.planned_state__c.entryaction37__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction procedure_end_opinion_state__c.entryaction30__c(
+      rule(@Objectlifecyclestateentryaction.procedure_end_opinion_state__c.entryaction30__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction rejected_state__c.entryaction52__c(
+      rule(@Objectlifecyclestateentryaction.rejected_state__c.entryaction52__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction withdrawn_state__rim.entryaction39__c(
+      rule(@Objectlifecyclestateentryaction.withdrawn_state__rim.entryaction39__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction health_authority_approved_state__rim.change_state_to_in_progress_useraction17__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.health_authority_approved_state__rim.change_state_to_in_progress_useraction17__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction health_authority_approved_state__rim.bulk_create_fhir_messages_useraction__c(
+      label('Bulk Create FHIR Messages'),
+      rule(@Objectlifecyclestateuseraction.health_authority_approved_state__rim.bulk_create_fhir_messages_useraction__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction health_authority_approved_state__rim.bulk_submit_fhir_messages_useraction__c(
+      label('Bulk Submit FHIR Messages'),
+      rule(@Objectlifecyclestateuseraction.health_authority_approved_state__rim.bulk_submit_fhir_messages_useraction__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_procedure_endopinion_us__c(
+      label('Change State to Procedure End/Opinion'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_procedure_endopinion_us__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_procedure_endopinion_us1__c(
+      label('Change State to Procedure End/Opinion'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_procedure_endopinion_us1__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_health_authority_approve__c(
+      label('Change State to HA Approved/Authorized'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_health_authority_approve__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_withdrawn_useraction3__c(
+      label('Change State to Withdrawn'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_withdrawn_useraction3__c.rule.xml),
+      order(3001)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.create_registrations_useraction1__c(
+      label('Create Registrations'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.create_registrations_useraction1__c.rule.xml),
+      order(3002)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.manage_registered_details_useraction__c(
+      label('Manage Registered Details'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.manage_registered_details_useraction__c.rule.xml),
+      order(3003)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_on_hold_by_mah_useracti1__c(
+      label('Change State to On Hold by MAH'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_on_hold_by_mah_useracti1__c.rule.xml),
+      order(3004)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_on_hold_by_health_autho1__c(
+      label('Change State to On Hold by Health Authority'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_on_hold_by_health_autho1__c.rule.xml),
+      order(3005)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_rejected_useraction1__c(
+      label('Change State to Rejected'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_rejected_useraction1__c.rule.xml),
+      order(3006)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.generate_idmp_records_useraction2__c(
+      label('Generate IDMP Records'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.generate_idmp_records_useraction2__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.bulk_create_fhir_messages_useraction1__c(
+      label('Bulk create FHIR Messages'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.bulk_create_fhir_messages_useraction1__c.rule.xml),
+      order(4001)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.bulk_export_fhir_messages_useraction1__c(
+      label('Bulk export FHIR Messages'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.bulk_export_fhir_messages_useraction1__c.rule.xml),
+      order(4002)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.bundle_regulatory_objectives_useraction2__c(
+      label('Bundle Regulatory Objectives'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.bundle_regulatory_objectives_useraction2__c.rule.xml),
+      order(5000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.split_regulatory_objectives_useraction__c(
+      label('Start Splitting Process'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.split_regulatory_objectives_useraction__c.rule.xml),
+      order(5001)
+   ),
+   Objectlifecyclestateuseraction on_hold_by_health_authority_state__c.change_state_to_in_progress_useraction15__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.on_hold_by_health_authority_state__c.change_state_to_in_progress_useraction15__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction on_hold_by_mah_state__c.change_state_to_in_progress_useraction16__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.on_hold_by_mah_state__c.change_state_to_in_progress_useraction16__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_in_progress_useraction9__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_in_progress_useraction9__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_health_authority_approv1__c(
+      label('Change State to HA Approved/Authorized'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_health_authority_approv1__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_withdrawn_useraction5__c(
+      label('Change State to Withdrawn'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_withdrawn_useraction5__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_on_hold_by_mah_useractio__c(
+      label('Change State to On Hold by MAH'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_on_hold_by_mah_useractio__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_on_hold_by_health_author__c(
+      label('Change State to On Hold by Health Authority'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_on_hold_by_health_author__c.rule.xml),
+      order(1004)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.start_splitting_process_useraction1__c(
+      label('Start Splitting Process'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.start_splitting_process_useraction1__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.bundle_regulatory_objectives_useraction1__c(
+      label('Bundle Regulatory Objectives'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.bundle_regulatory_objectives_useraction1__c.rule.xml),
+      order(2001)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.create_registrations_useraction__c(
+      label('Create Registrations'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.create_registrations_useraction__c.rule.xml),
+      order(2002)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.manage_registered_details_useraction3__c(
+      label('Manage Registered Details'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.manage_registered_details_useraction3__c.rule.xml),
+      order(2003)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.generate_idmp_records_useraction1__c(
+      label('Generate IDMP Records'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.generate_idmp_records_useraction1__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.generate_eaf_reports_useraction__c(
+      label('Generate eAF Reports'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.generate_eaf_reports_useraction__c.rule.xml),
+      order(3001)
+   ),
+   Objectlifecyclestateuseraction procedure_end_opinion_state__c.create_registrations_useraction3__c(
+      label('Create Registrations'),
+      rule(@Objectlifecyclestateuseraction.procedure_end_opinion_state__c.create_registrations_useraction3__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction procedure_end_opinion_state__c.manage_registered_details_useraction1__c(
+      label('Manage Registered Details'),
+      rule(@Objectlifecyclestateuseraction.procedure_end_opinion_state__c.manage_registered_details_useraction1__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction procedure_end_opinion_state__c.change_state_to_ha_approvedauthorized_u__c(
+      label('Change State to HA Approved/Authorized'),
+      rule(@Objectlifecyclestateuseraction.procedure_end_opinion_state__c.change_state_to_ha_approvedauthorized_u__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction rejected_state__c.change_state_to_in_progress_useraction21__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.rejected_state__c.change_state_to_in_progress_useraction21__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction withdrawn_state__rim.change_state_to_in_progress_useraction20__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.withdrawn_state__rim.change_state_to_in_progress_useraction20__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.health_authority_approved_state__rim',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.on_hold_by_health_authority_state__c',
+         'Objectlifecyclestate.on_hold_by_mah_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.procedure_end_opinion_state__c',
+         'Objectlifecyclestate.rejected_state__c',
+         'Objectlifecyclestate.withdrawn_state__rim'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.health_authority_approved_state__rim',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.withdrawn_state__rim'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.health_authority_approved_state__rim',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.withdrawn_state__rim'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.health_authority_approved_state__rim',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.on_hold_by_health_authority_state__c',
+         'Objectlifecyclestate.on_hold_by_mah_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.procedure_end_opinion_state__c',
+         'Objectlifecyclestate.rejected_state__c',
+         'Objectlifecyclestate.withdrawn_state__rim'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.health_authority_approved_state__rim',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.withdrawn_state__rim'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.health_authority_approved_state__rim',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.withdrawn_state__rim'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.health_authority_approved_state__rim',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.on_hold_by_health_authority_state__c',
+         'Objectlifecyclestate.on_hold_by_mah_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.procedure_end_opinion_state__c',
+         'Objectlifecyclestate.rejected_state__c',
+         'Objectlifecyclestate.withdrawn_state__rim'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

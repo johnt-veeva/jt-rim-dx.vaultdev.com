@@ -1,0 +1,225 @@
+RECREATE Objectlifecycle registered_device_identifier_lifecycle_l__c (
+   label('Registered Device Identifier Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.planned_state__c'),
+   description(),
+   Objectlifecyclestate active_state__c(
+      label('Active'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate canceled_state__c(
+      label('Canceled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the marketing authorization holder has canceled plans to gain approval for the registered device identifier detail.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate generated_state__c(
+      label('Generated'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__c(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate planned_state__c(
+      label('Planned'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the marketing authorization holder plans to gain approval for the registered device identifier detail.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate sending_to_ha_state__c(
+      label('Sending to HA'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate submission_accepted_by_ha_state__c(
+      label('Submission Accepted by HA'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate submission_canceled_state__c(
+      label('Submission Canceled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate submission_failed_to_generate_state__c(
+      label('Submission Failed to Generate'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate submission_ready_to_state__c(
+      label('Submission Ready to Review'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate submission_ready_to_submit_state__c(
+      label('Submission Ready to Submit'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate submission_rejected_by_ha_state__c(
+      label('Submission Rejected by HA'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description(),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateuseraction active_state__c.change_state_to_submission_ready_to_revi__c(
+      label('Change State to Submission Ready to Review'),
+      rule(@Objectlifecyclestateuseraction.active_state__c.change_state_to_submission_ready_to_revi__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction active_state__c.change_state_to_submission_rejected_by_h__c(
+      label('Change State to Submission Rejected by HA'),
+      rule(@Objectlifecyclestateuseraction.active_state__c.change_state_to_submission_rejected_by_h__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.canceled_state__c',
+         'Objectlifecyclestate.generated_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.sending_to_ha_state__c',
+         'Objectlifecyclestate.submission_accepted_by_ha_state__c',
+         'Objectlifecyclestate.submission_canceled_state__c',
+         'Objectlifecyclestate.submission_failed_to_generate_state__c',
+         'Objectlifecyclestate.submission_ready_to_state__c',
+         'Objectlifecyclestate.submission_ready_to_submit_state__c',
+         'Objectlifecyclestate.submission_rejected_by_ha_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.canceled_state__c',
+         'Objectlifecyclestate.generated_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.sending_to_ha_state__c',
+         'Objectlifecyclestate.submission_accepted_by_ha_state__c',
+         'Objectlifecyclestate.submission_canceled_state__c',
+         'Objectlifecyclestate.submission_failed_to_generate_state__c',
+         'Objectlifecyclestate.submission_ready_to_state__c',
+         'Objectlifecyclestate.submission_ready_to_submit_state__c',
+         'Objectlifecyclestate.submission_rejected_by_ha_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.inactive_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.canceled_state__c',
+         'Objectlifecyclestate.generated_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.sending_to_ha_state__c',
+         'Objectlifecyclestate.submission_accepted_by_ha_state__c',
+         'Objectlifecyclestate.submission_canceled_state__c',
+         'Objectlifecyclestate.submission_failed_to_generate_state__c',
+         'Objectlifecyclestate.submission_ready_to_state__c',
+         'Objectlifecyclestate.submission_ready_to_submit_state__c',
+         'Objectlifecyclestate.submission_rejected_by_ha_state__c'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

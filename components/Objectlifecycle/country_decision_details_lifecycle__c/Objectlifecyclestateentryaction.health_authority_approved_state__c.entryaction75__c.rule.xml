@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.checkSiblingRecordsBeforeUpdat">
+            <siblingStateOperator>all_records_in</siblingStateOperator>
+            <siblingStateLifecycleState>Objectlifecycle.country_decision_details_lifecycle__c.health_authority_approved_state__c,Objectlifecycle.country_decision_details_lifecycle__c.withdrawn_state__c</siblingStateLifecycleState>
+            <targetObjectField>Object.country_decision_detail__v.regulatory_objective__v</targetObjectField>
+            <targetObjectLifecycleState>Objectlifecycle.regulatory_objective_lifecycle__rim.health_authority_approved_state__rim</targetObjectLifecycleState>
+        </action>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.country_decision_detail__v.regulatory_objective_status__v</targetField>
+            <expression>'health_authority_approved_state__c'</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+    </actions>
+</rule>

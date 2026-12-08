@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation regulatory_objecti_initial_state__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.regulatory_objective_lifecycle__rim'),
+   object_lifecycle_state('Objectlifecyclestate.planned_state__c'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="registration_for_impact_assessment__c.registration__rim.id" joinKey="registered_clinical_study_for_impact__c.registered_clinical_study__v.registration__v" nameRef="join_ref_1__v" joinType="inner" />
+        <vrt:joinRelationship key="registration_for_impact_assessment__c.registration__rim.id" joinKey="registered_indication_for_impact_asse__c.registered_indication__rim.registration__rim" nameRef="join_ref_2__v" joinType="inner" />
+    </vrt:joinRelationships>
+</vrt:reportType>

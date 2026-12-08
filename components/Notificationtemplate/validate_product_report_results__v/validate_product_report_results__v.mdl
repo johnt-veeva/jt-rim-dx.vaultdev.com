@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate validate_product_report_results__v (
+   label('Validate Product Report Results'),
+   active(true),
+   description('Results message for validate product report, which returns a link to the validation results for the product data submission record.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${actionLabel} Results'),
+   notification('<p>${actionLabel} for ${productDataSubmission} has been completed.</p> <p>Details: <ul> <li> <a href="${fullValidationResults}">Validation Result</a></li> </ul></p>'),
+   email_body('<p>${actionLabel} for ${productDataSubmission} has been completed.</p> <p>Details: <ul> <li> <a href="${fullValidationResults}">Validation Result</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

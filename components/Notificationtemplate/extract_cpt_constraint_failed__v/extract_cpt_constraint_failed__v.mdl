@@ -1,0 +1,15 @@
+RECREATE Notificationtemplate extract_cpt_constraint_failed__v (
+   label('Extract Content Plan Template Constraint Failed'),
+   active(true),
+   description('Message template for Content Plan Template Extract Fail'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Extract ${cptConstraintsLabel} failed
+'),
+   notification('<p>Extract ${cptConstraintsLabel} failed. Please see notification email for details.</p>
+'),
+   email_body('<p>Extract ${cptConstraintsLabel} failed for the following reasons:</p>
+<p>${cptConstraintExportFailure}</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata formula_ingredient_rollup_job_metadata__v (
+   label('Gather Raw Material Variant Active Substances'),
+   active(false),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Generates Formula Ingredient records based on the Raw Material Variants present in a Formula'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.regulatoryone.rawmaterial.rollup.job.FormulaIngredientRollupJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

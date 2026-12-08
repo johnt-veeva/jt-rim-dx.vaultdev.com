@@ -1,0 +1,13 @@
+RECREATE Docfielddependency basedocumentv_initialminorvers__c (
+   doctype('Doctype.base_document__v'),
+   docfield(),
+   docfield_multi_value(),
+   docfield_value(),
+   deprule_docfield('Docfield.initial_minor_version_date__c'),
+   deprule_docfield_action('isHidden'),
+   deprule_docfield_multi_values(),
+   deprule_docfield_values(),
+   lifecycle(),
+   state(),
+   role()
+);

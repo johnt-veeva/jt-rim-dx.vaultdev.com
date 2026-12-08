@@ -1,0 +1,36 @@
+RECREATE Vsmentity commitment_regulatory_objective__v (
+   label('Commitment Regulatory Objective'),
+   active(true),
+   description('Represents a specific regulatory objective or goal associated with a regulatory commitment. Commitment Regulatory Objectives link regulatory commitments to the record of a health authority decision or the regulatory objective that either resulted in a commitment or which serves to satisfy a part or all of the commitment, providing traceability between commitments made to health authorities and the underlying regulatory work being done to support that commitment. This object is used to ensure that commitments are properly aligned with and tracked against defined regulatory objectives.'),
+   synonyms('commitment RO',
+      'related reg objective',
+      'commitment reg objective'),
+   target('Object.commitment_regulatory_objective__v'),
+   target_label('Commitment Regulatory Objective'),
+   Vsmfield commitment__v(
+      label('Commitment'),
+      active(true),
+      description('Reference to the parent Commitment record that this regulatory objective is associated with. Use this field to navigate from a regulatory objective back to its overarching commitment or to filter all regulatory objectives belonging to a specific commitment.'),
+      example_values(),
+      synonyms('linked commitment',
+         'parent commitment',
+         'regulatory commitment'),
+      target('commitment__v'),
+      target_label('Commitment'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield regulatory_objective__v(
+      label('Regulatory Objective'),
+      active(true),
+      description('Reference to the Regulatory Objective record associated with this commitment. Establishes the many-to-many relationship between commitments and regulatory objectives, indicating to which commitment this regulatory objective is aligned.'),
+      example_values(),
+      synonyms('linked objective',
+         'reg objective',
+         'objective'),
+      target('regulatory_objective__v'),
+      target_label('Regulatory Objective'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

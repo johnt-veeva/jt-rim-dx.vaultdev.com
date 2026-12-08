@@ -1,0 +1,122 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.commitment__rim">
+    <vault:page label="Commitment Details" name="commitment_details__c">
+        <vault:section title="Commitment Text" name="commitment_text__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="full_commitment_text__v" />
+                <vault:field reference="full_text_local_lang__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="deadline_type__v" />
+                <vault:field reference="commitment_type__rim" />
+                <vault:field reference="conditional_details__v" />
+                <vault:field reference="product__v" />
+                <vault:field reference="applications__v" />
+                <vault:field reference="commitment_owner__rim" />
+                <vault:field reference="commitment_due_date__rim" />
+                <vault:field reference="submitted_date__v" />
+                <vault:field reference="closure_date__v" />
+                <vault:field reference="description__rim" />
+                <vault:field reference="country__v" />
+                <vault:field reference="health_authority__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Commitment Source" name="commitment_source__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="commitment_source__v" />
+                <vault:field reference="commitment_source_document__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Clinical Studies" name="clinical_studies__c">
+            <vault:relatedObject relationship="commitment_clinical_studies__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="clinical_study__vr.name__v" width="200px" />
+                <vault:field reference="clinical_study__vr.clinical_study_description__rim" width="200px" />
+                <vault:field reference="clinical_study__vr.study_type__rim" width="200px" />
+                <vault:field reference="clinical_study__vr.study_subtype__rim" width="200px" />
+                <vault:field reference="clinical_study__vr.product__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Nonclinical Studies" name="nonclinical_studies__c">
+            <vault:relatedObject relationship="commitment_nonclinical_studies__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="nonclinical_study__vr.name__v" width="200px" />
+                <vault:field reference="nonclinical_study__vr.nonclinical_study_description__rim" width="200px" />
+                <vault:field reference="nonclinical_study__vr.study_type__rim" width="200px" />
+                <vault:field reference="nonclinical_study__vr.study_subtype__rim" width="200px" />
+                <vault:field reference="nonclinical_study__vr.product__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Transactions" name="related_transactions__c">
+        <vault:section title="Applications" name="applications__c">
+            <vault:relatedObject relationship="commitment_applications__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="application__vr.name__v" width="200px" />
+                <vault:field reference="application__vr.region__v" width="200px" />
+                <vault:field reference="application__vr.application_procedure__rim" width="200px" />
+                <vault:field reference="application__vr.application_type__rim" width="200px" />
+                <vault:field reference="application__vr.lead_market__rim" width="200px" />
+                <vault:field reference="application__vr.health_authority__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Regulatory Objectives" name="regulatory_objectives__c">
+            <vault:relatedObject relationship="commitment_regulatory_objectives__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="regulatory_objective__vr.name__v" width="200px" />
+                <vault:field reference="regulatory_objective__vr.actual_approval_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.application__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.description_of_change__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.expected_ha_response_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.initial_submission_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.target_approval_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.regulatory_objective_type__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Submissions" name="submissions__c">
+            <vault:relatedObject relationship="commitment_submissions__rimr" preventRecordCreate="false" modalCreateRecord="false">
+                <vault:field reference="submission__rimr.name__v" width="199px" />
+                <vault:field reference="submission__rimr.state__v" width="199px" />
+                <vault:field reference="submission__rimr.submission_type__rim" width="199px" />
+                <vault:field reference="submission__rimr.submission_subtype__rim" width="199px" />
+                <vault:field reference="submission__rimr.actual_submission_date__rim" width="199px" />
+                <vault:field reference="submission__rimr.planned_submission_date__rim" width="199px" />
+                <vault:field reference="submission__rimr.content_plan__rim" width="199px" />
+                <vault:field reference="submission__rimr.archive_status__v" width="199px" />
+                <vault:field reference="submission__rimr.application__v" width="199px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Health Authority Questions" name="health_authority_questions__c">
+            <vault:relatedObject relationship="health_authority_question_commitments__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="health_authority_question__vr.name__v" width="200px" />
+                <vault:field reference="health_authority_question__vr.state__v" width="200px" />
+                <vault:field reference="health_authority_question__vr.question_topic__v" width="200px" />
+                <vault:field reference="health_authority_question__vr.question_id__rim" width="200px" />
+                <vault:field reference="health_authority_question__vr.applications__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Health Authority Meetings" name="health_authority_meetings__c">
+            <vault:relatedObject relationship="ha_meeting_commitments__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="health_authority_meeting__vr.name__v" width="200px" />
+                <vault:field reference="health_authority_meeting__vr.application__v" width="200px" />
+                <vault:field reference="health_authority_meeting__vr.health_authority__v" width="200px" />
+                <vault:field reference="health_authority_meeting__vr.meeting_format__v" width="200px" />
+                <vault:field reference="health_authority_meeting__vr.meeting_response_date__v" width="200px" />
+                <vault:field reference="health_authority_meeting__vr.meeting_type__v" width="200px" />
+                <vault:field reference="health_authority_meeting__vr.primary_product_family__v" width="200px" />
+                <vault:field reference="health_authority_meeting__vr.response_date__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="id" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

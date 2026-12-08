@@ -1,0 +1,113 @@
+RECREATE Objecttype idmp_product_cross_reference__v.base__v (
+   label('Base IDMP Product Cross Reference'),
+   label_plural('Base IDMP Product Cross References'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield idmp_medicinal_product_element__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield idmp_product_data_submission__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medicinal_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield product_cross_reference__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_product_permanent_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_product_permanent_id_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_product_pms_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_product_pms_id_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_product_type_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_product_type_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_product_type_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reference_product_type_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_product_permanent_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_product_permanent_id_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

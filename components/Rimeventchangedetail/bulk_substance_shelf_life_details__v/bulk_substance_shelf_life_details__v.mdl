@@ -1,0 +1,34 @@
+RECREATE Rimeventchangedetail bulk_substance_shelf_life_details__v (
+   label('Bulk Substance Shelf Life Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Shelf Life records with the Bulk Substance object type.'),
+   detail_object('Object.event_shelf_life_and_storage__v'),
+   detail_object_type('Objecttype.event_shelf_life_and_storage__v.bulk_substance__v'),
+   Rimeventchangedetailfield active_substance__v(
+      label('Active Substance'),
+      active(true),
+      detail_field('Field.active_substance__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_shelf_life_and_storage__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield shelf_life__v(
+      label('Shelf Life'),
+      active(true),
+      detail_field('Field.shelf_life__v'),
+      detail_field_is_required(true),
+      detail_field_order(2),
+      detail_object('Object.event_shelf_life_and_storage__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield storage_condition__v(
+      label('Storage Condition'),
+      active(true),
+      detail_field('Field.storage_condition__v'),
+      detail_field_is_required(),
+      detail_field_order(3),
+      detail_object('Object.event_shelf_life_and_storage__v'),
+      detail_suppress_special_records()
+   )
+);

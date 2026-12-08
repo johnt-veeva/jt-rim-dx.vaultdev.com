@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.role__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.inactive_ingredient__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.concentration_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.presentation_strength_lower_range_value__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.presentation_strength_lower_range_unit__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.presentation_strength_upper_range_value__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.presentation_strength_upper_range_unit__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.concentration_strength_lower_range_value__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.concentration_strength_lower_range_unit__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.concentration_strength_upper_range_value__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="administered_product_inactive_ingredient__rim___administered_product__rim.concentration_strength_upper_range_unit__rim" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="administered_product__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

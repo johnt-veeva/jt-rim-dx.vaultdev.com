@@ -1,0 +1,8 @@
+RECREATE Rimdoctypeconfig information_amendment_nonclinical__c (
+   label('Information Amendment - Nonclinical'),
+   active(true),
+   document_type('Doctype.nonclinical__c.regulatory_support__c.information_amendmentnonclinical__c'),
+   enable_commitment_extraction(false),
+   enable_haq_panel(false),
+   response_document_type(true)
+);

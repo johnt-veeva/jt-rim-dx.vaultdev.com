@@ -1,0 +1,18 @@
+RECREATE Tab reports_container__c (
+   active(true),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Reports'),
+   modal_create_record(false),
+   order(4400),
+   parent(),
+   prevent_create(false),
+   Subtab dashboards__v(
+      active(true),
+      enable_global_search(false),
+      global_search_placeholder(''),
+      label('Legacy Dashboards'),
+      order(0),
+      parent('reports_container__c')
+   )
+);

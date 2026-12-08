@@ -1,0 +1,59 @@
+RECREATE Tabcollection submission_management_medtech__c (
+   label('Submission Management MedTech'),
+   active(false),
+   help_content(),
+   Tabcollectionitem active_dossier__c(
+      label(),
+      active(false),
+      tabs(),
+      order(5),
+      tab('Tab.active_dossier__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem applications1__c(
+      label('Applications'),
+      active(false),
+      tabs('Tab.medtech_applications__c',
+         'Tab.medtech_regulatory_objectives__c',
+         'Tab.medtech_submissions__c'),
+      order(3),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem ha_interactions__c(
+      label('HA Interactions'),
+      active(false),
+      tabs('Tab.commitments__c',
+         'Tab.correspondence__c',
+         'Tab.health_authority_questions__c',
+         'Tab.health_authority_meetings__c',
+         'Tab.health_authority_responses__c'),
+      order(2),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem home1__c(
+      label(),
+      active(false),
+      tabs(),
+      order(0),
+      tab('Tab.home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem library1__c(
+      label(),
+      active(false),
+      tabs(),
+      order(1),
+      tab('Tab.library__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem viewer__c(
+      label(),
+      active(false),
+      tabs(),
+      order(4),
+      tab('Tab.submissions_archive_viewer_tab__v'),
+      type('Tab')
+   )
+);

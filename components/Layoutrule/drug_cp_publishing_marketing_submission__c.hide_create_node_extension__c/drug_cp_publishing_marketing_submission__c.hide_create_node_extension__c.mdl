@@ -1,0 +1,21 @@
+RECREATE Layoutrule drug_cp_publishing_marketing_submission__c.hide_create_node_extension__c (
+   active(true),
+   description('This rule hides the Create Node Extension field when the Lead Market is not CH,CA,AU,TH,CN,JO,SG,TN,TW,BA,ZA,UK,UK (Ex. NI) and the Region is not EU or GCC.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('( application_lead_market__vr.name__v != ''Switzerland'' && application_lead_market__vr.name__v != ''Canada'' && application_lead_market__vr.name__v != ''Australia'' && application_lead_market__vr.name__v != ''Thailand'' && application_lead_market__vr.name__v != ''China'' &&
+application_lead_market__vr.name__v != ''Jordan'' &&
+application_lead_market__vr.name__v != ''Singapore'' &&
+application_lead_market__vr.name__v != ''Tunisia'' &&
+application_lead_market__vr.name__v != ''Taiwan'' &&
+application_lead_market__vr.name__v != ''Bosnia and Herzegovina'' &&
+application_lead_market__vr.name__v != ''South Africa'' &&  application_region__rimr.name__v != ''European Union'' && application_region__rimr.name__v != ''Gulf Cooperation Council (GCC)'' && application_lead_market__vr.name__v != ''United Kingdom'' && application_lead_market__vr.name__v != ''United Kingdom (excluding Northern Ireland)'' )'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('create_node_extension__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Create Node Extension'),
+   order(300)
+);

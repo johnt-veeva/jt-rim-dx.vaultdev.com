@@ -1,0 +1,85 @@
+RECREATE Tabcollection reference_data_admin__c (
+   label('Reference Data Admin'),
+   active(true),
+   help_content(),
+   Tabcollectionitem active_dossier_templates__c(
+      label(),
+      active(true),
+      tabs(),
+      order(1),
+      tab('Tab.active_dossier_templates__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem constraints__c(
+      label(),
+      active(true),
+      tabs(),
+      order(3),
+      tab('Tab.constraints__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem content_plan_template_constraints__c(
+      label(),
+      active(true),
+      tabs(),
+      order(4),
+      tab('Tab.content_plan_template_constraints__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem content_plan_templates__c(
+      label(),
+      active(true),
+      tabs(),
+      order(2),
+      tab('Tab.content_plan_templates__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem controlled_vocabularies__c(
+      label(),
+      active(true),
+      tabs(),
+      order(0),
+      tab('Tab.controlled_vocabularies__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem loader__c(
+      label(),
+      active(true),
+      tabs(),
+      order(7),
+      tab('Tab.vault_loader__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem nomenclature_codes__c(
+      label(),
+      active(true),
+      tabs(),
+      order(8),
+      tab('Tab.nomenclature_codes__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem rim_maintenance__c(
+      label(),
+      active(true),
+      tabs(),
+      order(6),
+      tab('Tab.rim_loader__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem rim_reference_model_mappings__c(
+      label(),
+      active(true),
+      tabs(),
+      order(9),
+      tab('Tab.rim_reference_model_mappings__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem validation_criteria__c(
+      label(),
+      active(true),
+      tabs(),
+      order(5),
+      tab('Tab.publishing_validation_criteria__c'),
+      type('Tab')
+   )
+);

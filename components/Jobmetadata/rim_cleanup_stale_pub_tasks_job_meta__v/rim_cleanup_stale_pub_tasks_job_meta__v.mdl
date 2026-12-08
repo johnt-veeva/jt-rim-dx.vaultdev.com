@@ -1,0 +1,14 @@
+RECREATE Jobmetadata rim_cleanup_stale_pub_tasks_job_meta__v (
+   label('Rim Clean Up Stale Publishing Tasks Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Deletes records from rim_publishing_task__v that have not been updated in 2 weeks'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionspublishing.jobs.cleanupstalepublishingtasks.RimCleanUpStalePublishingTasksJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

@@ -1,0 +1,12 @@
+RECREATE Tab content_plan_template_constraints__c (
+   active(true),
+   all_view_label('All Content Plan Template Constraints'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Content Plan Template Constraints'),
+   my_view_label('My Content Plan Template Constraints'),
+   object('content_plan_template_constraint__rim'),
+   order(5600),
+   parent(),
+   recent_view_label('Recent Content Plan Template Constraints')
+);

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="application__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="application__v.application_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___application__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___application__v.submission_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___application__v.submission_subtype__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___application__v.planned_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___application__v.actual_submission_date__rim" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group>
+        <vrp:groupItem index="0" name="application__v.region__v" groupBySortOn="application__v.region__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="application__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

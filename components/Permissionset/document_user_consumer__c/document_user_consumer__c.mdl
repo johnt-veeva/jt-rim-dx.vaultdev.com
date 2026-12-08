@@ -1,0 +1,22 @@
+RECREATE Permissionset document_user_consumer__c (
+   label('Document User - Read'),
+   active(true),
+   description('Access to Library and can participate in Reading & Understanding documents'),
+   mobile_action.library__sys.mobile_tab_actions('view'),
+   mobile_action.notifications__sys.mobile_tab_actions('view'),
+   mobile_action.tasks__sys.mobile_tab_actions('view'),
+   object.doc_lifecycle_stage_label__sys.controls('view'),
+   object.doc_lifecycle_stage_label__sys.field_actions('read'),
+   object.doc_lifecycle_stage_label__sys.object_actions('read'),
+   object.doc_lifecycle_state_stage__sys.controls('view'),
+   object.doc_lifecycle_state_stage__sys.field_actions('read'),
+   object.doc_lifecycle_state_stage__sys.object_actions('read'),
+   tab.home__v.tab_actions('view'),
+   tab.library__v.tab_actions('view'),
+   tab_collection.submission_management__c.tab_collection_actions('view'),
+   tab_collection.submission_management_medtech__c.tab_collection_actions('view'),
+   vault_actions.document('download_document',
+      'download_rendition'),
+   vault_actions.search('suggest'),
+   vault_actions.workflow('read_understand')
+);

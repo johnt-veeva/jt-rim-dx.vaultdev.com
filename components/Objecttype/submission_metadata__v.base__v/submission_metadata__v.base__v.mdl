@@ -1,0 +1,629 @@
+RECREATE Objecttype submission_metadata__v.base__v (
+   label('Base Submission Metadata'),
+   label_plural('Base Submission Metadata'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield analysis_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_hierarchy_path__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield archive_section__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield binder_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield binder_major_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield binder_minor_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield charset__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield checksum__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield checksum_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_site_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_site_object_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_site_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_study__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_study_object_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_study_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield code_system_oid_1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield code_system_oid_2__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield code_system_oid_3__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield code_system_oid_4__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield code_system_oid_5__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield component__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield component_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield compound_node_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield container__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield container_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield content_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield content_plan_item__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ctd_heading_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ctd_heading_code_system_oid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield current_view_flag__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield data_classification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield descriptor__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield descriptor_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield doc_ref_extension__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_creation_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dosage_form__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield dosage_form_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_product_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_product_object_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_product_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_substance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_substance_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_substance_object_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_substance_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield duration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd4_document_uuid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield excipient__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield excipient_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield excipient_object_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield excipient_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield facility__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield facility_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield file_tag__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield file_tag_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield font_library__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield form_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield galenic_form__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield group_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield group_title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield group_title_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield grouped_submission_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hierarchy_level__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hierarchy_path__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ich_document_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield indication__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield indication_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield indication_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield is_empty__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield issue_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield issue_date_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield keywords__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_product_form__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturer_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturer_object_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturer_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield material_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield material_id_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_file__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield node_key__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield node_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield nonclinical_study__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield nonclinical_study_object_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield nonclinical_study_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield operation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield operation_on__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield order_datetime__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield parent__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield parent_node_key__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pm_audience_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pm_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield priority_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_detail__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_detail_object_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_detail_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield promotional_material_doc_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield referenced_document_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield referenced_document_major_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield referenced_document_minor_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield referenced_submission_metadata_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regional_document_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regional_ectd_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield route_of_admin__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield section_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sequence_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sequence_order__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield sequence_record_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_doc_rendition_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_document_global_version_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_document_global_version_id_hash__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield source_file_path__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield species__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield strength__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield strength_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_data_category__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_group_order__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield study_title_id_keyword_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield submission_attachment_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield submissions_archive_content_section__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield tag_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield terminology_analysis__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield terminology_tabulation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield title_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield type_of_control__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield valid_operation_flag__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xlink_actuate__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xlink_href__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xlink_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xlink_show__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xlink_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_document_abbreviated_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_section_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xmlns_xlink__v(
+      source('standard'),
+      required(false)
+   )
+);

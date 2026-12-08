@@ -1,0 +1,15 @@
+RECREATE Layoutrule dossier_substance_submission__v.hide_create_node_extension__v (
+   active(true),
+   description('This rule hides the Create Node Extension field when the Lead Market is US or the Dossier Format is not eCTD.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('application_lead_market__vr.name__v = ''United States'' || dossier_format__vr.name__v != ''eCTD'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('create_node_extension__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Create Node Extension'),
+   order(300)
+);

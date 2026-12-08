@@ -1,0 +1,448 @@
+RECREATE Messagegroup preview_messages__v (
+   label('Preview Message'),
+   active(true),
+   Message all_records_for_creation__v(
+      label(),
+      active(true),
+      default_value('All records selected for creation.'),
+      system_managed(true)
+   ),
+   Message all_records_for_inactivation__v(
+      label(),
+      active(true),
+      default_value('All records selected for inactivation.'),
+      system_managed(true)
+   ),
+   Message cancel_to_go_back__v(
+      label(),
+      active(true),
+      default_value('"Cancel" to go back.'),
+      system_managed(true)
+   ),
+   Message clear_preview_error_dialog_message__v(
+      label(),
+      active(true),
+      default_value('You may have received this error for one of the following reasons:'),
+      system_managed(true)
+   ),
+   Message clear_preview_error_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Could Not Clear Preview'),
+      system_managed(true)
+   ),
+   Message close_before_confirming_dialog_body_1__v(
+      label(),
+      active(true),
+      default_value('There are changes on this page that have not been confirmed or saved.'),
+      system_managed(true)
+   ),
+   Message close_before_confirming_dialog_body_2__v(
+      label(),
+      active(true),
+      default_value('"Close" will discard these changes before closing.'),
+      system_managed(true)
+   ),
+   Message close_before_confirming_dialog_body_3__v(
+      label(),
+      active(true),
+      default_value('"Cancel" to go back, then confirm and save your changes before closing again.'),
+      system_managed(true)
+   ),
+   Message close_before_confirming_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Unsaved Changes'),
+      system_managed(true)
+   ),
+   Message close_before_saving_dialog_body_1__v(
+      label(),
+      active(true),
+      default_value('There are changes that have not been saved.'),
+      system_managed(true)
+   ),
+   Message close_before_saving_dialog_body_2__v(
+      label(),
+      active(true),
+      default_value('"Save" will save these changes before closing.'),
+      system_managed(true)
+   ),
+   Message close_before_saving_dialog_body_3__v(
+      label(),
+      active(true),
+      default_value('"Don''t Save" will discard these changes before closing.'),
+      system_managed(true)
+   ),
+   Message close_before_saving_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Unsaved Changes'),
+      system_managed(true)
+   ),
+   Message close_tooltip__v(
+      label(),
+      active(true),
+      default_value('Close this data preview so that you or another user can continue reviewing it later.'),
+      system_managed(true)
+   ),
+   Message confirm_dialog_body__v(
+      label(),
+      active(true),
+      default_value('"Confirm" will apply any changes on this page, check for warnings based on any changes, and indicate this page has been reviewed. Any warnings that result should also be reviewed.'),
+      system_managed(true)
+   ),
+   Message confirm_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Confirm Page Reviewed'),
+      system_managed(true)
+   ),
+   Message confirm_tooltip__v(
+      label(),
+      active(true),
+      default_value('Confirm changes to data in all tables in this section and check for problems.'),
+      system_managed(true)
+   ),
+   Message confirmed_section__v(
+      label(),
+      active(true),
+      default_value('Confirmed section'),
+      system_managed(true)
+   ),
+   Message confirming__v(
+      label(),
+      active(true),
+      default_value('Confirming...'),
+      system_managed(true)
+   ),
+   Message delete_action_description__v(
+      label(),
+      active(true),
+      default_value('"Clear" will delete this data preview for you and all other users. This action cannot be undone.'),
+      system_managed(true)
+   ),
+   Message delete_action_title__v(
+      label(),
+      active(true),
+      default_value('Clear Data Preview'),
+      system_managed(true)
+   ),
+   Message delete_failed__v(
+      label(),
+      active(true),
+      default_value('Error occurred trying to delete preview.'),
+      system_managed(true)
+   ),
+   Message delete_success__v(
+      label(),
+      active(true),
+      default_value('Deleting preview. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message delete_tooltip__v(
+      label(),
+      active(true),
+      default_value('Clear this data preview so that ${wizard_action} can be run again.'),
+      system_managed(true)
+   ),
+   Message delete_user_action_description__v(
+      label(),
+      active(true),
+      default_value('"Continue" will delete this data preview for you and all other users. This action cannot be undone.'),
+      system_managed(true)
+   ),
+   Message dependency_warn_tooltip__v(
+      label(),
+      active(true),
+      default_value('This record is dependent on another record which has been deselected. Please confirm whether this record should be deselected as well.'),
+      system_managed(true)
+   ),
+   Message dont_confirm__v(
+      label(),
+      active(true),
+      default_value('Don''t confirm'),
+      system_managed(true)
+   ),
+   Message dont_save__v(
+      label(),
+      active(true),
+      default_value('Don''t save'),
+      system_managed(true)
+   ),
+   Message finish_action_description__v(
+      label(),
+      active(true),
+      default_value('"Finish" will create or update all of the records selected within this data preview. Finish will also delete this data preview for you and all other users.'),
+      system_managed(true)
+   ),
+   Message finish_action_title__v(
+      label(),
+      active(true),
+      default_value('Finish Data Preview'),
+      system_managed(true)
+   ),
+   Message finish_disabled_tooltip__v(
+      label(),
+      active(true),
+      default_value('Changes must be saved before submitting'),
+      system_managed(true)
+   ),
+   Message finish_failed__v(
+      label(),
+      active(true),
+      default_value('Error occurred trying to submit preview.'),
+      system_managed(true)
+   ),
+   Message finish_success__v(
+      label(),
+      active(true),
+      default_value('Preview successfully submitted. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message finish_tooltip__v(
+      label(),
+      active(true),
+      default_value('Finish and create all records selected in this data preview. All changes must be saved before you can finish.'),
+      system_managed(true)
+   ),
+   Message issues_need_to_be_confirmed__v(
+      label(),
+      active(true),
+      default_value('Issues in this section need to be confirmed'),
+      system_managed(true)
+   ),
+   Message loading__v(
+      label(),
+      active(true),
+      default_value('Loading...'),
+      system_managed(true)
+   ),
+   Message multi_match_static_warn_tooltip__v(
+      label(),
+      active(true),
+      default_value('Multiple matches were identified on the Application for the corresponding Event detail. Please deselect any records that should not be created and/or select any records that should be created.'),
+      system_managed(true)
+   ),
+   Message no_changes_to_save__v(
+      label(),
+      active(true),
+      default_value('No changes to save.'),
+      system_managed(true)
+   ),
+   Message preview_cannot_be_opened_body__v(
+      label(),
+      active(true),
+      default_value('This preview can no longer be opened. You or someone with appropriate permission must perform the ${clear_preview_action} action, and then you can generate a new preview.'),
+      system_managed(true)
+   ),
+   Message preview_cannot_be_opened_title__v(
+      label(),
+      active(true),
+      default_value('Preview Cannot Be Opened'),
+      system_managed(true)
+   ),
+   Message preview_clearing_default_cell_warning__v(
+      label(),
+      active(true),
+      default_value('If you leave this field blank, it will have a default value assigned when this record is created.'),
+      system_managed(true)
+   ),
+   Message preview_confirm_helper_text__v(
+      label(),
+      active(true),
+      default_value('Complete section review and check for dependencies of deselected records.'),
+      system_managed(true)
+   ),
+   Message preview_header_description__v(
+      label(),
+      active(true),
+      default_value('Bulk creation of ${activities}, ${submissions} and/or ${regulatory_objectives} from an event'),
+      system_managed(true)
+   ),
+   Message preview_header_title__v(
+      label(),
+      active(true),
+      default_value('Summary and Refine'),
+      system_managed(true)
+   ),
+   Message preview_not_available_body__v(
+      label(),
+      active(true),
+      default_value('This preview is not available because it is currently open by another user, ${user}, or that user just deleted or submitted the preview.'),
+      system_managed(true)
+   ),
+   Message preview_not_available_body_no_user__v(
+      label(),
+      active(true),
+      default_value('This preview is not available because it is currently open by another user, or that user just deleted or submitted the preview.'),
+      system_managed(true)
+   ),
+   Message preview_not_available_title__v(
+      label(),
+      active(true),
+      default_value('Preview Not Available'),
+      system_managed(true)
+   ),
+   Message preview_not_found_body__v(
+      label(),
+      active(true),
+      default_value('You may have reached this page for one of the following reasons:'),
+      system_managed(true)
+   ),
+   Message preview_not_found_title__v(
+      label(),
+      active(true),
+      default_value('Preview Not Found'),
+      system_managed(true)
+   ),
+   Message preview_url_was_cleared__v(
+      label(),
+      active(true),
+      default_value('The preview was cleared.'),
+      system_managed(true)
+   ),
+   Message preview_url_was_incorrect__v(
+      label(),
+      active(true),
+      default_value('The URL was incorrect.'),
+      system_managed(true)
+   ),
+   Message preview_url_was_submitted__v(
+      label(),
+      active(true),
+      default_value('The preview was submitted.'),
+      system_managed(true)
+   ),
+   Message preview_validation_header_description__v(
+      label(),
+      active(true),
+      default_value('Bulk creation of ${activities}, ${submissions} and/or ${regulatory_objectives} from an event. All records pre-validated.'),
+      system_managed(true)
+   ),
+   Message review_and_refine_related_records__v(
+      label(),
+      active(true),
+      default_value('Review and Refine Related Records'),
+      system_managed(true)
+   ),
+   Message save_before_confirming_dialog_body_1__v(
+      label(),
+      active(true),
+      default_value('There are changes on this page that have not been confirmed.'),
+      system_managed(true)
+   ),
+   Message save_before_confirming_dialog_body_2__v(
+      label(),
+      active(true),
+      default_value('"Save" will only save confirmed changes.'),
+      system_managed(true)
+   ),
+   Message save_before_confirming_dialog_body_3__v(
+      label(),
+      active(true),
+      default_value('"Cancel" to go back, then confirm your changes and save again.'),
+      system_managed(true)
+   ),
+   Message save_before_confirming_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Unconfirmed Changes'),
+      system_managed(true)
+   ),
+   Message save_disabled_tooltip__v(
+      label(),
+      active(true),
+      default_value('No changes to save'),
+      system_managed(true)
+   ),
+   Message save_failed__v(
+      label(),
+      active(true),
+      default_value('Could not save changes for ${rootSection}. Please try again.'),
+      system_managed(true)
+   ),
+   Message save_success__v(
+      label(),
+      active(true),
+      default_value('Preview changes saved successfully.'),
+      system_managed(true)
+   ),
+   Message save_tooltip__v(
+      label(),
+      active(true),
+      default_value('Save all confirmed changes made to this data preview.'),
+      system_managed(true)
+   ),
+   Message sidenav_sub_title__v(
+      label(),
+      active(true),
+      default_value('${selected_count} out of ${total_count} records being created'),
+      system_managed(true)
+   ),
+   Message src_inactive_match_static_warn_tooltip__v(
+      label(),
+      active(true),
+      default_value('Only one inactive match was identified on this Application for the corresponding Event detail. Please select if you would like to activate and use this record.'),
+      system_managed(true)
+   ),
+   Message trgt_inactive_match_static_warn_tooltip__v(
+      label(),
+      active(true),
+      default_value('One matching inactive Application relationship record was found. If you choose to activate that record, select to create this record as well.'),
+      system_managed(true)
+   ),
+   Message unconfirmed_changes_dialog_body_1__v(
+      label(),
+      active(true),
+      default_value('There are changes on the page you are leaving that have not been confirmed.'),
+      system_managed(true)
+   ),
+   Message unconfirmed_changes_dialog_body_2__v(
+      label(),
+      active(true),
+      default_value('"Confirm" will apply these changes, check for warnings based on these changes, and indicate this page has been reviewed. Any warnings that result should also be reviewed.'),
+      system_managed(true)
+   ),
+   Message unconfirmed_changes_dialog_body_3__v(
+      label(),
+      active(true),
+      default_value('"Don''t confirm" will discard these changes.'),
+      system_managed(true)
+   ),
+   Message unconfirmed_changes_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Unconfirmed Changes'),
+      system_managed(true)
+   ),
+   Message unconfirmed_section__v(
+      label(),
+      active(true),
+      default_value('Unconfirmed section'),
+      system_managed(true)
+   ),
+   Message warn_filter_all_tooltip__v(
+      label(),
+      active(true),
+      default_value('Display all'),
+      system_managed(true)
+   ),
+   Message warn_filter_warn_disabled_tooltip__v(
+      label(),
+      active(true),
+      default_value('No warnings on this section'),
+      system_managed(true)
+   ),
+   Message warning__v(
+      label(),
+      active(true),
+      default_value('${count} warning'),
+      system_managed(true)
+   ),
+   Message warnings__v(
+      label(),
+      active(true),
+      default_value('${count} warnings'),
+      system_managed(true)
+   )
+);

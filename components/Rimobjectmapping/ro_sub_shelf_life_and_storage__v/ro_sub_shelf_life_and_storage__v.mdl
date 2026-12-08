@@ -1,0 +1,96 @@
+RECREATE Rimobjectmapping ro_sub_shelf_life_and_storage__v (
+   label(),
+   active(true),
+   source_object('Object.regulatory_objective_shelf_life_storage__v'),
+   target_object('Object.submission_shelf_life_storage__v'),
+   Rimfieldmapping active_substance__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.active_substance__v'),
+      source_object('Object.regulatory_objective_shelf_life_storage__v'),
+      target_field('Field.active_substance__v'),
+      target_object('Object.submission_shelf_life_storage__v')
+   ),
+   Rimfieldmapping container__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.container__v'),
+      source_object('Object.regulatory_objective_shelf_life_storage__v'),
+      target_field('Field.container__v'),
+      target_object('Object.submission_shelf_life_storage__v')
+   ),
+   Rimfieldmapping inactive_ingredient__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.inactive_ingredient__v'),
+      source_object('Object.regulatory_objective_shelf_life_storage__v'),
+      target_field('Field.inactive_ingredient__v'),
+      target_object('Object.submission_shelf_life_storage__v')
+   ),
+   Rimfieldmapping packaging__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.packaging__v'),
+      source_object('Object.regulatory_objective_shelf_life_storage__v'),
+      target_field('Field.packaging__v'),
+      target_object('Object.submission_shelf_life_storage__v')
+   ),
+   Rimfieldmapping product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product__v'),
+      source_object('Object.regulatory_objective_shelf_life_storage__v'),
+      target_field('Field.product__v'),
+      target_object('Object.submission_shelf_life_storage__v')
+   ),
+   Rimfieldmapping product_variant__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_variant__v'),
+      source_object('Object.regulatory_objective_shelf_life_storage__v'),
+      target_field('Field.product_variant__v'),
+      target_object('Object.submission_shelf_life_storage__v')
+   ),
+   Rimfieldmapping related_change_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(true),
+      source_field('Field.related_change_type__v'),
+      source_object('Object.regulatory_objective_shelf_life_storage__v'),
+      target_field('Field.related_change_type__v'),
+      target_object('Object.submission_shelf_life_storage__v')
+   ),
+   Rimfieldmapping shelf_life__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.shelf_life__v'),
+      source_object('Object.regulatory_objective_shelf_life_storage__v'),
+      target_field('Field.shelf_life__v'),
+      target_object('Object.submission_shelf_life_storage__v')
+   ),
+   Rimfieldmapping storage_condition__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.storage_condition__v'),
+      source_object('Object.regulatory_objective_shelf_life_storage__v'),
+      target_field('Field.storage_condition__v'),
+      target_object('Object.submission_shelf_life_storage__v')
+   ),
+   Rimfieldmapping use_for_udi__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.use_for_udi__v'),
+      source_object('Object.regulatory_objective_shelf_life_storage__v'),
+      target_field('Field.use_for_udi__v'),
+      target_object('Object.submission_shelf_life_storage__v')
+   )
+);

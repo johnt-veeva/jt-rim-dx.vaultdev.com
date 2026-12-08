@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="country_decision_detail__v___regulatory_objective__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___regulatory_objective__rim.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="registration__rim___regulatory_objective__rim.in_xevmpd_scope__v" rightValue="true" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="INLASTDAYS" leftValue="country_decision_detail__v___regulatory_objective__v.country_decision_date__v" rightValue="7" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="regulatory_objective__rim.state__v" rightValue="HA Approved/Authorized" labelValues="HA Approved/Authorized" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="GT" leftValue="regulatory_objective__rim.country_decision_detail_count__v" rightValue="1" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="regulatory_objective__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

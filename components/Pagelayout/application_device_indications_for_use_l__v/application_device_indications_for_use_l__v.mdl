@@ -1,0 +1,8 @@
+RECREATE Pagelayout application_device_indications_for_use_l__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Application Device Indications for Use Layout'),
+   page_markup(@page_markup.xml)
+);

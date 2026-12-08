@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:rules>
+        <vwf:rule key="nt-0-1615217013997">
+            <expression operator="in" qualifier="veeva.ecm.common.care.condition.metadata.field">
+                <expression operator="field" type="string">
+                    <value>Object.active_dossier_item_detail__v.active_dossier_status__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>current__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>pending_current__v</value>
+                </expression>
+            </expression>
+            <actions>
+                <action type="veeva.ecm.flow.application.impl.decision.FlowNextStepAction">
+                    <nextSteps>
+                        <nextStep>Objectworkflowstep.make_current__c</nextStep>
+                    </nextSteps>
+                </action>
+            </actions>
+        </vwf:rule>
+        <vwf:rule key="nt-1-1615217024969">
+            <expression operator="in" qualifier="veeva.ecm.common.care.condition.metadata.field">
+                <expression operator="field" type="string">
+                    <value>Object.active_dossier_item_detail__v.active_dossier_status__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>deprecated__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>pending_deprecation__v</value>
+                </expression>
+            </expression>
+            <actions>
+                <action type="veeva.ecm.flow.application.impl.decision.FlowNextStepAction">
+                    <nextSteps>
+                        <nextStep>Objectworkflowstep.make_deprecated__c</nextStep>
+                    </nextSteps>
+                </action>
+            </actions>
+        </vwf:rule>
+        <vwf:rule key="nt-2-1615217036341">
+            <expression operator="in" qualifier="veeva.ecm.common.care.condition.metadata.field">
+                <expression operator="field" type="string">
+                    <value>Object.active_dossier_item_detail__v.active_dossier_status__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>pending_superseded__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>superseded__v</value>
+                </expression>
+            </expression>
+            <actions>
+                <action type="veeva.ecm.flow.application.impl.decision.FlowNextStepAction">
+                    <nextSteps>
+                        <nextStep>Objectworkflowstep.make_superseded__c</nextStep>
+                    </nextSteps>
+                </action>
+            </actions>
+        </vwf:rule>
+        <vwf:rule key="nt-3-1697751026711">
+            <expression operator="isBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+                <expression operator="field" type="string">
+                    <value>Object.active_dossier_item_detail__v.active_dossier_status__v</value>
+                </expression>
+            </expression>
+            <actions>
+                <action type="veeva.ecm.flow.application.impl.decision.FlowNextStepAction">
+                    <nextSteps>
+                        <nextStep>Objectworkflowstep.clear_status__c</nextStep>
+                    </nextSteps>
+                </action>
+            </actions>
+        </vwf:rule>
+        <vwf:rule key="nt-4-1697751053091">
+            <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+                <expression operator="field" type="string">
+                    <value>Object.active_dossier_item_detail__v.active_dossier_status__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>dispatched__v</value>
+                </expression>
+            </expression>
+            <actions>
+                <action type="veeva.ecm.flow.application.impl.decision.FlowNextStepAction">
+                    <nextSteps>
+                        <nextStep>Objectworkflowstep.make_dispatched__c</nextStep>
+                    </nextSteps>
+                </action>
+            </actions>
+        </vwf:rule>
+        <vwf:rule>
+            <actions>
+                <action type="veeva.ecm.flow.application.impl.decision.FlowNextStepAction">
+                    <nextSteps>
+                        <nextStep>Objectworkflowstep.state_change_to_active__c</nextStep>
+                    </nextSteps>
+                </action>
+            </actions>
+        </vwf:rule>
+    </vwf:rules>
+</vwf:stepdetails>

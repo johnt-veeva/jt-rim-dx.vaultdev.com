@@ -1,0 +1,24 @@
+RECREATE Notificationtemplate corr_email_intake_unexpected_failure__v (
+   label('Correspondence Email Intake: Failure'),
+   active(true),
+   description('RIM Correspondence Email Processor: Failure to process email'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Correspondence Email Intake: Unable to Process Email'),
+   notification('<p>There was an error processing your email and documents from email attachments were not created from the email with subject ${Custom.emailSubject}.</p>
+    </br>
+    <ul>
+    <li>
+    To see details of the error, check the Email Log in Vault.  
+    </li>
+    </ul>'),
+   email_body('<p>There was an error processing your email and documents from email attachments were not created from the email with subject ${Custom.emailSubject}.</p>
+    <br>
+    <ul>
+    <li>
+     To see details of the error, check the Email Log in Vault.  
+    </li>
+    </ul>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

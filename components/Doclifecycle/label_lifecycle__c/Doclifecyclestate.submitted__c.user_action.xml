@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="historical__c" label="Change state to Historical" publicKey="change_state_to_historical__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="ha_approved__c" label="Change state to HA Approved" publicKey="change_state_to_ha_approved__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

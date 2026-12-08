@@ -1,0 +1,21 @@
+RECREATE Picklist enrichment_scope__v (
+   label('Enrichment Scope'),
+   active(true),
+   Picklistentry manufacturer_and_manufacturing_business__v(
+      value('Manufacturer and Manufacturing Business Operation'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry pack_size__v(
+      value('Pack Size'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry data_carrier__v(
+      value('Data Carrier'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

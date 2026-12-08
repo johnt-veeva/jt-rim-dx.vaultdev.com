@@ -1,0 +1,172 @@
+RECREATE Messagegroup publishing_status__v (
+   label('Publishing Status Message'),
+   active(true),
+   Message binder_merge__v(
+      label(),
+      active(true),
+      default_value('Binder merge'),
+      system_managed(true)
+   ),
+   Message binder_publish__v(
+      label(),
+      active(true),
+      default_value('Binder publish'),
+      system_managed(true)
+   ),
+   Message completed_download_request__v(
+      label(),
+      active(true),
+      default_value('Successfully completed Request to Download Publishing Progress'),
+      system_managed(true)
+   ),
+   Message continuous__v(
+      label(),
+      active(true),
+      default_value('Continuous'),
+      system_managed(true)
+   ),
+   Message document_publish__v(
+      label(),
+      active(true),
+      default_value('Document publish'),
+      system_managed(true)
+   ),
+   Message failed__v(
+      label(),
+      active(true),
+      default_value('Failed'),
+      system_managed(true)
+   ),
+   Message failed_to_process_items__v(
+      label(),
+      active(true),
+      default_value('Failed to process items'),
+      system_managed(true)
+   ),
+   Message generate_warnings_xml__v(
+      label(),
+      active(true),
+      default_value('Generate Warnings XML'),
+      system_managed(true)
+   ),
+   Message group_submission_publish__v(
+      label(),
+      active(true),
+      default_value('Group submission publish'),
+      system_managed(true)
+   ),
+   Message in_progress__v(
+      label(),
+      active(true),
+      default_value('In Progress'),
+      system_managed(true)
+   ),
+   Message initial_publish__v(
+      label(),
+      active(true),
+      default_value('Initial publish'),
+      system_managed(true)
+   ),
+   Message items_being_processed__v(
+      label(),
+      active(true),
+      default_value('Items being processed'),
+      system_managed(true)
+   ),
+   Message merge_content_plan__v(
+      label(),
+      active(true),
+      default_value('Merge content plan'),
+      system_managed(true)
+   ),
+   Message no_items_to_process__v(
+      label(),
+      active(true),
+      default_value('No items to process'),
+      system_managed(true)
+   ),
+   Message on_demand_publish__v(
+      label(),
+      active(true),
+      default_value('On demand publish'),
+      system_managed(true)
+   ),
+   Message on_demand_validation__v(
+      label(),
+      active(true),
+      default_value('On demand validation'),
+      system_managed(true)
+   ),
+   Message pending__v(
+      label(),
+      active(true),
+      default_value('Pending'),
+      system_managed(true)
+   ),
+   Message preprocess__v(
+      label(),
+      active(true),
+      default_value('Preprocess'),
+      system_managed(true)
+   ),
+   Message processing_download_request__v(
+      label(),
+      active(true),
+      default_value('Processing action for Download Publishing Progress'),
+      system_managed(true)
+   ),
+   Message refresh__v(
+      label(),
+      active(true),
+      default_value('Refresh'),
+      system_managed(true)
+   ),
+   Message report_level_content_plan__v(
+      label(),
+      active(true),
+      default_value('Report level content plan'),
+      system_managed(true)
+   ),
+   Message report_level_content_plan_toc__v(
+      label(),
+      active(true),
+      default_value('Report level content plan TOC'),
+      system_managed(true)
+   ),
+   Message sai_publish__v(
+      label(),
+      active(true),
+      default_value('SAI publish'),
+      system_managed(true)
+   ),
+   Message submission_publishing_toc__v(
+      label(),
+      active(true),
+      default_value('Submission publishing TOC'),
+      system_managed(true)
+   ),
+   Message table_of_contents__v(
+      label(),
+      active(true),
+      default_value('Table of contents'),
+      system_managed(true)
+   ),
+   Message title__v(
+      label(),
+      active(true),
+      default_value('Publishing Status'),
+      system_managed(true)
+   ),
+   Message validation__v(
+      label(),
+      active(true),
+      default_value('Validation'),
+      system_managed(true)
+   ),
+   Message xml_publish__v(
+      label(),
+      active(true),
+      default_value('XML publish'),
+      system_managed(true)
+   )
+);

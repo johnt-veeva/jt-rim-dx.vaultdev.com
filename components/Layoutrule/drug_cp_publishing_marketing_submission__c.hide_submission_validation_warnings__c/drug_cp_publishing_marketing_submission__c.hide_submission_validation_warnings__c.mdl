@@ -1,0 +1,15 @@
+RECREATE Layoutrule drug_cp_publishing_marketing_submission__c.hide_submission_validation_warnings__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('xml_reg_dtd_xsd_version__vr.name__v != ''AU 3.2'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('submission_validation_warnings__c'),
+   hide_layout(false),
+   label('Hide Submission Validation Warnings'),
+   order(1400)
+);

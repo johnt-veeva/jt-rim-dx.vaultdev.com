@@ -1,0 +1,8 @@
+RECREATE Objectaction idmp_grouping__v.generate_idmp_data_view__c (
+   label('Generate IDMP Data View'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.action.GenerateIdmpDataViewAction'),
+   active(true),
+   available_all_states(false)
+);

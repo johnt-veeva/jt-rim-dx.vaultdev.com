@@ -1,0 +1,154 @@
+RECREATE Messagegroup rim_set_reference_leaf_messages__v (
+   label('Set Reference Leaf Dialog Messages'),
+   active(true),
+   Message dialog_title__v(
+      label(),
+      active(true),
+      default_value('Set Reference Leaf'),
+      system_managed(true)
+   ),
+   Message differing_ich_version_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Reference Leaf. The selected document belongs to a submission associated with a differing ICH DTD Version than the current submission.'),
+      system_managed(true)
+   ),
+   Message document_tooltip_message__v(
+      label(),
+      active(true),
+      default_value('Select as Referenced Leaf'),
+      system_managed(true)
+   ),
+   Message inherit_title_checkbox_label__v(
+      label(),
+      active(true),
+      default_value('Inherit Title'),
+      system_managed(true)
+   ),
+   Message inherit_title_tooltip_message__v(
+      label(),
+      active(true),
+      default_value('Selecting "Inherit Title" will set the Title on the Content Plan Item to the Title from the previously submitted document.'),
+      system_managed(true)
+   ),
+   Message invalid_ctd_heading_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Reference Leaf. The selected document is an unreferenced file without a valid CTD Heading.'),
+      system_managed(true)
+   ),
+   Message invalid_document_format_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Reference Leaf. The selected file is not a valid format.'),
+      system_managed(true)
+   ),
+   Message load_children_failed_message__v(
+      label(),
+      active(true),
+      default_value('Error while loading the viewer, please try refreshing.'),
+      system_managed(true)
+   ),
+   Message long_loading_message__v(
+      label(),
+      active(true),
+      default_value('Retrieving eligible nodes'),
+      system_managed(true)
+   ),
+   Message newer_ich_version_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Reference Leaf. The selected document belongs to a submission associated with a newer ICH DTD Version than the current submission.'),
+      system_managed(true)
+   ),
+   Message no_item_selected_message__v(
+      label(),
+      active(true),
+      default_value('No Item Selected'),
+      system_managed(true)
+   ),
+   Message notification_success_message__v(
+      label(),
+      active(true),
+      default_value('Reference leaf set successfully, please refresh the page to see updates'),
+      system_managed(true)
+   ),
+   Message notification_warn_message__v(
+      label(),
+      active(true),
+      default_value('Error encountered, please try setting the reference again'),
+      system_managed(true)
+   ),
+   Message reference_leaf__v(
+      label(),
+      active(true),
+      default_value('Reference Leaf'),
+      system_managed(true)
+   ),
+   Message reference_leaf_set_successfully_message__v(
+      label(),
+      active(true),
+      default_value('Reference leaf set successfully'),
+      system_managed(true)
+   ),
+   Message replace_and_reuse_checkbox_label__v(
+      label(),
+      active(true),
+      default_value('Replace / Reuse'),
+      system_managed(true)
+   ),
+   Message replace_and_reuse_tooltip_message__v(
+      label(),
+      active(true),
+      default_value('Selecting Replace/Reuse will set the published output location to reference the selected document as well as set the modified file to point to the selected document'),
+      system_managed(true)
+   ),
+   Message same_submission_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Reference Leaf. The document selected belongs to the same submission.'),
+      system_managed(true)
+   ),
+   Message selected_file_name_label__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message target_deleted_replaced_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Reference Leaf. The selected document has been ${latestXmlOperation}.'),
+      system_managed(true)
+   ),
+   Message target_non_ectd_submission_error__v(
+      label(),
+      active(true),
+      default_value('Invalid selection: The target submission must be in an eCTD format to set a reference leaf.'),
+      system_managed(true)
+   ),
+   Message unsubmitted_submission_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Reference Leaf. The document selected has not been previously submitted to the Health Authority. Please check associated submission.'),
+      system_managed(true)
+   ),
+   Message update_pol_failed_message__v(
+      label(),
+      active(true),
+      default_value('Error updating ${publishedOutputLocation}, ${nodeType}, or ${xmlOperation} on the ${objectType}, please check your permissions and try again.'),
+      system_managed(true)
+   ),
+   Message update_xml_modified_file_failed_message__v(
+      label(),
+      active(true),
+      default_value('Error updating the ${xmlModifiedFile} on the ${objectType}, please check your permissions and try again.'),
+      system_managed(true)
+   ),
+   Message working_document_error__v(
+      label(),
+      active(true),
+      default_value('Invalid Reference Leaf. The selected document is a working document.'),
+      system_managed(true)
+   )
+);

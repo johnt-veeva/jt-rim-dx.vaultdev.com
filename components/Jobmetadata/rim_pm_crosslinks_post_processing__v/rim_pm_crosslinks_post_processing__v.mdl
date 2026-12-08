@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_pm_crosslinks_post_processing__v (
+   label('RIM to PromoMats Connection CrossLinks Post Processing Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Post process crosslink documents'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionspublishing.rimpromomats.jobs.CrosslinksPostProcessingJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

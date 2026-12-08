@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.regulatory_objective__rim.applicable_product_type__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>drug__v</value>
+            </expression>
+        </expression>
+        <expression operator="gt" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="number">
+                <value>Object.regulatory_objective__rim.country_decision_detail_count__v</value>
+            </expression>
+            <expression operator="value" type="number">
+                <value>1</value>
+            </expression>
+        </expression>
+        <expression operator="ne" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.regulatory_objective__rim.application_lead_market__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>European Union</value>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_STATE_CHANGE_ACTION" transitionState="Objectlifecyclestate.procedure_end_opinion_state__c" />
+    </actions>
+</rule>

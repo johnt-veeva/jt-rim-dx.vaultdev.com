@@ -1,0 +1,21 @@
+RECREATE Picklist classification_status__v (
+   label('Nomenclature Code Status'),
+   active(true),
+   Picklistentry active__v(
+      value('Active'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry superseded__v(
+      value('Superseded'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry deprecated__v(
+      value('Deprecated'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

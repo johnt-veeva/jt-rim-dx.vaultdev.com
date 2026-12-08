@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate content_plan_readiness_complete__v (
+   label('Content Plan Readiness With No Issues'),
+   active(true),
+   description('Message sent to the requesting user after a content plan readiness check completes with no issues found.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Readiness check complete: no issues found on ${Custom.contentPlanRecordLink}'),
+   notification('The readiness check you asked for on ${Custom.contentPlanRecordLink} has finished. Items checked: ${Custom.itemsScanned}. No issues were found.<br>Ask the readiness agent about this content plan to see what was checked.'),
+   email_body('The readiness check you asked for on ${Custom.contentPlanRecordLink} has finished. Items checked: ${Custom.itemsScanned}. No issues were found.<br>Ask the readiness agent about this content plan to see what was checked.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

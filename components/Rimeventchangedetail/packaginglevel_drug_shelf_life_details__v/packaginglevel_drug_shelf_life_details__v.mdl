@@ -1,0 +1,52 @@
+RECREATE Rimeventchangedetail packaginglevel_drug_shelf_life_details__v (
+   label('Packaging-Level Drug Shelf Life Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Shelf Life records with the Medicinal Product Packaging Level object type.'),
+   detail_object('Object.event_shelf_life_and_storage__v'),
+   detail_object_type('Objecttype.event_shelf_life_and_storage__v.packaged_product__v'),
+   Rimeventchangedetailfield packaging__v(
+      label('Packaging'),
+      active(true),
+      detail_field('Field.packaging__v'),
+      detail_field_is_required(),
+      detail_field_order(3),
+      detail_object('Object.event_shelf_life_and_storage__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield product__v(
+      label('Product'),
+      active(true),
+      detail_field('Field.product__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_shelf_life_and_storage__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield product_variant__v(
+      label('Product Variant'),
+      active(true),
+      detail_field('Field.product_variant__v'),
+      detail_field_is_required(),
+      detail_field_order(2),
+      detail_object('Object.event_shelf_life_and_storage__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield shelf_life__v(
+      label('Shelf Life'),
+      active(true),
+      detail_field('Field.shelf_life__v'),
+      detail_field_is_required(true),
+      detail_field_order(4),
+      detail_object('Object.event_shelf_life_and_storage__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield storage_condition__v(
+      label('Storage Condition'),
+      active(true),
+      detail_field('Field.storage_condition__v'),
+      detail_field_is_required(),
+      detail_field_order(5),
+      detail_object('Object.event_shelf_life_and_storage__v'),
+      detail_suppress_special_records()
+   )
+);

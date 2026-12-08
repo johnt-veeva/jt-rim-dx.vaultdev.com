@@ -1,0 +1,31 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.idmp_product_data_submission__v.inquiry__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="medicinal_product__v" />
+            <vault:field reference="operation_type__v" />
+            <vault:field reference="object_type__v" />
+            <vault:control reference="idmp_pds_data_view_owners__v" name="idmp_pds_data_view_owners__c" label="Data View Owners" helpContent="The users assigned to the IDMP data view for this Product Data Submission." />
+            <vault:field reference="data_view_owner_ids__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="applicable_product_type__v" />
+            <vault:field reference="marked_for_deletion__v" />
+            <vault:field reference="idmp_job_id__v" />
+            <vault:spacer />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="last_initiated_by__sys" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

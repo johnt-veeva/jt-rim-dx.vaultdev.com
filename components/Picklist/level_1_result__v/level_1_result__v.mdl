@@ -1,0 +1,21 @@
+RECREATE Picklist level_1_result__v (
+   label('Level 1 Result'),
+   active(true),
+   Picklistentry 01_successfully_processed__v(
+      value('01 - Successfully Processed'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry 02_xevprm_error__v(
+      value('02 - XEVPRM Error'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry 03_serious_error__v(
+      value('03 - Serious Error'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

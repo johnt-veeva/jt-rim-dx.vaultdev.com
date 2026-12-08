@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="wad" name="start__c">
+        <vwf:label>Start</vwf:label>
+        <vwf:controls>
+            <vwf:control name="you_are_about_to_create_a_global_content__c" label="You are about to create a global content plan. Please enter the following details:" type="instructions">
+                <vwf:instructions>You are about to create a global content plan. Please enter the following details:</vwf:instructions>
+            </vwf:control>
+            <vwf:control name="field_233_1__c" type="field">
+                <vwf:field reference="Object.event__rim.global_application__v" required="true" />
+                <vwf:field reference="Object.event__rim.content_plan_template__v" required="true" />
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+</vwf:stepdetails>

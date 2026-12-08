@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype activity_waiting_for_reference_country__v (
+   label('Activity Waiting for Reference Country'),
+   active(true),
+   description('Lifecycle state for an assessment Activity pending a reference country''s approval or submission and is used to automatically associate the Activity to new Regulatory Objective and Submission records created from an impact assessment report.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

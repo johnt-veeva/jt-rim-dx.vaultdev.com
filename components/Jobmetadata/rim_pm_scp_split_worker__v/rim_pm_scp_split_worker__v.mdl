@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_pm_scp_split_worker__v (
+   label('Content Plan Item Splitting Worker Job (RIM-PromoMats)'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Splits content plan items with multiple matched documents.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimpromomats.compliancepackage.ContentPlanItemSplittingWorkerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

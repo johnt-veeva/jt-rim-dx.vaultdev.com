@@ -1,0 +1,160 @@
+RECREATE Messagegroup haq_document_panel_messages__v (
+   label('RIM Health Authority Question Document Panel Message'),
+   active(true),
+   Message create_join_error__v(
+      label(),
+      active(true),
+      default_value('The record could not be created because at least one ${object_label} could not be created.'),
+      system_managed(true)
+   ),
+   Message create_join_error_with_detail__v(
+      label(),
+      active(true),
+      default_value('The record could not be created because at least one ${object_label} could not be created: ${error_message}'),
+      system_managed(true)
+   ),
+   Message create_record_error__v(
+      label(),
+      active(true),
+      default_value('The record could not be created. Please contact your Vault administrator if this issue persists.'),
+      system_managed(true)
+   ),
+   Message create_record_error_with_detail__v(
+      label(),
+      active(true),
+      default_value('The record could not be created: ${error_message}'),
+      system_managed(true)
+   ),
+   Message delete_no_permission__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to delete questions.'),
+      system_managed(true)
+   ),
+   Message delete_record_error__v(
+      label(),
+      active(true),
+      default_value('The record could not be deleted. Please contact your Vault administrator if this issue persists.'),
+      system_managed(true)
+   ),
+   Message delete_record_error_with_detail__v(
+      label(),
+      active(true),
+      default_value('The record could not be deleted: ${error_message}'),
+      system_managed(true)
+   ),
+   Message document_required_field_missing__v(
+      label(),
+      active(true),
+      default_value('Unable to process record. The ${field_name} on the document is inactive or invalid.'),
+      system_managed(true)
+   ),
+   Message extract_no_permission__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to extract questions.'),
+      system_managed(true)
+   ),
+   Message haq_annotation_tag__v(
+      label(),
+      active(true),
+      default_value('Health Authority Question'),
+      system_managed(true)
+   ),
+   Message haq_panel_title__v(
+      label(),
+      active(true),
+      default_value('Health Authority Questions'),
+      system_managed(true)
+   ),
+   Message internal_error__v(
+      label(),
+      active(true),
+      default_value('Unable to load ${record_name} Panel. Please contact your Vault administrator if this issue persists.'),
+      system_managed(true)
+   ),
+   Message lock_internal_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected error. Please contact your Vault administrator if this issue persists.'),
+      system_managed(true)
+   ),
+   Message max_record_limit_error__v(
+      label(),
+      active(true),
+      default_value('You may only add up to ${count} ${object_label} in selection mode.'),
+      system_managed(true)
+   ),
+   Message no_data_placeholder_details__v(
+      label(),
+      active(true),
+      default_value('To add a ${object_label}, please highlight the text in the document.'),
+      system_managed(true)
+   ),
+   Message no_data_placeholder_title__v(
+      label(),
+      active(true),
+      default_value('No ${object_label}'),
+      system_managed(true)
+   ),
+   Message object_required_field_missing__v(
+      label(),
+      active(true),
+      default_value('The ${field_name} on the ${object_label} is inactive or invalid.'),
+      system_managed(true)
+   ),
+   Message operation_in_progress__v(
+      label(),
+      active(true),
+      default_value('The previous ${object_label} is still being processed. Please try again.'),
+      system_managed(true)
+   ),
+   Message other_user_managing__v(
+      label(),
+      active(true),
+      default_value('Another user is managing interactions from this document. Please try again later.'),
+      system_managed(true)
+   ),
+   Message question_link_limit__v(
+      label(),
+      active(true),
+      default_value('No more than ${count} ${object_label} can be associated to the document. The created record has not been set on the document.'),
+      system_managed(true)
+   ),
+   Message question_stale__v(
+      label(),
+      active(true),
+      default_value('This question was extracted from another document version.'),
+      system_managed(true)
+   ),
+   Message record_not_available__v(
+      label(),
+      active(true),
+      default_value('The record you have selected is not available.'),
+      system_managed(true)
+   ),
+   Message required_field_not_mapped__v(
+      label(),
+      active(true),
+      default_value('The record could not be created, no mapping exists for the required field ${field_name}.'),
+      system_managed(true)
+   ),
+   Message see_source__v(
+      label(),
+      active(true),
+      default_value('See Source'),
+      system_managed(true)
+   ),
+   Message select_questions__v(
+      label(),
+      active(true),
+      default_value('Select Questions'),
+      system_managed(true)
+   ),
+   Message select_questions_help__v(
+      label(),
+      active(true),
+      default_value('Highlight questions in document to add'),
+      system_managed(true)
+   )
+);

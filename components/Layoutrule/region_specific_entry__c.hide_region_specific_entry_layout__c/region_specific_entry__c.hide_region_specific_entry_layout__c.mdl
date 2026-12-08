@@ -1,0 +1,15 @@
+RECREATE Layoutrule region_specific_entry__c.hide_region_specific_entry_layout__c (
+   active(true),
+   description('Hide general Region Specific Entry layout for defined Region Specific Entry types'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('Not(IsBlank(organization__v)) || cv1_type__v = ''dossier_format__v'' || cv1_type__v = ''procedure_type__rim'' || cv1_type__v = ''regulatory_activity_lead__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(true),
+   label('Hide Region Specific Entry Layout'),
+   order(300)
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype event_with_activity__c (
+   label('Event with Activity'),
+   active(true),
+   description('Event with Activities (Child)'),
+   primary_object('event__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

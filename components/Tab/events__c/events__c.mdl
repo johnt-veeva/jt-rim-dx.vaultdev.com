@@ -1,0 +1,13 @@
+RECREATE Tab events__c (
+   active(true),
+   all_view_label('All Events'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Events'),
+   my_view_label('My Events'),
+   object('event__rim'),
+   order(800),
+   parent(),
+   recent_view_label('Recent Events'),
+   related_object_ids('activity__rim,drug_product__v,packaging__rim,drug_substance__v,excipient__v,therapeutic_indication__v,drug_product__v,clinical_study__v,nonclinical_study__v')
+);

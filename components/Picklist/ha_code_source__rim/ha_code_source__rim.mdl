@@ -1,0 +1,141 @@
+RECREATE Picklist ha_code_source__rim (
+   label('HA Code Source'),
+   active(true),
+   Picklistentry fda__rim(
+      value('FDA'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry edqm__rim(
+      value('EDQM'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry xevmpd__rim(
+      value('XEVMPD'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry idmp__rim(
+      value('IDMP'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry ema__rim(
+      value('EMA'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry ich__rim(
+      value('ICH'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry other__rim(
+      value('Other'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry us__v(
+      value('US'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry jp__v(
+      value('JP'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry ucum__v(
+      value('UCUM'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry ec__v(
+      value('European Commission'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry hc__v(
+      value('HC'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry ch__v(
+      value('CH'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry gcc__v(
+      value('GCC'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry za__v(
+      value('ZA'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry au__v(
+      value('AU'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry th__v(
+      value('TH'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry cn__v(
+      value('CN'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry jo__v(
+      value('JO'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry ua__v(
+      value('UA'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry kr__v(
+      value('KR'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry bih__v(
+      value('BiH'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry sg__v(
+      value('SG'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry eaeu__v(
+      value('EAEU'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry who__v(
+      value('WHO'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry ecowas__v(
+      value('ECOWAS'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry tn__v(
+      value('TN'),
+      order(26),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

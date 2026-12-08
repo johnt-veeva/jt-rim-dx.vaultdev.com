@@ -1,0 +1,46 @@
+RECREATE Objectworkflow direct_approval__c (
+   label('Direct Approval'),
+   active(true),
+   object_lifecycles('Objectlifecycle.envelope_lifecycle__sys'),
+   document_content_lifecycle('Doclifecycle.binder_lifecycle__c'),
+   record_content_lifecycle(),
+   description('Set binder to approved. This action is performed as System and allows document binding on a binder in Approved state.'),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Document'),
+   class(),
+   cardinality('OneOrMany'),
+   show_fields(),
+   bound_create_draft(false),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.state_change_approved__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep state_change_approved__c(
+      label('State Change: Approved'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.state_change_approved__c.step_detail.xml),
+      description()
+   )
+);

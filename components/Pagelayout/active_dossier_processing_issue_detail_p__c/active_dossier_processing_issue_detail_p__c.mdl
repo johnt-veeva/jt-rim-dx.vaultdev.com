@@ -1,0 +1,8 @@
+RECREATE Pagelayout active_dossier_processing_issue_detail_p__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Active Dossier Processing Issue Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

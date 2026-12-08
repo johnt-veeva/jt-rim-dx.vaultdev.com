@@ -1,0 +1,177 @@
+RECREATE Objecttype idmp_manufactured_item__v.base__v (
+   label('Base IDMP Manufactured Item'),
+   label_plural('Base IDMP Manufactured Items'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield idmp_packaged_medicinal_product_element__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield idmp_product_data_submission__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manuf_item_quantity_unit_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manuf_item_quantity_unit_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_dose_form1__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_dose_form2__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_dose_form__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_dose_form_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_dose_form_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_dose_form_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_dose_form_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_item_quantity_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_item_quantity_unit_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_item_quantity_unit_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_item_quantity_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufactured_item_quantity_value_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medicinal_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield packaging__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield packaging_product_variant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_variant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity_operator__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity_operator_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity_operator_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity_operator_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity_operator_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield unit_of_presentation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_presentation_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_presentation_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_presentation_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_presentation_term_text__v(
+      source('standard'),
+      required(false)
+   )
+);

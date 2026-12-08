@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_indications_for_use_detail_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Indications for Use Detail Layout'),
+   page_markup(@page_markup.xml)
+);

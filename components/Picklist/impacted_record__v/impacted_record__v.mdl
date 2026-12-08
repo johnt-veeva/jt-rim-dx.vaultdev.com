@@ -1,0 +1,91 @@
+RECREATE Picklist impacted_record__v (
+   label('Impacted Record'),
+   active(true),
+   Picklistentry registration__v(
+      value('Registration'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry registered_product__v(
+      value('Registered Product'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry registered_packaging__v(
+      value('Registered Packaging'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry registered_active_substance__v(
+      value('Registered Active Substance'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry registered_inactive_ingredient__v(
+      value('Registered Inactive Ingredient'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry registered_indication__v(
+      value('Registered Indication'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry registered_clinical_study__v(
+      value('Registered Clinical Study'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry registered_product_classification__v(
+      value('Registered Product Classification'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry registered_product_characteristics__v(
+      value('Registered Product Characteristics'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry registered_packaging_characteristics__v(
+      value('Registered Packaging Characteristics'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry registered_site_role__v(
+      value('Registered Site Role'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry registered_site_contact__v(
+      value('Registered Site Contact'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry registered_site_organization__v(
+      value('Registered Site Organization'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry registered_shelf_life_storage__v(
+      value('Registered Shelf Life and Storage'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry registered_packaged_medicinal_product__v(
+      value('Registered Packaged Medicinal Product'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry registered_regulatory_text__v(
+      value('Registered Regulatory Text'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry registered_authorization__v(
+      value('Registered Authorization'),
+      order(16),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

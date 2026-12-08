@@ -1,0 +1,21 @@
+RECREATE Layoutrule create_manufacturing_event__v.hide_labeling_fields__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('labeling_impact__v != TRUE'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('ccds_with_changes_reflected__v',
+      'ccds_with_changes_reflected_unbound__v',
+      'ccds_to_be_updated_unbound__v',
+      'safety_category__v',
+      'trigger_date__v',
+      'due_date__v',
+      'ccds_to_be_updated__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Labeling Fields'),
+   order(300)
+);

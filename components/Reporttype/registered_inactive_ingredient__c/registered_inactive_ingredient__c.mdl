@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_inactive_ingredient__c (
+   label('Registered Inactive Ingredient for Impact'),
+   active(true),
+   description('Registered Inactive Ingredient for Impact'),
+   primary_object('registered_inactive_ingredient__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

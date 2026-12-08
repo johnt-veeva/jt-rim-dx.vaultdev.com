@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_packaging_characteristic__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_packaging_characteristic__v.packaging__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_packaging_characteristic__v.characteristic_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_packaging_characteristic__v.characteristic_value__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_packaging_characteristic__v.regulatory_objective__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="registered_packaging_characteristic__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

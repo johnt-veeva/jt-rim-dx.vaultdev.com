@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.activity_dependency__v.reference_activity__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.activity_dependency_lifecycle__c.submitted_state__c</targetLifecycle>
+            <direction>INBOUND</direction>
+        </action>
+    </actions>
+</rule>

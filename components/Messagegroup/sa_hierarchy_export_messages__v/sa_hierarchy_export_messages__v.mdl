@@ -1,0 +1,508 @@
+RECREATE Messagegroup sa_hierarchy_export_messages__v (
+   label('Submissions Archive Export Message'),
+   active(true),
+   Message application_id__v(
+      label(),
+      active(true),
+      default_value('Application ID'),
+      system_managed(true)
+   ),
+   Message application_name__v(
+      label(),
+      active(true),
+      default_value('Application Name'),
+      system_managed(true)
+   ),
+   Message bulk_export_banner__v(
+      label(),
+      active(true),
+      default_value('Bulk export from Submissions Archive initiated. You will receive a notification when complete.'),
+      system_managed(true)
+   ),
+   Message bulk_export_menu_action__v(
+      label(),
+      active(true),
+      default_value('Export from Submissions Archive'),
+      system_managed(true)
+   ),
+   Message bulk_export_summary_app__v(
+      label(),
+      active(true),
+      default_value('You are about to initiate a ${bold_start}bulk export${bold_end} from Submissions Archive for ${bold_start}${numApp} Applications${bold_end}. Click ${bold_start}Finish${bold_end} to proceed.'),
+      system_managed(true)
+   ),
+   Message bulk_export_summary_sub__v(
+      label(),
+      active(true),
+      default_value('You are about to initiate a ${bold_start}bulk export${bold_end} from Submissions Archive for ${bold_start}${numSub} Submissions${bold_end}. Click ${bold_start}Finish${bold_end} to proceed.'),
+      system_managed(true)
+   ),
+   Message confirmation_step_title__v(
+      label(),
+      active(true),
+      default_value('Confirmation'),
+      system_managed(true)
+   ),
+   Message document_count__v(
+      label(),
+      active(true),
+      default_value('Document Count'),
+      system_managed(true)
+   ),
+   Message document_export_count__v(
+      label(),
+      active(true),
+      default_value('Document Export Count'),
+      system_managed(true)
+   ),
+   Message document_id__v(
+      label(),
+      active(true),
+      default_value('Document ID'),
+      system_managed(true)
+   ),
+   Message document_version__v(
+      label(),
+      active(true),
+      default_value('Document Version'),
+      system_managed(true)
+   ),
+   Message document_xml_checksum__v(
+      label(),
+      active(true),
+      default_value('Document XML Checksum'),
+      system_managed(true)
+   ),
+   Message document_xml_checksum_type__v(
+      label(),
+      active(true),
+      default_value('XML Checksum Type'),
+      system_managed(true)
+   ),
+   Message error_file_no_content__v(
+      label(),
+      active(true),
+      default_value('File has no content'),
+      system_managed(true)
+   ),
+   Message error_file_read_error__v(
+      label(),
+      active(true),
+      default_value('Failed to read file'),
+      system_managed(true)
+   ),
+   Message error_file_write_error__v(
+      label(),
+      active(true),
+      default_value('Failed to write file'),
+      system_managed(true)
+   ),
+   Message error_filesystems_error__v(
+      label(),
+      active(true),
+      default_value('File systems error'),
+      system_managed(true)
+   ),
+   Message error_incomplete_data__v(
+      label(),
+      active(true),
+      default_value('Provided data is incomplete'),
+      system_managed(true)
+   ),
+   Message error_insufficient_access__v(
+      label(),
+      active(true),
+      default_value('Insufficient access'),
+      system_managed(true)
+   ),
+   Message error_insufficient_space__v(
+      label(),
+      active(true),
+      default_value('Insufficient space on File Staging Server'),
+      system_managed(true)
+   ),
+   Message error_insufficient_space_bulk_export__v(
+      label(),
+      active(true),
+      default_value('Vault attempted to export to the <b>Submissions Archive Export</b> folder in your user folder on the File Staging Server, though that folder has exceeded the 1 TB limit. Clear space in this folder and try your export again.'),
+      system_managed(true)
+   ),
+   Message error_insufficient_space_single_export__v(
+      label(),
+      active(true),
+      default_value('This submission exceeds Vault’s file size limit to download via your web browser. Vault attempted to export to the <b>Submissions Archive Export</b> folder in your user folder on the File Staging Server, though that folder has exceeded the 1 TB limit. Clear space in this folder and try your export again.'),
+      system_managed(true)
+   ),
+   Message error_internal_server_error__v(
+      label(),
+      active(true),
+      default_value('Internal server error. Contact Veeva for support.'),
+      system_managed(true)
+   ),
+   Message error_invalid_data__v(
+      label(),
+      active(true),
+      default_value('Found invalid data'),
+      system_managed(true)
+   ),
+   Message error_invalid_data_type__v(
+      label(),
+      active(true),
+      default_value('Found invalid data type'),
+      system_managed(true)
+   ),
+   Message error_invalid_query__v(
+      label(),
+      active(true),
+      default_value('Provided query is invalid'),
+      system_managed(true)
+   ),
+   Message error_invalid_state__v(
+      label(),
+      active(true),
+      default_value('Error because of invalid state'),
+      system_managed(true)
+   ),
+   Message error_operation_failed__v(
+      label(),
+      active(true),
+      default_value('Operation has failed'),
+      system_managed(true)
+   ),
+   Message error_operation_not_allowed__v(
+      label(),
+      active(true),
+      default_value('Operation not allowed'),
+      system_managed(true)
+   ),
+   Message error_operation_not_supported__v(
+      label(),
+      active(true),
+      default_value('Operation not supported'),
+      system_managed(true)
+   ),
+   Message error_permissions_denied__v(
+      label(),
+      active(true),
+      default_value('Permissions denied'),
+      system_managed(true)
+   ),
+   Message error_processing_error__v(
+      label(),
+      active(true),
+      default_value('Error during processing'),
+      system_managed(true)
+   ),
+   Message error_resource_already_exists__v(
+      label(),
+      active(true),
+      default_value('Resource already exists'),
+      system_managed(true)
+   ),
+   Message error_resource_not_found__v(
+      label(),
+      active(true),
+      default_value('Resource not found'),
+      system_managed(true)
+   ),
+   Message error_timeout__v(
+      label(),
+      active(true),
+      default_value('Operation has timed out'),
+      system_managed(true)
+   ),
+   Message error_workflow_error_handle__v(
+      label(),
+      active(true),
+      default_value('Error in workflow error handling phase'),
+      system_managed(true)
+   ),
+   Message error_workflow_finalize__v(
+      label(),
+      active(true),
+      default_value('Error in workflow finalization phase'),
+      system_managed(true)
+   ),
+   Message error_workflow_init__v(
+      label(),
+      active(true),
+      default_value('Error in workflow initialization phase'),
+      system_managed(true)
+   ),
+   Message error_workflow_read_data__v(
+      label(),
+      active(true),
+      default_value('Error in workflow read data phase'),
+      system_managed(true)
+   ),
+   Message error_workflow_read_finalize__v(
+      label(),
+      active(true),
+      default_value('Error in workflow read finalization phase'),
+      system_managed(true)
+   ),
+   Message error_workflow_write_data__v(
+      label(),
+      active(true),
+      default_value('Error in workflow write data phase'),
+      system_managed(true)
+   ),
+   Message error_workflow_write_finalize__v(
+      label(),
+      active(true),
+      default_value('Error in workflow write finalization phase'),
+      system_managed(true)
+   ),
+   Message export_complete_primary_role__v(
+      label(),
+      active(true),
+      default_value('This is part of a Grouped Submission, where it is the Lead Submission.'),
+      system_managed(true)
+   ),
+   Message export_complete_related_role__v(
+      label(),
+      active(true),
+      default_value('This is part of a Grouped Submission, where it is a Related Submission.'),
+      system_managed(true)
+   ),
+   Message export_display_limit_reached__v(
+      label(),
+      active(true),
+      default_value('Display limit reached (${bold_start}${limitNum}${bold_end} items).'),
+      system_managed(true)
+   ),
+   Message export_entire_sa__v(
+      label(),
+      active(true),
+      default_value('Export entire submission from Submissions Archive'),
+      system_managed(true)
+   ),
+   Message export_from_lead_submission__v(
+      label(),
+      active(true),
+      default_value('Export from Lead Submission'),
+      system_managed(true)
+   ),
+   Message export_from_lead_submission_body__v(
+      label(),
+      active(true),
+      default_value('This submission is part of a grouped submission. You can only initiate an export from the primary submission of the grouping. Go to Application ${applicationName} Submission ${submissionName} to initiate the export.'),
+      system_managed(true)
+   ),
+   Message export_summary_email_message__v(
+      label(),
+      active(true),
+      default_value('You will receive an email notification when the documents are ready for download.'),
+      system_managed(true)
+   ),
+   Message fss_file_path__v(
+      label(),
+      active(true),
+      default_value('File Path on File Staging Server'),
+      system_managed(true)
+   ),
+   Message message__v(
+      label(),
+      active(true),
+      default_value('Message'),
+      system_managed(true)
+   ),
+   Message page_not_found_bad_url__v(
+      label(),
+      active(true),
+      default_value('The URL was incorrect.'),
+      system_managed(true)
+   ),
+   Message page_not_found_body__v(
+      label(),
+      active(true),
+      default_value('You may have reached this page for one of the following reasons:'),
+      system_managed(true)
+   ),
+   Message page_not_found_insufficient_permissions__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to view this page.'),
+      system_managed(true)
+   ),
+   Message page_not_found_not_exists__v(
+      label(),
+      active(true),
+      default_value('The page does not exist in this Vault.'),
+      system_managed(true)
+   ),
+   Message partial_export_exceed_notification__v(
+      label(),
+      active(true),
+      default_value('${bold_start}Partial Export Selection Limit Reached${bold_end}. Click ${bold_start}Back${bold_end} and broaden your selection.'),
+      system_managed(true)
+   ),
+   Message pub_enabled_notification__v(
+      label(),
+      active(true),
+      default_value('${bold_start}Publishing is enabled${bold_end}. If there are pending publishing items, not all documents may export.'),
+      system_managed(true)
+   ),
+   Message refine_selection_step_title__v(
+      label(),
+      active(true),
+      default_value('Refine Selection'),
+      system_managed(true)
+   ),
+   Message select_doc_to_export__v(
+      label(),
+      active(true),
+      default_value('Select documents from Submissions Archive Submission ${bold_start}${sequenceNumber} - ${subName}${bold_end} from Application ${bold_start}${appName}${bold_end} to export.'),
+      system_managed(true)
+   ),
+   Message sequence_id__v(
+      label(),
+      active(true),
+      default_value('Sequence ID'),
+      system_managed(true)
+   ),
+   Message single_export_banner__v(
+      label(),
+      active(true),
+      default_value('Preparing export package. You will receive a notification when complete.'),
+      system_managed(true)
+   ),
+   Message single_export_summary_message__v(
+      label(),
+      active(true),
+      default_value('${bold_start}${numOfDocs}${bold_end} documents with a total size of ${bold_start}${size}${bold_end} were selected for export from Submission ${bold_start}${sequenceNumber} ${subName}${bold_end} from Application ${bold_start}${appName}${bold_end}.'),
+      system_managed(true)
+   ),
+   Message source_file_path__v(
+      label(),
+      active(true),
+      default_value('Source File Path'),
+      system_managed(true)
+   ),
+   Message submission_audit_description__v(
+      label(),
+      active(true),
+      default_value('Exported by Submission Export Job'),
+      system_managed(true)
+   ),
+   Message submission_id__v(
+      label(),
+      active(true),
+      default_value('Submission ID'),
+      system_managed(true)
+   ),
+   Message submission_metadata_id__v(
+      label(),
+      active(true),
+      default_value('Submission Metadata ID'),
+      system_managed(true)
+   ),
+   Message submission_name__v(
+      label(),
+      active(true),
+      default_value('Submission Name'),
+      system_managed(true)
+   ),
+   Message warning_document_skipped__v(
+      label(),
+      active(true),
+      default_value('Skipped export of artifact(s) for ${doc_id} version ${doc_version} due to ${reason}'),
+      system_managed(true)
+   ),
+   Message warning_excluded_grouped_sub_no_lead__v(
+      label(),
+      active(true),
+      default_value('This Related Submission was not exported to prevent redundancy, as another Related Submission with the exact content from the same grouped submission was already included in the export. The exported submission is ${primary_app_folder_name} - ${primary_sub_seq_id} - Application ID: ${primary_app_id}, Submission ID: ${primary_sub_id}.'),
+      system_managed(true)
+   ),
+   Message warning_excluded_grouped_submission__v(
+      label(),
+      active(true),
+      default_value('This Related Submission was not exported, as its Primary Submission was included in the export. The primary is ${primary_app_folder_name} - ${primary_sub_seq_id}, Application ID: ${primary_app_id}, Submission ID: ${primary_sub_id}.'),
+      system_managed(true)
+   ),
+   Message warning_reason_contents_not_found__v(
+      label(),
+      active(true),
+      default_value('document contents not found'),
+      system_managed(true)
+   ),
+   Message warning_reason_duplicate_file_path__v(
+      label(),
+      active(true),
+      default_value('Duplicate Source File Path detected in Submissions Archive: ${dup_file_path}. Verify output document with document displayed in Viewer.'),
+      system_managed(true)
+   ),
+   Message warning_reason_empty_contents__v(
+      label(),
+      active(true),
+      default_value('empty document contents'),
+      system_managed(true)
+   ),
+   Message warning_reason_filesystem_error__v(
+      label(),
+      active(true),
+      default_value('filesystems error'),
+      system_managed(true)
+   ),
+   Message warning_reason_insufficient_permissions__v(
+      label(),
+      active(true),
+      default_value('insufficient permissions'),
+      system_managed(true)
+   ),
+   Message warning_reason_internal_server_error__v(
+      label(),
+      active(true),
+      default_value('internal server error'),
+      system_managed(true)
+   ),
+   Message warning_reason_invalid_data__v(
+      label(),
+      active(true),
+      default_value('invalid data'),
+      system_managed(true)
+   ),
+   Message warning_reason_permissions_denied__v(
+      label(),
+      active(true),
+      default_value('permissions denied'),
+      system_managed(true)
+   ),
+   Message warning_reason_processing_error__v(
+      label(),
+      active(true),
+      default_value('processing error'),
+      system_managed(true)
+   ),
+   Message warning_reason_read_error__v(
+      label(),
+      active(true),
+      default_value('document read error'),
+      system_managed(true)
+   ),
+   Message warning_reason_resource_already_exists__v(
+      label(),
+      active(true),
+      default_value('resource already exists'),
+      system_managed(true)
+   ),
+   Message warning_reason_resource_not_found__v(
+      label(),
+      active(true),
+      default_value('resource not found'),
+      system_managed(true)
+   ),
+   Message warning_reason_write_error__v(
+      label(),
+      active(true),
+      default_value('document write error'),
+      system_managed(true)
+   ),
+   Message warning_submission_in_publishing__v(
+      label(),
+      active(true),
+      default_value('Publishing was enabled when the export of the submission package began. Consequently, some documents might not be included in your export if they were being published.'),
+      system_managed(true)
+   )
+);

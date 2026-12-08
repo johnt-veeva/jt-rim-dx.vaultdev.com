@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.bulk_action_id__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.change_summary__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.message_due_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.operation_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v___medicinal_product__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.message_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.xevprm_submission_status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.mdn_received__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_1_acknowledgement_received__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_1_result__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_2_acknowledgement_received__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_2_result__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_3_acknowledgement_received__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_3_result__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_validation_result__v___product_data_submission__v.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="product_data_submission__v.state__v" rightValue="Data Review Complete" labelValues="Data Review Complete" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="product_data_submission__v.bulk_action_id__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="product_data_submission__v.name__v" sortDirection="DESCENDING" />
+    </vrp:order>
+</vrp:query>

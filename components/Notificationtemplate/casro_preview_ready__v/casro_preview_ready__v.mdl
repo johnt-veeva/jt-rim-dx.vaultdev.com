@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate casro_preview_ready__v (
+   label('CASRO Data Preview Ready'),
+   active(true),
+   description('Message template for communicating Create Related Records preview generation has completed.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Related Records Ready to Review for Event: ${eventName}'),
+   notification('<p>A preview of related records for event <a href="${Custom.eventUrl}">${eventName}</a> is ready to review.</p>
+    <p>See the <a href="${fileInfo}">results file</a> for details and any warnings.</p>'),
+   email_body('<p>A preview of related records for event <a href="${Custom.eventUrl}">${eventName}</a> is ready to review.</p>
+    <p>See the <a href="${fileInfo}">results file</a> for details and any warnings.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

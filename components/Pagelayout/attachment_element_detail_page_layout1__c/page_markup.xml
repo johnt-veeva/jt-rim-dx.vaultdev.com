@@ -1,0 +1,46 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.product_report_item__v.attachment_element__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="product_report__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="medicinal_product__v" />
+            <vault:field reference="product_data_submission__v" />
+            <vault:field reference="attached_document_reference__v" />
+            <vault:field reference="attachment_type__v" />
+            <vault:field reference="attachment_name__v" />
+            <vault:field reference="operation_type__v" />
+            <vault:field reference="attachment_version__v" />
+            <vault:field reference="attachment_version_date__v" />
+            <vault:field reference="language_code__v" />
+            <vault:field reference="local_number__v" />
+            <vault:field reference="validity_declaration__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="attachment_name_text__v" />
+            <vault:spacer />
+            <vault:field reference="attachment_version_text__v" />
+            <vault:field reference="attachment_version_date_text__v" />
+            <vault:field reference="language_code_text__v" />
+            <vault:field reference="local_number_text__v" />
+            <vault:spacer />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

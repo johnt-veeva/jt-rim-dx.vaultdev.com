@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_application_and_pha__c (
+   label('Registration with Application and Pharma'),
+   active(true),
+   description('Registration with Application and Pharmaceutical Product and Presentation'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout product_detail_inactive_ingredient_detai__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Product Variant Inactive Ingredient Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

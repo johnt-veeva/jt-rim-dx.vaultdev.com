@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate populate_pms_identifiers_results__v (
+   label('Populate PMS Identifiers Results'),
+   active(true),
+   description('Results notification for the Populate PMS Identifiers action.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${Custom.actionLabel} Results'),
+   notification('<p>The ${Custom.actionLabel} action for ${Custom.medicinalProduct} has been completed.</p> <p>Details: <ul> <li> <a href="${Custom.pmsResults}">PMS Identifiers Population Result</a></li> </ul></p>'),
+   email_body('<p>The ${Custom.actionLabel} action for ${Custom.medicinalProduct} has been completed.</p> <p>Details: <ul> <li> <a href="${Custom.pmsResults}">PMS Identifiers Population Result</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

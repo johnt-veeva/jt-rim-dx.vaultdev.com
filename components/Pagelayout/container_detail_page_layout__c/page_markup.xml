@@ -1,0 +1,59 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.container__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="container_type__rim" />
+            <vault:field reference="package_type__rim" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Container Materials" name="container_materials__c">
+        <vault:relatedObject relationship="container_materials__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="196px" />
+            <vault:field reference="alternate_material__rim" width="196px" />
+            <vault:field reference="material__rimr.name__v" width="196px" />
+            <vault:field reference="material__rimr.controlled_vocabulary_type__rim" width="196px" />
+            <vault:field reference="material__rimr.ha_code_source__rim" width="196px" />
+            <vault:field reference="material__rimr.health_authority_code__rim" width="196px" />
+            <vault:field reference="material__rimr.health_authority_status__rim" width="196px" />
+            <vault:field reference="material__rimr.health_authority_version__rim" width="196px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Physical Characteristics" name="physical_characteristics__c">
+        <vault:relatedObject relationship="container_physical_characteristics__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="physical_characteristics__rimr.name__v" width="198px" />
+            <vault:field reference="physical_characteristics__rimr.color__rim" width="198px" />
+            <vault:field reference="physical_characteristics__rimr.shape__rim" width="198px" />
+            <vault:field reference="physical_characteristics__rimr.depth__rim" width="198px" />
+            <vault:field reference="physical_characteristics__rimr.depth_unit__rim" width="198px" />
+            <vault:field reference="physical_characteristics__rimr.height__rim" width="198px" />
+            <vault:field reference="physical_characteristics__rimr.height_unit__rim" width="198px" />
+            <vault:field reference="physical_characteristics__rimr.nominal_value__rim" width="198px" />
+            <vault:field reference="physical_characteristics__rimr.nominal_volume_unit__rim" width="198px" />
+            <vault:field reference="physical_characteristics__rimr.width__rim" width="198px" />
+            <vault:field reference="physical_characteristics__rimr.width_unit__rim" width="198px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Components" name="components__c">
+        <vault:relatedObject relationship="container_components__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="component__rimr.name__v" width="196px" />
+            <vault:field reference="component__rimr.component_type__rim" width="196px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Container Manufacturers" name="manufacturers__c">
+        <vault:relatedObject relationship="container_manufacturers__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="manufacturer__rimr.name__v" width="197px" />
+            <vault:field reference="manufacturer__rimr.manufacturer_type__v" width="197px" />
+            <vault:field reference="manufacturer__rimr.organization__rim" width="197px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

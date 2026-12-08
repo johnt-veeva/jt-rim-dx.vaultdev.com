@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_site_organization__c (
+   label('Registered Site Organization for Impact'),
+   active(true),
+   description('Registered Site Organization for Impact'),
+   primary_object('registered_site_organization__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

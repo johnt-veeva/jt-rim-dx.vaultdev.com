@@ -1,0 +1,8 @@
+RECREATE Pagelayout pds_manufactured_item_manufacturer_detai__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('PDS Manufactured Item Manufacturer Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

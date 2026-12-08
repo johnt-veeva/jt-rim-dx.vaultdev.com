@@ -1,0 +1,8 @@
+RECREATE Pagelayout event_change_item_cntr_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Event Container Change Layout'),
+   page_markup(@page_markup.xml)
+);

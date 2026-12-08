@@ -1,0 +1,19 @@
+RECREATE Queue rim_safety_product_outbound_queue__v (
+   label('RIM to Safety Product Outbound queue'),
+   active(true),
+   description(),
+   message_delivery_event_handler(),
+   message_delivery_event_handler_user(''),
+   message_processor(),
+   message_processor_user(),
+   rollback_on_error(true),
+   sequential(false),
+   type('outbound'),
+   Queueconnection rim_safety_product_connection__v(
+      label('RIM to Safety Product Connection'),
+      active(true),
+      connection_name('safety_rim_connection__v'),
+      connection_type('vault_to_vault__sys'),
+      deliver_to_queue('rim_safety_product_inbound_queue__v')
+   )
+);

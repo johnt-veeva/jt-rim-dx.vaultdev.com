@@ -1,0 +1,31 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_product_cross_reference__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_medicinal_product_element__v" />
+            <vault:field reference="medicinal_product__v" />
+            <vault:field reference="product_cross_reference__v" />
+            <vault:field reference="reference_product_type__v" />
+            <vault:field reference="reference_product_type_term__v" />
+            <vault:field reference="reference_product_type_term_text__v" />
+            <vault:field reference="reference_product_type_code__v" />
+            <vault:field reference="reference_product_type_code_text__v" />
+            <vault:field reference="reference_product_pms_id__v" />
+            <vault:field reference="reference_product_pms_id_text__v" />
+            <vault:field reference="reference_product_permanent_id__v" />
+            <vault:field reference="reference_product_permanent_id_text__v" />
+            <vault:field reference="source_product_permanent_id__v" />
+            <vault:field reference="source_product_permanent_id_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

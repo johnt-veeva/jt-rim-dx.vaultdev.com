@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="task">
+        <vwf:label>Deviation Review</vwf:label>
+        <vwf:hideHomePageLink>false</vwf:hideHomePageLink>
+        <vwf:controls>
+            <vwf:control name="please_review_this_labeling_deviation_an__c" label="Please review this labeling deviation and set the Deviation Review Disposition field accordingly. Note that setting it to the value of Accepted for Dependent Countries will automatically create corresponding Labeling Deviation records for each Dependent Country's Activity." type="instructions">
+                <vwf:instructions>Please review this labeling deviation and set the Deviation Review Disposition field accordingly. Note that setting it to the value of Accepted for Dependent Countries will automatically create corresponding Labeling Deviation records for each Dependent Country's Activity.</vwf:instructions>
+            </vwf:control>
+            <vwf:control name="my_field_prompt_control__c" type="field">
+                <vwf:field reference="Object.labeling_deviation__v.deviation_review_disposition__v" required="true" />
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+    <vwf:assignment participant="part_reviewer__c" excludeowner="false" />
+    <vwf:assignmentType type="any" />
+    <vwf:notifications />
+    <vwf:reminders />
+    <vwf:completeWithoutViewing value="false" />
+    <vwf:taskRequirement requirement="required" />
+</vwf:stepdetails>

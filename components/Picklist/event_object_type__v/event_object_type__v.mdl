@@ -1,0 +1,36 @@
+RECREATE Picklist event_object_type__v (
+   label('Event Object Type'),
+   active(true),
+   Picklistentry investigational_event__c(
+      value('Investigational Event'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry labeling__c(
+      value('Labeling'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry manufacturing__c(
+      value('Manufacturing'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry other__c(
+      value('Other'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry regulatory_event__c(
+      value('Regulatory'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry safety_event__c(
+      value('Safety Event'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

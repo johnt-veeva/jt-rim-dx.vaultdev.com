@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate mdwapprovednotification__c (
+   label('MDW-Approved-Notification'),
+   active(true),
+   description('MDW approved notification'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.envelope__sys'),
+   subject('${Object.name__v}: Documents Approved'),
+   notification('<b>${Object.name__v}</b> has completed. The following documents have been approved: <p>${multiDocDocumentsList}</p>'),
+   email_body('<p>${notificationMessage}</p> '),
+   entity_type('object'),
+   notification_category('none__sys')
+);

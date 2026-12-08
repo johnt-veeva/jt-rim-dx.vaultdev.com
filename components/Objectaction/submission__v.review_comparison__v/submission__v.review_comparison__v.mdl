@@ -1,0 +1,8 @@
+RECREATE Objectaction submission__v.review_comparison__v (
+   label('Review Comparison'),
+   description('Review comparison'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissions.synchronizecontentplan.actions.SubmissionReviewComparisonAction'),
+   active(true),
+   available_all_states(true)
+);

@@ -1,0 +1,9 @@
+RECREATE Aitooltype resolve_readiness_scope_parameters__v (
+   label('Resolve Readiness Scope Parameters'),
+   active(true),
+   admin_configurable(false),
+   configuration_code('Aitooltypeconfigurationcode.com.veeva.vault.app.regulatory.ai.contentplanassistant.tool.resolvereadinessscopeparameters.ResolveReadinessScopeParametersToolTypeConfigurationHandler'),
+   configuration_layout(),
+   runtime_code('Aitooltyperuntimecode.com.veeva.vault.app.regulatory.ai.contentplanassistant.tool.resolvereadinessscopeparameters.ResolveReadinessScopeParametersToolTypeRuntimeHandler'),
+   support_custom_action(false)
+);

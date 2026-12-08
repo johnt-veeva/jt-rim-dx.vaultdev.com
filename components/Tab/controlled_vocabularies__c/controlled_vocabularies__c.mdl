@@ -1,0 +1,12 @@
+RECREATE Tab controlled_vocabularies__c (
+   active(true),
+   all_view_label('All Controlled Vocabularies'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Controlled Vocabularies'),
+   my_view_label('My Controlled Vocabularies'),
+   object('controlled_vocabulary__rim'),
+   order(5700),
+   parent(),
+   recent_view_label('Recent Controlled Vocabularies')
+);

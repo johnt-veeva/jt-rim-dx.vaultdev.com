@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.edl_item__v.xml_node_type__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>reference_leaf__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_RUN_WORKFLOW_ACTION" objectWorkflow="Objectworkflow.undo_set_reference_leaf__c" displayInAllActionsMenu="true" actionIcon="update__sys" />
+    </actions>
+</rule>

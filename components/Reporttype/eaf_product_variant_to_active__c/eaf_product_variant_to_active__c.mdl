@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_product_variant_to_active__c (
+   label('eAF - Product Variant to Active Substance - Multipass'),
+   active(false),
+   description('Product Variant with Product Variant Active Substances (Child) and Active Substance'),
+   primary_object('product_detail__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

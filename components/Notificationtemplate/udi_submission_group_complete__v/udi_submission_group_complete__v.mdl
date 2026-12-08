@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate udi_submission_group_complete__v (
+   label('UDI Submission Group Complete'),
+   active(true),
+   description('Message template for communicating the results of the UDI Submission Group when complete.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${Custom.udiSubmissionGroupLabel} Complete'),
+   notification('<p>${Custom.udiSubmissionGroupLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p> <p>This ${Custom.udiSubmissionGroupLabel} to ${Custom.healthAuthorityObjectLabel} ${Custom.healthAuthorityName} is complete with ${Custom.udiSubmissionGroupResults}.</p> <p>The lifecycle states of each ${Custom.udiSubmissionObjectLabel} as well as its data file and any associated ${Custom.registeredDeviceIdentifierObjectLabel} records have been updated, unless any warnings are indicated below.</p> <p>${Custom.lifecycleStateChangeWarnings}</p>'),
+   email_body('<p>${Custom.udiSubmissionGroupLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p> <p>This ${Custom.udiSubmissionGroupLabel} to ${Custom.healthAuthorityObjectLabel} ${Custom.healthAuthorityName} is complete with ${Custom.udiSubmissionGroupResults}.</p> <p>The lifecycle states of each ${Custom.udiSubmissionObjectLabel} as well as its data file and any associated ${Custom.registeredDeviceIdentifierObjectLabel} records have been updated, unless any warnings are indicated below.</p> <p>${Custom.lifecycleStateChangeWarnings}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

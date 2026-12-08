@@ -1,0 +1,21 @@
+RECREATE Securityprofile full_rim_contributor__c (
+   label('Full RIM - Contributor'),
+   active(true),
+   description('Users with this profile can create and edit core data (e.g. Products) and transactional data (e.g. Submissions) but can only view configuration data (e.g. Controlled Vocabularies). Applicable to: Registrations, Submissions, Archive, Publishing.'),
+   permission_sets('active_dossier_contributor__c',
+      'change_management_contributor__c',
+      'core_data_contributor__c',
+      'document_user_admin__c',
+      'ha_interaction_contributor__c',
+      'registration_contributor__c',
+      'report_and_dashboard_contributors__c',
+      'report_level_content_planning__c',
+      'study_data_admin__c',
+      'submissions_archive_contributor__c',
+      'submissions_foundational_data_manager__c',
+      'submissions_publishing_contributor__c',
+      'submission_content_planing_contributor__c',
+      'submission_planning_tracking_contrib__c',
+      'udi_contributor__c',
+      'xevmpdidmp_contributors__c')
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata casro_preview_commit_job__v (
+   label('Finish or Clear Related Records Preview'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Initiated from the Create Related Records preview, this job commits changes to the selected records and deletes the preview file when Finish is clicked, or it only deletes the preview file when Cancel is clicked.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.preview.jobs.CASROPreviewCommitJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

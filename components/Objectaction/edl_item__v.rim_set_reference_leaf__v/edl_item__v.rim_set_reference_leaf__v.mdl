@@ -1,0 +1,8 @@
+RECREATE Objectaction edl_item__v.rim_set_reference_leaf__v (
+   label('Set Reference Leaf'),
+   description('Action to launch Reference Leaf selection UI'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissionspublishing.referenceleaf.SetReferenceLeafRecordAction'),
+   active(true),
+   available_all_states(true)
+);

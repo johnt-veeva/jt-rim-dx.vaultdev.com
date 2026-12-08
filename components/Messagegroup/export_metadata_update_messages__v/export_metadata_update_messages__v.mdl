@@ -1,0 +1,94 @@
+RECREATE Messagegroup export_metadata_update_messages__v (
+   label('Export eCTD Metadata Update Message'),
+   active(true),
+   Message applied_all_link_label__v(
+      label(),
+      active(true),
+      default_value('Link to Viewer with Submission filter to visualize all updates'),
+      system_managed(true)
+   ),
+   Message applied_link_label__v(
+      label(),
+      active(true),
+      default_value('Link to Viewer with Submission filter that produced this output'),
+      system_managed(true)
+   ),
+   Message applied_sequence_id_label__v(
+      label(),
+      active(true),
+      default_value('Sequence ID applied in Viewer'),
+      system_managed(true)
+   ),
+   Message click_to_view_label__v(
+      label(),
+      active(true),
+      default_value('View'),
+      system_managed(true)
+   ),
+   Message document_title_label__v(
+      label(),
+      active(true),
+      default_value('Document Title'),
+      system_managed(true)
+   ),
+   Message orphaned_update_label__v(
+      label(),
+      active(true),
+      default_value('Orphaned Update?'),
+      system_managed(true)
+   ),
+   Message priority_number_label__v(
+      label(),
+      active(true),
+      default_value('Priority Number'),
+      system_managed(true)
+   ),
+   Message source_sequence_id_label__v(
+      label(),
+      active(true),
+      default_value('Sequence ID (where the Update was made)'),
+      system_managed(true)
+   ),
+   Message src_application_label__v(
+      label(),
+      active(true),
+      default_value('Application (where the Update was made)'),
+      system_managed(true)
+   ),
+   Message target_application_label__v(
+      label(),
+      active(true),
+      default_value('Application containing the Update Target'),
+      system_managed(true)
+   ),
+   Message target_sequence_id_label__v(
+      label(),
+      active(true),
+      default_value('Sequence ID containing the Update target'),
+      system_managed(true)
+   ),
+   Message type_of_update_label__v(
+      label(),
+      active(true),
+      default_value('Type of Update'),
+      system_managed(true)
+   ),
+   Message uuid_label__v(
+      label(),
+      active(true),
+      default_value('UUID'),
+      system_managed(true)
+   ),
+   Message value_after_update_label__v(
+      label(),
+      active(true),
+      default_value('Value (After Update)'),
+      system_managed(true)
+   ),
+   Message value_before_update_label__v(
+      label(),
+      active(true),
+      default_value('Value (Before Update)'),
+      system_managed(true)
+   )
+);

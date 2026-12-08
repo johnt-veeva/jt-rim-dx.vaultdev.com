@@ -1,0 +1,135 @@
+RECREATE Vsmpicklist organization_type__v (
+   label('Organization Type'),
+   active(true),
+   description('Defines organization type categories used by organization__rim.organization_type__rim, including Contract Research Organization, Educational Institution, Hardware/Software Platform Maker, and Health Authority, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.organization_type__rim'),
+   target_label('Organization Type'),
+   Vsmvalue clinical_research_organization__v(
+      label('Contract Research Organization'),
+      active(true),
+      description('A company contracted by the sponsor to lead and manage clinical trials or regulatory submissions.'),
+      synonyms('CRO',
+         'outsourced partner'),
+      target('clinical_research_organization__rim'),
+      target_label('Contract Research Organization')
+   ),
+   Vsmvalue distributor__v(
+      label('Distributor'),
+      active(true),
+      description('The entity responsible for the logistics and wholesale of the product within a market after it has been manufactured.'),
+      synonyms('wholesaler',
+         'logistics provider'),
+      target('distributor__v'),
+      target_label('Distributor')
+   ),
+   Vsmvalue educational_institution__v(
+      label('Educational Institution'),
+      active(true),
+      description('Universities or research hospitals, typically involved as trial sites or in early-stage R&D.'),
+      synonyms('academia',
+         'university',
+         'research institute'),
+      target('educational_institution__v'),
+      target_label('Educational Institution')
+   ),
+   Vsmvalue health_authority__v(
+      label('Health Authority'),
+      active(true),
+      description('The government agency responsible for granting marketing authorizations and overseeing clinical trials.'),
+      synonyms('regulatory agency',
+         'ministry of health',
+         'competent authority',
+         'nca',
+         'HA'),
+      target('health_authority__rim'),
+      target_label('Health Authority')
+   ),
+   Vsmvalue health_care__v(
+      label('Health care'),
+      active(true),
+      description('Organizations providing direct patient care, such as hospitals or clinics.'),
+      synonyms('hospital',
+         'clinic',
+         'HCP organization'),
+      target('health_care__v'),
+      target_label('Health care')
+   ),
+   Vsmvalue hw_or_sw_platform_manufacturer__v(
+      label('Hardware/Software Platform Maker'),
+      active(true),
+      description('Vendors providing the digital or mechanical infrastructure used in a medical device (relevant for SaMD or digital health).'),
+      synonyms('tech vendor',
+         'platform provider'),
+      target('hw_or_sw_platform_manufacturer__v'),
+      target_label('Hardware/Software Platform Maker')
+   ),
+   Vsmvalue industry__v(
+      label('Industry'),
+      active(true),
+      description('Broadly refers to other commercial entities within the life sciences sector that don\''t fit a specific service role.'),
+      synonyms('pharma/biotech peer',
+         'commercial partner'),
+      target('industry__v'),
+      target_label('Industry')
+   ),
+   Vsmvalue issuing_agency__v(
+      label('Issuing Agency'),
+      active(true),
+      description('Entities that provide unique identifiers or certifications required for submissions (e.g., GS1 for UDI, or agencies issuing DUNS numbers).'),
+      synonyms('ID issuer',
+         'standards body'),
+      target('issuing_agency__v'),
+      target_label('Issuing Agency')
+   ),
+   Vsmvalue manufacturer__v(
+      label('Manufacturer'),
+      active(true),
+      description('The facility or company responsible for the physical production, packaging, or labeling of the drug or device.'),
+      synonyms('site',
+         'fabricator',
+         'production facility',
+         'packager'),
+      target('manufacturer__rim'),
+      target_label('Manufacturer')
+   ),
+   Vsmvalue notified_body__v(
+      label('Certification Body'),
+      active(true),
+      description('An organization that audits and issues certificates (like ISO or CE marking) to prove compliance with specific standards.'),
+      synonyms('notified body',
+         'registrar',
+         'accredited body'),
+      target('notified_body__v'),
+      target_label('Certification Body')
+   ),
+   Vsmvalue other__v(
+      label('Other'),
+      active(true),
+      description('A catch-all for any organization that does not align with the predefined categories.'),
+      synonyms('miscellaneous',
+         'alternate'),
+      target('other__rim'),
+      target_label('Other')
+   ),
+   Vsmvalue registration_holder__v(
+      label('Registration Holder'),
+      active(true),
+      description('The legal entity that owns the Marketing Authorization (MA) in a specific country.'),
+      synonyms('marketing authorization holder',
+         'MAH',
+         'license holder',
+         'applicant'),
+      target('registration_holder__rim'),
+      target_label('Registration Holder')
+   ),
+   Vsmvalue sme__v(
+      label('SME'),
+      active(true),
+      description('A category of company defined by its size/revenue, often used in the EU to qualify for reduced regulatory fees.'),
+      synonyms('small business',
+         'emerging pharma'),
+      target('sme__v'),
+      target_label('SME')
+   )
+);

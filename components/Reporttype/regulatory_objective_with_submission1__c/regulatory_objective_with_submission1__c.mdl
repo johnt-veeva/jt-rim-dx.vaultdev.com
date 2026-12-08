@@ -1,0 +1,9 @@
+RECREATE Reporttype regulatory_objective_with_submission1__c (
+   label('Regulatory Objective with Submission Regulatory Objective and Sub'),
+   active(true),
+   description('Regulatory Objective with Submission Regulatory Objectives (Child) and Submission'),
+   primary_object('regulatory_objective__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

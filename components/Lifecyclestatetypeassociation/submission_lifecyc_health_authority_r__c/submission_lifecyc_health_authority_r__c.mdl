@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation submission_lifecyc_health_authority_r__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.submission_lifecycle_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.ha_received_state__c'),
+   state_type('Lifecyclestatetype.health_authority_received__v')
+);

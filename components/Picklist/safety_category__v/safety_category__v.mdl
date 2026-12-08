@@ -1,0 +1,26 @@
+RECREATE Picklist safety_category__v (
+   label('Safety Category'),
+   active(true),
+   Picklistentry class_i__v(
+      value('Class I'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry class_ii__v(
+      value('Class II'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry class_iii__v(
+      value('Class III'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry class_iv__v(
+      value('Class IV'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

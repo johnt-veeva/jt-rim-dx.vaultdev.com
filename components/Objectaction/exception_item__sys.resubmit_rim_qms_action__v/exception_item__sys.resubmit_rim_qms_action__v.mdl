@@ -1,0 +1,8 @@
+RECREATE Objectaction exception_item__sys.resubmit_rim_qms_action__v (
+   label('Resubmit Message'),
+   description('Action to resubmit a failed QMS-RIM connection message.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.rimqms.actions.RIMQMSObjectExceptionMessageItemAction'),
+   active(true),
+   available_all_states(true)
+);

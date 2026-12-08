@@ -1,0 +1,87 @@
+RECREATE Rimobjectmapping ro_app_inactive_ingredient__v (
+   label(),
+   active(true),
+   source_object('Object.regulatory_objective_inactive_ingredient__v'),
+   target_object('Object.application_inactive_ingredient__v'),
+   Rimfieldmapping inactive_ingredient__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.inactive_ingredient__v'),
+      source_object('Object.regulatory_objective_inactive_ingredient__v'),
+      target_field('Field.inactive_ingredient__v'),
+      target_object('Object.application_inactive_ingredient__v')
+   ),
+   Rimfieldmapping inactive_ingredient_name__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.inactive_ingredient_name__v'),
+      source_object('Object.regulatory_objective_inactive_ingredient__v'),
+      target_field('Field.inactive_ingredient_name__v'),
+      target_object('Object.application_inactive_ingredient__v')
+   ),
+   Rimfieldmapping inactive_ingredient_strength__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.inactive_ingredient_strength__v'),
+      source_object('Object.regulatory_objective_inactive_ingredient__v'),
+      target_field('Field.inactive_ingredient_strength__v'),
+      target_object('Object.application_inactive_ingredient__v')
+   ),
+   Rimfieldmapping manufacturer__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturer__v'),
+      source_object('Object.regulatory_objective_inactive_ingredient__v'),
+      target_field('Field.manufacturer__v'),
+      target_object('Object.application_inactive_ingredient__v')
+   ),
+   Rimfieldmapping manufacturing_site_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_site_role__v'),
+      source_object('Object.regulatory_objective_inactive_ingredient__v'),
+      target_field('Field.manufacturing_site_role__v'),
+      target_object('Object.application_inactive_ingredient__v')
+   ),
+   Rimfieldmapping registered_site_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.registered_site_role__v'),
+      source_object('Object.regulatory_objective_inactive_ingredient__v'),
+      target_field('Field.registered_site_role__v'),
+      target_object('Object.application_inactive_ingredient__v')
+   ),
+   Rimfieldmapping role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.role__v'),
+      source_object('Object.regulatory_objective_inactive_ingredient__v'),
+      target_field('Field.role__v'),
+      target_object('Object.application_inactive_ingredient__v')
+   ),
+   Rimfieldmapping site_product_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_product_type__v'),
+      source_object('Object.regulatory_objective_inactive_ingredient__v'),
+      target_field('Field.site_product_type__v'),
+      target_object('Object.application_inactive_ingredient__v')
+   ),
+   Rimfieldmapping site_registration__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_registration__v'),
+      source_object('Object.regulatory_objective_inactive_ingredient__v'),
+      target_field('Field.site_registration__v'),
+      target_object('Object.application_inactive_ingredient__v')
+   )
+);

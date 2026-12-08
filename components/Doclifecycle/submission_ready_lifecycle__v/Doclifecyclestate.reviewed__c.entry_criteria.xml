@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="documentLifecycleEntryCriteria.rim_v.documentContentEntryCriteria">
+                <xml_option_key>in_state_type_option</xml_option_key>
+                <xml_state_type_keys>
+                    <xml_state_type_key>base:batch:in_review</xml_state_type_key>
+                </xml_state_type_keys>
+            </action>
+        </actions>
+    </rule>
+</rules>

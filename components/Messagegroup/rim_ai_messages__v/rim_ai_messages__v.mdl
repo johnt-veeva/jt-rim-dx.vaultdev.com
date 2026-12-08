@@ -1,0 +1,10 @@
+RECREATE Messagegroup rim_ai_messages__v (
+   label('RIM AI Messages'),
+   active(true),
+   Message unexpected_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error occurred. Please try again. If the issue persists, please contact your Vault administrator, referencing this conversation.'),
+      system_managed(true)
+   )
+);

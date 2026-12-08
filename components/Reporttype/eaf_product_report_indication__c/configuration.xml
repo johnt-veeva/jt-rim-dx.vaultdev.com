@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="eaf_full_indication_text__c.full_indication_text_idmp__v___therapeutic_indication__v.id" joinKey="eaf_registration_to_registered_indica__c.registered_indication__rim___registration__rim.id" nameRef="join_ref_1__v" joinType="inner">
+            <vrt:joinRelationships>
+                <vrt:joinRelationship key="eaf_registration_to_registered_indica__c.registration__rim.id" joinKey="eaf_registration_to_medicinal_product__c.registration__rim.id" nameRef="join_ref_2__v" joinType="inner" />
+            </vrt:joinRelationships>
+        </vrt:joinRelationship>
+    </vrt:joinRelationships>
+</vrt:reportType>

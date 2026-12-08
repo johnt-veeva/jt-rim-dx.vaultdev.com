@@ -1,0 +1,14 @@
+RECREATE Page assess_local_activities_page__v (
+   label('Assess Local Activities'),
+   active(true),
+   client_distribution(),
+   default_client_code('assess_local_activities_page__v'),
+   description('Assess local activities.'),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(false),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.registrations.ala.AssessLocalActivitiesPage'),
+   url_path_name('assess-local-activities')
+);

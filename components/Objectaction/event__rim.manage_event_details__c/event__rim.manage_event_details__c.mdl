@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.manage_event_details__c (
+   label('Manage Event Details'),
+   description('Generates a data preview file to review and refine existing Event relationships.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.cmed.action.ManageEventDetailsAction'),
+   active(true),
+   available_all_states(false)
+);

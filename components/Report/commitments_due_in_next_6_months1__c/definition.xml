@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment__rim.commitment_due_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment__rim.commitment_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment__rim.full_commitment_text__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment__rim___applications__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment__rim___applications__v.application_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment__rim___applications__v.lead_market__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents___commitment__v.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="NE" leftValue="commitment__rim.state__v" rightValue="Closed" labelValues="Closed" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="NE" leftValue="commitment__rim.state__v" rightValue="Inactive" labelValues="Inactive" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="INNEXTMONTH" leftValue="commitment__rim.commitment_due_date__rim" rightValue="180" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="commitment__rim.commitment_due_date__rim" period="MONTH" groupBySortOn="commitment__rim.commitment_due_date__rim" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="commitment__rim.applications__v" groupBySortOn="commitment__rim.applications__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="commitment__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

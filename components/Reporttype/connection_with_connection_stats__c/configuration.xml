@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:downRelationships>
+        <vrt:downRelationship key="connection_stats__sys.connection__sys" />
+    </vrt:downRelationships>
+</vrt:reportType>

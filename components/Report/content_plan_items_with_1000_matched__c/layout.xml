@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="content_plan_item_with_content_plan__c.edl_item__v.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="content_plan_item_with_content_plan__c.edl_item__v___edl__v.name__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="content_plan_item_with_content_plan__c.edl_item__v.all_doc_count__v" type="documentProperty" index="2" columnWidth="246" />
+        <vrp:column key="content_plan_item_with_content_plan__c.edl_item__v___edl__v.matching_fields__v" type="documentProperty" index="3" columnWidth="295" />
+        <vrp:column key="content_plan_item_with_content_plan__c.edl_item__v___edl__v.source_edl_template__v" type="documentProperty" index="4" columnWidth="274" />
+        <vrp:column key="content_plan_item_with_content_plan__c.edl_item__v.source_edl_item_template__v" type="documentProperty" index="5" columnWidth="325" />
+        <vrp:column key="content_plan_item_with_content_plan__c.edl_item__v___edl__v.primary_submission__v" type="documentProperty" index="6" columnWidth="222" />
+        <vrp:column key="content_plan_item_with_content_plan__c.edl_item__v___edl__v.primary_application__v" type="documentProperty" index="7" columnWidth="219" />
+        <vrp:column key="content_plan_item_with_content_plan__c.edl_item__v___edl__v.report_level_content_plan__v" type="documentProperty" index="8" columnWidth="253" />
+        <vrp:column key="join_ref_1__v.matched_documents___matching_doc_id__v.name__v" type="documentProperty" index="9" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.edl_item__v.doc_type_details__v" type="documentProperty" index="10" columnWidth="245" />
+        <vrp:column key="join_ref_1__v.matched_documents___matching_doc_id__v.type__v" type="documentProperty" index="11" columnWidth="155" />
+        <vrp:column key="join_ref_1__v.matched_documents___matching_doc_id__v.subtype__v" type="documentProperty" index="12" columnWidth="155" />
+        <vrp:column key="join_ref_1__v.matched_documents___matching_doc_id__v.classification__v" type="documentProperty" index="13" columnWidth="173" />
+    </vrp:columns>
+</vrp:reportFormat>

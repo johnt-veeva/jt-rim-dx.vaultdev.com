@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate scp_comparison_result__v (
+   label('SCP Comparison Result'),
+   active(true),
+   description('Message sent to the initiating user after running the Compare & Merge action on a Submission record.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.submission__v'),
+   subject('${actionLabel} to ${submissionLabel} ${submissionName}.'),
+   notification('<p>${actionLabel} to target ${submissionLabel}: ${submissionLink} initiated and ${viewComparison} from source is ${comparisonStatus}.</p> <p><b>Details:</b></p> <p>${comparisonDetails}</p>${submissionOwnerMessage}'),
+   email_body('<p>${actionLabel} to target ${submissionLabel}: ${submissionLink} initiated and ${viewComparison} from source is ${comparisonStatus}.</p> <p><b>Details:</b></p> <p>${comparisonDetails}</p>${submissionOwnerMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,21 @@
+RECREATE Picklist product_stage__v (
+   label('Product Stage'),
+   active(true),
+   Picklistentry nonclinical__v(
+      value('Nonclinical'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry clinical__v(
+      value('Clinical'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry commercial__v(
+      value('Commercial'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

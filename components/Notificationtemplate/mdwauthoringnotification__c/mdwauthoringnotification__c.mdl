@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate mdwauthoringnotification__c (
+   label('MDW-Authoring-Notification'),
+   active(true),
+   description('MDW authoring completion notification'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.envelope__sys'),
+   subject('${Object.name__v}: Authoring is complete for documents'),
+   notification('<b>${Object.name__v}</b> has completed for documents:
+<p>${multiDocDocumentsList}</p>
+<p>Please review the document and determine next steps.</p>'),
+   email_body('<p>${notificationMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

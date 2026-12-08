@@ -1,0 +1,8 @@
+RECREATE Aitool retrieve_cp_readiness_detailed_issue__v (
+   label('Retrieve CP Readiness Detailed Issue'),
+   active(true),
+   configuration(),
+   description('Returns detailed readiness findings to answer follow up questions or request for more details about specific items/issues. Narrowed by at least one of: readiness check IDs, Content Plan IDs, Content Plan Item IDs, or Matched Document IDs.'),
+   input(),
+   tool_type('Aitooltype.cp_readiness_detailed_retrieval__v')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout pds_classification_system_legal_basis__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('PDS Legal Basis Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

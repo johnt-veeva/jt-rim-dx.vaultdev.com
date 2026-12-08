@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate event_create_document_sets_from_template__v (
+   label('Event Create Document Sets From Template'),
+   active(true),
+   description('Notification indicating completion & results of the create document sets from templates asynchronous job for Events.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.event__rim'),
+   subject('Create ${Custom.pluralDocumentSetLabel} From Template for ${Custom.eventRecordNameLink} Complete with ${Custom.createDocSetFromTemplateResult}'),
+   notification('<p>Create ${Custom.pluralDocumentSetLabel} from template for ${Custom.eventRecordNameLink} is complete with ${Custom.createDocSetFromTemplateResult}.</p><p>${Custom.createDocSetsFromTemplateDetails}</p>'),
+   email_body('<p>Create ${Custom.pluralDocumentSetLabel} from template for ${Custom.eventRecordNameLink} is complete with ${Custom.createDocSetFromTemplateResult}.</p><p>${Custom.createDocSetsFromTemplateDetails}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

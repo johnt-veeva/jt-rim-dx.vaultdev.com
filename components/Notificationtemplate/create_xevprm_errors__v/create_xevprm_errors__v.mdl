@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate create_xevprm_errors__v (
+   label('Create XEVPRM Errors'),
+   active(true),
+   description('Notification template for create XEVPRM errors.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Create XEVPRM for ${productDataSubmission} - ${productDataMessage} has encountered errors.'),
+   notification('<p>Your XEVPRM request from ${productDataSubmission} has encountered errors</p> <p>Details: <ul> <li> <a href="${csvFile}">Error Detail File</a></li></ul>'),
+   email_body('<p>Your XEVPRM request from ${productDataSubmission} has encountered errors</p> <p>Details: <ul> <li> <a href="${csvFile}">Error Detail File</a></li></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

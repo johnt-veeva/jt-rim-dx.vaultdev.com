@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_product_report_indication__c (
+   label('Indication'),
+   active(false),
+   description('The eAF product report for therapeutic indication data.'),
+   primary_object('eaf_full_indication_text__c.full_indication_text_idmp__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

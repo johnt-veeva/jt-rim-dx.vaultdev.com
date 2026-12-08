@@ -1,0 +1,21 @@
+RECREATE Picklist mapping_location__v (
+   label('Mapping Location'),
+   active(true),
+   Picklistentry clinical_operations__v(
+      value('Clinical Operations'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry promomats__v(
+      value('Promomats'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry quality__v(
+      value('Quality'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

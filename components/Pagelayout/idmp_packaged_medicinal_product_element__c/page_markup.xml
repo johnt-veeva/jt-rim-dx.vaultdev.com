@@ -1,0 +1,109 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_packaged_medicinal_product_element__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_medicinal_product_element__v" />
+            <vault:field reference="medicinal_product__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="registration__v" />
+            <vault:field reference="registered_packaged_medicinal_product__v" />
+            <vault:spacer />
+            <vault:spacer />
+            <vault:field reference="package_pms_id__v" />
+            <vault:field reference="package_pms_id_text__v" />
+            <vault:field reference="pcid__v" />
+            <vault:field reference="pcid_text__v" />
+            <vault:field reference="legal_status_of_supply__v" />
+            <vault:field reference="legal_status_of_supply_term__v" />
+            <vault:field reference="legal_status_of_supply_term_text__v" />
+            <vault:field reference="legal_status_of_supply_code__v" />
+            <vault:field reference="legal_status_of_supply_code_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="PDS Pack Sizes" name="idmp_pack_sizes__c">
+        <vault:relatedObject relationship="idmp_pack_sizes__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="199px" />
+            <vault:field reference="pack_size__v" width="199px" />
+            <vault:field reference="pack_size_value__v" width="199px" />
+            <vault:field reference="pack_size_unit__v" width="199px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="PDS Package Descriptions" name="idmp_package_descriptions__c">
+        <vault:relatedObject relationship="idmp_package_descriptions__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="196px" />
+            <vault:field reference="package_description__v" width="196px" />
+            <vault:field reference="language__v" width="196px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="PDS Package Manufacturers" name="idmp_package_manufacturers__c">
+        <vault:relatedObject relationship="idmp_package_manufacturers__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="199px" />
+            <vault:field reference="location_id__v" width="199px" />
+            <vault:field reference="organization_id__v" width="199px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="PDS Package Marketing Statuses" name="idmp_package_marketing_statuses__c">
+        <vault:relatedObject relationship="idmp_package_marketing_statuses__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="196px" />
+            <vault:field reference="registered_packaged_medicinal_product__v" width="196px" />
+            <vault:field reference="marketing_status__v" width="196px" />
+            <vault:field reference="marketing_status_date_start__v" width="196px" />
+            <vault:field reference="marketing_status_date_stop__v" width="196px" />
+            <vault:field reference="country__v" width="196px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="PDS Package Authorisation Statuses" name="idmp_package_authorisation_statuses__c">
+        <vault:relatedObject relationship="idmp_package_authorisation_statuses__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="196px" />
+            <vault:field reference="registered_packaged_medicinal_product__v" width="196px" />
+            <vault:field reference="regulatory_authorisation_type__v" width="196px" />
+            <vault:field reference="marketing_authorisation_number__v" width="196px" />
+            <vault:field reference="country__v" width="196px" />
+            <vault:field reference="authorisation_status__v" width="196px" />
+            <vault:field reference="authorisation_status_date__v" width="196px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="PDS Containers" name="idmp_containers__c">
+        <vault:relatedObject relationship="idmp_containers__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="196px" />
+            <vault:field reference="packaging__v" width="196px" />
+            <vault:field reference="container__v" width="196px" />
+            <vault:field reference="container_type__v" width="196px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="PDS Manufactured Items" name="idmp_manufactured_items__c">
+        <vault:relatedObject relationship="idmp_manufactured_items__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="196px" />
+            <vault:field reference="idmp_packaged_medicinal_product_element__v" width="196px" />
+            <vault:field reference="packaging__v" width="196px" />
+            <vault:field reference="packaging_product_variant__v" width="196px" />
+            <vault:field reference="product__v" width="196px" />
+            <vault:field reference="product_variant__v" width="196px" />
+            <vault:field reference="manufactured_item_quantity_value__v" width="196px" />
+            <vault:field reference="manufactured_item_quantity_unit__v" width="196px" />
+            <vault:field reference="manufactured_dose_form__v" width="196px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="PDS Shelf Lives" name="idmp_shelf_lives__c">
+        <vault:relatedObject relationship="idmp_shelf_lifes__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="196px" />
+            <vault:field reference="idmp_packaged_medicinal_product_element__v" width="196px" />
+            <vault:field reference="registration__v" width="196px" />
+            <vault:field reference="shelf_life__v" width="196px" />
+            <vault:field reference="shelf_life_type__v" width="196px" />
+            <vault:field reference="shelf_life_time_period_value__v" width="196px" />
+            <vault:field reference="shelf_life_time_period_units__v" width="196px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="applicable_product_type__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

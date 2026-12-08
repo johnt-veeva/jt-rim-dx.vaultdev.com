@@ -1,0 +1,406 @@
+RECREATE Messagegroup active_dossier_editor_messages__v (
+   label('RIM Active Dossier Editor Message'),
+   active(true),
+   Message add_edit_action_label__v(
+      label(),
+      active(true),
+      default_value('Add'),
+      system_managed(true)
+   ),
+   Message add_or_remove_non_exist_rel_error__v(
+      label(),
+      active(true),
+      default_value('Unable to ${action_name} relationship to ${record_name}: the relationship does not exist.'),
+      system_managed(true)
+   ),
+   Message add_or_remove_relationship_error__v(
+      label(),
+      active(true),
+      default_value('Unable to ${action_name} relationship with ${record_name}: ${error_message}.'),
+      system_managed(true)
+   ),
+   Message additional_comments__v(
+      label(),
+      active(true),
+      default_value('Additional Comments'),
+      system_managed(true)
+   ),
+   Message adid_create_limit_will_exceed__v(
+      label(),
+      active(true),
+      default_value('This will exceed the limit of ${count} ${object_label} to be created. Please adjust your selection, or select Refresh to reload the page and try again.'),
+      system_managed(true)
+   ),
+   Message adid_display_limit_is_met__v(
+      label(),
+      active(true),
+      default_value('You have already reached the limit of ${count} ${object_label} to be created. Please Save your current updates first and try again.'),
+      system_managed(true)
+   ),
+   Message block_navigation_dialog_text__v(
+      label(),
+      active(true),
+      default_value('While the changes in progress will still run if you leave this page, you will no longer be able to monitor the result or progress of the changes if you leave. Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message block_navigation_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Changes in Progress'),
+      system_managed(true)
+   ),
+   Message clinical_nonclinical_study_conflict__v(
+      label(),
+      active(true),
+      default_value('${clinical_study_field_label} and ${nonclinical_study_field_label} cannot both be populated.'),
+      system_managed(true)
+   ),
+   Message clinical_study_conflict__v(
+      label(),
+      active(true),
+      default_value('${product_family_field_label}, ${product_field_label}, ${active_substance_field_label}, ${inactive_ingredient_field_label}, ${product_manufacturer_field_label}, ${active_substance_manufacturer_field_label}, and ${inactive_ingredient_manufacturer_field_label} cannot be populated if ${clinical_study_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message complete_delete_message__v(
+      label(),
+      active(true),
+      default_value('This record has been deleted. Please refresh to see changes.'),
+      system_managed(true)
+   ),
+   Message complete_edit_message__v(
+      label(),
+      active(true),
+      default_value('Edit complete. You may need to refresh to see changes.'),
+      system_managed(true)
+   ),
+   Message complete_move_message__v(
+      label(),
+      active(true),
+      default_value('This row is moved to ${templateName}. Please refresh to see changes.'),
+      system_managed(true)
+   ),
+   Message confirm_pending_action_label__v(
+      label(),
+      active(true),
+      default_value('Confirm Pending'),
+      system_managed(true)
+   ),
+   Message date__v(
+      label(),
+      active(true),
+      default_value('Date'),
+      system_managed(true)
+   ),
+   Message delete_record_error__v(
+      label(),
+      active(true),
+      default_value('Failed to delete record: ${error_message}'),
+      system_managed(true)
+   ),
+   Message deletion_action_type__v(
+      label(),
+      active(true),
+      default_value('deletion'),
+      system_managed(true)
+   ),
+   Message dependent_field_removal_message__v(
+      label(),
+      active(true),
+      default_value('Changing ${controllingField} will remove values from dependent fields [${dependentField}]'),
+      system_managed(true)
+   ),
+   Message detailed_delete_record_error__v(
+      label(),
+      active(true),
+      default_value('Failed to delete ${object_label} records ${record_id}: ${error_message}'),
+      system_managed(true)
+   ),
+   Message disabled_global_filter_hover_text__v(
+      label(),
+      active(true),
+      default_value('Unable to change filters in Edit mode. If you need to change filters, please select Finish to return to View mode.'),
+      system_managed(true)
+   ),
+   Message disabled_saved_view_hover_text__v(
+      label(),
+      active(true),
+      default_value('Unable to change the saved view in Edit mode. If you need to change the view, please select Finish to return to View mode.'),
+      system_managed(true)
+   ),
+   Message dnd_section_no_add_permission__v(
+      label(),
+      active(true),
+      default_value('Insufficient Permission: Unable to add records in this section due to missing permissions for one or more fields'),
+      system_managed(true)
+   ),
+   Message edit_action_label__v(
+      label(),
+      active(true),
+      default_value('Action'),
+      system_managed(true)
+   ),
+   Message edit_record_error__v(
+      label(),
+      active(true),
+      default_value('Failed to update record: ${error_message}'),
+      system_managed(true)
+   ),
+   Message edit_selections__v(
+      label(),
+      active(true),
+      default_value('Edit Selections (${selectedAdidCount})'),
+      system_managed(true)
+   ),
+   Message editor_title__v(
+      label(),
+      active(true),
+      default_value('Active Dossier Editor'),
+      system_managed(true)
+   ),
+   Message filters__v(
+      label(),
+      active(true),
+      default_value('Filters'),
+      system_managed(true)
+   ),
+   Message incomplete_delete_record_error__v(
+      label(),
+      active(true),
+      default_value('Not completed due to error deleting records ${record_id}'),
+      system_managed(true)
+   ),
+   Message indication_conflict__v(
+      label(),
+      active(true),
+      default_value('${product_family_field_label}, ${product_field_label}, ${active_substance_field_label}, ${inactive_ingredient_field_label}, ${product_manufacturer_field_label}, ${active_substance_manufacturer_field_label}, ${inactive_ingredient_manufacturer_field_label}, and ${nonclinical_study_field_label} cannot be populated if ${indication_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message internal_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected error. Please try again. Contact your Vault administrator if this issue persists.'),
+      system_managed(true)
+   ),
+   Message internal_load_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected error while loading the page. Please try again. Contact your Vault administrator if this issue persists.'),
+      system_managed(true)
+   ),
+   Message invalid_record_config__v(
+      label(),
+      active(true),
+      default_value('At least one of the following fields must be populated: ${active_substance_field_label}, ${product_field_label}, ${inactive_ingredient_field_label}, ${product_family_field_label}, ${clinical_study_field_label}, ${nonclinical_study_field_label}, or ${indication_field_label}.'),
+      system_managed(true)
+   ),
+   Message merge_failed_error__v(
+      label(),
+      active(true),
+      default_value('Record merge failed to complete. If this error persists, please contact your Vault administrator.'),
+      system_managed(true)
+   ),
+   Message merge_failed_to_delete_error__v(
+      label(),
+      active(true),
+      default_value('Record merge failed to complete. Failed to delete record ${record_id}: ${error_message}. If this error persists, please contact your Vault administrator.'),
+      system_managed(true)
+   ),
+   Message merge_failed_to_delete_unexpected_error__v(
+      label(),
+      active(true),
+      default_value('Record merge failed to complete due to an unexpected error. Failed to delete record ${record_id}. If this error persists, please contact your Vault administrator.'),
+      system_managed(true)
+   ),
+   Message merge_failed_to_update_error__v(
+      label(),
+      active(true),
+      default_value('Failed to update fields: ${error_message}. If this error persists, please contact your Vault administrator.'),
+      system_managed(true)
+   ),
+   Message merge_failed_to_update_unexpected_error__v(
+      label(),
+      active(true),
+      default_value('Failed to update fields due to an unexpected error. If this error persists, please contact your Vault administrator.'),
+      system_managed(true)
+   ),
+   Message move_action_label__v(
+      label(),
+      active(true),
+      default_value('Move'),
+      system_managed(true)
+   ),
+   Message move_dialog_header_label__v(
+      label(),
+      active(true),
+      default_value('Move Sections (${selectedAdidCount})'),
+      system_managed(true)
+   ),
+   Message move_dialog_header_message__v(
+      label(),
+      active(true),
+      default_value('Please select which Active Dossier Template to move the selected Active Dossier Item Detail records to.'),
+      system_managed(true)
+   ),
+   Message move_dialog_input_placeholder__v(
+      label(),
+      active(true),
+      default_value('Select template'),
+      system_managed(true)
+   ),
+   Message move_dialog_section_label__v(
+      label(),
+      active(true),
+      default_value('Section'),
+      system_managed(true)
+   ),
+   Message move_record_error__v(
+      label(),
+      active(true),
+      default_value('Failed to move to ${templateName}. ${error_message}'),
+      system_managed(true)
+   ),
+   Message no_permission__v(
+      label(),
+      active(true),
+      default_value('You have insufficient permissions to complete this action.'),
+      system_managed(true)
+   ),
+   Message nonclinical_study_conflict__v(
+      label(),
+      active(true),
+      default_value('${product_family_field_label}, ${product_field_label}, ${active_substance_field_label}, ${inactive_ingredient_field_label}, ${product_manufacturer_field_label}, ${active_substance_manufacturer_field_label}, and ${inactive_ingredient_manufacturer_field_label} cannot be populated if ${nonclinical_study_field_label} is populated.'),
+      system_managed(true)
+   ),
+   Message over_record_selector_limit__v(
+      label(),
+      active(true),
+      default_value('Display limit reached.'),
+      system_managed(true)
+   ),
+   Message over_record_selector_limit_hover__v(
+      label(),
+      active(true),
+      default_value('Type to refine your search.'),
+      system_managed(true)
+   ),
+   Message pending_updates_count__v(
+      label(),
+      active(true),
+      default_value('Updates (${editCount})'),
+      system_managed(true)
+   ),
+   Message primary_input_disabled_title_message__v(
+      label(),
+      active(true),
+      default_value('Edit ${controllingFieldName} to enable'),
+      system_managed(true)
+   ),
+   Message progress_move_message__v(
+      label(),
+      active(true),
+      default_value('Move to ${templateName} in progress. You must wait until this completes before initiating another action for this record.'),
+      system_managed(true)
+   ),
+   Message progress_update_message__v(
+      label(),
+      active(true),
+      default_value('Updates in progress. You must wait until this completes before initiating another action for this record.'),
+      system_managed(true)
+   ),
+   Message provide_reason__v(
+      label(),
+      active(true),
+      default_value('Provide Reason'),
+      system_managed(true)
+   ),
+   Message reason_label__v(
+      label(),
+      active(true),
+      default_value('Reason'),
+      system_managed(true)
+   ),
+   Message reason_message__v(
+      label(),
+      active(true),
+      default_value('Please provide a reason for ${actionType}.'),
+      system_managed(true)
+   ),
+   Message record_not_found__v(
+      label(),
+      active(true),
+      default_value('The record no longer exists. Please refresh to see the latest records.'),
+      system_managed(true)
+   ),
+   Message refresh_warning__v(
+      label(),
+      active(true),
+      default_value('Refreshing will reload the page and clear the existing markup.'),
+      system_managed(true)
+   ),
+   Message related_adid_warning__v(
+      label(),
+      active(true),
+      default_value('The edits performed may impact the accuracy of the record''s ${object_label} relationships.'),
+      system_managed(true)
+   ),
+   Message remove_edit_action_label__v(
+      label(),
+      active(true),
+      default_value('Remove'),
+      system_managed(true)
+   ),
+   Message ro_constraint_error__v(
+      label(),
+      active(true),
+      default_value('Either this or another value is not valid based on the related ${roObjectLabel}. Please ensure a valid ${roObjectLabel1} relationship is created or updated first and try again.'),
+      system_managed(true)
+   ),
+   Message select_reason__v(
+      label(),
+      active(true),
+      default_value('Select Reason'),
+      system_managed(true)
+   ),
+   Message transactions__v(
+      label(),
+      active(true),
+      default_value('Transactions'),
+      system_managed(true)
+   ),
+   Message uniqueness_key_conflict__v(
+      label(),
+      active(true),
+      default_value('There is already an existing record with the same uniqueness key. You may not create duplicate records with the same identifying metadata.'),
+      system_managed(true)
+   ),
+   Message uniqueness_key_fixes_running__v(
+      label(),
+      active(true),
+      default_value('A migration is in progress for Active Dossier. Some edits may be reverted. Please refresh the page and confirm that your edits were saved successfully.'),
+      system_managed(true)
+   ),
+   Message update_action_type__v(
+      label(),
+      active(true),
+      default_value('update'),
+      system_managed(true)
+   ),
+   Message update_label__v(
+      label(),
+      active(true),
+      default_value('Update'),
+      system_managed(true)
+   ),
+   Message value_constraint_hover_msg__v(
+      label(),
+      active(true),
+      default_value('If you do not see the value you are expecting, please ensure the ${object_label} record is created or updated first.'),
+      system_managed(true)
+   ),
+   Message value_constraint_msg__v(
+      label(),
+      active(true),
+      default_value('Value constrained by ${object_label}.'),
+      system_managed(true)
+   )
+);

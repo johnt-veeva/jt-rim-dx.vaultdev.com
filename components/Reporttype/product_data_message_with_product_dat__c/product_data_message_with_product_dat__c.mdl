@@ -1,0 +1,9 @@
+RECREATE Reporttype product_data_message_with_product_dat__c (
+   label('Product Data Message with Product Data Submission and XEVMPD Ackn'),
+   active(true),
+   description('Product Data Message with Product Data Submission (Parent) and XEVMPD Acknowledgements'),
+   primary_object('product_data_message__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

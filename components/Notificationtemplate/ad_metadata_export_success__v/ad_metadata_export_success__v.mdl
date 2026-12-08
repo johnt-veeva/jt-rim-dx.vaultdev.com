@@ -1,0 +1,18 @@
+RECREATE Notificationtemplate ad_metadata_export_success__v (
+   label('Active Dossier Metadata Export Complete'),
+   active(true),
+   description('Message template for use with the successful completion of the AD metadata hierarchy export.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Export of Active Dossier completed and is available for download.'),
+   notification('<p>Active Dossier export is complete and is available for download.
+                  Click on the link below to download the file.</p>
+                  <p><a href="${Custom.exportDownloadLink}" target="_blank">${Custom.exportDownloadName}</a></p>
+                  <p>This link will expire on ${Custom.expireTime}.</p>'),
+   email_body('<p>Active Dossier export is complete and is available for download.
+                Click on the link below to download the file.</p>
+                <p><a href="${Custom.exportDownloadLink}" target="_blank">${Custom.exportDownloadName}</a></p>
+                <p>This link will expire on ${Custom.expireTime}.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

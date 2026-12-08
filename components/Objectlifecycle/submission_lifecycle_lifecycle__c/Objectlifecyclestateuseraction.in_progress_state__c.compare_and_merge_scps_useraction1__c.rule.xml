@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.submission__v.archive_status__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="Objectaction.submission__v.compare_and_merge_content_plans__v">
+            <lcActionLabelXmlIdentifier>Compare and Merge SCPs</lcActionLabelXmlIdentifier>
+            <configParameters>
+                <configParameter valueType="Boolean" name="ignoreContentPlanTemplateConstraints">
+                    <configParameterValue><![CDATA[false]]></configParameterValue>
+                </configParameter>
+                <configParameter valueType="Boolean" name="copyRelationships">
+                    <configParameterValue><![CDATA[true]]></configParameterValue>
+                </configParameter>
+            </configParameters>
+        </action>
+    </actions>
+</rule>

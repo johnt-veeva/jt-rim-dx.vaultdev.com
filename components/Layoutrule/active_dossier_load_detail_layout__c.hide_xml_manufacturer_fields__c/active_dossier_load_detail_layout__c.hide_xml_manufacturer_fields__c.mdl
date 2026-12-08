@@ -1,0 +1,15 @@
+RECREATE Layoutrule active_dossier_load_detail_layout__c.hide_xml_manufacturer_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('Not(IsBlank(clinical_study__v)) || Not(IsBlank(nonclinical_study__v)) || Not(IsBlank(product_family__v))'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('xml_manufacturer__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide XML Manufacturer'),
+   order(1200)
+);

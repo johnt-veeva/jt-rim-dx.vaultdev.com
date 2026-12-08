@@ -1,0 +1,31 @@
+RECREATE Picklist target_uniqueness_policy__v (
+   label('Target Uniqueness Policy'),
+   active(true),
+   Picklistentry first_match__v(
+      value('First Match'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry unique_in_search_folder__v(
+      value('Unique in Search Folder'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry unique_in_submission__v(
+      value('Unique in Submission'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry unique_in_application__v(
+      value('Unique in Application'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry absolutely_unique__v(
+      value('Absolutely Unique'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

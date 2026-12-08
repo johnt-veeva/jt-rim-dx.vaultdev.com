@@ -1,0 +1,9 @@
+RECREATE Reporttype subs_metadata_with_app_and_sub__c (
+   label('Subs Metadata with App and Sub'),
+   active(true),
+   description('Submission Metadata with Application Record ID and Submission Sequence Record ID'),
+   primary_object('submission_metadata__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

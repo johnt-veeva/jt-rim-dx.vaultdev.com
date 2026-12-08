@@ -1,0 +1,9 @@
+RECREATE Aitooltype cp_readiness_detailed_retrieval__v (
+   label('CP Readiness Detailed Retrieval'),
+   active(true),
+   admin_configurable(false),
+   configuration_code('Aitooltypeconfigurationcode.com.veeva.vault.app.regulatory.ai.contentplanassistant.tool.cpreadinessdetailedretrieval.CPReadinessDetailedRetrievalToolTypeConfigurationHandler'),
+   configuration_layout(),
+   runtime_code('Aitooltyperuntimecode.com.veeva.vault.app.regulatory.ai.contentplanassistant.tool.cpreadinessdetailedretrieval.CPReadinessDetailedRetrievalToolTypeRuntimeHandler'),
+   support_custom_action(false)
+);

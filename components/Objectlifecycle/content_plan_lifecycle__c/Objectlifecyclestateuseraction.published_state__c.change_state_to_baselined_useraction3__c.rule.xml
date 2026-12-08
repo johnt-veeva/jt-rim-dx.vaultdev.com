@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.edl__v.parent__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_STATE_CHANGE_ACTION" transitionState="Objectlifecyclestate.set_section_to_baselined_intermediate_s__c" />
+    </actions>
+</rule>

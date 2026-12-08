@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_shelf_life_mp_container__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Medicinal Product Container'),
+   page_markup(@page_markup.xml)
+);

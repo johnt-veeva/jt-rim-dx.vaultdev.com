@@ -1,0 +1,8 @@
+RECREATE Pagelayout manufacturing_site_application__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Manufacturing Site'),
+   page_markup(@page_markup.xml)
+);

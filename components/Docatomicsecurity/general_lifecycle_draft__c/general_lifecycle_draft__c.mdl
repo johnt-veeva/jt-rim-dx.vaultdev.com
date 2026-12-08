@@ -1,0 +1,42 @@
+RECREATE Docatomicsecurity general_lifecycle_draft__c (
+   label('General Lifecycle-Draft'),
+   active(true),
+   document_lifecycle('Doclifecycle.general_lifecycle__c'),
+   state('Doclifecyclestate.draft__c'),
+   Docactionsecurity default_hide__c(
+      label('DEFAULT-Hide'),
+      active(true),
+      role('Doclifecyclerole.DEFAULT'),
+      type('hide__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.draft__c.change_state_to_approved__c',
+         'Doclifecyclestateuseraction.draft__c.change_state_to_in_translation__c',
+         'Doclifecyclestateuseraction.draft__c.start_approval1__c',
+         'Doclifecyclestateuseraction.draft__c.start_approval__c',
+         'Doclifecyclestateuseraction.draft__c.start_authoring__c',
+         'Doclifecyclestateuseraction.draft__c.start_review__c')
+   ),
+   Docactionsecurity editor_execute__c(
+      label('Editor-Execute'),
+      active(true),
+      role('Doclifecyclerole.editor__c'),
+      type('execute__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.draft__c.change_state_to_approved__c',
+         'Doclifecyclestateuseraction.draft__c.change_state_to_in_translation__c',
+         'Doclifecyclestateuseraction.draft__c.start_approval1__c',
+         'Doclifecyclestateuseraction.draft__c.start_approval__c',
+         'Doclifecyclestateuseraction.draft__c.start_authoring__c',
+         'Doclifecyclestateuseraction.draft__c.start_review__c')
+   ),
+   Docactionsecurity owner_execute__c(
+      label('Owner-Execute'),
+      active(true),
+      role('Doclifecyclerole.owner__c'),
+      type('execute__v'),
+      lifecycle_actions('Doclifecyclestateuseraction.draft__c.change_state_to_approved__c',
+         'Doclifecyclestateuseraction.draft__c.change_state_to_in_translation__c',
+         'Doclifecyclestateuseraction.draft__c.start_approval1__c',
+         'Doclifecyclestateuseraction.draft__c.start_approval__c',
+         'Doclifecyclestateuseraction.draft__c.start_authoring__c',
+         'Doclifecyclestateuseraction.draft__c.start_review__c')
+   )
+);

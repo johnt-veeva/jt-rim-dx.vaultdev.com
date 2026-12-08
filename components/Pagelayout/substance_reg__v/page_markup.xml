@@ -1,0 +1,120 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.registration__rim.active_substance_registration__v">
+    <vault:page label="Registration Details" name="registration_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="country__rim" />
+                <vault:field reference="health_authority__rim" />
+                <vault:field reference="registration_holder__rim" />
+                <vault:field reference="registration_number__rim" />
+                <vault:field reference="active_substance__v" />
+                <vault:field reference="application__rim" />
+                <vault:field reference="regulatory_objective__rim" />
+                <vault:field reference="submission__rim" />
+                <vault:field reference="renewal_required__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Marketing Details" name="marketing_details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="registration_status_date__rim" />
+                <vault:field reference="registration_start_date__rim" />
+                <vault:field reference="registration_end_date__rim" />
+                <vault:field reference="date_suspension_lifted__v" />
+                <vault:field reference="marketing_status__rim" />
+                <vault:field reference="marketing_start_date__rim" />
+                <vault:field reference="marketing_end_date__rim" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Renewal Details" name="renewal_details__c">
+            <vault:detailform type="One-Column">
+                <vault:field reference="expiration_date__v" />
+                <vault:field reference="renewal_due_date__v" />
+                <vault:field reference="eu_renewal_date__rim" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Transactions" name="related_transactions__c">
+        <vault:section title="Regulatory Objectives" name="regulatory_objectives__c">
+            <vault:relatedObject relationship="registration_regulatory_objectives__rimr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="regulatory_objective__rimr.name__v" width="199px" />
+                <vault:field reference="regulatory_objective__rimr.actual_approval_date__rim" width="199px" />
+                <vault:field reference="regulatory_objective__rimr.application__rim" width="199px" />
+                <vault:field reference="regulatory_objective__rimr.description_of_change__rim" width="199px" />
+                <vault:field reference="regulatory_objective__rimr.expected_ha_response_date__rim" width="199px" />
+                <vault:field reference="regulatory_objective__rimr.initial_submission_date__rim" width="199px" />
+                <vault:field reference="regulatory_objective__rimr.target_approval_date__rim" width="199px" />
+                <vault:field reference="regulatory_objective__rimr.regulatory_objective_type__rim" width="199px" />
+                <vault:field reference="regulatory_objective__rimr.state__v" width="199px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Activities" name="activities__c">
+            <vault:relatedObject relationship="activity_registrations__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="activity__rimr.name__v" width="200px" />
+                <vault:field reference="activity__rimr.impacted_market__rim" width="200px" />
+                <vault:field reference="activity__rimr.impacted_active_substance__v" width="200px" />
+                <vault:field reference="activity__rimr.related_application__rim" width="200px" />
+                <vault:field reference="activity__rimr.related_submission__rim" width="200px" />
+                <vault:field reference="activity__rimr.local_disposition__rim" width="200px" />
+                <vault:field reference="activity__rimr.regulatory_objective__rim" width="200px" />
+                <vault:field reference="activity__rimr.state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Registered Ingredients" name="registered_ingredients__c">
+        <vault:section title="Active Substances" name="active_substances__c">
+            <vault:relatedObject relationship="registered_active_ingredients__rimr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="active_substance__rim" width="200px" />
+                <vault:field reference="manufacturer_name__rim" width="200px" />
+                <vault:field reference="manufacturing_site_role__v" width="200px" />
+                <vault:field reference="application__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rim" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Shelf Life for Bulk Substances" name="shelf_life_bulk_substances__c">
+            <vault:relatedObject relationship="registered_shelf_life_and_storage__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'bulk_substance__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="active_substance__v" width="200px" />
+                <vault:field reference="shelf_life__vr.name__v" width="200px" />
+                <vault:field reference="storage_condition__v" width="200px" />
+                <vault:field reference="regulatory_objective__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Inactive Ingredients" name="inactive_ingredients__c">
+            <vault:relatedObject relationship="registered_inactive_ingredients__rimr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="inactive_ingredient__rim" width="200px" />
+                <vault:field reference="manufacturer_name__rim" width="200px" />
+                <vault:field reference="manufacturing_site_role__v" width="200px" />
+                <vault:field reference="application__rim" width="200px" />
+                <vault:field reference="regulatory_objective__rim" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Shelf Life for Bulk Ingredient" name="shelf_life_bulk_ingredient__c">
+            <vault:relatedObject relationship="registered_shelf_life_and_storage__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'bulk_ingredient__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="inactive_ingredient__v" width="200px" />
+                <vault:field reference="shelf_life__vr.name__v" width="200px" />
+                <vault:field reference="storage_condition__v" width="200px" />
+                <vault:field reference="regulatory_objective__v" width="200px" />
+                <vault:field reference="state__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="name__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata generate_idmp_fhir_pivot_files__v (
+   label('Generate IDMP Fhir Pivot Files'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('On triggering the Generate Data Viewer File user action, evaluate the relevant source document and create or update the pivot files to be used to generate the XML View'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.fhirmessagehandling.jobs.GeneratePivotFileJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

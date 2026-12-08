@@ -1,0 +1,12 @@
+RECREATE Jobmetadata cp_readiness_ondemand_job_metadata__v (
+   label('Content Plan Readiness Check - On Demand'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('On-demand job to check readiness of a single content plan.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissions.contentplanreadinesschecker.jobs.ContentPlanReadinessCheckOnDemandJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

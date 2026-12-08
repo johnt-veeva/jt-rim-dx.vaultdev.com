@@ -1,0 +1,16 @@
+RECREATE Tab medtech_products__c (
+   active(true),
+   all_view_label('All Products'),
+   enable_global_search(false),
+   filter_criteria('[{"filter":"applicable_product_type__v!=[\"drug__v\",\"drug_led_combination__v\"]"}]'),
+   global_search_placeholder(''),
+   label('Products'),
+   modal_create_record(false),
+   my_view_label('My Products'),
+   object_type('Objecttype.drug_product__v.complex_product__rim,medical_device_product__v'),
+   order(2400),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Products'),
+   related_object_ids('manufacturer__v,product__v')
+);

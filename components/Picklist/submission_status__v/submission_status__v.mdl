@@ -1,0 +1,31 @@
+RECREATE Picklist submission_status__v (
+   label('Submission Status'),
+   active(true),
+   Picklistentry not_submitted__v(
+      value('Not Submitted'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry queued_for_submission__v(
+      value('Queued for Submission'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry message_sent__v(
+      value('Message Sent'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry submission_rejected__v(
+      value('Submission Rejected'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry submission_accepted__v(
+      value('Submission Accepted'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

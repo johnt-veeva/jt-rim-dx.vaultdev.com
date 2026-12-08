@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.country__rim" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.product_family__v" type="documentProperty" index="2" columnWidth="191" />
+        <vrp:column key="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.pharmaceutical_product__rim" type="documentProperty" index="3" columnWidth="200" />
+        <vrp:column key="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.presentation__rim" type="documentProperty" index="4" columnWidth="200" />
+        <vrp:column key="1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c.registration__rim.state__v" type="documentProperty" index="5" columnWidth="189" />
+        <vrp:column key="join_ref_1__v.regulatory_objective__rim.name__v" type="documentProperty" index="6" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.regulatory_objective__rim.application__rim" type="documentProperty" index="7" columnWidth="217" />
+        <vrp:column key="join_ref_1__v.regulatory_objective__rim.state__v" type="documentProperty" index="8" columnWidth="235" />
+        <vrp:column key="join_ref_1__v.regulatory_objective__rim.description_of_change__rim" type="documentProperty" index="9" columnWidth="275" />
+        <vrp:column key="join_ref_1__v.regulatory_objective__rim.initial_submission_date__rim" type="documentProperty" index="10" columnWidth="279" />
+        <vrp:column key="join_ref_1__v.regulatory_objective__rim.actual_approval_date__rim" type="documentProperty" index="11" columnWidth="348" />
+        <vrp:column key="join_ref_1__v.submission_regulatory_objective__v___submission__v.name__v" type="documentProperty" index="12" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.submission_regulatory_objective__v___submission__v.submission_type__rim" type="documentProperty" index="13" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.submission_regulatory_objective__v___submission__v.application__v" type="documentProperty" index="14" columnWidth="169" />
+        <vrp:column key="join_ref_1__v.submission_regulatory_objective__v___submission__v.application_type__v" type="documentProperty" index="15" columnWidth="197" />
+        <vrp:column key="join_ref_1__v.submission_regulatory_objective__v___submission__v.state__v" type="documentProperty" index="16" columnWidth="187" />
+        <vrp:column key="join_ref_1__v.submission_regulatory_objective__v___submission__v.planned_submission_date__rim" type="documentProperty" index="17" columnWidth="245" />
+        <vrp:column key="join_ref_1__v.submission_regulatory_objective__v___submission__v.actual_submission_date__rim" type="documentProperty" index="18" columnWidth="235" />
+    </vrp:columns>
+</vrp:reportFormat>

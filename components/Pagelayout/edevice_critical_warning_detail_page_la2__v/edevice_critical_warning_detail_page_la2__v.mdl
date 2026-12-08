@@ -1,0 +1,8 @@
+RECREATE Pagelayout edevice_critical_warning_detail_page_la2__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Critical Warning'),
+   page_markup(@page_markup.xml)
+);

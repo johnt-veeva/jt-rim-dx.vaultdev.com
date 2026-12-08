@@ -1,0 +1,21 @@
+RECREATE Report xevmpd_data_compare__c (
+   label('xEVMPD Data Compare'),
+   active(true),
+   description('Allows comparison of the data relevant to the current variation with the data that was most recently submitted to confirm the differences and speed the time to review xEVMPD data.'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.xevmpd_pds_w_product_report_and_pri__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('veeva_provided__c',
+      'xevmpd__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

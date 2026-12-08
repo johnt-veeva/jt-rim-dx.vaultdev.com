@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="perf_stats__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="perf_stats__v.task_count__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="INLASTDAYS" leftValue="perf_stats__v.created_date__v" rightValue="0" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="perf_stats__v.FF_yearmonth__c" groupBySortOn="perf_stats__v.FF_yearmonth__c" groupBySortOrder="ASCENDING">
+            <vrp:function>
+                <vrp:selectItem type="FUNCTION" action="AVG" property="AVG">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="perf_stats__v.task_count__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+            </vrp:function>
+        </vrp:groupItem>
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="perf_stats__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+    <vrp:formulaFields>
+        <vrp:formulaField key="perf_stats__v.FF_yearmonth__c" label="Year-Month">
+            <vrp:type>STANDARD</vrp:type>
+            <vrp:formula>Middle(perf_stats__v.name__v, 1, 7)</vrp:formula>
+            <vrp:returnType>String</vrp:returnType>
+            <vrp:maxLength>7</vrp:maxLength>
+            <vrp:enhancedBlankHandling>blanks_as_blanks</vrp:enhancedBlankHandling>
+        </vrp:formulaField>
+    </vrp:formulaFields>
+</vrp:query>

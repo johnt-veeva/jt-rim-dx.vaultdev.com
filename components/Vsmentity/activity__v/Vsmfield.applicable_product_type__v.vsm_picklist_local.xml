@@ -1,0 +1,33 @@
+<applicable_product_type__vs>
+    <value_overrides>
+        <value_override>
+            <name>drug__v</name>
+            <label>Drug</label>
+            <description>Product type is a human pharmaceutical.</description>
+            <synonyms>
+                <synonym>pharmaceutical</synonym>
+                <synonym>biopharmaceutical</synonym>
+                <synonym>small molecule</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>medical_device__v</name>
+            <label>Medical Device</label>
+            <description>Product type is a medical device, which includes, but is not limited to administration, treatment, and diagnostic entities.</description>
+            <synonyms>
+                <synonym>medtech</synonym>
+                <synonym>device</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>vet_drug__v</name>
+            <label>Vet Drug</label>
+            <description>Product type is a veterinary pharmaceutical, used in the treatment of animals.</description>
+            <synonyms>
+                <synonym>veterinary drug</synonym>
+                <synonym>veterinary pharmaceutical</synonym>
+                <synonym>animal health product</synonym>
+            </synonyms>
+        </value_override>
+    </value_overrides>
+</applicable_product_type__vs>

@@ -1,0 +1,14 @@
+RECREATE Jobmetadata correct_grouped_submission_src_file_path__v (
+   label('Correct grouped submission source file path'),
+   active(true),
+   chunk_size(250),
+   continue_on_error(true),
+   description('This job corrects the source file path for grouped submissions.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionsarchive.jobs.CorrectGroupSubmissionSMJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

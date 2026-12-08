@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impact_assessment_active_substance_pr__c (
+   label(),
+   active(true),
+   filename('STD Impact Assessment - Active Substance Prompts.xlsx'),
+   template_file('3d653c508dec4933a611de4ebd314013')
+);

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation activity_labeling_concept_rejected__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.activity_labeling_concept_lifecycle__v'),
+   object_lifecycle_state('Objectlifecyclestate.deviated_state__c'),
+   state_type('Lifecyclestatetype.concept_rejected__v')
+);

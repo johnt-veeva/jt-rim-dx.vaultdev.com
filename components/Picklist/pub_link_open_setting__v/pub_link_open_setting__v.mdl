@@ -1,0 +1,16 @@
+RECREATE Picklist pub_link_open_setting__v (
+   label('Published Links Opening Setting'),
+   active(true),
+   Picklistentry open_in_new_window__v(
+      value('Open in New Window'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry window_set_by_user_preference__v(
+      value('Window Set by User Preference'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

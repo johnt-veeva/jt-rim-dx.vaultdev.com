@@ -1,0 +1,16 @@
+RECREATE Picklist location_status__v (
+   label('Location Status'),
+   active(true),
+   Picklistentry active__v(
+      value('ACTIVE'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry inactive__v(
+      value('INACTIVE'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

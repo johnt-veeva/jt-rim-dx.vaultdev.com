@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate extract_app_relationships_failed__v (
+   label('Extract App Relationships Failed'),
+   active(true),
+   description('Message template for unsuccessful extract of Application Relationships in RIM Maintenance'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Application Relationships Extract has failed.'),
+   notification('<p>Extract of Application Relationships has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.appRelExtractErrors}</p>'),
+   email_body('<p>Extract of Application Relationships has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.appRelExtractErrors}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

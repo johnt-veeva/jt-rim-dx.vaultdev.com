@@ -1,0 +1,8 @@
+RECREATE Objectaction edl_item__v.rim_edit_table_of_contents__v (
+   label('Edit Table of Contents'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissionspublishing.managetoc.RimEditTocRecordAction'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction exception_message__sys.rerun_integration_rim_pm__v (
+   label('Rerun Integration'),
+   description('Action to rerun a PromoMat-RIM integration.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.connectors.rimpromomats.RerunIntegrationAction'),
+   active(true),
+   available_all_states(true)
+);

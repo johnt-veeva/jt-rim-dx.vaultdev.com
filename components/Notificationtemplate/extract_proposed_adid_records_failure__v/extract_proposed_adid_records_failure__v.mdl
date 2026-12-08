@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate extract_proposed_adid_records_failure__v (
+   label('Extract Active Dossier Records Failed'),
+   active(true),
+   description('Notification template to notify user that there are no records to extract'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.active_dossier_item_detail__v'),
+   subject('Extract Proposed Active Dossier Item Detail Records Complete'),
+   notification('<p>Extract Proposed Active Dossier Item Detail Relationships result: There are no relationship records to extract for the selected applications</p>'),
+   email_body('<p>Extract Proposed Active Dossier Item Detail Relationships result: There are no relationship records to extract for the selected applications</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,16 @@
+RECREATE Picklist idmp_submission_mode__v (
+   label('IDMP Submission Mode'),
+   active(true),
+   Picklistentry ectd__v(
+      value('eCTD'),
+      order(0),
+      active(false)
+   ),
+   Picklistentry pms__v(
+      value('PMS'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

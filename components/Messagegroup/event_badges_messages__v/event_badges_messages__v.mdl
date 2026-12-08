@@ -1,0 +1,70 @@
+RECREATE Messagegroup event_badges_messages__v (
+   label('Event Badges Message'),
+   active(true),
+   Message ala_activity_event_badge_message_1__v(
+      label(),
+      active(true),
+      default_value('${activity_object} Assessment may be required.'),
+      system_managed(true)
+   ),
+   Message ala_activity_event_badge_message_2__v(
+      label(),
+      active(true),
+      default_value('Select Run to launch **${assess_local_activities_action}**.'),
+      system_managed(true)
+   ),
+   Message casro_event_badge_message_1__v(
+      label(),
+      active(true),
+      default_value('Related Records may be missing for this ${event_object}.'),
+      system_managed(true)
+   ),
+   Message casro_event_badge_message_2__v(
+      label(),
+      active(true),
+      default_value('Select Run to generate an **${impact_assessment_report_action}** to identify impacted markets.'),
+      system_managed(true)
+   ),
+   Message casro_event_badge_message_3__v(
+      label(),
+      active(true),
+      default_value('Select Create to launch **${create_related_records_action}** for known impacted markets.'),
+      system_managed(true)
+   ),
+   Message cmed_detail_event_badge_message_1__v(
+      label(),
+      active(true),
+      default_value('This ${event_object} may be missing relationships.'),
+      system_managed(true)
+   ),
+   Message cmed_detail_event_badge_message_2__v(
+      label(),
+      active(true),
+      default_value('Select Run to add them using the **${event_details_action}** action.'),
+      system_managed(true)
+   ),
+   Message gcp_detail_event_badge_message_1__v(
+      label(),
+      active(true),
+      default_value('This ${event_object} may be ready for content planning.'),
+      system_managed(true)
+   ),
+   Message gcp_detail_event_badge_message_2__v(
+      label(),
+      active(true),
+      default_value('Select Create to launch **${create_gcp_action}**.'),
+      system_managed(true)
+   ),
+   Message ulri_detail_event_badge_message_1__v(
+      label(),
+      active(true),
+      default_value('Some ${event_object} details may not have been sent to impacted markets.'),
+      system_managed(true)
+   ),
+   Message ulri_detail_event_badge_message_2__v(
+      label(),
+      active(true),
+      default_value('Select Run to send them using the **${ulri_action}** action.'),
+      system_managed(true)
+   )
+);

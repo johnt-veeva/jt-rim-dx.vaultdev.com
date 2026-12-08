@@ -1,0 +1,7 @@
+RECREATE Integrationrule ready_for_implementation__v (
+   label('Ready for Implementation'),
+   active(true),
+   connection('qms_rim_connection__v'),
+   integration_point('ready_for_implementation__v'),
+   primary_query_object()
+);

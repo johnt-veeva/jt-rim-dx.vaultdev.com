@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.submission__v.application_lead_market__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>United States</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleUserAction.rim_v.publishRimGroupedSubmissionUse" />
+    </actions>
+</rule>

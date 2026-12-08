@@ -1,0 +1,55 @@
+RECREATE Vsmpicklist event_status__v (
+   label('Event Status'),
+   active(true),
+   description('Defines event status values used by event__rim.event_status__rim, including In Progress, Completed, Not Applicable, and Deferred, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.event_status__rim'),
+   target_label('Event Status'),
+   Vsmvalue completed__v(
+      label('Completed'),
+      active(true),
+      description('Event status can be updated to completed once all regulatory activities have completed and verdicts have been received.'),
+      synonyms('finished',
+         'closed'),
+      target('completed__rim'),
+      target_label('Completed')
+   ),
+   Vsmvalue deferred__v(
+      label('Deferred'),
+      active(true),
+      description('Indicates that Event progress has been put on hold or has been delayed.'),
+      synonyms('delayed',
+         'pushed',
+         'on hold'),
+      target('deferred__rim'),
+      target_label('Deferred')
+   ),
+   Vsmvalue in_progress__v(
+      label('In Progress'),
+      active(true),
+      description('Event can be moved to the in progress lifecycle state after regulatory activities have been initiated.'),
+      synonyms('ongoing',
+         'under review'),
+      target('in_progress__rim'),
+      target_label('In Progress')
+   ),
+   Vsmvalue not_applicable__v(
+      label('Not Applicable'),
+      active(true),
+      description('Indicates that an Event is no longer needed.'),
+      synonyms('null',
+         'not required',
+         'no longer applicable'),
+      target('not_applicable__rim'),
+      target_label('Not Applicable')
+   ),
+   Vsmvalue pending__v(
+      label('Pending'),
+      active(true),
+      description('Indicates that an Event is planned, but no actions have been taken on that Event.'),
+      synonyms('planned',
+         'pending action'),
+      target('pending__rim'),
+      target_label('Pending')
+   )
+);

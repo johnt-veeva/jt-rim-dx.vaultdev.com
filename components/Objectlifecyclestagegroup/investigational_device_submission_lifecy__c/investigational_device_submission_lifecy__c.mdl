@@ -1,0 +1,39 @@
+RECREATE Objectlifecyclestagegroup investigational_device_submission_lifecy__c (
+   label('Investigational Device Submission Lifecycle Stages'),
+   active(true),
+   description(),
+   object_lifecycle('Objectlifecycle.submission_lifecycle_lifecycle__c'),
+   object_type('Objecttype.submission__v.investigational_device_submission__v'),
+   Objectlifecyclestage closed__c(
+      label('Closed'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.archived_state__c',
+         'Objectlifecyclestate.ha_received_state__c'),
+      order(4)
+   ),
+   Objectlifecyclestage in_progress__c(
+      label('In Progress'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.distributed_state__c',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.ready_for_submission_state__c'),
+      order(2)
+   ),
+   Objectlifecyclestage pending__c(
+      label('Pending'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.deferred_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      order(1)
+   ),
+   Objectlifecyclestage submitted__c(
+      label('Submitted'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.sent_to_health_authority_state__c'),
+      order(3)
+   )
+);

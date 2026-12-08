@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate multiple_lead_dependencies_identified__v (
+   label('Multiple Lead Dependencies Identified'),
+   active(true),
+   description('This message will be sent when one Activity is listed as a Dependent Activity on multiple Activity Dependency records that are marked as Lead Dependency = Yes.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.activity_dependency__v'),
+   subject('Notification: Multiple Lead Dependencies Identified for ${Custom.activityRecordName}'),
+   notification('<p>${Custom.activityRecordName} has multiple Lead Dependencies indicated.</p><p>Please update the Lead Dependency field on any superseded Activity Dependency records to No, and ensure the Lead Reference Market Due Date is correct for the ${Custom.activityRecordName}.</p>'),
+   email_body('<p>${Custom.activityRecordName} has multiple Lead Dependencies indicated.</p><p>Please update the Lead Dependency field on any superseded Activity Dependency records to No, and ensure the Lead Reference Market Due Date is correct for the ${Custom.activityRecordName}.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

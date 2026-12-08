@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="content_plan_item_with_content_plan__c.edl_item__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="content_plan_item_with_content_plan__c.edl_item__v___edl__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="content_plan_item_with_content_plan__c.edl_item__v.all_doc_count__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="content_plan_item_with_content_plan__c.edl_item__v___edl__v.matching_fields__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="content_plan_item_with_content_plan__c.edl_item__v___edl__v.source_edl_template__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="content_plan_item_with_content_plan__c.edl_item__v.source_edl_item_template__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="content_plan_item_with_content_plan__c.edl_item__v___edl__v.primary_submission__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="content_plan_item_with_content_plan__c.edl_item__v___edl__v.primary_application__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="content_plan_item_with_content_plan__c.edl_item__v___edl__v.report_level_content_plan__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.matched_documents___matching_doc_id__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.edl_item__v.doc_type_details__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.matched_documents___matching_doc_id__v.type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.matched_documents___matching_doc_id__v.subtype__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.matched_documents___matching_doc_id__v.classification__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="GTE" leftValue="content_plan_item_with_content_plan__c.edl_item__v.all_doc_count__v" rightValue="1000" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="content_plan_item_with_content_plan__c.edl_item__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

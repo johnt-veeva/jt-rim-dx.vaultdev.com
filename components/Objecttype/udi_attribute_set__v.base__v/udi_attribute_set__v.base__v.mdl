@@ -1,0 +1,297 @@
+RECREATE Objecttype udi_attribute_set__v.base__v (
+   label('Base UDI Attribute Set'),
+   label_plural('Base UDI Attribute Sets'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield active_device__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield administers_or_removes_medicinal_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield applicable_legislation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorised_representative__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield basic_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield catalog_or_reference_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cleared_approved_as_an_ivd__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield companion_diagnostic__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_animal_tissue_or_cells__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_human_tissues_or_cells__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_humanderived_medicinal_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_medicinal_product_substances__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_natural_latex_or_dry_rubber__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contains_substances_of_microbial_origin__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_is_a_combination_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_is_a_kit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_model__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield direct_mark_di__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield direct_mark_di_different_from_primary_di__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield exempt_from_direct_marking__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield exempt_from_premarket_submission__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield for_nearpatient_testing__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield for_patient_selftesting__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield for_professional_testing__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield for_single_use__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield implantable_device__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield implantable_iib_exception__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ivd_instrument__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ivd_kit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ivd_reagent__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield labeled_as_not_made_with_natural_latex__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield labeler__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield labeler_duns_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield legal_manufacturer_or_producer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield make_product_designer_details_public__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield maximum_number_of_reuses__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield measuring_device__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield model_or_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield mri_safety_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield new_device_according_to_eu_ivdr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield nonmedical_purposes__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield over_the_counter__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield packaged_as_sterile__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pi_types__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield prescription_use__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield previous_di__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_designer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_information_url__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reprocessed_singleuse_device__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield requires_sterilization_prior_to_use__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reusable_surgical_instrument__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield risk_class__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield secondary_di__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield special_device_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield sterilization_methods__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unformatted_duns_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield unit_of_use_di__v(
+      source('standard'),
+      required(false)
+   )
+);

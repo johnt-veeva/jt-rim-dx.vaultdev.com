@@ -1,0 +1,9 @@
+RECREATE Reporttype medicinal_product_with_medicinal_prod__c (
+   label('eAF - Medicinal Product with MPR and Reg - Multi-pass'),
+   active(false),
+   description('Medicinal Product with Medicinal Product Registration (Child) and Registration'),
+   primary_object('medicinal_product__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction idmp_product_data_submission__v.generate_fhir_message__c (
+   label('Generate FHIR Message'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.idmp.fhirmessagegeneration.action.SingleGenerateFhirMessagesUserAction'),
+   active(true),
+   available_all_states(false)
+);

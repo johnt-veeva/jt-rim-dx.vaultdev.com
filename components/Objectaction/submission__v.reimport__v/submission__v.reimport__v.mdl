@@ -1,0 +1,8 @@
+RECREATE Objectaction submission__v.reimport__v (
+   label('Reimport'),
+   description('Performs a removal and subsequent import with the selected dossier files.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.ReimportSubmissionArchiveAction'),
+   active(true),
+   available_all_states(true)
+);

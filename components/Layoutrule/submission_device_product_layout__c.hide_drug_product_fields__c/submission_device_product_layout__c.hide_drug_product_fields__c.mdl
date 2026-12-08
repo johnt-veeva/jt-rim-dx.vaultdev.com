@@ -1,0 +1,16 @@
+RECREATE Layoutrule submission_device_product_layout__c.hide_drug_product_fields__c (
+   active(true),
+   description('This rule hides the fields ''Drug Product Variant'' and ''Drug Product'' when the ''Co-Packaged or Integral Device'' field is equal to No'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('copackaged_or_integral_device__v = false'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('device_drug_product_variant__v',
+      'device_drug_product__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Drug Product Fields'),
+   order(100)
+);

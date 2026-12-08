@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="active_dossier_template_with_document__c.active_dossier_template__v.root_template__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="active_dossier_template_with_document__c.active_dossier_template__v.parent__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="active_dossier_template_with_document__c.active_dossier_template__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="active_dossier_template_with_document__c.active_dossier_template__v.vault_rim_uuid__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="active_dossier_template_with_document__c.active_dossier_template__v.FF_MP_final_document_type_name__c" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="active_dossier_template_with_document__c.active_dossier_template__v.clinical_study_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="active_dossier_template_with_document__c.active_dossier_template__v.clinical_study_subtype__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="active_dossier_template_with_document__c.active_dossier_template__v.nonclinical_study_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="active_dossier_template_with_document__c.active_dossier_template__v.nonclinical_study_subtype__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="active_dossier_template_with_document__c.active_dossier_template__v.registered_product_information_scope__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="active_dossier_template_with_document__c.active_dossier_template__v.root_template__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" optional="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="ISNOTNULL" leftValue="active_dossier_template_with_document__c.active_dossier_template__v.root_template__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="NE" leftValue="active_dossier_template_with_document__c.active_dossier_template__v.FF_MP_final_document_type_name__c" rightValue="Structure" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="active_dossier_template_with_document__c.active_dossier_template__v.root_template__v" groupBySortOn="active_dossier_template_with_document__c.active_dossier_template__v.root_template__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="active_dossier_template_with_document__c.active_dossier_template__v.parent__v" sortDirection="ASCENDING" />
+    </vrp:order>
+    <vrp:formulaFields>
+        <vrp:formulaField key="active_dossier_template_with_document__c.active_dossier_template__v.FF_MP_final_document_type_name__c" label="Final Document type Name">
+            <vrp:type>STANDARD</vrp:type>
+            <vrp:formula>/* Logic: Checks for Doc Type Level. If Level = Type, show Name. If Level = Subtype, show Type &gt; Name. Otherwise, show Type &gt; Subtype &gt; Name. */
+ If(Not(IsBlank(active_dossier_template_with_document__c.active_dossier_template__v.document_type__v)), If(active_dossier_template_with_document__c.active_dossier_template__v___document_type__v.level__v="Type", Text(active_dossier_template_with_document__c.active_dossier_template__v___document_type__v.name__v), If(active_dossier_template_with_document__c.active_dossier_template__v___document_type__v.level__v="Subtype", Concat(Text(active_dossier_template_with_document__c.active_dossier_template__v___document_type__v.type__v), " &gt; ", Text(active_dossier_template_with_document__c.active_dossier_template__v___document_type__v.name__v)), Concat(Text(active_dossier_template_with_document__c.active_dossier_template__v___document_type__v.type__v), " &gt; ", Text(active_dossier_template_with_document__c.active_dossier_template__v___document_type__v.subtype__v), " &gt; ", Text(active_dossier_template_with_document__c.active_dossier_template__v___document_type__v.name__v)) ) ), If(Not(IsBlank(active_dossier_template_with_document__c.active_dossier_template__v___reference_model__v.primary_document_type__v)), If(IsBlank(join_ref_2__v.rim_reference_model_mapping__v.rim_document_type__v) || join_ref_1__v.rim_reference_model__v___primary_document_type__v.external_id__v = join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.external_id__v, If(join_ref_1__v.rim_reference_model__v___primary_document_type__v.level__v="Type", Text(join_ref_1__v.rim_reference_model__v___primary_document_type__v.name__v), If(join_ref_1__v.rim_reference_model__v___primary_document_type__v.level__v="Subtype", Concat(Text(join_ref_1__v.rim_reference_model__v___primary_document_type__v.type__v), " &gt; ", Text(join_ref_1__v.rim_reference_model__v___primary_document_type__v.name__v)), Concat(Text(join_ref_1__v.rim_reference_model__v___primary_document_type__v.type__v), " &gt; ", Text(join_ref_1__v.rim_reference_model__v___primary_document_type__v.subtype__v), " &gt; ", Text(join_ref_1__v.rim_reference_model__v___primary_document_type__v.name__v)) ) ), If(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.level__v="Type", Text(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.name__v), If(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.level__v="Subtype", Concat(Text(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.type__v), " &gt; ", Text(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.name__v)), Concat(Text(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.type__v), " &gt; ", Text(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.subtype__v), " &gt; ", Text(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.name__v)) ) ) ), If(Not(IsBlank(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.external_id__v)), If(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.level__v="Type", Text(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.name__v), Concat(Text(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.type__v), " &gt; ", Text(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.subtype__v), " &gt; ", Text(join_ref_2__v.rim_reference_model_mapping__v___rim_document_type__v.name__v)) ), "Structure" ) ) )</vrp:formula>
+            <vrp:returnType>String</vrp:returnType>
+            <vrp:maxLength>1500</vrp:maxLength>
+            <vrp:enhancedBlankHandling>blanks_as_blanks</vrp:enhancedBlankHandling>
+        </vrp:formulaField>
+    </vrp:formulaFields>
+</vrp:query>

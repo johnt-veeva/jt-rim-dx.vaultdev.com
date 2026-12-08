@@ -1,0 +1,8 @@
+RECREATE Objectaction udi_submission__v.udi_submission_rejected_by_ha__c (
+   label('UDI Submission Rejected by HA'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.udi.action.RejectUDISubmissionRecordAction'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,8 @@
+RECREATE Objectvalidation regulatory_objective__rim.actual_approval_date__c (
+   label('Actual Approval Date'),
+   active(true),
+   expression('if(isNull(actual_approval_date__rim), true, dateDiff(dateAdd(today("user"), days(1)), actual_approval_date__rim) >= 0)'),
+   description(),
+   error_message('Actual Decision Date must be today or in the past'),
+   error_location('actual_approval_date__rim')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_substance_restriction_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Submission Substance Restriction Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

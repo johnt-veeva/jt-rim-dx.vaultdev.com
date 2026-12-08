@@ -1,0 +1,13 @@
+RECREATE Securityprofile document_editorauthor__c (
+   label('Document Editor-Author'),
+   active(true),
+   description('Users with this profile can create documents based on group assignment (e.g. CMC Authors) and start workflows. They can view Submissions/Archive objects and create Reports and Dashboards. Applicable to: Submissions, Archive, Publishing.'),
+   permission_sets('document_user_admin__c',
+      'ha_interaction__c',
+      'report_and_dashboard_contributors__c',
+      'study_data__c',
+      'submissions_archive_consumer__c',
+      'submissions_foundational_data_manager__c',
+      'submission_content_planing_consumer__c',
+      'submission_planning_tracking__c')
+);

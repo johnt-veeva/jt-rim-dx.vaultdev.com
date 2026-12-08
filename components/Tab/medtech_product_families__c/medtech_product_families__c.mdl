@@ -1,0 +1,16 @@
+RECREATE Tab medtech_product_families__c (
+   active(true),
+   all_view_label('All Product Families'),
+   enable_global_search(false),
+   filter_criteria('[{"filter":"product_category__v:[\"in_vitro_diagnostic_device__v\",\"medical_device__v\"]","applyOnCreate":"false"}]'),
+   global_search_placeholder(''),
+   label('Product Families'),
+   modal_create_record(false),
+   my_view_label('My Product Families'),
+   object('product__v'),
+   order(2200),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Product Families'),
+   related_object_ids('application__v,clinical_study__v,nonclinical_study__v')
+);

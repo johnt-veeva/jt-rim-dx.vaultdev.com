@@ -1,0 +1,9 @@
+RECREATE Reporttype active_dossier_template_with_document__c (
+   label('Active Dossier Template with Document Type Detail and RIM Referen'),
+   active(true),
+   description('Active Dossier Template with Document Type and Reference Model'),
+   primary_object('active_dossier_template__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

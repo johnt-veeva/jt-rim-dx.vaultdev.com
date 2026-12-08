@@ -1,0 +1,16 @@
+RECREATE Messagegroup ad_metadata_export_messages__v (
+   label('RIM Active Dossier Metadata Export Message'),
+   active(true),
+   Message export_excel_limit_exceeded__v(
+      label(),
+      active(true),
+      default_value('Export of Active Dossier failed due to the maximum number of rows being reached in Excel (over ${count} rows). Apply additional filters in Active Dossier to narrow down the results and try again.'),
+      system_managed(true)
+   ),
+   Message export_missing_read_permission__v(
+      label(),
+      active(true),
+      default_value('Export of Active Dossier failed due to missing Read permission on the ${field_name} field of the ${object_label} object. Ensure the correct permissions are provided to the user and try again.'),
+      system_managed(true)
+   )
+);

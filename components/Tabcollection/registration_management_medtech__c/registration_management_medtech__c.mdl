@@ -1,0 +1,54 @@
+RECREATE Tabcollection registration_management_medtech__c (
+   label('Registration Management MedTech'),
+   active(false),
+   help_content(),
+   Tabcollectionitem active_dossier__c(
+      label(),
+      active(false),
+      tabs(),
+      order(4),
+      tab('Tab.active_dossier__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem home1__c(
+      label(),
+      active(false),
+      tabs(),
+      order(0),
+      tab('Tab.home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem products1__c(
+      label('Products'),
+      active(false),
+      tabs('Tab.medtech_product_families__c',
+         'Tab.medtech_products__c',
+         'Tab.medtech_product_variants__c',
+         'Tab.manufacturers__c',
+         'Tab.organizations__c'),
+      order(2),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem registrations__c(
+      label('Registrations'),
+      active(false),
+      tabs('Tab.registrations__c',
+         'Tab.events__c',
+         'Tab.activities__c',
+         'Tab.change_items__c'),
+      order(1),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem udi1__c(
+      label('UDI'),
+      active(false),
+      tabs('Tab.udi_submissions_in_progress__c',
+         'Tab.udi_submissions_completed__c',
+         'Tab.registered_device_identifiers__c'),
+      order(3),
+      tab(),
+      type('Menu')
+   )
+);

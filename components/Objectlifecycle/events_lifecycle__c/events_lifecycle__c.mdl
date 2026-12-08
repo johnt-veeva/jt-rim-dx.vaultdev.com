@@ -1,0 +1,459 @@
+RECREATE Objectlifecycle events_lifecycle__c (
+   label('Events'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.planned_state__c'),
+   description('Lifecycle for event records - from planned through to completed '),
+   Objectlifecyclestate cancelled_state__c(
+      label('Cancelled'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('This change has been cancelled, either due to broader change control decision or regulatory internal decision'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate change_control_closed__c(
+      label('Change Control Closed'),
+      active(false),
+      record_inactive(),
+      record_status('active__v'),
+      description('NO LONGER USED If started from a change control, this state indicates that all steps related to the CC, including non-regulatory steps have been completed and the CC is closed. '),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate closed_state__c(
+      label('Regulatory Complete'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Records in this state have completed all regulatory requirements to consider the event complete. It may not have been implemented in all markets yet.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_data_review_state__c(
+      label('In Data Review'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates there is a preview to review for this event'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_progress_state__c(
+      label('In Progress'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the regulatory steps needed to implement this proposed change are in progress.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate in_regulatory_assessment_state__c(
+      label('In Regulatory Assessment'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates the central or local teams are assessing the potential impact to this change. May be leveraged for active workflows from the event level.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__c(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description('Indicates the change event record has been set to inactive.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate on_hold_state__c(
+      label('On Hold'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('This change has been deferred for future implementation'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate planned_state__c(
+      label('Planned'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Initial state for new change event records, indicating there is a planned change.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate regulatory_assessment_complete_state__c(
+      label('Regulatory Assessment Complete'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('All regional and country specific assessments have been completed.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentrycriterion regulatory_assessment_complete_state__c.entrycriteria18__c(
+      rule(@Objectlifecyclestateentrycriterion.regulatory_assessment_complete_state__c.entrycriteria18__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction closed_state__c.entryaction50__c(
+      rule(@Objectlifecyclestateentryaction.closed_state__c.entryaction50__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction in_regulatory_assessment_state__c.entryaction59__c(
+      rule(@Objectlifecyclestateentryaction.in_regulatory_assessment_state__c.entryaction59__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction closed_state__c.change_state_to_in_progress_useraction3__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.closed_state__c.change_state_to_in_progress_useraction3__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction closed_state__c.change_state_to_inactive_useraction__c(
+      label('Change State to Inactive'),
+      rule(@Objectlifecyclestateuseraction.closed_state__c.change_state_to_inactive_useraction__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction in_data_review_state__c.review_related_records_useraction__c(
+      label('Review Related Records'),
+      rule(@Objectlifecyclestateuseraction.in_data_review_state__c.review_related_records_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction in_data_review_state__c.review_event_details_useraction__c(
+      label('Review Event Details'),
+      rule(@Objectlifecyclestateuseraction.in_data_review_state__c.review_event_details_useraction__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_regulatory_complete_user__c(
+      label('Change State to Regulatory Complete'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_regulatory_complete_user__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_on_hold_useraction1__c(
+      label('Change State to On Hold'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_on_hold_useraction1__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.update_local_regulatory_information_user__c(
+      label('Update Local Regulatory Information'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.update_local_regulatory_information_user__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.assess_local_activities_useraction2__c(
+      label('Assess Local Activities'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.assess_local_activities_useraction2__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_cancelled_useraction3__c(
+      label('Change State to Cancelled'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_cancelled_useraction3__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.change_state_to_inactive_useraction14__c(
+      label('Change State to Inactive'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.change_state_to_inactive_useraction14__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.create_global_content_plan_useraction3__c(
+      label('Create Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.create_global_content_plan_useraction3__c.rule.xml),
+      order(5000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.update_global_content_plan_useraction3__c(
+      label('Update Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.update_global_content_plan_useraction3__c.rule.xml),
+      order(6000)
+   ),
+   Objectlifecyclestateuseraction in_progress_state__c.dispatch_global_content_plan_useraction2__c(
+      label('Dispatch Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.in_progress_state__c.dispatch_global_content_plan_useraction2__c.rule.xml),
+      order(6001)
+   ),
+   Objectlifecyclestateuseraction in_regulatory_assessment_state__c.change_state_to_regulatory_assessment_co__c(
+      label('Change State to Regulatory Assessment Complete'),
+      rule(@Objectlifecyclestateuseraction.in_regulatory_assessment_state__c.change_state_to_regulatory_assessment_co__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction in_regulatory_assessment_state__c.change_state_to_planned_useraction__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.in_regulatory_assessment_state__c.change_state_to_planned_useraction__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction in_regulatory_assessment_state__c.change_state_to_cancelled_useraction1__c(
+      label('Change State to Cancelled'),
+      rule(@Objectlifecyclestateuseraction.in_regulatory_assessment_state__c.change_state_to_cancelled_useraction1__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction in_regulatory_assessment_state__c.create_global_content_plan_useraction__c(
+      label('Create Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.in_regulatory_assessment_state__c.create_global_content_plan_useraction__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction in_regulatory_assessment_state__c.update_global_content_plan_useraction__c(
+      label('Update Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.in_regulatory_assessment_state__c.update_global_content_plan_useraction__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction in_regulatory_assessment_state__c.dispatch_global_content_plan_useraction1__c(
+      label('Dispatch Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.in_regulatory_assessment_state__c.dispatch_global_content_plan_useraction1__c.rule.xml),
+      order(3001)
+   ),
+   Objectlifecyclestateuseraction in_regulatory_assessment_state__c.update_qms_impact_details_useraction1__c(
+      label('Update QMS Impact Details'),
+      rule(@Objectlifecyclestateuseraction.in_regulatory_assessment_state__c.update_qms_impact_details_useraction1__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateuseraction in_regulatory_assessment_state__c.create_event_details_useraction1__c(
+      label('Create Event Details'),
+      rule(@Objectlifecyclestateuseraction.in_regulatory_assessment_state__c.create_event_details_useraction1__c.rule.xml),
+      order(5000)
+   ),
+   Objectlifecyclestateuseraction in_regulatory_assessment_state__c.manage_event_details_useraction1__c(
+      label('Manage Event Details'),
+      rule(@Objectlifecyclestateuseraction.in_regulatory_assessment_state__c.manage_event_details_useraction1__c.rule.xml),
+      order(5001)
+   ),
+   Objectlifecyclestateuseraction in_regulatory_assessment_state__c.update_local_regulatory_information_use1__c(
+      label('Update Local Regulatory Information'),
+      rule(@Objectlifecyclestateuseraction.in_regulatory_assessment_state__c.update_local_regulatory_information_use1__c.rule.xml),
+      order(5002)
+   ),
+   Objectlifecyclestateuseraction in_regulatory_assessment_state__c.assess_local_activities_useraction1__c(
+      label('Assess Local Activities'),
+      rule(@Objectlifecyclestateuseraction.in_regulatory_assessment_state__c.assess_local_activities_useraction1__c.rule.xml),
+      order(6000)
+   ),
+   Objectlifecyclestateuseraction on_hold_state__c.change_state_to_planned_useraction1__c(
+      label('Change State to Planned'),
+      rule(@Objectlifecyclestateuseraction.on_hold_state__c.change_state_to_planned_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction on_hold_state__c.change_state_to_in_progress_useraction8__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.on_hold_state__c.change_state_to_in_progress_useraction8__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction on_hold_state__c.change_state_to_cancelled_useraction__c(
+      label('Change State to Cancelled'),
+      rule(@Objectlifecyclestateuseraction.on_hold_state__c.change_state_to_cancelled_useraction__c.rule.xml),
+      order(2001)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_in_regulatory_assessmen1__c(
+      label('Change State to In Regulatory Assessment'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_in_regulatory_assessmen1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_cancelled_useraction2__c(
+      label('Change State to Cancelled'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_cancelled_useraction2__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_in_progress_useraction__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_in_progress_useraction__c.rule.xml),
+      order(2001)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_regulatory_complete_use1__c(
+      label('Change State to Regulatory Complete'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_regulatory_complete_use1__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.change_state_to_inactive_useraction2__c(
+      label('Change State to Inactive'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.change_state_to_inactive_useraction2__c.rule.xml),
+      order(3001)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.create_global_content_plan_useraction4__c(
+      label('Create Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.create_global_content_plan_useraction4__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.update_global_content_plan_useraction4__c(
+      label('Update Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.update_global_content_plan_useraction4__c.rule.xml),
+      order(5000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.dispatch_global_content_plan_useraction__c(
+      label('Dispatch Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.dispatch_global_content_plan_useraction__c.rule.xml),
+      order(5001)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.update_qms_impact_details_useraction__c(
+      label('Update QMS Impact Details'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.update_qms_impact_details_useraction__c.rule.xml),
+      order(6000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.create_event_details_useraction__c(
+      label('Create Event Details'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.create_event_details_useraction__c.rule.xml),
+      order(7000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.manage_event_details_useraction__c(
+      label('Manage Event Details'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.manage_event_details_useraction__c.rule.xml),
+      order(8000)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.update_local_regulatory_information_use2__c(
+      label('Update Local Regulatory Information'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.update_local_regulatory_information_use2__c.rule.xml),
+      order(8001)
+   ),
+   Objectlifecyclestateuseraction planned_state__c.assess_local_activities_useraction__c(
+      label('Assess Local Activities'),
+      rule(@Objectlifecyclestateuseraction.planned_state__c.assess_local_activities_useraction__c.rule.xml),
+      order(9000)
+   ),
+   Objectlifecyclestateuseraction regulatory_assessment_complete_state__c.change_state_to_in_progress_useraction22__c(
+      label('Change State to In Progress'),
+      rule(@Objectlifecyclestateuseraction.regulatory_assessment_complete_state__c.change_state_to_in_progress_useraction22__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction regulatory_assessment_complete_state__c.change_state_to_on_hold_useraction__c(
+      label('Change State to On Hold'),
+      rule(@Objectlifecyclestateuseraction.regulatory_assessment_complete_state__c.change_state_to_on_hold_useraction__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction regulatory_assessment_complete_state__c.change_state_to_cancelled_useraction7__c(
+      label('Change State to Cancelled'),
+      rule(@Objectlifecyclestateuseraction.regulatory_assessment_complete_state__c.change_state_to_cancelled_useraction7__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction regulatory_assessment_complete_state__c.create_global_content_plan_useraction1__c(
+      label('Create Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.regulatory_assessment_complete_state__c.create_global_content_plan_useraction1__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateuseraction regulatory_assessment_complete_state__c.update_global_content_plan_useraction1__c(
+      label('Update Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.regulatory_assessment_complete_state__c.update_global_content_plan_useraction1__c.rule.xml),
+      order(5000)
+   ),
+   Objectlifecyclestateuseraction regulatory_assessment_complete_state__c.dispatch_global_content_plan_useraction3__c(
+      label('Dispatch Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.regulatory_assessment_complete_state__c.dispatch_global_content_plan_useraction3__c.rule.xml),
+      order(5001)
+   ),
+   Objectlifecyclestateuseraction regulatory_assessment_complete_state__c.update_qms_impact_details_useraction2__c(
+      label('Update QMS Impact Details'),
+      rule(@Objectlifecyclestateuseraction.regulatory_assessment_complete_state__c.update_qms_impact_details_useraction2__c.rule.xml),
+      order(6000)
+   ),
+   Objectlifecyclestateuseraction regulatory_assessment_complete_state__c.create_event_details_useraction2__c(
+      label('Create Event Details'),
+      rule(@Objectlifecyclestateuseraction.regulatory_assessment_complete_state__c.create_event_details_useraction2__c.rule.xml),
+      order(7000)
+   ),
+   Objectlifecyclestateuseraction regulatory_assessment_complete_state__c.manage_event_details_useraction2__c(
+      label('Manage Event Details'),
+      rule(@Objectlifecyclestateuseraction.regulatory_assessment_complete_state__c.manage_event_details_useraction2__c.rule.xml),
+      order(7001)
+   ),
+   Objectlifecyclestateuseraction regulatory_assessment_complete_state__c.update_local_regulatory_information_use3__c(
+      label('Update Local Regulatory Information'),
+      rule(@Objectlifecyclestateuseraction.regulatory_assessment_complete_state__c.update_local_regulatory_information_use3__c.rule.xml),
+      order(7002)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.cancelled_state__c',
+         'Objectlifecyclestate.change_control_closed__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.in_data_review_state__c',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.in_regulatory_assessment_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.on_hold_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.regulatory_assessment_complete_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.cancelled_state__c',
+         'Objectlifecyclestate.change_control_closed__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.in_data_review_state__c',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.in_regulatory_assessment_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.on_hold_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.regulatory_assessment_complete_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.planned_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.cancelled_state__c',
+         'Objectlifecyclestate.change_control_closed__c',
+         'Objectlifecyclestate.closed_state__c',
+         'Objectlifecyclestate.in_data_review_state__c',
+         'Objectlifecyclestate.in_progress_state__c',
+         'Objectlifecyclestate.in_regulatory_assessment_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.on_hold_state__c',
+         'Objectlifecyclestate.planned_state__c',
+         'Objectlifecyclestate.regulatory_assessment_complete_state__c'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

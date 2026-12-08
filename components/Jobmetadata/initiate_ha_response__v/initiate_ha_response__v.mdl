@@ -1,0 +1,12 @@
+RECREATE Jobmetadata initiate_ha_response__v (
+   label('Initiate HA Response'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Initiate health authority response.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.healthauthorityinteractions.response.InitiateHealthAuthorityResponseJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

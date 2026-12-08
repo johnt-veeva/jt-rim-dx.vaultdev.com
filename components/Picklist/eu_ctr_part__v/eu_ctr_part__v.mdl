@@ -1,0 +1,46 @@
+RECREATE Picklist eu_ctr_part__v (
+   label('EU CTR Part'),
+   active(true),
+   Picklistentry part_i__v(
+      value('Part I'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry part_ii__v(
+      value('Part II'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry annual_reports__v(
+      value('Annual Reports'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry ct_results__v(
+      value('CT Results'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry part_i_and_part_ii__v(
+      value('Part I and Part II'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry sm_part_i__v(
+      value('SM Part I'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry sm_part_ii__v(
+      value('SM Part II'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry sm_part_i_and_part_ii__v(
+      value('SM Part I and Part II'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

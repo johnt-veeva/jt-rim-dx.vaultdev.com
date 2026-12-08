@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate update_tokens_in_fields_results__v (
+   label('Update Tokens in Fields Results'),
+   active(true),
+   description('Message template for the results of the Content Plan Update Tokens in Fields action'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.edl__v'),
+   subject('Update Tokens in Fields ${UpdateTokensInFieldsResult}.'),
+   notification('<p>Update Tokens in Fields for ${edlLabel} ${ContentPlanLink} ${UpdateTokensInFieldsResult}:</p><p>${UpdateTokensInFieldsResultDetail}</p>'),
+   email_body('<p>Update Tokens in Fields for ${edlLabel} ${ContentPlanLink} ${UpdateTokensInFieldsResult}:</p><p>${UpdateTokensInFieldsResultDetail}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

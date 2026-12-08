@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype udi_submission_ready_to_submit__v (
+   label('UDI Submission Ready to Submit'),
+   active(true),
+   description('This state type is to be used on the UDI Submission object lifecycle state that indicates a UDI Submission has been reviewed and is ready to be submitted to the health authority''s UDI database.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

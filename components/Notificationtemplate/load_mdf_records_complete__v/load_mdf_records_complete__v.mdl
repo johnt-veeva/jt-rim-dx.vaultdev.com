@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate load_mdf_records_complete__v (
+   label('Load Product MDF Records Complete'),
+   active(true),
+   description('Message template for successful load of Product Manufactured Dosage Form Records in RIM Maintenance'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Product Manufactured Dosage Form Records Load has completed.'),
+   notification('<p>Load of Product Manufactured Dosage Form Records has completed:</p>
+<p>${Custom.mdfLoadResults}</p>
+<p>Please refer to the results file for more details.</p>'),
+   email_body('<p>Load of Product Manufactured Dosage Form Records has completed:</p>
+<p>${Custom.mdfLoadResults}</p>
+<p>Please refer to the results file for more details.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

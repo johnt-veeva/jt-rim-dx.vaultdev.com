@@ -1,0 +1,99 @@
+RECREATE Objecttype drug_product__v.multiform_product__v (
+   label('Multiform Product'),
+   label_plural('Multiform Product'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield basic_udidi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comparator_product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield eu_birthdate__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield eurd_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield idmp_applicable_product_type__v(
+      source('standard'),
+      required(true),
+      pickentries('Picklist.applicable_product_type__v.drug__v')
+   ),
+   Typefield international_birthdate__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield manufactured_dosage_form__rim(
+      source('standard'),
+      required(false),
+      relationship_criteria([controlled_vocabulary_type__rim = 'dosage_form__rim'])
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield safety_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

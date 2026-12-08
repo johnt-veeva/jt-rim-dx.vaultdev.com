@@ -1,0 +1,9 @@
+RECREATE Objectvalidation application_active_substance__v.strength_and_name_validation__c (
+   label('Strength and Name Validation'),
+   active(true),
+   expression('If(object_type__vr.api_name__v = ''active_substance_strength_name_detail__v'' && IsBlank(active_substance_name__v) && IsBlank(active_substance_strength__v), false, true)'),
+   description(),
+   error_message('Active Substance Name and/or Active Substance Strength must be populated.'),
+   error_location('active_substance_name__v',
+      'active_substance_strength__v')
+);

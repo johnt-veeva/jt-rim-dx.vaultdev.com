@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate create_xevprm_success__v (
+   label('Create XEVPRM Completed'),
+   active(true),
+   description('Notification template for completion of create XEVPRM job.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Create XEVPRM for ${medicinalProduct}, ${productDataSubmission}, ${productDataMessage} has completed successfully.'),
+   notification('<p>Your XEVPRM for ${productDataMessage} has been created successfully and validated against the XSD.</p> <p>Details: <ul> <li> <a href="${zipFileLink}">Message Result</a></li> <li> <a href="${xmlValidationResutls}">Validation Information</a></li></ul>'),
+   email_body('<p>Your XEVPRM for ${productDataMessage} has been created successfully and validated against the XSD.</p> <p>Details: <ul> <li> <a href="${zipFileLink}">Message Result</a></li> <li> <a href="${xmlValidationResutls}">Validation Information</a></li></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

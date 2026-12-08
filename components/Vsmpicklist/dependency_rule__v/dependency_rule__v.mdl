@@ -1,0 +1,36 @@
+RECREATE Vsmpicklist dependency_rule__v (
+   label('Dependency Rule'),
+   active(true),
+   description('Defines the rule that governs how this picklist''s available values depend on or are filtered by the selection made in another related field.'),
+   synonyms('dependency rule',
+      'field dependency',
+      'conditional rule',
+      'picklist dependency',
+      'cascading rule',
+      'dependent field logic'),
+   target('Picklist.dependency_rule__v'),
+   target_label('Dependency Rule'),
+   Vsmvalue always__v(
+      label('Always'),
+      active(true),
+      description('The dependency rule applies in all cases, regardless of any other field values or conditions, making the relationship or requirement permanently enforced.'),
+      synonyms('mandatory',
+         'unconditional',
+         'required at all times',
+         'no condition'),
+      target('always__v'),
+      target_label('Always')
+   ),
+   Vsmvalue conditional__v(
+      label('Conditional'),
+      active(true),
+      description('The dependency rule applies only when specific criteria or field values are met, allowing the relationship or requirement to be enforced selectively based on defined conditions.'),
+      synonyms('rule-based',
+         'context-dependent',
+         'triggered',
+         'situational',
+         'if-then'),
+      target('conditional__v'),
+      target_label('Conditional')
+   )
+);

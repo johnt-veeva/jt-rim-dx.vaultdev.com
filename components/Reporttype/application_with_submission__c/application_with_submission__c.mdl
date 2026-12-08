@@ -1,0 +1,9 @@
+RECREATE Reporttype application_with_submission__c (
+   label('Application with Submission'),
+   active(true),
+   description('Application with Submissions (Child)'),
+   primary_object('application__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

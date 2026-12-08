@@ -1,0 +1,30 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.activity_dependency__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="reference_event__v" />
+            <vault:field reference="reference_activity__v" />
+            <vault:field reference="reference_country__v" />
+            <vault:field reference="reference_application__v" />
+            <vault:field reference="dependency_action__v" />
+            <vault:field reference="dependency_rule__v" />
+            <vault:field reference="lead_dependency__v" />
+            <vault:field reference="dependent_event__v" />
+            <vault:field reference="dependent_activity__v" />
+            <vault:field reference="dependent_country__v" />
+            <vault:field reference="dependent_application__v" />
+            <vault:field reference="country_dependency__v" />
+            <vault:field reference="dependency_comments__v" />
+            <vault:spacer />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

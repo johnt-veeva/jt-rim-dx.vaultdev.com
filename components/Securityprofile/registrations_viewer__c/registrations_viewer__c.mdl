@@ -1,0 +1,15 @@
+RECREATE Securityprofile registrations_viewer__c (
+   label('Registrations - Viewer'),
+   active(true),
+   description('Users with this profile can view data needed to manage registrations. They can get Viewer access to all document types with Document User Group. Applicable to: Registrations.'),
+   permission_sets('change_management_consumer__c',
+      'document_user_consumer__c',
+      'ha_interaction__c',
+      'registration_consumer__c',
+      'report_and_dashboard_contributors__c',
+      'study_data__c',
+      'submissions_foundational_data_manager__c',
+      'submission_planning_tracking__c',
+      'udi_read__c',
+      'xevmpdidmp_read_permission_sets__c')
+);

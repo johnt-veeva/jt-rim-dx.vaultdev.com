@@ -1,0 +1,20 @@
+RECREATE Notificationtemplate rim_submit_gateway_failure__v (
+   label('Submit to Gateway - Failure'),
+   active(true),
+   description('Failure message when submitting a final published output via the electronic submission gateway'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.submission__v'),
+   subject('Notification: ${applicationName}-${submissionName} Gateway Transmission Failed'),
+   notification('<p>Your Gateway Transmission, <b>${Object.xml_submission_id__v}</b> for <b>${applicationName}</b>, did not complete successfully.</p>
+<p>The following errors occurred:
+${gatewayFailure}
+</p>
+<p>If this error is unexpected, please transmit again. Should the error persist, an alternative method of transmission to the health authority should be used</p>'),
+   email_body('<p>Your Gateway Transmission, <b>${Object.xml_submission_id__v}</b> for <b>${applicationName}</b>, did not complete successfully.</p>
+<p>The following errors occurred:
+${gatewayFailure}
+</p>
+<p>If this error is unexpected, please transmit again. Should the error persist, an alternative method of transmission to the health authority should be used</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

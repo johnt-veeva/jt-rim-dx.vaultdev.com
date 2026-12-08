@@ -1,0 +1,24 @@
+RECREATE Notificationtemplate correspondence_email_intake_summary__v (
+   label('Correspondence Email Intake: Summary'),
+   active(true),
+   description('RIM Correspondence Email Processor: Successes and Partial Failures'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('RIM Correspondence Email Intake Summary'),
+   notification('<p>The following document(s) were successfully processed from email by the RIM Correspondence Email Processor:</p>
+    </br>
+    ${Custom.successInfo}
+    </br>
+    <p>The following document(s) were not successfully processed from email by the RIM Correspondence Email Processor:</p>
+    </br>
+    ${Custom.docNameWithErrorDetail}'),
+   email_body('<p>The following document(s) were successfully processed from email by the RIM Correspondence Email Processor</p>
+    </br>
+    ${Custom.successInfo}
+    </br>
+    <p>The following document(s) were not successfully created from email by the RIM Correspondence Email Processor::</p>
+    </br>
+    ${Custom.docNameWithErrorDetail}'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

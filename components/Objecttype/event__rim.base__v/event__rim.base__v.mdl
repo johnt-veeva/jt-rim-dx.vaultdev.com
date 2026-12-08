@@ -1,0 +1,253 @@
+RECREATE Objecttype event__rim.base__v (
+   label('Base Event'),
+   label_plural('Base Events'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield assessment_summary__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ccds_to_be_updated__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ccds_to_be_updated_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ccds_with_changes_reflected__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ccds_with_changes_reflected_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_event_guid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield content_plan_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_complete_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_status__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_type__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_application__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_content_plan__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_submission__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield impact_assessment_guid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield impacted_active_substance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield impacted_manufacturing_site__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield impacted_product__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_dispatch_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield labeling_impact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_dispatch_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield local_regulatory_info_last_created__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield planned_completion_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield planned_start_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_stage__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qms_auto_create_format__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qms_change_control_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qms_change_control_title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_change_control_number__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield safety_category__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield template_constraint_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield trigger_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction assess_local_activities__v(
+      action('event__rim.assess_local_activities__v')
+   ),
+   Typeaction clear_preview__c(
+      action('event__rim.clear_preview__c')
+   ),
+   Typeaction create_event_details__c(
+      action('event__rim.create_event_details__c')
+   ),
+   Typeaction create_global_content_plan_action__v(
+      action('event__rim.create_global_content_plan_action__v')
+   ),
+   Typeaction create_relate_records__v(
+      action('event__rim.create_relate_records__v')
+   ),
+   Typeaction dispatch_global_content_plan__v(
+      action('event__rim.dispatch_global_content_plan__v')
+   ),
+   Typeaction edit_active_dossier__v(
+      action('event__rim.edit_active_dossier__v')
+   ),
+   Typeaction impact_assess_report__v(
+      action('event__rim.impact_assess_report__v')
+   ),
+   Typeaction manage_event_details__c(
+      action('event__rim.manage_event_details__c')
+   ),
+   Typeaction review_event_details__c(
+      action('event__rim.review_event_details__c')
+   ),
+   Typeaction review_related_records__c(
+      action('event__rim.review_related_records__c')
+   ),
+   Typeaction rim_view_global_content_plan__v(
+      action('event__rim.rim_view_global_content_plan__v')
+   ),
+   Typeaction update_global_content_plan_action__v(
+      action('event__rim.update_global_content_plan_action__v')
+   ),
+   Typeaction update_local_regulatory_information__v(
+      action('event__rim.update_local_regulatory_information__v')
+   ),
+   Typeaction update_qms_impact_details__c(
+      action('event__rim.update_qms_impact_details__c')
+   ),
+   Typeaction view_active_dossier__v(
+      action('event__rim.view_active_dossier__v')
+   )
+);

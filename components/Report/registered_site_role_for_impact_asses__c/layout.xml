@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>false</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="registered_site_role__v.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="registered_site_role__v.manufacturing_site__v" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="registered_site_role__v.site_role__v" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="registered_site_role__v.manufacturing_authorisation_number__v" type="documentProperty" index="3" columnWidth="230" />
+        <vrp:column key="registered_site_role__v.manufacturing_operation_start_date__v" type="documentProperty" index="4" columnWidth="221" />
+        <vrp:column key="registered_site_role__v.manufacturing_operation_stop_date__v" type="documentProperty" index="5" columnWidth="220" />
+        <vrp:column key="registered_site_role__v.regulatory_objective__v" type="documentProperty" index="6" columnWidth="155" />
+    </vrp:columns>
+</vrp:reportFormat>

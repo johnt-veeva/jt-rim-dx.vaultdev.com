@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.event__rim.global_content_plan__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="Objectaction.event__rim.update_global_content_plan_action__v">
+            <lcActionLabelXmlIdentifier>Update Global Content Plan</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

@@ -1,0 +1,16 @@
+RECREATE Tab registrations__c (
+   active(true),
+   all_view_label('All Registrations'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Registrations'),
+   modal_create_record(false),
+   my_view_label('My Registrations'),
+   object('registration__rim'),
+   order(700),
+   parent(),
+   prevent_create(true),
+   recent_view_label('Recent Registrations'),
+   related_object_ids('drug_product__v,drug_substance__v,excipient__v,packaging__rim,therapeutic_indication__v,clinical_study__v,regulatory_objective__rim,activity__rim')
+);

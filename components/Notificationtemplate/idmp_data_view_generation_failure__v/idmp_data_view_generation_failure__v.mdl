@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate idmp_data_view_generation_failure__v (
+   label('IDMP Data View Generation Failure'),
+   active(true),
+   description('Message template for communicating errors of the IDMP Data View Generation'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.idmp_grouping__v'),
+   subject('Notification: Generate IDMP Data View Failed'),
+   notification('<p><p>The ${Custom.actionLabel} action for ${Custom.idmpGrouping} has been completed with errors.</p><ul><li><a href="${Custom.resultFileUrl}">Error Detail File</a></li></ul>'),
+   email_body('<p>The ${Custom.actionLabel} action for ${Custom.idmpGrouping} has been completed with errors.</p><ul><li><a href="${Custom.resultFileUrl}">Error Detail File</a></li></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

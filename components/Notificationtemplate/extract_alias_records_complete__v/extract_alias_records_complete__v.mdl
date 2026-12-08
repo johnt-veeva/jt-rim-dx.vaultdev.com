@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate extract_alias_records_complete__v (
+   label('Extract Alias Records Complete'),
+   active(true),
+   description('Message template for successful extract of Alias Records in RIM Maintenance'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Alias Records Extract has completed.'),
+   notification('<p>Extract of Alias Records has completed:</p>
+<p>${Custom.aliasExtractLink}</p>
+<p><p>Active Substances and Inactive Ingredients extracted: ${Custom.aliasExtractSelection}</p></p>'),
+   email_body('<p>Extract of Alias Records has completed:</p>
+<p>${Custom.aliasExtractLink}</p>
+<p><p>Active Substances and Inactive Ingredients extracted: ${Custom.aliasExtractSelection}</p></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

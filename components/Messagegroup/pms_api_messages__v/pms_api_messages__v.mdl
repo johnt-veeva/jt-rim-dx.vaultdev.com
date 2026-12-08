@@ -1,0 +1,202 @@
+RECREATE Messagegroup pms_api_messages__v (
+   label('PMS API messages'),
+   active(true),
+   Message auth_failure__v(
+      label(),
+      active(true),
+      default_value('Authentication Error: ${error}. Error Description: ${error_description}.'),
+      system_managed(true)
+   ),
+   Message bulk_populate_pms_identifiers_label__v(
+      label(),
+      active(true),
+      default_value('Bulk Populate PMS Identifiers'),
+      system_managed(true)
+   ),
+   Message connection_api_name_missing__v(
+      label(),
+      active(true),
+      default_value('${field_name} is null or blank. Unable to complete request.'),
+      system_managed(true)
+   ),
+   Message connection_failure__v(
+      label(),
+      active(true),
+      default_value('Unable to connect to PMS API.'),
+      system_managed(true)
+   ),
+   Message data_not_found_for_ev_code_warning__v(
+      label(),
+      active(true),
+      default_value('PMS ID is not found for EV code: ${ev_code_list}.'),
+      system_managed(true)
+   ),
+   Message error_detail_file__v(
+      label(),
+      active(true),
+      default_value('Error detail file'),
+      system_managed(true)
+   ),
+   Message error_from_pms_server__v(
+      label(),
+      active(true),
+      default_value('The submission failed with the following error returned from the PMS Server: ${error}'),
+      system_managed(true)
+   ),
+   Message fhir_message_already_submitted__v(
+      label(),
+      active(true),
+      default_value('FHIR Message already submitted for ${pds_name}.'),
+      system_managed(true)
+   ),
+   Message fhir_message_missing__v(
+      label(),
+      active(true),
+      default_value('Fhir message for merge is missing. Unable to complete merge request.'),
+      system_managed(true)
+   ),
+   Message invalid_connection_mapping__v(
+      label(),
+      active(true),
+      default_value('Invalid ${object_label}.'),
+      system_managed(true)
+   ),
+   Message invalid_field_error__v(
+      label(),
+      active(true),
+      default_value('Invalid ${field_name} indicated.'),
+      system_managed(true)
+   ),
+   Message multiple_field_value_warning__v(
+      label(),
+      active(true),
+      default_value('Unable to populate ${field_name}: Multiple ${field_name} found.'),
+      system_managed(true)
+   ),
+   Message multiple_pms_id_error__v(
+      label(),
+      active(true),
+      default_value('Unable to populate PMS data: Multiple PMS ID found.'),
+      system_managed(true)
+   ),
+   Message no_api_response__v(
+      label(),
+      active(true),
+      default_value('No response received from PMS API.'),
+      system_managed(true)
+   ),
+   Message no_ev_code_error__v(
+      label(),
+      active(true),
+      default_value('No ${ev_code} indicated.'),
+      system_managed(true)
+   ),
+   Message no_pms_id_error__v(
+      label(),
+      active(true),
+      default_value('PMS ID is not found.'),
+      system_managed(true)
+   ),
+   Message number_of_collections__v(
+      label(),
+      active(true),
+      default_value('Number of Collections'),
+      system_managed(true)
+   ),
+   Message parse_next_url_error__v(
+      label(),
+      active(true),
+      default_value('Invalid next url: Unable to parse the next url from the search response'),
+      system_managed(true)
+   ),
+   Message pds_already_in_another_submission_update__v(
+      label(),
+      active(true),
+      default_value('${pds_name} is already included in another update.'),
+      system_managed(true)
+   ),
+   Message pms_api_error__v(
+      label(),
+      active(true),
+      default_value('PMS API returned an error code ${status_code}: ${error}'),
+      system_managed(true)
+   ),
+   Message pms_api_error_with_response__v(
+      label(),
+      active(true),
+      default_value('PMS API returned an error code ${status_code}: ${error}, response body: ${response_body}'),
+      system_managed(true)
+   ),
+   Message populate_pms_identifiers_label__v(
+      label(),
+      active(true),
+      default_value('Populate PMS Identifiers'),
+      system_managed(true)
+   ),
+   Message populating_pms_identifiers__v(
+      label(),
+      active(true),
+      default_value('Populating PMS Identifiers. You will receive notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message record_not_found_for_ev_code_warning__v(
+      label(),
+      active(true),
+      default_value('${object_name} is not found for EV code: ${ev_code_list}.'),
+      system_managed(true)
+   ),
+   Message response_parse_error__v(
+      label(),
+      active(true),
+      default_value('Unable to parse the response: ${error}.'),
+      system_managed(true)
+   ),
+   Message response_poll_path_missing__v(
+      label(),
+      active(true),
+      default_value('${field_name} is null or blank. Unable to complete response poll request.'),
+      system_managed(true)
+   ),
+   Message scope_missing__v(
+      label(),
+      active(true),
+      default_value('${field_name} is null or blank. Unable to complete PMS OAuth access token request.'),
+      system_managed(true)
+   ),
+   Message submission_still_in_progress__v(
+      label(),
+      active(true),
+      default_value('Submission is still in progress.'),
+      system_managed(true)
+   ),
+   Message submit_fhir_to_pms_title__v(
+      label(),
+      active(true),
+      default_value('Submit FHIR Messages'),
+      system_managed(true)
+   ),
+   Message submitting_fhir_message__v(
+      label(),
+      active(true),
+      default_value('Submitting FHIR Message. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message update_failure__v(
+      label(),
+      active(true),
+      default_value('Failed while trying to update the ${field_name}.'),
+      system_managed(true)
+   ),
+   Message update_record_error__v(
+      label(),
+      active(true),
+      default_value('Failed to update the record: ${error}.'),
+      system_managed(true)
+   ),
+   Message update_submission_status__v(
+      label(),
+      active(true),
+      default_value('Update Submission Status'),
+      system_managed(true)
+   )
+);

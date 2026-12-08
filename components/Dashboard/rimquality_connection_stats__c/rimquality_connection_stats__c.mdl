@@ -1,0 +1,11 @@
+RECREATE Dashboard rimquality_connection_stats__c (
+   active(true),
+   label('Quality-RIM Connection Stats'),
+   description(),
+   editors(),
+   viewers('Group.all_internal_users__v'),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags('vault_to_vault_connection__c',
+      'veeva_provided__c')
+);

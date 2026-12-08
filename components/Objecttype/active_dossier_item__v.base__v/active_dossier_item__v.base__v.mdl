@@ -1,0 +1,1172 @@
+RECREATE Objecttype active_dossier_item__v.base__v (
+   label('Base Active Dossier Item'),
+   label_plural('Base Active Dossier Items'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield active_substance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield active_substance_manufacturer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield clinical_study__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield container__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ad__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ae__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_af__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ag__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ai__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_al__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_am__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ao__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ar__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_as__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_at__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_au__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_aw__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ax__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_az__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ba__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bb__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bd__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_be__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bf__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bg__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bh__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bj__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bl__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bo__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bq__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_br__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bs__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bt__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bv__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bw__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_bz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ca__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cc__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cd__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cf__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cg__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ch__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ci__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ck__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cl__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_co__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_common_eu__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_common_gcc__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cu__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cv__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cw__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cx__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cy__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_cz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_de__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_dj__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_dk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_dm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_do__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_dz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ec__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_edqm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ee__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_eg__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_eh__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ema__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_er__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_es__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_et__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_eu__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_fi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_fj__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_fk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_fm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_fo__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_fr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ga__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gb__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gd__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ge__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gf__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gg__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gh__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gl__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gq__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gs__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gt__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gu__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gw__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_gy__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_hk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_hm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_hn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_hr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ht__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_hu__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ie__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_il__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_im__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_in__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_io__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_iq__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ir__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_is__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_it__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_je__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_jm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_jo__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_jp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ke__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_kg__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_kh__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ki__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_km__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_kn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_kp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_kr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_kw__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ky__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_kz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_la__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_lb__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_lc__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_li__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_lk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_lr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ls__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_lt__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_lu__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_lv__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ly__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ma__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mc__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_md__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_me__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mf__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mg__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mh__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ml__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mo__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mq__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ms__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mt__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mu__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mv__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mw__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mx__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_my__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_mz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_na__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_nc__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ne__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_nf__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ng__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ni__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_nl__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_no__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_np__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_nr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_nu__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_nz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_om__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_pa__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_pe__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_pf__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_pg__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ph__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_pk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_pl__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_pm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_pn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_pr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ps__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_pt__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_pw__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_py__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_qa__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_re__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ro__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_rs__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ru__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_rw__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sa__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sb__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sc__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sd__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_se__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sg__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sh__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_si__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sj__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sl__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_so__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ss__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_st__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sv__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sx__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sy__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_sz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tc__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_td__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tf__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tg__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_th__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tj__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tl__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_to__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tr__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tt__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tv__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tw__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_tz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ua__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ug__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_um__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_us__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_uy__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_uz__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_va__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_vc__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ve__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_vg__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_vi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_vn__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_vu__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_wf__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_who__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ws__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_xi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_xk__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_xu__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_ye__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_yt__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_za__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_zm__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_zw__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield document_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_version_id__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield external_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield hierarchy_path__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inactive_ingredient__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield inactive_ingredient_manufacturer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield indication__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield metadata_search_string__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield nonclinical_study__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_family__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_manufacturer__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_variant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield section__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield template__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield uniqueness_key__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction secure_audit_trail__sys(
+      action('active_dossier_item__v.secure_audit_trail__sys')
+   )
+);

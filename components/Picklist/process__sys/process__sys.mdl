@@ -1,0 +1,401 @@
+RECREATE Picklist process__sys (
+   label('Process'),
+   active(true),
+   Picklistentry olc_active_dossier_item_detail__sys(
+      value('Active Dossier Item Detail'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry olc_active_dossier_template__sys(
+      value('Active Dossier Template'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry olc_activity__sys(
+      value('Activity'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry olc_activity_change_item__sys(
+      value('Activity Change Item'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry olc_activity_dependency__sys(
+      value('Activity Dependency'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry olc_activity_labeling_concept__sys(
+      value('Activity Labeling Concept'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry olc_application__sys(
+      value('Application'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry olc_available_answer_design__sys(
+      value('Available Answer Design'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry olc_batch_approval__sys(
+      value('Batch Approval'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry dlc_binder__sys(
+      value('Binder'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry olc_change_item__sys(
+      value('Change Item'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry olc_checklist__sys(
+      value('Checklist'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry olc_checklist_design__sys(
+      value('Checklist Design'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry olc_checklist_design_translations__sys(
+      value('Checklist Design Translations'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry olc_commitment__sys(
+      value('Commitment'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry olc_connection__sys(
+      value('Connection'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry olc_content_plan__sys(
+      value('Content Plan'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry olc_content_plan_item__sys(
+      value('Content Plan Item'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry olc_country_decision_details__sys(
+      value('Country Decision Details'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry olc_country_dependency__sys(
+      value('Country Dependency'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry olc_dependency_design__sys(
+      value('Dependency Design'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry olc_document_set__sys(
+      value('Document Set'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry olc_email__sys(
+      value('Email'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry olc_event_change_item__sys(
+      value('Event Change Item'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry olc_events__sys(
+      value('Events'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry dlc_general__sys(
+      value('General'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry olc_glossary_definition__sys(
+      value('Glossary Definition'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry olc_ha_meeting__sys(
+      value('HA Meeting'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry olc_health_authority_question_lc__sys(
+      value('Health Authority Question LC'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry olc_health_authority_response__sys(
+      value('Health Authority Response'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry olc_idmp_grouping__sys(
+      value('IDMP Grouping'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry olc_idmp_product_data_submission__sys(
+      value('IDMP Product Data Submission'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry olc_ingredient_product_report_item__sys(
+      value('Ingredient Product Report Item'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry olc_keywords__sys(
+      value('Keywords'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry olc_labeling_deviation__sys(
+      value('Labeling Deviation'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry olc_legal_hold__sys(
+      value('Legal Hold'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry dlc_master_label__sys(
+      value('Master Label'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry olc_match_text_variation__sys(
+      value('Match Text Variation'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry olc_medicinal_product__sys(
+      value('Medicinal Product'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry olc_product_data_message__sys(
+      value('Product Data Message'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry olc_product_data_submission__sys(
+      value('Product Data Submission'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry olc_product_report__sys(
+      value('Product Report'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry olc_product_report_item__sys(
+      value('Product Report Item'),
+      order(42),
+      active(true)
+   ),
+   Picklistentry olc_question_design__sys(
+      value('Question Design'),
+      order(43),
+      active(true)
+   ),
+   Picklistentry olc_question_design_reference_doc__sys(
+      value('Question Design Reference Doc'),
+      order(44),
+      active(true)
+   ),
+   Picklistentry olc_redaction__sys(
+      value('Redaction'),
+      order(45),
+      active(true)
+   ),
+   Picklistentry olc_registered_active_ingredient__sys(
+      value('Registered Active Ingredient'),
+      order(46),
+      active(true)
+   ),
+   Picklistentry olc_registered_authorization__sys(
+      value('Registered Authorization'),
+      order(47),
+      active(true)
+   ),
+   Picklistentry olc_registered_clinical_study__sys(
+      value('Registered Clinical Study'),
+      order(48),
+      active(true)
+   ),
+   Picklistentry olc_registered_device_identifier__sys(
+      value('Registered Device Identifier'),
+      order(49),
+      active(true)
+   ),
+   Picklistentry olc_registered_inactive_ingredient__sys(
+      value('Registered Inactive Ingredient'),
+      order(50),
+      active(true)
+   ),
+   Picklistentry olc_registered_indication__sys(
+      value('Registered Indication'),
+      order(51),
+      active(true)
+   ),
+   Picklistentry olc_registered_nomenclature_code__sys(
+      value('Registered Nomenclature Code'),
+      order(52),
+      active(true)
+   ),
+   Picklistentry olc_registered_packaged_medicinal_produc__sys(
+      value('Registered Packaged Medicinal Product'),
+      order(53),
+      active(true)
+   ),
+   Picklistentry olc_registered_packaging__sys(
+      value('Registered Packaging'),
+      order(54),
+      active(true)
+   ),
+   Picklistentry olc_registered_packaging_characteristic__sys(
+      value('Registered Packaging Characteristic'),
+      order(55),
+      active(true)
+   ),
+   Picklistentry olc_registered_product__sys(
+      value('Registered Product'),
+      order(56),
+      active(true)
+   ),
+   Picklistentry olc_registered_product_characteristic__sys(
+      value('Registered Product Characteristic'),
+      order(57),
+      active(true)
+   ),
+   Picklistentry olc_registered_product_detail_deprecate__sys(
+      value('Registered Product Detail (Deprecated)'),
+      order(58),
+      active(true)
+   ),
+   Picklistentry olc_registered_regulatory_text__sys(
+      value('Registered Regulatory Text'),
+      order(59),
+      active(true)
+   ),
+   Picklistentry olc_registered_shelf_life_and_storage__sys(
+      value('Registered Shelf Life and Storage'),
+      order(60),
+      active(true)
+   ),
+   Picklistentry olc_registered_site_contact__sys(
+      value('Registered Site Contact'),
+      order(61),
+      active(true)
+   ),
+   Picklistentry olc_registered_site_organization__sys(
+      value('Registered Site Organization'),
+      order(62),
+      active(true)
+   ),
+   Picklistentry olc_registered_site_role__sys(
+      value('Registered Site Role'),
+      order(63),
+      active(true)
+   ),
+   Picklistentry olc_registrations__sys(
+      value('Registrations'),
+      order(64),
+      active(true)
+   ),
+   Picklistentry olc_regulatory_objective__sys(
+      value('Regulatory Objective'),
+      order(65),
+      active(true)
+   ),
+   Picklistentry olc_report__sys(
+      value('Report'),
+      order(66),
+      active(true)
+   ),
+   Picklistentry olc_report_level_content_plan__sys(
+      value('Report Level Content Plan'),
+      order(67),
+      active(true)
+   ),
+   Picklistentry olc_response__sys(
+      value('Response'),
+      order(68),
+      active(true)
+   ),
+   Picklistentry olc_section_design__sys(
+      value('Section Design'),
+      order(69),
+      active(true)
+   ),
+   Picklistentry dlc_staged__sys(
+      value('Staged'),
+      order(70),
+      active(true)
+   ),
+   Picklistentry olc_subchecklist_design__sys(
+      value('Sub-Checklist Design'),
+      order(71),
+      active(true)
+   ),
+   Picklistentry olc_submission__sys(
+      value('Submission'),
+      order(72),
+      active(true)
+   ),
+   Picklistentry dlc_submission_ready__sys(
+      value('Submission Ready'),
+      order(73),
+      active(true)
+   ),
+   Picklistentry dlc_submissions_archive__sys(
+      value('Submissions Archive'),
+      order(74),
+      active(true)
+   ),
+   Picklistentry olc_trained_model__sys(
+      value('Trained Model'),
+      order(75),
+      active(true)
+   ),
+   Picklistentry olc_udi_submission__sys(
+      value('UDI Submission'),
+      order(76),
+      active(true)
+   ),
+   Picklistentry olc_user_task__sys(
+      value('User Task'),
+      order(77),
+      active(true)
+   ),
+   Picklistentry olc_vault_membership__sys(
+      value('Vault Membership'),
+      order(78),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('value_label_asc__sys')
+);

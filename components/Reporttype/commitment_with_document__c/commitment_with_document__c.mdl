@@ -1,0 +1,9 @@
+RECREATE Reporttype commitment_with_document__c (
+   label('Commitment with Document'),
+   active(true),
+   description('Commitment with Document (Commitments)'),
+   primary_object('commitment__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

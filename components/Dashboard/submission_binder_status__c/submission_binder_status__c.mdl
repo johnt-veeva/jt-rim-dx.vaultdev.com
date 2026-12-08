@@ -1,0 +1,10 @@
+RECREATE Dashboard submission_binder_status__c (
+   active(true),
+   label('Submission Binder Status'),
+   description(),
+   editors('Group.business_administrators__v'),
+   viewers('Group.all_internal_users__v'),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

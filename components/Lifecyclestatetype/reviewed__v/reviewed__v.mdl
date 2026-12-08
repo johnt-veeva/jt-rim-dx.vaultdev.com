@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype reviewed__v (
+   label('Reviewed'),
+   active(true),
+   description('This state type should be assigned to a state that indicates a record has been reviewed. When tied to a state on the Labeling Deviation lifecycle, the trigger that creates deviations for dependent countries will set new records to this state.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

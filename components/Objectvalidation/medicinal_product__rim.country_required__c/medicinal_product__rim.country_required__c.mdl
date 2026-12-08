@@ -1,0 +1,8 @@
+RECREATE Objectvalidation medicinal_product__rim.country_required__c (
+   label('Country Required when Authorisation Type'),
+   active(true),
+   expression('If((authorisation_type__vr.name__v!=''Authorised Medicinal Product''),true,Not(isBlank(country__v)))'),
+   description(),
+   error_message('Country is required when Authorisation Type = Authorised Medicinal Product'),
+   error_location('country__v')
+);

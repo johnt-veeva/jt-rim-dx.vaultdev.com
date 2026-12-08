@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="ne" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.submission__v.object_type__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Global Submission</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_ENTRY_CRITERIA_FIELD">
+            <expression operator="isNotBlank">
+                <expression operator="field" type="string">
+                    <value>Object.submission__v.dossier_format__v</value>
+                </expression>
+            </expression>
+        </action>
+        <action type="LIFECYCLE_ENTRY_CRITERIA_FIELD">
+            <expression operator="ne">
+                <expression operator="field" type="string">
+                    <value>Object.submission__v.submission_type__rim</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>Planned Submission</value>
+                </expression>
+            </expression>
+        </action>
+        <action type="LIFECYCLE_ENTRY_CRITERIA_FIELD">
+            <expression operator="isNotBlank">
+                <expression operator="field" type="date">
+                    <value>Object.submission__v.planned_submission_date__rim</value>
+                </expression>
+            </expression>
+        </action>
+    </actions>
+</rule>

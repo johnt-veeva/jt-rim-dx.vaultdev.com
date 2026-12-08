@@ -1,0 +1,20 @@
+RECREATE Report eaf_authorised_pharmaceutical_form__c (
+   label('eAF - Authorised Pharmaceutical Form'),
+   active(true),
+   description('For use in the eAF Product Report for product and authorisation information'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.medicinal_product_with_authorised_pha__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('View'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype xevmpd_submitted__v (
+   label('XEVMPD Submitted'),
+   active(true),
+   description('The XEVMPD Submitted lifecycle state will be assigned to those Product Data Submissions that have been submitted to the relevant health authority.  This state type will be used to determine the most recent submitted.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

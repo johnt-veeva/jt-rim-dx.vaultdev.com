@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_ingredient_list_detail_page_l__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Submission Ingredient List Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

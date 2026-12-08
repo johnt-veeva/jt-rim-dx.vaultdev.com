@@ -1,0 +1,82 @@
+RECREATE Messagegroup submission_archive_lifecycle_messages__v (
+   label('Submissions Archive Lifecycle State Message'),
+   active(true),
+   Message append__v(
+      label(),
+      active(true),
+      default_value('Append'),
+      system_managed(true)
+   ),
+   Message ascending_by_sequence_id__v(
+      label(),
+      active(true),
+      default_value('Ascending by Sequence ID'),
+      system_managed(true)
+   ),
+   Message close__v(
+      label(),
+      active(true),
+      default_value('Close'),
+      system_managed(true)
+   ),
+   Message contact_veeva_support__v(
+      label(),
+      active(true),
+      default_value('An issue occurred while loading. Wait a moment and refresh your browser. If the issue persists, contact Veeva Support.'),
+      system_managed(true)
+   ),
+   Message cumulative_view_header_limit_help_text__v(
+      label(),
+      active(true),
+      default_value('Limit Reached Cumulative View displays up to ${0} documents'),
+      system_managed(true)
+   ),
+   Message current_filtered_sequence__v(
+      label(),
+      active(true),
+      default_value('Current filtered sequence'),
+      system_managed(true)
+   ),
+   Message delete__v(
+      label(),
+      active(true),
+      default_value('Delete'),
+      system_managed(true)
+   ),
+   Message deleted__v(
+      label(),
+      active(true),
+      default_value('Deleted'),
+      system_managed(true)
+   ),
+   Message new__v(
+      label(),
+      active(true),
+      default_value('New'),
+      system_managed(true)
+   ),
+   Message replace__v(
+      label(),
+      active(true),
+      default_value('Replace'),
+      system_managed(true)
+   ),
+   Message suspend__v(
+      label(),
+      active(true),
+      default_value('Suspend'),
+      system_managed(true)
+   ),
+   Message suspended__v(
+      label(),
+      active(true),
+      default_value('Suspended'),
+      system_managed(true)
+   ),
+   Message view_in_mini_browser__v(
+      label(),
+      active(true),
+      default_value('View in Mini-Browser'),
+      system_managed(true)
+   )
+);

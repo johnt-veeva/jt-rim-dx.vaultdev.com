@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate create_product_report_results__v (
+   label('Create Product Report Results'),
+   active(true),
+   description('Results message for create product report, which returns a link to the generated product report structure, a link to the validation results record and a link to the generation warnings file as a CSV file.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${actionLabel} Results'),
+   notification('<p>The ${actionLabel} for ${productDataSubmission} has been completed and validated.</p> <p>Details: <ul> <li> <a href="${productReportLink}">Product Report Result</a></li> <li> <a href="${fullValidationResults}">Validation Result</a></li> <li> <a href="${fileInfo}">Warnings File</a></li></ul>'),
+   email_body('<p>The ${actionLabel} for ${productDataSubmission} has been completed and validated.</p> <p>Details: <ul> <li> <a href="${productReportLink}">Product Report Result</a></li> <li> <a href="${fullValidationResults}">Validation Result</a></li><li> <a href="${fileInfo}">Warnings File</a></li></ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

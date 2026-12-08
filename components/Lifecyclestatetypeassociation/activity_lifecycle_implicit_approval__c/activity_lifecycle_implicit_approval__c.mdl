@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation activity_lifecycle_implicit_approval__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.activity_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.completed_state__c'),
+   state_type('Lifecyclestatetype.implicit_approval__v')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout ingredient_product_report_item_detail_pa__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Ingredient Product Report Item Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

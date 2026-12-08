@@ -1,0 +1,88 @@
+RECREATE Messagegroup idmp_processing_messages__v (
+   label('IDMP Processing Message'),
+   active(true),
+   Message existing_mpreg_with_reg_pack_combo__v(
+      label(),
+      active(true),
+      default_value('There already exist one or more ${object_name_1} records for the registration and packaging specified on ${object_name_2} record'),
+      system_managed(true)
+   ),
+   Message generate_idmp_record_invalid_job__v(
+      label(),
+      active(true),
+      default_value('Invalid job ID on ${object_name}.'),
+      system_managed(true)
+   ),
+   Message generate_idmp_record_invalid_operation__v(
+      label(),
+      active(true),
+      default_value('Ineligible ${object_field_label} (${record_name}) selected.'),
+      system_managed(true)
+   ),
+   Message generate_idmp_record_job_in_progress__v(
+      label(),
+      active(true),
+      default_value('IDMP data generation will be skipped for ${object_name} ${record_name}.  IDMP data generation is already in progress.'),
+      system_managed(true)
+   ),
+   Message generate_idmp_record_multiple_idmp_pds__v(
+      label(),
+      active(true),
+      default_value('IDMP data cannot be generated.  Multiple ${object_name_1} records exist for ${object_name_2} ${record_name}.'),
+      system_managed(true)
+   ),
+   Message generate_idmp_record_violated_rules__v(
+      label(),
+      active(true),
+      default_value('Invalid Source Data Configurations'),
+      system_managed(true)
+   ),
+   Message idmp_grouping_lock_failed__v(
+      label(),
+      active(true),
+      default_value('Failure to Acquire lock to create ${object_name}'),
+      system_managed(true)
+   ),
+   Message idmp_pds_locked__v(
+      label(),
+      active(true),
+      default_value('Unable to start data generation. This ${object_name} is currently being used by another job.'),
+      system_managed(true)
+   ),
+   Message missing_required_fields__v(
+      label(),
+      active(true),
+      default_value('Missing required fields: ${field_names}'),
+      system_managed(true)
+   ),
+   Message multiple_related_mp_found_for_reg__v(
+      label(),
+      active(true),
+      default_value('Multiple ${object_name_1} records found related to the registration specified on the ${object_name_2} record'),
+      system_managed(true)
+   ),
+   Message no_related_mp_found_for_reg__v(
+      label(),
+      active(true),
+      default_value('No ${object_name_1} records found related to the registration specified on the ${object_name_2} record'),
+      system_managed(true)
+   ),
+   Message pack_linked_to_existing_mpreg__v(
+      label(),
+      active(true),
+      default_value('Successfully linked packaging specified on ${object_name_1} record to an existing ${object_name_2} record ${record_link}'),
+      system_managed(true)
+   ),
+   Message pack_linked_to_newly_created_mpreg__v(
+      label(),
+      active(true),
+      default_value('Successfully linked packaging specified on ${object_name_1} record to a newly created ${object_name_2} record ${record_link}'),
+      system_managed(true)
+   ),
+   Message same_combination_exists__v(
+      label(),
+      active(true),
+      default_value('There already exists ${object_name} record with the same combination of ${field_names} field values'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_manuf_item_ingredient_manufacturer__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP Manuf. Item Ingredient Manufaturer Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

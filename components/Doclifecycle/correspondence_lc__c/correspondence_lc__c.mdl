@@ -1,0 +1,154 @@
+RECREATE Doclifecycle correspondence_lc__c (
+   label('Correspondence Lifecycle'),
+   active(false),
+   description('State Change only Lifecyle for correspondence'),
+   state_labels('base:general:superseded',
+      'base:workflow:multidoc_approved',
+      'base:general:steady',
+      'base:general:starting',
+      'rim:submission:inbound_doc_state_type_label',
+      'base:general:planned'),
+   labeled_states('Doclifecyclestate.superseded__c',
+      'Doclifecyclestate.final__c',
+      'Doclifecyclestate.final__c',
+      'Doclifecyclestate.draft__c',
+      'Doclifecyclestate.final__c',
+      'Doclifecyclestate.planned__v'),
+   expiration(),
+   signature_pages(),
+   overlays(),
+   Doclifecyclerole approver__v(
+      label('Approver'),
+      active(true),
+      description('System Provided Role'),
+      application_role('approver__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.approver__v.security_options.xml)
+   ),
+   Doclifecyclerole author__c(
+      label('Author'),
+      active(true),
+      description(''),
+      application_role('author__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.author__c.security_options.xml)
+   ),
+   Doclifecyclerole consumer__v(
+      label('Consumer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('consumer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.consumer__v.security_options.xml)
+   ),
+   Doclifecyclerole coordinator__v(
+      label('Coordinator'),
+      active(true),
+      description('System Provided Role'),
+      application_role('coordinator__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.coordinator__v.security_options.xml)
+   ),
+   Doclifecyclerole editor__v(
+      label('Editor'),
+      active(true),
+      description('System Provided Role'),
+      application_role('editor__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.editor__v.security_options.xml)
+   ),
+   Doclifecyclerole owner__v(
+      label('Owner'),
+      active(true),
+      description('System Provided Role'),
+      application_role('owner__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.owner__v.security_options.xml)
+   ),
+   Doclifecyclerole reviewer__v(
+      label('Reviewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('reviewer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.reviewer__v.security_options.xml)
+   ),
+   Doclifecyclerole viewer__v(
+      label('Viewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('viewer__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.viewer__v.security_options.xml)
+   ),
+   Doclifecyclestate draft__c(
+      label('Open'),
+      active(true),
+      description('Initial state'),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(@Doclifecyclestate.draft__c.user_action.xml),
+      security_settings(@Doclifecyclestate.draft__c.security_settings.xml)
+   ),
+   Doclifecyclestate final__c(
+      label('Final'),
+      active(true),
+      description('Steady state for a correspondence where all HAQs, Commitments, and related records have been associated'),
+      order(3),
+      cancel_state(),
+      skip_cancel_state(true),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(@Doclifecyclestate.final__c.entry_action.xml),
+      user_action(@Doclifecyclestate.final__c.user_action.xml),
+      security_settings(@Doclifecyclestate.final__c.security_settings.xml)
+   ),
+   Doclifecyclestate planned__v(
+      label('Planned'),
+      active(false),
+      description(''),
+      order(100),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings()
+   ),
+   Doclifecyclestate superseded__c(
+      label('Superseded'),
+      active(true),
+      description('Superseded state for a correspondence'),
+      order(4),
+      cancel_state(),
+      skip_cancel_state(true),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings(@Doclifecyclestate.superseded__c.security_settings.xml)
+   ),
+   Doclifecycleevent create_copy3__c(
+      active(true),
+      event('create_copy'),
+      rule(@Doclifecycleevent.create_copy3__c.rule.xml),
+      order(0)
+   ),
+   Doclifecycleevent create_document1__c(
+      active(true),
+      event('create_document'),
+      rule(@Doclifecycleevent.create_document1__c.rule.xml),
+      order(0)
+   ),
+   Doclifecycleevent create_draft2__c(
+      active(true),
+      event('create_draft'),
+      rule(@Doclifecycleevent.create_draft2__c.rule.xml),
+      order(0)
+   )
+);

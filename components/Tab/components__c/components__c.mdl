@@ -1,0 +1,12 @@
+RECREATE Tab components__c (
+   active(true),
+   all_view_label('All Components'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Components'),
+   my_view_label('My Components'),
+   object('component__rim'),
+   order(4100),
+   parent(),
+   recent_view_label('Recent Components')
+);

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation registered_device_udi_submission_rea1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.registered_device_identifier_lifecycle_l__c'),
+   object_lifecycle_state('Objectlifecyclestate.submission_ready_to_submit_state__c'),
+   state_type('Lifecyclestatetype.udi_submission_ready_to_submit__v')
+);

@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate load_mdf_records_failed__v (
+   label('Load Product MDF Records Failed'),
+   active(true),
+   description('Message template for unsuccessful load of Product Manufactured Dosage Form Records in RIM Maintenance'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Product Manufactured Dosage Form Records Load has failed.'),
+   notification('<p>Load of Product Manufactured Dosage Form Records has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.mdfLoadErrors}</p>'),
+   email_body('<p>Load of Product Manufactured Dosage Form Records has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.mdfLoadErrors}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

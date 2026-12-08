@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_packaged_medicinal_product__c (
+   label('Registered Packaged Medicinal Product for Impact'),
+   active(true),
+   description('Registered Packaged Medicinal Product for Impact'),
+   primary_object('registered_packaged_medicinal_product__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

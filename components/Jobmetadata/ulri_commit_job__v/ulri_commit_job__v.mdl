@@ -1,0 +1,12 @@
+RECREATE Jobmetadata ulri_commit_job__v (
+   label('Update Local Regulatory Information Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job commits records from the Update Local Regulatory Information action from an Event.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.ulri.jobs.ULRICommitJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

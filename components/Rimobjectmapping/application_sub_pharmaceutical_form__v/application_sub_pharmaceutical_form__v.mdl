@@ -1,0 +1,15 @@
+RECREATE Rimobjectmapping application_sub_pharmaceutical_form__v (
+   label(),
+   active(true),
+   source_object('Object.application_pharmaceutical_form__v'),
+   target_object('Object.submission_pharmaceutical_form__v'),
+   Rimfieldmapping use_for_content_planning__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.use_for_content_planning__v'),
+      source_object('Object.application_pharmaceutical_form__v'),
+      target_field('Field.use_for_content_planning__v'),
+      target_object('Object.submission_pharmaceutical_form__v')
+   )
+);

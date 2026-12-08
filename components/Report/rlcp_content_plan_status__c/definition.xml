@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="edl_item__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="edl_item__v.progress_icon__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="edl_item__v.deliverable_owner__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="edl_item__v.planned_complete_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="edl_item__v.baseline_complete_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="edl_item__v.actual_complete_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="matched_documents___edl_item_id__v.version_is_locked__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="matched_documents___matching_doc_id__v.status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="matched_documents___matching_doc_id__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="matched_documents___matching_doc_id__v.doc_version__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="matched_documents___edl_item_id__v.include_in_total__v" rightValue="true" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="edl_item__v.report_level_content_plan__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="edl_item__v.status__v" rightValue="active__v" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="edl_item__v.object_type__v" groupBySortOn="edl_item__v.object_type__v" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="matched_documents___matching_doc_id__v.status__v" groupBySortOn="matched_documents___matching_doc_id__v.status__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="edl_item__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

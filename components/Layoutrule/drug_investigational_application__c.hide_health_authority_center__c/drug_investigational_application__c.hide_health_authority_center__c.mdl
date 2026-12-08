@@ -1,0 +1,17 @@
+RECREATE Layoutrule drug_investigational_application__c.hide_health_authority_center__c (
+   active(true),
+   description('Hide Health Authority Center when not applicable'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('lead_market__rimr.name__v != ''Canada'' && lead_market__rimr.name__v != ''United States'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('expected_acknowledgments__v',
+      'health_authority_division__v',
+      'gateway_format__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Health Authority Center'),
+   order(300)
+);

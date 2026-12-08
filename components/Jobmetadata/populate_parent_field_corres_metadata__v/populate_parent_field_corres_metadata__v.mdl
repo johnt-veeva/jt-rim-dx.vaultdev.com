@@ -1,0 +1,13 @@
+RECREATE Jobmetadata populate_parent_field_corres_metadata__v (
+   label('Populate Parent Field for Correspondence SA Metadata'),
+   active(false),
+   chunk_size(10),
+   continue_on_error(true),
+   description('This job does the migration of populating the newly created field parent__v of correspondence type object submission_metadata__v, it will get the record id by parent_node_key__v and use it as the value'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionsarchive.jobs.PopulateParentFieldForCorrespondenceSAMetadataJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

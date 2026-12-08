@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate extract_mdf_records_complete__v (
+   label('Extract Product MDF Records Complete'),
+   active(true),
+   description('Message template for successful extract of Product Manufactured Dosage Form Records in RIM Maintenance'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Product Manufactured Dosage Form Records Extract has completed.'),
+   notification('<p>Extract of Product Manufactured Dosage Form Records has completed:</p>
+<p>${Custom.mdfExtractLink}</p>
+<p><p>Product extracted: ${Custom.mdfExtractSelection}</p></p>'),
+   email_body('<p>Extract of Product Manufactured Dosage Form Records has completed:</p>
+<p>${Custom.mdfExtractLink}</p>
+<p><p>Product extracted: ${Custom.mdfExtractSelection}</p></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

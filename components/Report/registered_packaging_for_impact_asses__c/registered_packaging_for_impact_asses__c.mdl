@@ -1,0 +1,20 @@
+RECREATE Report registered_packaging_for_impact_asses__c (
+   label('Registered Packaging for Impact Assessment'),
+   active(true),
+   description('Registered Packaging for Impact Assessment'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.registered_packaging__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('View'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

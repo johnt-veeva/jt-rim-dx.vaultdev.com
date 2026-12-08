@@ -1,0 +1,83 @@
+RECREATE Objecttype constraint__rim.udi_clinically_relevant_size__v (
+   label('Clinically Relevant Size'),
+   label_plural('Clinically Relevant Sizes'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield applicable_product_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield country__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cv_1__rim(
+      source('custom'),
+      required(false),
+      relationship_criteria([controlled_vocabulary_type__rim = 'clinically_relevant_size__v'])
+   ),
+   Typefield cv_2__rim(
+      source('custom'),
+      required(false),
+      relationship_criteria([controlled_vocabulary_type__rim = 'device_unit_of_measure__v'])
+   ),
+   Typefield external_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield region__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield vault_rim_uuid__v(
+      source('custom'),
+      required(false)
+   )
+);

@@ -1,0 +1,13 @@
+RECREATE Tab medicinal_products__c (
+   active(true),
+   all_view_label('All Medicinal Products'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Medicinal Products'),
+   my_view_label('My Medicinal Products'),
+   object('medicinal_product__rim'),
+   order(3400),
+   parent(),
+   recent_view_label('Recent Medicinal Products'),
+   related_object_ids('registration__rim')
+);

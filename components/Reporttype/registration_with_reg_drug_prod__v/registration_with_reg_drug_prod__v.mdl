@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_reg_drug_prod__v (
+   label('Impact Assessment - Products'),
+   active(true),
+   description('Registration with Registered Products (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

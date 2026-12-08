@@ -1,0 +1,160 @@
+RECREATE Messagegroup central_data_sync__v (
+   label('Central Data Sync Message'),
+   active(true),
+   Message admin_page_help_text__v(
+      label(),
+      active(true),
+      default_value('Use this page to modify settings specific to the Central RIM Standard Reference Data Sync.'),
+      system_managed(true)
+   ),
+   Message admin_page_label__v(
+      label(),
+      active(true),
+      default_value('Standard Reference Data Sync'),
+      system_managed(true)
+   ),
+   Message admin_section_label__v(
+      label(),
+      active(true),
+      default_value('Central RIM Standard Reference Data Sync'),
+      system_managed(true)
+   ),
+   Message dependency_help_text__v(
+      label(),
+      active(true),
+      default_value('${Custom.object_name} is required when selecting ${Custom.dependant_object_name} and cannot be deselected.'),
+      system_managed(true)
+   ),
+   Message enablement_warning__v(
+      label(),
+      active(true),
+      default_value('Selecting ${Custom.object_name} automatically enforces a dependency and will select ${Custom.dependency_object_name}.'),
+      system_managed(true)
+   ),
+   Message error_recipients__v(
+      label(),
+      active(true),
+      default_value('Error Message Recipients'),
+      system_managed(true)
+   ),
+   Message error_recipients_help_text__v(
+      label(),
+      active(true),
+      default_value('The selected groups are the recipients of error messages for the recurring Reference Data Sync job. If blank, Vault Owners will receive the error message.'),
+      system_managed(true)
+   ),
+   Message feature_setting__v(
+      label(),
+      active(true),
+      default_value('Enable Central RIM Standard Reference Data Sync'),
+      system_managed(true)
+   ),
+   Message feature_setting_help_text_1__v(
+      label(),
+      active(true),
+      default_value('Opt-in to automatically sync standard reference data from the RIM Central Dictionary.'),
+      system_managed(true)
+   ),
+   Message feature_setting_help_text_2__v(
+      label(),
+      active(true),
+      default_value('Synced records will be System-owned and edit-locked to maintain data integrity.'),
+      system_managed(true)
+   ),
+   Message feature_setting_help_text_3__v(
+      label(),
+      active(true),
+      default_value('Additionally, overwritten records are not reversible.'),
+      system_managed(true)
+   ),
+   Message lifecycle_config_invalid__v(
+      label(),
+      active(true),
+      default_value('The ${object_name} object lifecycle does not have a valid lifecycle state configured with the active__v and/or inactive__v object state types.'),
+      system_managed(true)
+   ),
+   Message lifecycle_config_invalid_multiple__v(
+      label(),
+      active(true),
+      default_value('The [${object_names}] object lifecycle does not have a valid lifecycle state configured with the active__v and/or inactive__v object state types.'),
+      system_managed(true)
+   ),
+   Message record_locked__v(
+      label(),
+      active(true),
+      default_value('Unable to save. This record is system managed.'),
+      system_managed(true)
+   ),
+   Message rms_integration_active_error__v(
+      label(),
+      active(true),
+      default_value('Standard Reference Data Sync cannot be enabled on Vaults with the RMS Integration and Synchronization active.'),
+      system_managed(true)
+   ),
+   Message rms_integration_active_job_skipped__v(
+      label(),
+      active(true),
+      default_value('Job was skipped. Standard Reference Data Sync cannot be enabled on Vaults with the RMS Integration and Synchronization active.'),
+      system_managed(true)
+   ),
+   Message synced_objects_help_text__v(
+      label(),
+      active(true),
+      default_value('Select Standard Reference Data Objects to Sync'),
+      system_managed(true)
+   ),
+   Message synced_objects_label__v(
+      label(),
+      active(true),
+      default_value('Synced Objects:'),
+      system_managed(true)
+   ),
+   Message synced_standard_field_inactive__v(
+      label(),
+      active(true),
+      default_value('${object_name} has standard fields which are not enabled. Enable all standard fields and try again.'),
+      system_managed(true)
+   ),
+   Message synced_standard_field_inactive_details__v(
+      label(),
+      active(true),
+      default_value('The [${object_field_labels}] field on ${object_name} are not active.'),
+      system_managed(true)
+   ),
+   Message trigger_delete_blocked__v(
+      label(),
+      active(true),
+      default_value('Records managed by RIM Reference Data Sync cannot be deleted.'),
+      system_managed(true)
+   ),
+   Message trigger_insert_blocked__v(
+      label(),
+      active(true),
+      default_value('Objects managed by RIM Reference Data Sync cannot have records created with field ${vault_rim_uuid_field_name}.'),
+      system_managed(true)
+   ),
+   Message trigger_update_blocked__v(
+      label(),
+      active(true),
+      default_value('Standard fields managed by RIM Reference Data Sync cannot be modified for this record.'),
+      system_managed(true)
+   ),
+   Message uniqueness_violation__v(
+      label(),
+      active(true),
+      default_value('The ${object_field_label} field on ${object_name} is required to be unique. Records from Reference Data Sync will violate this rule. Impacted record IDs (up to the first 10): [${record_ids}]'),
+      system_managed(true)
+   ),
+   Message uniqueness_violation_details__v(
+      label(),
+      active(true),
+      default_value('The [${object_field_labels}] field on ${object_name} are required to be unique. Records from the Reference Data Sync update will violate this rule.'),
+      system_managed(true)
+   ),
+   Message uuid_label__v(
+      label(),
+      active(true),
+      default_value('RIM UUID'),
+      system_managed(true)
+   )
+);

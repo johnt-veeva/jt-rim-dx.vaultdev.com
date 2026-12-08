@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.submission__v.content_plan__rim</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleEntryCriteria.all.validateRelatedRecordEntryCrit">
+            <expression operator="function" qualifier="platform.all.validateRelatedRecord">
+                <expression operator="method" qualifier="platform.all.validateRelatedRecord" type="string">
+                    <value>EQUALS</value>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP1</value>
+                    <expression operator="argument" type="string">
+                        <value>Object.submission__v.content_plan__rim</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP2</value>
+                    <expression operator="argument" type="string">
+                        <value>Objectlifecycle.content_plan_lifecycle__c.locked__c</value>
+                    </expression>
+                </expression>
+                <expression operator="argumentGroup" type="string">
+                    <value>ARGUMENT_GROUP3</value>
+                    <expression operator="argument" type="string">
+                        <value>OUTBOUND</value>
+                    </expression>
+                </expression>
+            </expression>
+        </action>
+    </actions>
+</rule>

@@ -1,0 +1,15 @@
+RECREATE Tab active_dossier_templates__c (
+   active(true),
+   all_view_label('All Active Dossier Templates'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Active Dossier Templates'),
+   modal_create_record(false),
+   my_view_label('My Active Dossier Templates'),
+   object('active_dossier_template__v'),
+   order(6200),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Active Dossier Templates')
+);

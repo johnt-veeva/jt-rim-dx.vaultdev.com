@@ -1,0 +1,15 @@
+RECREATE Layoutrule submission_compare_merge_message_layo__c.hide_structure_docs_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('document_only_dispatch__v != false'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('exclude_matched_documents__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Structure & Docs fields'),
+   order(500)
+);

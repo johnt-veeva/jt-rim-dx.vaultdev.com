@@ -1,0 +1,9 @@
+RECREATE Reporttype global_change_management_tracker__c (
+   label('Global Change Management Tracker'),
+   active(true),
+   description(),
+   primary_object('event_with_activity__c.event__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

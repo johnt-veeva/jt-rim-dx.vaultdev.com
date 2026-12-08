@@ -1,0 +1,21 @@
+RECREATE Picklist product_type__rim (
+   label('Product Type'),
+   active(true),
+   Picklistentry finished_product__v(
+      value('Finished Product'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry diluent__v(
+      value('Diluent'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry combination_product__v(
+      value('Combination Product'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectvalidation commitment__rim.closure_date__c (
+   label('Closure Date'),
+   active(true),
+   expression('if(isNull(closure_date__v), true, dateDiff(today("user"), closure_date__v) > -1)'),
+   description(),
+   error_message('Closure Date must be in the past.'),
+   error_location('closure_date__v')
+);

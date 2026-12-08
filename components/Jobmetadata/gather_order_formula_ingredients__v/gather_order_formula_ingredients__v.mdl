@@ -1,0 +1,12 @@
+RECREATE Jobmetadata gather_order_formula_ingredients__v (
+   label('Gather and Order Formula Ingredients'),
+   active(false),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job performs the Gather and Order Formula Ingredients action'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.regulatoryone.ingredientlist.job.GatherAndOrderFormulaIngredientsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

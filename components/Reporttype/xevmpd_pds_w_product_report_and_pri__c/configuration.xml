@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:downRelationships>
+        <vrt:downRelationship key="product_report__v.product_data_submission__v" />
+        <vrt:downRelationship key="product_report_item__v.product_data_submission__v" />
+        <vrt:downRelationship key="ingredient_product_report_item__v.product_data_submission__v" />
+    </vrt:downRelationships>
+</vrt:reportType>

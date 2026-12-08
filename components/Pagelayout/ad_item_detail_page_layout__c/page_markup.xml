@@ -1,0 +1,118 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.active_dossier_item_detail__v">
+    <vault:page label="Active Dossier Item Detail Details" name="active_dossier_item_detail_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="active_dossier_item__v" />
+                <vault:field reference="section__v" />
+                <vault:field reference="active_dossier_status__v" />
+                <vault:field reference="approval_type__v" />
+                <vault:field reference="region__v" />
+                <vault:field reference="country__v" />
+                <vault:field reference="latest_for_authoring__v" />
+                <vault:field reference="application__v" />
+                <vault:field reference="regulatory_objective__v" />
+                <vault:field reference="submission__v" />
+                <vault:field reference="needs_submission__v" />
+                <vault:field reference="event__v" />
+                <vault:field reference="activity__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Related Documents &amp; Content Plan" name="related_documents__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="document__v" />
+                <vault:field reference="submissions_archive_document__v" />
+                <vault:field reference="translation_document__v" />
+                <vault:field reference="published_report_document__v" />
+                <vault:field reference="content_plan__v" />
+                <vault:field reference="content_plan_item__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Important Dates" name="important_dates__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="dispatch_date__v" />
+                <vault:field reference="submitted_date__v" />
+                <vault:field reference="approval_date__v" />
+                <vault:field reference="end_date__v" />
+                <vault:field reference="latest_for_authoring_end_date__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Registrations" name="registrations__c">
+            <vault:relatedObject relationship="ad_item_detail_registrations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="registration__vr.name__v" width="196px" />
+                <vault:field reference="registration__vr.country__rim" width="196px" />
+                <vault:field reference="registration__vr.state__v" width="196px" />
+                <vault:field reference="registration__vr.product_family__v" width="196px" />
+                <vault:field reference="registration__vr.application__rim" width="196px" />
+                <vault:field reference="registration__vr.registration_number__rim" width="196px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Product Information Details" name="product_information_details__c">
+        <vault:section title="Product Details" name="product_details__c" helpContent="Populated for Product Family or Product records only (eg. CTD 3.2.P, 3.2.R, module 1).">
+            <vault:detailform type="One-Column">
+                <vault:field reference="product_family__v" />
+                <vault:field reference="product__v" />
+                <vault:field reference="product_variant__v" />
+                <vault:field reference="product_manufacturer__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Active Substance Details" name="active_substance_details__c" helpContent="Populated for Active Substance records only (eg. CTD 2.3.S, 3.2.S)">
+            <vault:detailform type="One-Column">
+                <vault:field reference="active_substance__v" />
+                <vault:field reference="active_substance_manufacturer__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Inactive Ingredient Details" name="inactive_ingredient_details__c" helpContent="Populated for Inactive Ingredient records only (eg. CTD 3.2.P.4)">
+            <vault:detailform type="One-Column">
+                <vault:field reference="inactive_ingredient__v" />
+                <vault:field reference="inactive_ingredient_manufacturer__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Additional Product Variants" name="ad_item_detail_product_variants__c">
+            <vault:relatedObject relationship="ad_item_detail_product_variants__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="active_dossier_item_detail__v" width="200px" />
+                <vault:field reference="product_variant__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Additional Manufacturers" name="ad_item_detail_manufacturers__c">
+            <vault:relatedObject relationship="ad_item_detail_manufacturers__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="active_dossier_item_detail__v" width="200px" />
+                <vault:field reference="manufacturer__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Additional Inactive Ingredients" name="ad_item_detail_inactive_ingredient__c">
+            <vault:relatedObject relationship="ad_item_detail_inactive_ingredient__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="active_dossier_item_detail__v" width="200px" />
+                <vault:field reference="inactive_ingredient__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Study Details" name="study_details__c">
+        <vault:section title="Study Details" name="study_details__c" helpContent="Populated for study related sections only.">
+            <vault:detailform type="One-Column">
+                <vault:field reference="clinical_study__v" />
+                <vault:field reference="nonclinical_study__v" />
+                <vault:field reference="indication__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+            <vault:wftimeline />
+        </vault:section>
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="id" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="is_ectd__v" />
+                <vault:field reference="status__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

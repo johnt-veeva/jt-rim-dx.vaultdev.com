@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate xevprm_unexpected_file_issue__v (
+   label('EMA XEVMPD Gateway Unexpected File Issue'),
+   active(true),
+   description('This message template will be used for any unexpected files received through the EMA gateway ports.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Unexpected File Received through EMA Gateway'),
+   notification('<p>A file received from the EMA Gateway could not be validated. For security reasons, the file has been destroyed. The file name in question was ${filename}. If you believe this file is expected, please request an updated file from the EMA.</p>'),
+   email_body('<p>A file received from the EMA Gateway could not be validated. For security reasons, the file has been destroyed. The file name in question was ${filename}. If you believe this file is expected, please request an updated file from the EMA.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

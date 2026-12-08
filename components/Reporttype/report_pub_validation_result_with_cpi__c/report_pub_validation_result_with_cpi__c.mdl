@@ -1,0 +1,10 @@
+RECREATE Reporttype report_pub_validation_result_with_cpi__c (
+   label('Report Pub Validation Result with CPI'),
+   active(true),
+   description('Publishing Validation Result with Content Plan and Content Plan Item (used for Submission and Report Level Publishing Validation Results)
+'),
+   primary_object('submission_validation_result__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

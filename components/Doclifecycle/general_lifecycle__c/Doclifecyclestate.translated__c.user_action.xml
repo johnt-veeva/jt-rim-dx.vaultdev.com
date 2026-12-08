@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="review_mdw_general_lifecycle__c" flowType="object" label="Start Review Workflow" publicKey="start_review_workflow__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="approval_mdw_general_lifecycle__c" flowType="object" label="Start Approval Workflow" publicKey="start_approval_workflow__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="approved__c" label="Change State to Approved" publicKey="change_state_to_approved__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

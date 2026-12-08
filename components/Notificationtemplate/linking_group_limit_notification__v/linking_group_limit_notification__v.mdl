@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate linking_group_limit_notification__v (
+   label('Automated Hyperlinking Job Failure'),
+   active(true),
+   description('Notification indicating that Automated Hyperlinking job has failed'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Automated Hyperlinking Job Failed'),
+   notification('Automated Linking Rule Group with id: <a href="${Custom.recordUrl}">${Custom.recordName}</a> has too many rules. Reduce the number of rules to be less than ${Custom.groupLimit}.'),
+   email_body('Automated Linking Rule Group with id: <a href="${Custom.recordUrl}">${Custom.recordName}</a> has too many rules. Reduce the number of rules to be less than ${Custom.groupLimit}.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_registration_reg_indication__c (
+   label('eAF - Registration with Reg-Indication - Multi-pass'),
+   active(false),
+   description('Registration with Registered Indications (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

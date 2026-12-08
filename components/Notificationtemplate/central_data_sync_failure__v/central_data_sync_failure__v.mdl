@@ -1,0 +1,28 @@
+RECREATE Notificationtemplate central_data_sync_failure__v (
+   label('RIM Standard Reference Data Sync Failure'),
+   active(true),
+   description('Message template for failed completion of the RIM Standard Reference Data Sync job'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('RIM Standard Reference Data Sync Failed'),
+   notification('<p>The job for RIM Standard Reference Data Sync has failed.</p>
+<p><b>Successfully Updated Objects:</b></p>
+<ul>${Custom.updated_objects}</ul>
+<p><b>Failed Objects:</b></p>
+<ul>${Custom.failed_objects}</ul>
+<p><b>Skipped Objects:</b></p>
+<ul>${Custom.skipped_objects}</ul>
+<p><b>Download the file for more details: <a href="${Custom.error_file_link}" target="_blank">${Custom.error_file_name}</a></b></p>
+<p><b>The download link will expire in 7 days.</b></p>'),
+   email_body('<p>The job for RIM Standard Reference Data Sync has failed.</p>
+<p><b>Successfully Updated Objects:</b></p>
+<ul>${Custom.updated_objects}</ul>
+<p><b>Failed Objects:</b></p>
+<ul>${Custom.failed_objects}</ul>
+<p><b>Skipped Objects:</b></p>
+<ul>${Custom.skipped_objects}</ul>
+<p><b>Download the file for more details: <a href="${Custom.error_file_link}" target="_blank">${Custom.error_file_name}</a></b></p>
+<p><b>The download link will expire in 7 days.</b></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

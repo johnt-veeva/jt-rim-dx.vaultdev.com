@@ -1,0 +1,8 @@
+RECREATE Pagelayout pv_active_substance_strength_exception__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('PV Active Substance Strength Exception'),
+   page_markup(@page_markup.xml)
+);

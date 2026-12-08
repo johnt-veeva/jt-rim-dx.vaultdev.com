@@ -1,0 +1,8 @@
+RECREATE Pagelayout event_as_strength_name_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Event AS Strength & Name Layout'),
+   page_markup(@page_markup.xml)
+);

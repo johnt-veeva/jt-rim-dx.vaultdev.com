@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate submissionsarchivectdmuexportcomplete__v (
+   label('eCTD Metadata Updates Export Complete'),
+   active(true),
+   description('Notifies the initiating user upon completion of an eCTD Metadata Updates export from the Submissions Archive Viewer.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: eCTD Metadata Updates export for ${Custom.applicationName} complete'),
+   notification('<p>The eCTD Metadata Updates export for ${Custom.applicationName} from Submissions Archive is complete. <a href="${Custom.downloadLink}">Download here</a> (link expires ${Custom.expirationDate}).</p>'),
+   email_body('<p>The eCTD Metadata Updates export for ${Custom.applicationName} from Submissions Archive is complete.</p><p><a href="${Custom.downloadLink}">Download here</a></p><p>This link will expire on ${Custom.expirationDate}.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

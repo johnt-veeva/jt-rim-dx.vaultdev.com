@@ -1,0 +1,8 @@
+RECREATE Objectaction submission__v.import__v (
+   label('Import'),
+   description('Imports submission to Submissions Archive'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.ImportSubmissionArchiveAction'),
+   active(true),
+   available_all_states(true)
+);

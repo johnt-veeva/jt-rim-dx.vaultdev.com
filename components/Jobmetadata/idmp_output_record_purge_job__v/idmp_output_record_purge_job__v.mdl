@@ -1,0 +1,12 @@
+RECREATE Jobmetadata idmp_output_record_purge_job__v (
+   label('IDMP Output Record Purge'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('IDMP Output Record Purge'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.recordpurge.jobs.IdmpOutputRecordPurgeJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

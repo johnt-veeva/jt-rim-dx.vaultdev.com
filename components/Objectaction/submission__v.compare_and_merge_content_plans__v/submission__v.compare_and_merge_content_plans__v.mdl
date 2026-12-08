@@ -1,0 +1,8 @@
+RECREATE Objectaction submission__v.compare_and_merge_content_plans__v (
+   label('Compare and Merge Content Plans'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissions.compareandmergecontentplans.actions.CompareAndMergeContentPlans'),
+   active(true),
+   available_all_states(false)
+);

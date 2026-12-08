@@ -1,0 +1,13 @@
+RECREATE Tab health_authority_questions__c (
+   active(true),
+   all_view_label('All Health Authority Questions'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Health Authority Questions'),
+   my_view_label('My Health Authority Questions'),
+   object('health_authority_question__rim'),
+   order(500),
+   parent(),
+   recent_view_label('Recent Health Authority Questions'),
+   related_object_ids('application__v,commitment__rim,product__v,regulatory_objective__rim,submission__v,labeling_deviation__v,ha_meeting__v')
+);

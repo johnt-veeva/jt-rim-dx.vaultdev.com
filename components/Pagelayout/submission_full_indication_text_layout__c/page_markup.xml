@@ -1,0 +1,24 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.submission_indication__rim.full_indication_text__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="application_source__v" />
+            <vault:field reference="submission__rim" />
+            <vault:field reference="indication__rim" />
+            <vault:field reference="full_indication_text__v" />
+            <vault:field reference="indication_translation__v" />
+            <vault:field reference="use_for_registrations__v" />
+            <vault:field reference="indication_display_name__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="application__v" />
+            <vault:field reference="event_source__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

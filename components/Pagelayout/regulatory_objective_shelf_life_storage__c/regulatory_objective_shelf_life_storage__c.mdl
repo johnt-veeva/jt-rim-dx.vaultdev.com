@@ -1,0 +1,8 @@
+RECREATE Pagelayout regulatory_objective_shelf_life_storage__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Regulatory Objective Shelf Life Storage Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

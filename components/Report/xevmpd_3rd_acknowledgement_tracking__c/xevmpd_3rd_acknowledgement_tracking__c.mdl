@@ -1,0 +1,21 @@
+RECREATE Report xevmpd_3rd_acknowledgement_tracking__c (
+   label('XEVMPD 3rd Acknowledgement Tracking'),
+   active(true),
+   description('Allows for Tracking of 3rd Acknowledgements, including when multiple 3rd Acks are received per Message'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.product_data_message_with_product_dat__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('veeva_provided__c',
+      'xevmpd__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

@@ -1,0 +1,8 @@
+RECREATE Aitool trigger_cp_readiness_job__v (
+   label('Trigger CP Readiness Job'),
+   active(true),
+   configuration(),
+   description('Queues an on-demand content plan readiness job for the identified Content Plan(s).'),
+   input(),
+   tool_type('Aitooltype.cp_readiness_job__v')
+);

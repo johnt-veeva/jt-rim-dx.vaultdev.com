@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate contentplandocversionlockfailure__v (
+   label('ContentPlanDocVersionLockFailure'),
+   active(true),
+   description('Notification template for Content Plan Cascade Document Version Locking Failure'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${documentVersionLockingAction__rim} has failed on ${edlVersionLockingAction__rim}.'),
+   notification('<p>${documentVersionLockingAction__rim} has failed for ${edlVersionLockingAction__rim} due to errors:</p> <p>${documentVersionLockingErrorMessage}</p>'),
+   email_body('<p>${documentVersionLockingAction__rim} has failed for ${edlVersionLockingAction__rim} due to errors:</p> <p>${documentVersionLockingErrorMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

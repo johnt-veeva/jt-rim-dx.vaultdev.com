@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="task">
+        <vwf:label>Review and annotate documents</vwf:label>
+        <vwf:hideHomePageLink>false</vwf:hideHomePageLink>
+        <vwf:controls>
+            <vwf:control name="completion_of_this_task_indicates_that_y__c" label="Completion of this task indicates that you have reviewed and annotated all documents in the workflow." type="instructions">
+                <vwf:instructions>Completion of this task indicates that you have reviewed and annotated all documents in the workflow.</vwf:instructions>
+            </vwf:control>
+            <vwf:control name="verdict_public_key__c" type="verdict">
+                <vwf:verdict label="No Changes Needed" name="verdict_no_changes_needed__c">
+                    <vwf:capacities label="Capacity" required="true">
+                        <vwf:capacity name="capacity_0_0__c" label="Regulatory" />
+                        <vwf:capacity name="capacity_0_1__c" label="Safety" />
+                        <vwf:capacity name="capacity_0_2__c" label="Quality" />
+                        <vwf:capacity name="capacity_0_3__c" label="Clinical" />
+                        <vwf:capacity name="capacity_0_4__c" label="Nonclinical" />
+                        <vwf:capacity name="capacity_0_5__c" label="Labeling" />
+                        <vwf:capacity name="capacity_0_6__c" label="Other" />
+                    </vwf:capacities>
+                </vwf:verdict>
+                <vwf:verdict label="Changes Needed" name="verdict_changes_needed__c">
+                    <vwf:comment label="Comments" required="true" />
+                    <vwf:capacities label="Capacity" required="true">
+                        <vwf:capacity name="capacity_1_0__c" label="Regulatory" />
+                        <vwf:capacity name="capacity_1_1__c" label="Safety" />
+                        <vwf:capacity name="capacity_1_2__c" label="Quality" />
+                        <vwf:capacity name="capacity_1_3__c" label="Clinical" />
+                        <vwf:capacity name="capacity_1_4__c" label="Nonclinical" />
+                        <vwf:capacity name="capacity_1_5__c" label="Labeling" />
+                        <vwf:capacity name="capacity_1_6__c" label="Other" />
+                    </vwf:capacities>
+                </vwf:verdict>
+            </vwf:control>
+            <vwf:control name="review_due_date__c" label="label" type="date">
+                <vwf:datefield type="date" />
+                <vwf:offset>
+                    <vwf:amount>0</vwf:amount>
+                    <vwf:unit>days</vwf:unit>
+                </vwf:offset>
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+    <vwf:assignment participant="reviewer__c" excludeowner="false" />
+    <vwf:assignmentType type="every" />
+    <vwf:updateSharingSettingsRules>
+        <vwf:rule event="taskAssignment" operator="add">
+            <vwf:roles>
+                <vwf:role>Doclifecyclerole.reviewer__c</vwf:role>
+            </vwf:roles>
+        </vwf:rule>
+        <vwf:rule event="taskCancellation" operator="remove">
+            <vwf:roles>
+                <vwf:role>Doclifecyclerole.reviewer__c</vwf:role>
+            </vwf:roles>
+        </vwf:rule>
+        <vwf:rule event="taskCompletion" operator="remove">
+            <vwf:roles>
+                <vwf:role>Doclifecyclerole.reviewer__c</vwf:role>
+            </vwf:roles>
+        </vwf:rule>
+        <vwf:rule event="taskReassignmentFrom" operator="remove">
+            <vwf:roles>
+                <vwf:role>Doclifecyclerole.reviewer__c</vwf:role>
+            </vwf:roles>
+        </vwf:rule>
+    </vwf:updateSharingSettingsRules>
+    <vwf:notifications>
+        <vwf:notification template="Notificationtemplate.mdwreviewtask__c" />
+    </vwf:notifications>
+    <vwf:reminders />
+    <vwf:completeWithoutViewing value="false" />
+    <vwf:taskRequirement requirement="required" />
+    <vwf:enablePromptExclusionStateTypes value="false" />
+    <vwf:enablePromptInclusionDocTypes value="false" />
+</vwf:stepdetails>

@@ -1,0 +1,8 @@
+RECREATE Objectaction health_authority_question__rim.initiate_response__v (
+   label('Initiate Response'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.healthauthorityinteractions.response.InitiateHealthAuthorityResponseAction'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,16 @@
+RECREATE Layoutrule submission_compare_merge_message_layo__c.hide_doc_only_dispatch_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('document_only_dispatch__v != true'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('number_of_unmapped_documents__v',
+      'target_content_plan_template__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Doc Only Dispatch fields'),
+   order(400)
+);

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:stepdetails xmlns:vwf="VeevaVault">
+    <vwf:dialog type="wad" name="start__c">
+        <vwf:label>Start</vwf:label>
+        <vwf:controls>
+            <vwf:control name="field_12_0__c" type="field">
+                <vwf:field reference="Object.submission__v.copy_from_content_plan__rim" required="true" />
+                <vwf:field reference="Object.submission__v.dossier_format__v" required="true" />
+            </vwf:control>
+        </vwf:controls>
+    </vwf:dialog>
+</vwf:stepdetails>

@@ -1,0 +1,274 @@
+RECREATE Messagegroup rim_edl_comparison_viewer_messages__v (
+   label('RIM EDL Comparison Viewer Message'),
+   active(true),
+   Message accept_selected_changes__v(
+      label(),
+      active(true),
+      default_value('Accept selected changes'),
+      system_managed(true)
+   ),
+   Message action_type_filters_icon_label__v(
+      label(),
+      active(true),
+      default_value('Action Type Filters'),
+      system_managed(true)
+   ),
+   Message arrow_down_desc_label__v(
+      label(),
+      active(true),
+      default_value('Will sync to target and revert the target document to an earlier version'),
+      system_managed(true)
+   ),
+   Message arrow_right_desc_label__v(
+      label(),
+      active(true),
+      default_value('Will sync to target'),
+      system_managed(true)
+   ),
+   Message blocked_by_other_user__v(
+      label(),
+      active(true),
+      default_value('This comparison is currently being reviewed by ${username}.'),
+      system_managed(true)
+   ),
+   Message checkbox_changes_not_applicable__v(
+      label(),
+      active(true),
+      default_value('Selecting this checkbox will not apply changes. This row contained updates that are no longer relevant.'),
+      system_managed(true)
+   ),
+   Message column_heading_action_type__v(
+      label(),
+      active(true),
+      default_value('Action Type'),
+      system_managed(true)
+   ),
+   Message column_heading_from__v(
+      label(),
+      active(true),
+      default_value('From'),
+      system_managed(true)
+   ),
+   Message column_heading_source_record__v(
+      label(),
+      active(true),
+      default_value('Source'),
+      system_managed(true)
+   ),
+   Message column_heading_target_record__v(
+      label(),
+      active(true),
+      default_value('Target'),
+      system_managed(true)
+   ),
+   Message column_heading_to__v(
+      label(),
+      active(true),
+      default_value('To'),
+      system_managed(true)
+   ),
+   Message column_heading_update_type__v(
+      label(),
+      active(true),
+      default_value('Update Type'),
+      system_managed(true)
+   ),
+   Message compare_and_merge_page_description__v(
+      label(),
+      active(true),
+      default_value('Please review and accept the changes that will be made to the target ${submissionLabel} ${contentPlanLabel} based on the comparison from the source ${submissionLabel} ${contentPlanLabel}.'),
+      system_managed(true)
+   ),
+   Message comparison_viewer_page_description__v(
+      label(),
+      active(true),
+      default_value('Please review and accept the changes that will be made to the ${submissionLabel} ${contentPlanLabel} based on the dispatch from the ${globalContentPlanLabel}. If you navigate away from the viewer without selecting Accept or Reject, your selections will be remembered the next time that you return to this comparison.'),
+      system_managed(true)
+   ),
+   Message comparison_viewer_page_title__v(
+      label(),
+      active(true),
+      default_value('Review Comparison'),
+      system_managed(true)
+   ),
+   Message confirmation_message__v(
+      label(),
+      active(true),
+      default_value('Do you want to proceed with these selected changes to the ${contentPlanLabel}?'),
+      system_managed(true)
+   ),
+   Message doc_info_title__v(
+      label(),
+      active(true),
+      default_value('${docName} (v${docMajorVersion}.${docMinorVersion})'),
+      system_managed(true)
+   ),
+   Message document_manually_mapped__v(
+      label(),
+      active(true),
+      default_value('This document was manually mapped.'),
+      system_managed(true)
+   ),
+   Message drag_drop_hovertext__v(
+      label(),
+      active(true),
+      default_value('Drag and Drop to ${targetColumn} column'),
+      system_managed(true)
+   ),
+   Message error_fetching_cpi_template_mappings__v(
+      label(),
+      active(true),
+      default_value('Error fetching ${contentPlanItemTemplateMapping} names.'),
+      system_managed(true)
+   ),
+   Message extra_cpi_template_mapping__v(
+      label(),
+      active(true),
+      default_value('+ 1 more ${contentPlanItemTemplateMapping} found.'),
+      system_managed(true)
+   ),
+   Message extra_cpi_template_mappings__v(
+      label(),
+      active(true),
+      default_value('+ ${0} more ${contentPlanItemTemplateMappingPlural} found.'),
+      system_managed(true)
+   ),
+   Message load_more_docs__v(
+      label(),
+      active(true),
+      default_value('Load ${docLimit} more documents'),
+      system_managed(true)
+   ),
+   Message load_more_rows__v(
+      label(),
+      active(true),
+      default_value('Load ${rowLimit} more rows'),
+      system_managed(true)
+   ),
+   Message load_remaining_rows__v(
+      label(),
+      active(true),
+      default_value('Load remaining rows'),
+      system_managed(true)
+   ),
+   Message missing_field_message__v(
+      label(),
+      active(true),
+      default_value('Error loading comparison. ${fieldLabel} is either invalid or has been deleted or removed.'),
+      system_managed(true)
+   ),
+   Message new_reject_dialog_message__v(
+      label(),
+      active(true),
+      default_value('You have selected to reject this ${dispatchMessageLabel}. Please provide the ${reasonForRejectionLabel}'),
+      system_managed(true)
+   ),
+   Message no_cpi_template_mappings_found_text__v(
+      label(),
+      active(true),
+      default_value('No ${contentPlanItemTemplateMappingPlural} found.'),
+      system_managed(true)
+   ),
+   Message no_unmapped_docs__v(
+      label(),
+      active(true),
+      default_value('There are no unmapped documents.'),
+      system_managed(true)
+   ),
+   Message none_selected__v(
+      label(),
+      active(true),
+      default_value('None selected'),
+      system_managed(true)
+   ),
+   Message page_title__v(
+      label(),
+      active(true),
+      default_value('${comparisonActionLabel}: Review Comparison'),
+      system_managed(true)
+   ),
+   Message preview_not_available__v(
+      label(),
+      active(true),
+      default_value('Preview Not Available'),
+      system_managed(true)
+   ),
+   Message reject_button_hover_text__v(
+      label(),
+      active(true),
+      default_value('Reject all changes'),
+      system_managed(true)
+   ),
+   Message reject_dialog_help_text__v(
+      label(),
+      active(true),
+      default_value('If this ${dispatchMessageLabel} is rejected by the reviewer, this captures the reason.'),
+      system_managed(true)
+   ),
+   Message reject_dialog_message__v(
+      label(),
+      active(true),
+      default_value('You have selected to reject this ${dispatchMessageLabel}. Please provide the Reason for Rejection'),
+      system_managed(true)
+   ),
+   Message reject_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Reject ${dispatchMessageLabel}'),
+      system_managed(true)
+   ),
+   Message rejection_reason_label__v(
+      label(),
+      active(true),
+      default_value('Reason for Rejection'),
+      system_managed(true)
+   ),
+   Message related_mappings_title__v(
+      label(),
+      active(true),
+      default_value('Related Mappings'),
+      system_managed(true)
+   ),
+   Message sync_job_banner_message__v(
+      label(),
+      active(true),
+      default_value('Processing updates to the ${submissionLabel} ${contentPlanLabel}. This action may take a while to complete.'),
+      system_managed(true)
+   ),
+   Message unmapped_docs_title__v(
+      label(),
+      active(true),
+      default_value('Unmapped Documents'),
+      system_managed(true)
+   ),
+   Message unmapped_docs_title_tooltip__v(
+      label(),
+      active(true),
+      default_value('This tray includes documents from the source ${contentPlanLabel} that have not been mapped into the target ${contentPlanLabel} structure. Drag and drop documents from this tray to map them into target ${contentPlanItemPlural}.'),
+      system_managed(true)
+   ),
+   Message unmapped_docs_tray_title_tooltip__v(
+      label(),
+      active(true),
+      default_value('This tray includes documents from the source ${contentPlanLabel} that have not been mapped into the target ${contentPlanLabel} structure. Drag and drop documents from this tray to map them into target ${contentPlanItemPlural}.'),
+      system_managed(true)
+   ),
+   Message unmapped_docs_warning__v(
+      label(),
+      active(true),
+      default_value('There are still unmapped documents for review. If you proceed without mapping them, the unmapped documents will be excluded from the ${submission} ${contentPlan}. Are you sure you want to proceed?'),
+      system_managed(true)
+   ),
+   Message unmapped_mandatory_doc_tooltip__v(
+      label(),
+      active(true),
+      default_value('Mandatory documents are required to be mapped.'),
+      system_managed(true)
+   ),
+   Message unmapped_mandatory_docs_error__v(
+      label(),
+      active(true),
+      default_value('There is still at least one unmapped document that is mandatory. Please review and match the unmapped documents in order to proceed.'),
+      system_managed(true)
+   )
+);

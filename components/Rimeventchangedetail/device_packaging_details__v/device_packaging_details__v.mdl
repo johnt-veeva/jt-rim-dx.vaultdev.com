@@ -1,0 +1,70 @@
+RECREATE Rimeventchangedetail device_packaging_details__v (
+   label('Device Packaging Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Packaging records for devices. Admins must edit this Event Change Detail to select the appropriate Object Type if the default object type is not for device packaging.'),
+   detail_object('Object.event_packaging__rim'),
+   detail_object_type('Objecttype.event_packaging__rim.packaged_device_product__v'),
+   Rimeventchangedetailfield drug_product__c(
+      label('Product'),
+      active(true),
+      detail_field('Field.drug_product__rim'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_packaging__rim'),
+      detail_suppress_special_records(false)
+   ),
+   Rimeventchangedetailfield finished_product_manufacturer__c(
+      label('Finished Product Manufacturer'),
+      active(true),
+      detail_field('Field.finished_product_manufacturer__rim'),
+      detail_field_is_required(false),
+      detail_field_order(3),
+      detail_object('Object.event_packaging__rim'),
+      detail_suppress_special_records(false)
+   ),
+   Rimeventchangedetailfield manufacturing_site_role__c(
+      label('Packaging Site Role'),
+      active(true),
+      detail_field('Field.manufacturing_site_role__v'),
+      detail_field_is_required(false),
+      detail_field_order(7),
+      detail_object('Object.event_packaging__rim'),
+      detail_suppress_special_records(false)
+   ),
+   Rimeventchangedetailfield packaging__c(
+      label('Packaging'),
+      active(true),
+      detail_field('Field.packaging__rim'),
+      detail_field_is_required(true),
+      detail_field_order(4),
+      detail_object('Object.event_packaging__rim'),
+      detail_suppress_special_records(false)
+   ),
+   Rimeventchangedetailfield packaging_site__c(
+      label('Packaging Site'),
+      active(true),
+      detail_field('Field.packaging_site__rim'),
+      detail_field_is_required(false),
+      detail_field_order(5),
+      detail_object('Object.event_packaging__rim'),
+      detail_suppress_special_records(false)
+   ),
+   Rimeventchangedetailfield product_detail__c(
+      label('Product Variant'),
+      active(true),
+      detail_field('Field.product_detail__rim'),
+      detail_field_is_required(false),
+      detail_field_order(2),
+      detail_object('Object.event_packaging__rim'),
+      detail_suppress_special_records(false)
+   ),
+   Rimeventchangedetailfield site_product_type__c(
+      label('Site Product Type'),
+      active(true),
+      detail_field('Field.site_product_type__v'),
+      detail_field_is_required(false),
+      detail_field_order(6),
+      detail_object('Object.event_packaging__rim'),
+      detail_suppress_special_records(false)
+   )
+);

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_ACTION">
+                <EntryAction type="SetFieldFromFormula" property="Document.is_a_translation__c" expression="True" treatBlankAsZero="false" errorHandlingType="smartErrorHandling" />
+            </action>
+        </actions>
+    </rule>
+</rules>

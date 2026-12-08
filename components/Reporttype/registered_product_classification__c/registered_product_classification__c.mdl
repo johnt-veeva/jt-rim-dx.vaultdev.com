@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_product_classification__c (
+   label('Registered Product Classification for Impact'),
+   active(true),
+   description('Registered Product Classification for Impact'),
+   primary_object('registered_product_classification__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

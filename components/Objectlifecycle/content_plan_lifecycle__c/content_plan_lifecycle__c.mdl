@@ -1,0 +1,492 @@
+RECREATE Objectlifecycle content_plan_lifecycle__c (
+   label('Content Plan Lifecycle'),
+   state_labels(),
+   labeled_states(),
+   active(true),
+   starting_state('Objectlifecyclestate.active_state__c'),
+   description('Lifecycle for Content Plans'),
+   Objectlifecyclestate activate_parent_state__c(
+      label('Activate Parent (Intermediate)'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Intermediate State used to initiate state change from Inactive to Draft on CP parents. Enacted in conjunction with Activate Section (Intermediate) state to activate all descendants.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate activate_section_state__c(
+      label('Activate Section (Intermediate)'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Intermediate State used to cascade state change from Inactive to Draft for all CP descendants. Enacted in conjunction with Activate Parent (Intermediate) state to activate parents up the tree'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate active_state__c(
+      label('Draft'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Initial (starting) state when Content Plan is first created. Auto-matching of documents is turned off.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate baselined_state__c(
+      label('Baselined'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates Content Plan has been defined and is ready for use. Auto-matching of documents is enabled.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate inactive_state__c(
+      label('Inactive'),
+      active(true),
+      record_inactive(),
+      record_status('inactive__v'),
+      description('Indicates Content Plan is inactive and not available for selection in picklists, not included in exports, publishing, and binders created from the Content Plan. Auto-matching is turned off.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate locked__c(
+      label('Locked'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates Content Plan has been finalized; users have Read permission only and auto-matching of documents is turned off.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate published_state__c(
+      label('Published'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Indicates Documents in the Report Level Content Plan have gone through final Publishing.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate set_parent_to_baselined_intermediate_sta__c(
+      label('Set Parent to Baselined (Intermediate)'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Intermediate state used to initiate backwards state change to Baselined on CP parents. Enacted in conjunction with Set Section to Baselined (Intermediate) state to set descendants to Baselined.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate set_parent_to_draft_intermediate_state__c(
+      label('Set Parent to Draft (Intermediate)'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Intermediate State used to initiate backwards state change to Draft on CP parents. Enacted in conjunction with Set Section to Draft (Intermediate) state to set descendants to Draft.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate set_section_to_baselined_intermediate_s__c(
+      label('Set Section to Baselined (Intermediate)'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Intermediate State used to cascade backwards state change to Baselined for all CP descendants. Enacted in conjunction with Set Parent to Baselined (Intermediate) state to set parents up the tree to Baselined.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestate set_section_to_draft_intermediate_state__c(
+      label('Set Section to Draft (Intermediate)'),
+      active(true),
+      record_inactive(),
+      record_status('active__v'),
+      description('Intermediate State used to cascade backwards state change to Draft for all CP descendants. Enacted in conjunction with Set Parent to Draft (Intermediate) state to set parents up the tree to Draft.'),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false)
+   ),
+   Objectlifecyclestateentryaction activate_parent_state__c.entryaction8__c(
+      rule(@Objectlifecyclestateentryaction.activate_parent_state__c.entryaction8__c.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction activate_section_state__c.entryaction9__c(
+      rule(@Objectlifecyclestateentryaction.activate_section_state__c.entryaction9__c.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction active_state__c.entryaction29__c(
+      rule(@Objectlifecyclestateentryaction.active_state__c.entryaction29__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction baselined_state__c.entryaction2__c(
+      rule(@Objectlifecyclestateentryaction.baselined_state__c.entryaction2__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction baselined_state__c.entryaction6__c(
+      rule(@Objectlifecyclestateentryaction.baselined_state__c.entryaction6__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateentryaction baselined_state__c.entryaction45__c(
+      rule(@Objectlifecyclestateentryaction.baselined_state__c.entryaction45__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateentryaction baselined_state__c.entryaction53__c(
+      rule(@Objectlifecyclestateentryaction.baselined_state__c.entryaction53__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateentryaction inactive_state__c.entryaction3__c(
+      rule(@Objectlifecyclestateentryaction.inactive_state__c.entryaction3__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction locked__c.entryaction4__c(
+      rule(@Objectlifecyclestateentryaction.locked__c.entryaction4__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction locked__c.entryaction51__c(
+      rule(@Objectlifecyclestateentryaction.locked__c.entryaction51__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateentryaction set_parent_to_baselined_intermediate_sta__c.entryaction7__c(
+      rule(@Objectlifecyclestateentryaction.set_parent_to_baselined_intermediate_sta__c.entryaction7__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction set_parent_to_baselined_intermediate_sta__c.entryaction14__c(
+      rule(@Objectlifecyclestateentryaction.set_parent_to_baselined_intermediate_sta__c.entryaction14__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateentryaction set_parent_to_draft_intermediate_state__c.entryaction12__c(
+      rule(@Objectlifecyclestateentryaction.set_parent_to_draft_intermediate_state__c.entryaction12__c.rule.xml),
+      order()
+   ),
+   Objectlifecyclestateentryaction set_section_to_baselined_intermediate_s__c.entryaction10__c(
+      rule(@Objectlifecyclestateentryaction.set_section_to_baselined_intermediate_s__c.entryaction10__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateentryaction set_section_to_draft_intermediate_state__c.entryaction13__c(
+      rule(@Objectlifecyclestateentryaction.set_section_to_draft_intermediate_state__c.entryaction13__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction active_state__c.unlock_matched_documents_useraction1__c(
+      label('Unlock Matched Documents'),
+      rule(@Objectlifecyclestateuseraction.active_state__c.unlock_matched_documents_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction active_state__c.change_state_to_baselined_useraction5__c(
+      label('Change State to Baselined'),
+      rule(@Objectlifecyclestateuseraction.active_state__c.change_state_to_baselined_useraction5__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction active_state__c.change_state_to_inactive_useraction10__c(
+      label('Change State to Inactive'),
+      rule(@Objectlifecyclestateuseraction.active_state__c.change_state_to_inactive_useraction10__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction active_state__c.update_tokens_in_fields_useraction1__c(
+      label('Update Tokens in Fields'),
+      rule(@Objectlifecyclestateuseraction.active_state__c.update_tokens_in_fields_useraction1__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction active_state__c.publish_study_report_useraction2__c(
+      label('Draft Publish Study Report'),
+      rule(@Objectlifecyclestateuseraction.active_state__c.publish_study_report_useraction2__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction active_state__c.export_draft_published_binder_useraction__c(
+      label('Export Draft Published Binder'),
+      rule(@Objectlifecyclestateuseraction.active_state__c.export_draft_published_binder_useraction__c.rule.xml),
+      order(2001)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.lock_matched_documents_to_latest_steady__c(
+      label('Lock Unlocked Matched Documents to Latest Steady State'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.lock_matched_documents_to_latest_steady__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.change_state_to_locked_useraction__c(
+      label('Change State to Locked'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.change_state_to_locked_useraction__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.change_state_to_inactive_useraction11__c(
+      label('Change State to Inactive'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.change_state_to_inactive_useraction11__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.update_tokens_in_fields_useraction2__c(
+      label('Update Tokens in Fields'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.update_tokens_in_fields_useraction2__c.rule.xml),
+      order(1003)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.change_state_to_draft_useraction2__c(
+      label('Change State to Draft'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.change_state_to_draft_useraction2__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.publish_study_report_useraction1__c(
+      label('Draft Publish Report'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.publish_study_report_useraction1__c.rule.xml),
+      order(2001)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.draft_publish_and_merge_study_report_us1__c(
+      label('Draft Publish and Merge Report'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.draft_publish_and_merge_study_report_us1__c.rule.xml),
+      order(2002)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.export_submission_ready_binder_useracti2__c(
+      label('Export Draft Published Binder'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.export_submission_ready_binder_useracti2__c.rule.xml),
+      order(2003)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.change_state_to_draft_useraction3__c(
+      label('Change State to Draft'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.change_state_to_draft_useraction3__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.run_ondemand_validation_useraction1__c(
+      label('Run On-Demand Validation'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.run_ondemand_validation_useraction1__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.run_ondemand_publishing_and_validation2__c(
+      label('Run On-Demand Publishing and Validation'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.run_ondemand_publishing_and_validation2__c.rule.xml),
+      order(5000)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.create_binder_from_content_plan_useracti__c(
+      label('Create Binder from Content Plan'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.create_binder_from_content_plan_useracti__c.rule.xml),
+      order(5001)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.open_in_submissions_archive_useraction2__c(
+      label('Open in Submissions Archive'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.open_in_submissions_archive_useraction2__c.rule.xml),
+      order(5002)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.change_state_to_draft_useraction4__c(
+      label('Change State to Draft'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.change_state_to_draft_useraction4__c.rule.xml),
+      order(6000)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.merge_and_publish_content_plan_useractio__c(
+      label('Merge and Publish Content Plan'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.merge_and_publish_content_plan_useractio__c.rule.xml),
+      order(7000)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.section_merge_and_publish_content_plan_u__c(
+      label('Section Merge and Publish Content Plan'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.section_merge_and_publish_content_plan_u__c.rule.xml),
+      order(7001)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.dispatch_global_content_plan_useraction4__c(
+      label('Dispatch Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.dispatch_global_content_plan_useraction4__c.rule.xml),
+      order(8000)
+   ),
+   Objectlifecyclestateuseraction baselined_state__c.dispatch_global_content_plan_ctd_module__c(
+      label('Dispatch Global Content Plan (CTD Module 1)'),
+      rule(@Objectlifecyclestateuseraction.baselined_state__c.dispatch_global_content_plan_ctd_module__c.rule.xml),
+      order(9000)
+   ),
+   Objectlifecyclestateuseraction inactive_state__c.change_state_to_draft_useraction1__c(
+      label('Change State to Draft (Activate)'),
+      rule(@Objectlifecyclestateuseraction.inactive_state__c.change_state_to_draft_useraction1__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction locked__c.publish_study_report_useraction__c(
+      label('Publish Report'),
+      rule(@Objectlifecyclestateuseraction.locked__c.publish_study_report_useraction__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction locked__c.publish_and_merge_study_report_useractio__c(
+      label('Publish and Merge Report'),
+      rule(@Objectlifecyclestateuseraction.locked__c.publish_and_merge_study_report_useractio__c.rule.xml),
+      order(1001)
+   ),
+   Objectlifecyclestateuseraction locked__c.export_submission_ready_binder_useracti1__c(
+      label('Export Published Binder'),
+      rule(@Objectlifecyclestateuseraction.locked__c.export_submission_ready_binder_useracti1__c.rule.xml),
+      order(1002)
+   ),
+   Objectlifecyclestateuseraction locked__c.change_state_to_published_useraction__c(
+      label('Change State to Published'),
+      rule(@Objectlifecyclestateuseraction.locked__c.change_state_to_published_useraction__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction locked__c.change_state_to_inactive_useraction12__c(
+      label('Change State to Inactive'),
+      rule(@Objectlifecyclestateuseraction.locked__c.change_state_to_inactive_useraction12__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction locked__c.create_binder_from_content_plan_useract2__c(
+      label('Create Binder from Content Plan'),
+      rule(@Objectlifecyclestateuseraction.locked__c.create_binder_from_content_plan_useract2__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecyclestateuseraction locked__c.change_state_to_baselined_useraction__c(
+      label('Change State to Baselined'),
+      rule(@Objectlifecyclestateuseraction.locked__c.change_state_to_baselined_useraction__c.rule.xml),
+      order(5000)
+   ),
+   Objectlifecyclestateuseraction locked__c.change_state_to_draft_useraction5__c(
+      label('Change State to Draft'),
+      rule(@Objectlifecyclestateuseraction.locked__c.change_state_to_draft_useraction5__c.rule.xml),
+      order(5001)
+   ),
+   Objectlifecyclestateuseraction locked__c.change_state_to_baselined_useraction6__c(
+      label('Change State to Baselined'),
+      rule(@Objectlifecyclestateuseraction.locked__c.change_state_to_baselined_useraction6__c.rule.xml),
+      order(6000)
+   ),
+   Objectlifecyclestateuseraction locked__c.change_state_to_draft_useraction6__c(
+      label('Change State to Draft'),
+      rule(@Objectlifecyclestateuseraction.locked__c.change_state_to_draft_useraction6__c.rule.xml),
+      order(6001)
+   ),
+   Objectlifecyclestateuseraction locked__c.dispatch_global_content_plan_useraction5__c(
+      label('Dispatch Global Content Plan'),
+      rule(@Objectlifecyclestateuseraction.locked__c.dispatch_global_content_plan_useraction5__c.rule.xml),
+      order(7000)
+   ),
+   Objectlifecyclestateuseraction locked__c.dispatch_global_content_plan_ctd_module1__c(
+      label('Dispatch Global Content Plan (CTD Module 1)'),
+      rule(@Objectlifecyclestateuseraction.locked__c.dispatch_global_content_plan_ctd_module1__c.rule.xml),
+      order(8000)
+   ),
+   Objectlifecyclestateuseraction published_state__c.export_submission_ready_binder_useractio__c(
+      label('Export Published Binder'),
+      rule(@Objectlifecyclestateuseraction.published_state__c.export_submission_ready_binder_useractio__c.rule.xml),
+      order(1000)
+   ),
+   Objectlifecyclestateuseraction published_state__c.change_state_to_inactive_useraction7__c(
+      label('Change State to Inactive'),
+      rule(@Objectlifecyclestateuseraction.published_state__c.change_state_to_inactive_useraction7__c.rule.xml),
+      order(2000)
+   ),
+   Objectlifecyclestateuseraction published_state__c.change_state_to_baselined_useraction3__c(
+      label('Change State to Baselined'),
+      rule(@Objectlifecyclestateuseraction.published_state__c.change_state_to_baselined_useraction3__c.rule.xml),
+      order(3000)
+   ),
+   Objectlifecyclestateuseraction published_state__c.change_state_to_baselined_useraction7__c(
+      label('Change State to Baselined'),
+      rule(@Objectlifecyclestateuseraction.published_state__c.change_state_to_baselined_useraction7__c.rule.xml),
+      order(4000)
+   ),
+   Objectlifecycleevent create_record__c(
+      event('create_record'),
+      rule(@Objectlifecycleevent.create_record__c.rule.xml),
+      order(0)
+   ),
+   Objectlifecyclerole owner__v(
+      active(true),
+      application_role('Applicationrole.owner__v'),
+      permissions()
+   ),
+   Objectlifecyclerole editor__v(
+      active(true),
+      application_role('Applicationrole.editor__v'),
+      permissions()
+   ),
+   Objectlifecyclerole viewer__v(
+      active(true),
+      application_role('Applicationrole.viewer__v'),
+      permissions()
+   ),
+   Objectlifecyclepermission owner_read__c(
+      states('Objectlifecyclestate.activate_parent_state__c',
+         'Objectlifecyclestate.activate_section_state__c',
+         'Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.baselined_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.locked__c',
+         'Objectlifecyclestate.published_state__c',
+         'Objectlifecyclestate.set_parent_to_baselined_intermediate_sta__c',
+         'Objectlifecyclestate.set_parent_to_draft_intermediate_state__c',
+         'Objectlifecyclestate.set_section_to_baselined_intermediate_s__c',
+         'Objectlifecyclestate.set_section_to_draft_intermediate_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission owner_edit__c(
+      states('Objectlifecyclestate.activate_parent_state__c',
+         'Objectlifecyclestate.activate_section_state__c',
+         'Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.baselined_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.locked__c',
+         'Objectlifecyclestate.published_state__c',
+         'Objectlifecyclestate.set_parent_to_baselined_intermediate_sta__c',
+         'Objectlifecyclestate.set_parent_to_draft_intermediate_state__c',
+         'Objectlifecyclestate.set_section_to_baselined_intermediate_s__c',
+         'Objectlifecyclestate.set_section_to_draft_intermediate_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission owner_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.baselined_state__c',
+         'Objectlifecyclestate.inactive_state__c'),
+      role('Objectlifecyclerole.owner__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission editor_read__c(
+      states('Objectlifecyclestate.activate_parent_state__c',
+         'Objectlifecyclestate.activate_section_state__c',
+         'Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.baselined_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.locked__c',
+         'Objectlifecyclestate.published_state__c',
+         'Objectlifecyclestate.set_parent_to_baselined_intermediate_sta__c',
+         'Objectlifecyclestate.set_parent_to_draft_intermediate_state__c',
+         'Objectlifecyclestate.set_section_to_baselined_intermediate_s__c',
+         'Objectlifecyclestate.set_section_to_draft_intermediate_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Read')
+   ),
+   Objectlifecyclepermission editor_edit__c(
+      states('Objectlifecyclestate.activate_parent_state__c',
+         'Objectlifecyclestate.activate_section_state__c',
+         'Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.baselined_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.locked__c',
+         'Objectlifecyclestate.published_state__c',
+         'Objectlifecyclestate.set_parent_to_baselined_intermediate_sta__c',
+         'Objectlifecyclestate.set_parent_to_draft_intermediate_state__c',
+         'Objectlifecyclestate.set_section_to_baselined_intermediate_s__c',
+         'Objectlifecyclestate.set_section_to_draft_intermediate_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Edit')
+   ),
+   Objectlifecyclepermission editor_delete__c(
+      states('Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.baselined_state__c',
+         'Objectlifecyclestate.inactive_state__c'),
+      role('Objectlifecyclerole.editor__v'),
+      permission('Delete')
+   ),
+   Objectlifecyclepermission viewer_read__c(
+      states('Objectlifecyclestate.activate_parent_state__c',
+         'Objectlifecyclestate.activate_section_state__c',
+         'Objectlifecyclestate.active_state__c',
+         'Objectlifecyclestate.baselined_state__c',
+         'Objectlifecyclestate.inactive_state__c',
+         'Objectlifecyclestate.locked__c',
+         'Objectlifecyclestate.published_state__c',
+         'Objectlifecyclestate.set_parent_to_baselined_intermediate_sta__c',
+         'Objectlifecyclestate.set_parent_to_draft_intermediate_state__c',
+         'Objectlifecyclestate.set_section_to_baselined_intermediate_s__c',
+         'Objectlifecyclestate.set_section_to_draft_intermediate_state__c'),
+      role('Objectlifecyclerole.viewer__v'),
+      permission('Read')
+   )
+);

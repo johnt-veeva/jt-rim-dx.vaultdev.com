@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.checkSiblingRecordsBeforeUpdat">
+            <siblingStateOperator>all_records_in</siblingStateOperator>
+            <siblingStateLifecycleState>Objectlifecycle.activity_change_item_lifecycle__v.not_applicable__v</siblingStateLifecycleState>
+            <targetObjectField>Object.activity_change_item__v.change_item__v</targetObjectField>
+            <targetObjectLifecycleState>Objectlifecycle.change_item_lifecycle__v.not_applicable__v</targetObjectLifecycleState>
+        </action>
+    </actions>
+</rule>

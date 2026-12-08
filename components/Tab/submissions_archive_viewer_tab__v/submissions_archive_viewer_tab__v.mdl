@@ -1,0 +1,12 @@
+RECREATE Tab submissions_archive_viewer_tab__v (
+   active(true),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Viewer'),
+   modal_create_record(false),
+   order(4600),
+   page('Page.submissions_archive_viewer__v'),
+   parent(),
+   prevent_create(false),
+   url('https://${Vault.domain}/ui/#app/page/${Page.url_path_name}')
+);

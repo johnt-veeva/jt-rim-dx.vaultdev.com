@@ -1,0 +1,15 @@
+RECREATE Tab rim_reference_model_mappings__c (
+   active(true),
+   all_view_label('All RIM Reference Model Mappings'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('RIM Reference Model Mappings'),
+   modal_create_record(false),
+   my_view_label('My RIM Reference Model Mappings'),
+   object('rim_reference_model_mapping__v'),
+   order(6400),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent RIM Reference Model Mappings')
+);

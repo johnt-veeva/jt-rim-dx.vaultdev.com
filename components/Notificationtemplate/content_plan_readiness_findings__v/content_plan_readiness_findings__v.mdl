@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate content_plan_readiness_findings__v (
+   label('Content Plan Readiness With Issues Found'),
+   active(true),
+   description('Message sent to the requesting user after a content plan readiness check completes with issues found.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Readiness check complete: issues found on ${Custom.contentPlanRecordLink}'),
+   notification('The readiness check you asked for on ${Custom.contentPlanRecordLink} has finished.<br>Items checked: ${Custom.itemsScanned}<br>Issues found: ${Custom.findingCount}<br>Items with issues: ${Custom.affectedItemCount}<br>Ask the readiness agent about this content plan to see the issues and what to do about them.'),
+   email_body('The readiness check you asked for on ${Custom.contentPlanRecordLink} has finished.<br>Items checked: ${Custom.itemsScanned}<br>Issues found: ${Custom.findingCount}<br>Items with issues: ${Custom.affectedItemCount}<br>Ask the readiness agent about this content plan to see the issues and what to do about them.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

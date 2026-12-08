@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="approval_mdw_general_lifecycle__c" flowType="object" label="Start Approval" publicKey="start_approval_workflow__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="esignatureapproval_mdw_general_lifecycle__c" flowType="object" label="Start eSignature Approval" publicKey="start_esignature_approval__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="review_mdw_general_lifecycle__c" flowType="object" label="Start Review" publicKey="start_review__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="approved__c" label="Change State to Approved" publicKey="change_state_to_approved__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="Custom" customActionKey="where_submitted_report__c" label="Where Used in Content Plan Report" publicKey="a1569957928255__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

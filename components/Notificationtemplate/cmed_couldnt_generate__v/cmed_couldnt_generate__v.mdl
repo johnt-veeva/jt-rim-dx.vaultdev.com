@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate cmed_couldnt_generate__v (
+   label('Create Event Details could not generate'),
+   active(true),
+   description('Message for when the Create Event Details job could not finish because a preview already exists'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('${Custom.wizardName} for ${Custom.eventName} could not generate'),
+   notification('<p>${Custom.wizardName} could not be completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a>, because a preview has been generated for this event. Please try again after the preview has been completed or cleared.</p>'),
+   email_body('<p>${Custom.wizardName} could not be completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a>, because a preview has been generated for this event. Please try again after the preview has been completed or cleared.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

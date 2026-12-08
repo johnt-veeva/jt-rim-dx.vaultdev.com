@@ -1,0 +1,61 @@
+RECREATE Rimeventchangedetail pharmaceutical_form_details__v (
+   label('Pharmaceutical Form Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Pharmaceutical Form records.'),
+   detail_object('Object.event_pharmaceutical_form__v'),
+   detail_object_type(),
+   Rimeventchangedetailfield pharmaceutical_form__v(
+      label('Pharmaceutical Form'),
+      active(true),
+      detail_field('Field.pharmaceutical_form__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_pharmaceutical_form__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield pharmaceutical_form_translation__v(
+      label('Pharmaceutical Form Translation'),
+      active(true),
+      detail_field('Field.pharmaceutical_form_translation__v'),
+      detail_field_is_required(),
+      detail_field_order(2),
+      detail_object('Object.event_pharmaceutical_form__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield swissmedic_number__v(
+      label('Swissmedic Number'),
+      active(true),
+      detail_field('Field.swissmedic_number__v'),
+      detail_field_is_required(),
+      detail_field_order(3),
+      detail_object('Object.event_pharmaceutical_form__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield translation__v(
+      label('Translation'),
+      active(true),
+      detail_field('Field.translation__v'),
+      detail_field_is_required(),
+      detail_field_order(4),
+      detail_object('Object.event_pharmaceutical_form__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield translation_language__v(
+      label('Translation Language'),
+      active(true),
+      detail_field('Field.translation_language__v'),
+      detail_field_is_required(),
+      detail_field_order(5),
+      detail_object('Object.event_pharmaceutical_form__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield use_for_content_planning__v(
+      label('Use for Content Planning'),
+      active(true),
+      detail_field('Field.use_for_content_planning__v'),
+      detail_field_is_required(),
+      detail_field_order(6),
+      detail_object('Object.event_pharmaceutical_form__v'),
+      detail_suppress_special_records()
+   )
+);

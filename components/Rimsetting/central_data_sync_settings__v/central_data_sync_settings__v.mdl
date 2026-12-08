@@ -1,0 +1,6 @@
+RECREATE Rimsetting central_data_sync_settings__v (
+   label('Standard Reference Data Sync Settings'),
+   active(true),
+   setting_name('central_data_sync_settings__v'),
+   setting_value('{}')
+);

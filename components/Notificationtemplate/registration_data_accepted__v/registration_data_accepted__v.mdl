@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate registration_data_accepted__v (
+   label('Registration Data Accepted'),
+   active(true),
+   description('Notification for registration team when the proposed data changes have been reviewed and verified.'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.registration__rim'),
+   subject('Accepted: Registration Data Update for ${Object.name__v}'),
+   notification('The proposed data updates for ${Object.name__v} have been accepted by the verification team. You will receive additional notification when the data has been processed and the records updated.'),
+   email_body('The proposed data updates for ${Object.name__v} have been accepted by the verification team. You will receive additional notification when the data has been processed and the records updated.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

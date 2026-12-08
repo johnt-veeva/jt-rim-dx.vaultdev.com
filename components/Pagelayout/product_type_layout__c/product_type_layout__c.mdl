@@ -1,0 +1,8 @@
+RECREATE Pagelayout product_type_layout__c (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Product Type'),
+   page_markup(@page_markup.xml)
+);

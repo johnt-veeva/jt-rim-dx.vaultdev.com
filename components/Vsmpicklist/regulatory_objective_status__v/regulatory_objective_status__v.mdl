@@ -1,0 +1,35 @@
+RECREATE Vsmpicklist regulatory_objective_status__v (
+   label('Activity Status'),
+   active(true),
+   description('Defines activity status values used by regulatory_objective__rim.regulatory_objective_status__rim, including Planned, Submitted, Responding to Questions, and Health Authority Approved, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.regulatory_objective_status__rim'),
+   target_label('Activity Status'),
+   Vsmvalue planned__v(
+      label('Planned'),
+      active(true),
+      description('Indicates that regulatory activities are planned to support this regulatory objective but have not yet been initiated.'),
+      synonyms('draft',
+         'proposed'),
+      target('planned__rim'),
+      target_label('Planned')
+   ),
+   Vsmvalue responding_to_questions__v(
+      label('Responding to Questions'),
+      active(true),
+      description('Indicates that questions have been raised during the review of the submission and are currently being addressed.'),
+      synonyms('HA response',
+         'in negotiation',
+         'information amendment'),
+      target('responding_to_questions__rim'),
+      target_label('Responding to Questions')
+   ),
+   Vsmvalue submitted__v(
+      label('Submitted'),
+      active(true),
+      description('Indicates that a submission or submissions have been made in order to fulfill this reg objective'),
+      synonyms('filed'),
+      target('submitted__rim'),
+      target_label('Submitted')
+   )
+);

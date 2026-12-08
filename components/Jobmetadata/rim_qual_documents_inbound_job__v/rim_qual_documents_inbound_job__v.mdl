@@ -1,0 +1,14 @@
+RECREATE Jobmetadata rim_qual_documents_inbound_job__v (
+   label('RIM-Quality Documents Inbound Job'),
+   active(true),
+   chunk_size(300),
+   continue_on_error(true),
+   description('Processes documents from the RIM inbound queue'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimqms.jobs.DocumentTransferInboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

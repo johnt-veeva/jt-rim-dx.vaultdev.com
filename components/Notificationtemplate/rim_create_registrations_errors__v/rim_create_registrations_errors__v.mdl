@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_create_registrations_errors__v (
+   label('Create Registrations Results - Errors'),
+   active(true),
+   description('Message template for communicating the results of Create Registrations when errors occur.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Create Registrations for ${applicationName}-${submissionName} Completed with Errors'),
+   notification('<p>Create Registrations has completed for submission <b>${submissionName}</b> of application <b>${applicationName}</b> with one or more errors.</p><p>See results file for details: <a href="${fileInfo}">Results</a></p>'),
+   email_body('<p>Create Registrations has completed for submission <b>${submissionName}</b> of application <b>${applicationName}</b> with one or more errors.</p><p>See results file for details: <a href="${fileInfo}">Results</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

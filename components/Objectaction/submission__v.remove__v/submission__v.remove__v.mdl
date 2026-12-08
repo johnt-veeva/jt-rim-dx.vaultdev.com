@@ -1,0 +1,8 @@
+RECREATE Objectaction submission__v.remove__v (
+   label('Remove'),
+   description('Removes the imported submission from Submissions Archive.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.RemoveSubmissionArchiveAction'),
+   active(true),
+   available_all_states(true)
+);

@@ -1,0 +1,14 @@
+RECREATE Atomicsecurity edl__v.content_plan_lifecycle__c.activate_parent_state__c.atomic_security__c (
+   label('Content Plan-Content Plan Lifec-Activate Parent (I'),
+   active(true),
+   object('Object.edl__v'),
+   object_lifecycle('Objectlifecycle.content_plan_lifecycle__c'),
+   state('Objectlifecyclestate.activate_parent_state__c'),
+   Fieldsecurity DEFAULT.hide__v.field_security__c(
+      label('DEFAULT-Hide'),
+      active(true),
+      role('Objectlifecyclerole.DEFAULT'),
+      type('hide__v'),
+      fields('Field.iterations_without_updates__v')
+   )
+);

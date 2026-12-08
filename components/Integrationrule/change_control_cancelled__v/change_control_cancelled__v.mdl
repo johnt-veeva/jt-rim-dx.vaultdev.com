@@ -1,0 +1,7 @@
+RECREATE Integrationrule change_control_cancelled__v (
+   label('Change Control Cancelled'),
+   active(true),
+   connection('qms_rim_connection__v'),
+   integration_point('change_control_cancelled__v'),
+   primary_query_object()
+);

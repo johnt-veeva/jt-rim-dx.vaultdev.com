@@ -1,0 +1,7 @@
+RECREATE Link submission_publishing_validation_results__c (
+   label('Submission Publishing Validation Results'),
+   component('Object'),
+   target('blank'),
+   url('https://${Vault.domain}/ui/#reporting/viewer/0RP000000014001?OSY000000001P52.OSF000000004120%2C%2C%2CEQ=${Object.id}'),
+   send_session_via_post_message(false)
+);

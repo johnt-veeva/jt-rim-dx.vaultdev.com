@@ -1,0 +1,231 @@
+RECREATE Picklist ctd_sections_impacted__v (
+   label('CTD Sections Impacted'),
+   active(true),
+   Picklistentry module_1__v(
+      value('Module 1'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry 23_quality_overall_summary__v(
+      value('2.3 Quality Overall Summary'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry s1_general_information__v(
+      value('S.1 General Information'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry s21_manufacturers__v(
+      value('S.2.1 Manufacturer(s)'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry s22_description_of_manufacturing_proce__v(
+      value('S.2.2 Description of Manufacturing Process and Process Controls'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry s23_control_of_materials__v(
+      value('S.2.3 Control of Materials'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry s24_controls_of_critical_steps_and_int__v(
+      value('S.2.4 Controls of Critical Steps and Intermediates'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry s25_process_validation_andor_evaluati__v(
+      value('S.2.5 Process Validation and/or Evaluation'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry s26_manufacturing_process_development__v(
+      value('S.2.6 Manufacturing Process Development'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry s31_elucidation_of_structure_and_other__v(
+      value('S.3.1 Elucidation of Structure and other Characteristics'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry s32_impurities__v(
+      value('S.3.2 Impurities'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry s41_specification__v(
+      value('S.4.1 Specification'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry s42_analytical_procedures__v(
+      value('S.4.2 Analytical Procedures'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry s43_validation_of_analytical_procedure__v(
+      value('S.4.3 Validation of Analytical Procedures'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry s44_batch_analyses__v(
+      value('S.4.4 Batch Analyses'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry s45_justification_of_specification__v(
+      value('S.4.5 Justification of Specification'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry s5_reference_standards_or_materials__v(
+      value('S.5 Reference Standards or Materials'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry s6_container_closure_systems__v(
+      value('S.6 Container Closure Systems'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry s7_stability__v(
+      value('S.7 Stability'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry p1_description_and_composition_of_the_d__v(
+      value('P.1 Description and Composition of the Drug Product'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry p2_pharmaceutical_development__v(
+      value('P.2 Pharmaceutical Development'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry p31_manufacturers__v(
+      value('P.3.1 Manufacturer(s)'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry p32_batch_formula__v(
+      value('P.3.2 Batch Formula'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry p33_description_of_manufacturing_proce__v(
+      value('P.3.3 Description of Manufacturing Process and Process Controls'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry p34_controls_of_critical_steps_and_int__v(
+      value('P.3.4 Controls of Critical Steps and Intermediates'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry p35_process_validation_andor_evaluati__v(
+      value('P.3.5 Process Validation and/or Evaluation'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry p41_specifications__v(
+      value('P.4.1 Specification(s)'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry p42_analytical_procedures__v(
+      value('P.4.2 Analytical Procedures'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry p43_validation_of_analytical_procedure__v(
+      value('P.4.3 Validation of Analytical Procedures'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry p44_justification_of_specifications__v(
+      value('P.4.4 Justification of Specifications'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry p45_excipients_of_human_or_animal_orig__v(
+      value('P.4.5 Excipients of Human or Animal Origin'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry p46_novel_excipients__v(
+      value('P.4.6 Novel Excipients'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry p51_specifications__v(
+      value('P.5.1 Specification(s)'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry p52_analytical_procedures__v(
+      value('P.5.2 Analytical Procedures'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry p53_validation_of_analytical_procedure__v(
+      value('P.5.3 Validation of Analytical Procedures'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry p54_batch_analyses__v(
+      value('P.5.4 Batch Analyses'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry p55_characterization_of_impurities__v(
+      value('P.5.5 Characterization of Impurities'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry p56_justification_of_specifications__v(
+      value('P.5.6 Justification of Specification(s)'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry p6_reference_standards_or_materials__v(
+      value('P.6 Reference Standards or Materials'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry p7_container_closure_systems__v(
+      value('P.7 Container Closure Systems'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry p8_stability__v(
+      value('P.8 Stability'),
+      order(40),
+      active(true)
+   ),
+   Picklistentry a1_facilities_and_equipment__v(
+      value('A.1 Facilities and Equipment'),
+      order(41),
+      active(true)
+   ),
+   Picklistentry a2_adventitious_agents_safety_evaluatio__v(
+      value('A.2 Adventitious agents safety evaluation'),
+      order(42),
+      active(true)
+   ),
+   Picklistentry a3_novel_excipients__v(
+      value('A.3 Novel excipients'),
+      order(43),
+      active(true)
+   ),
+   Picklistentry r_regional__v(
+      value('R - Regional'),
+      order(44),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

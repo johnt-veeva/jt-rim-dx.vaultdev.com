@@ -1,0 +1,10 @@
+RECREATE Dashboard submission_planning_and_tracking__c (
+   active(true),
+   label('Submission Planning and Tracking'),
+   description(),
+   editors(),
+   viewers('Group.submission_managers__c'),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

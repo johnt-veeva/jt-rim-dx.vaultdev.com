@@ -1,0 +1,26 @@
+RECREATE Picklist labeling_components_included__v (
+   label('Labeling Components Included'),
+   active(true),
+   Picklistentry instructions_for_use_ifu__v(
+      value('Instructions for Use (IFU)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry medication_guide__v(
+      value('Medication Guide'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry patient_information__v(
+      value('Patient Information'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry prescribing_information__v(
+      value('Prescribing Information'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

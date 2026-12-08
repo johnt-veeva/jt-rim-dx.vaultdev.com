@@ -1,0 +1,8 @@
+RECREATE Pagelayout epackaged_product_detail_page_layout2__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Packaged Product'),
+   page_markup(@page_markup.xml)
+);

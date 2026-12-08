@@ -1,0 +1,8 @@
+RECREATE Objectvalidation health_authority_question__rim.date_received__c (
+   label('Date Received'),
+   active(true),
+   expression('if(isNull(date_received__rim), true, dateDiff(today("user"), date_received__rim) > -1)'),
+   description(),
+   error_message('Date Received must be today or in the past'),
+   error_location('date_received__rim')
+);

@@ -1,0 +1,16 @@
+RECREATE Tab medtech_regulatory_objectives__c (
+   active(true),
+   all_view_label('All Regulatory Objectives'),
+   enable_global_search(false),
+   filter_criteria('[{"filter":"applicable_product_type__v:[\"medical_device__v\",\"device_led_combination__v\"]"}]'),
+   global_search_placeholder(''),
+   label('Regulatory Objectives'),
+   modal_create_record(false),
+   my_view_label('My Regulatory Objectives'),
+   object('regulatory_objective__rim'),
+   order(1500),
+   parent(),
+   prevent_create(true),
+   recent_view_label('Recent Regulatory Objectives'),
+   related_object_ids('activity__rim,drug_product__v,packaging__rim,drug_substance__v,clinical_study__v,nonclinical_study__v,submission__v,country__v')
+);

@@ -1,0 +1,121 @@
+RECREATE Objecttype ectd_contact_information__v.base__v (
+   label('Base eCTD Contact Information'),
+   label_plural('Base eCTD Contact Information'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield application__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield code_system_oid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_first_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_last_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_middle_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_name_update_mode__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_record_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_uuid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield org_name_update_mode__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield organization_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield status_update_mode__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield submission__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield telecom_update_mode__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield telecom_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield telephone_capabilities__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield telephone_use__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="event_with_regulatory_objective__c.event_regulatory_objective__v___regulatory_objective__v.id" joinKey="regulatory_objective_with_submission1__c.regulatory_objective__rim.id" nameRef="join_ref_1__v" joinType="inner">
+            <vrt:joinRelationships>
+                <vrt:joinRelationship key="regulatory_objective_with_submission1__c.regulatory_objective__rim.id" joinKey="regulatory_objective_with_country_dec__c.regulatory_objective__rim.id" nameRef="join_ref_2__v" joinType="inner">
+                    <vrt:joinRelationships>
+                        <vrt:joinRelationship key="regulatory_objective_with_country_dec__c.regulatory_objective__rim.id" joinKey="regulatory_objective_with_product__c.regulatory_objective__rim.id" nameRef="join_ref_3__v" joinType="inner" />
+                    </vrt:joinRelationships>
+                </vrt:joinRelationship>
+            </vrt:joinRelationships>
+        </vrt:joinRelationship>
+    </vrt:joinRelationships>
+</vrt:reportType>

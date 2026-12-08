@@ -1,0 +1,43 @@
+RECREATE Rimeventchangedetail nomenclature_code_details__v (
+   label('Nomenclature Code Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Nomenclature Code records.'),
+   detail_object('Object.event_product_classification__v'),
+   detail_object_type(),
+   Rimeventchangedetailfield classification__v(
+      label('Classification'),
+      active(true),
+      detail_field('Field.classification__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_product_classification__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield packaging__v(
+      label('Packaging'),
+      active(true),
+      detail_field('Field.packaging__v'),
+      detail_field_is_required(),
+      detail_field_order(4),
+      detail_object('Object.event_product_classification__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield product__v(
+      label('Product'),
+      active(true),
+      detail_field('Field.product__v'),
+      detail_field_is_required(true),
+      detail_field_order(2),
+      detail_object('Object.event_product_classification__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield product_variant__v(
+      label('Product Variant'),
+      active(true),
+      detail_field('Field.product_variant__v'),
+      detail_field_is_required(),
+      detail_field_order(3),
+      detail_object('Object.event_product_classification__v'),
+      detail_suppress_special_records()
+   )
+);

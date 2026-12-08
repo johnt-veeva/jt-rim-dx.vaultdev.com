@@ -1,0 +1,8 @@
+RECREATE Pagelayout application_shelf_life_or_condition_deta__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Application Shelf Life or Condition Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

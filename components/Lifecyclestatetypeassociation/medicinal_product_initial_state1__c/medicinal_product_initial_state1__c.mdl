@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation medicinal_product_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.medicinal_product_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.open_state__c'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

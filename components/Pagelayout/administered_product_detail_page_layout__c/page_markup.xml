@@ -1,0 +1,36 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.administered_product__rim.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="administrable_dosage_form__rim" />
+            <vault:field reference="unit_of_presentation__rim" />
+            <vault:field reference="reference_drug_product__rim" />
+            <vault:field reference="reference_product_detail__rim" />
+            <vault:field reference="medical_device_type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Administration Devices" name="administration_devices__c">
+        <vault:relatedObject relationship="administered_product_devices__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="administration_device__rimr.name__v" width="198px" />
+            <vault:field reference="administration_device__rimr.device_trade_name__rim" width="198px" />
+            <vault:field reference="administration_device__rimr.device_type__rim" width="198px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Medicinal Products" name="medicinal_products__c">
+        <vault:relatedObject relationship="medicinal_product_administered_products__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="medicinal_product__rimr.name__v" width="198px" />
+            <vault:field reference="medicinal_product__rimr.product__rim" width="198px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

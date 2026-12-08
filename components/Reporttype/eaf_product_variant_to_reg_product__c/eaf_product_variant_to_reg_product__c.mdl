@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_product_variant_to_reg_product__c (
+   label('eAF - Product Variant to Reg Product - Multipass'),
+   active(false),
+   description('Product Variant with Registered Products and Registration for use in the eAF product report for product variants.'),
+   primary_object('product_detail__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,39 @@
+RECREATE Vsmentity activity_labeling_deviation__v (
+   label('Activity Labeling Deviation'),
+   active(true),
+   description('Captures instances where local labeling content, format, or application differ from what is available in the Company Core Data Sheet (CCDS). Used to track or investigate labeling exceptions associated with specific regulatory activities. Common use cases include auditing labeling compliance, managing corrective actions, and supporting regulatory submissions.'),
+   synonyms('labeling deviation',
+      'label deviation',
+      'activity label deviation',
+      'labeling discrepancy',
+      'labeling exception'),
+   target('Object.activity_labeling_deviation__v'),
+   target_label('Activity Labeling Deviation'),
+   Vsmfield activity__v(
+      label('Activity'),
+      active(true),
+      description('Reference to the regulatory or submission activity associated with this labeling deviation. Use to identify which activity triggered or is linked to the deviation record.'),
+      example_values(),
+      synonyms('related activity',
+         'linked activity',
+         'parent activity'),
+      target('activity__v'),
+      target_label('Activity'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield labeling_deviation__v(
+      label('Labeling Deviation'),
+      active(true),
+      description('Reference to the labeling deviation record associated with this activity. This is the core relationship field linking the activity to its specific labeling deviation, enabling traceability between activities and deviations.'),
+      example_values(),
+      synonyms('deviation',
+         'linked deviation',
+         'parent deviation',
+         'related labeling deviation'),
+      target('labeling_deviation__v'),
+      target_label('Labeling Deviation'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

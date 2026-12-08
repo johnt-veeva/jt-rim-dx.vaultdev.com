@@ -1,0 +1,214 @@
+RECREATE Messagegroup active_dossier_result_tracking_messages__v (
+   label('Active Dossier Result Tracking Message'),
+   active(true),
+   Message ad_generation_not_enabled__v(
+      label(),
+      active(true),
+      default_value('${field_name} is set to no on the ${object_label}.'),
+      system_managed(true)
+   ),
+   Message country_unsupported__v(
+      label(),
+      active(true),
+      default_value('Country ''${record_name}'' has a missing or invalid country code not supported by Active Dossier.'),
+      system_managed(true)
+   ),
+   Message description_header__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message doc_not_locked__v(
+      label(),
+      active(true),
+      default_value('Document version is not locked in the ${object_label}.'),
+      system_managed(true)
+   ),
+   Message doc_not_matching_pf__v(
+      label(),
+      active(true),
+      default_value('No valid matching ${product_family_label} found between document & ${application_product_family_plural_label}.'),
+      system_managed(true)
+   ),
+   Message generic_error__v(
+      label(),
+      active(true),
+      default_value('Internal error encountered. Please try again. If this error persists, please contact your Vault Admin.'),
+      system_managed(true)
+   ),
+   Message generic_process_level_skip__v(
+      label(),
+      active(true),
+      default_value('Active Dossier processing skipped. This may be due to missing data or the Vault''s configuration.'),
+      system_managed(true)
+   ),
+   Message hovercard_permission_error__v(
+      label(),
+      active(true),
+      default_value('You are missing one or more permissions to view Processing Status details'),
+      system_managed(true)
+   ),
+   Message invalid_doc_in_translation__v(
+      label(),
+      active(true),
+      default_value('Unable to determine valid English source document due to missing or invalid documents set in the Translation relationship. Record was created with this non-English document as the source.'),
+      system_managed(true)
+   ),
+   Message invalid_local_disposition__v(
+      label(),
+      active(true),
+      default_value('${field_name} is blank or invalid for Active Dossier population.'),
+      system_managed(true)
+   ),
+   Message invalid_root_adt__v(
+      label(),
+      active(true),
+      default_value('Invalid or no Root Active Dossier Template is set on the applicable ${object_label}.'),
+      system_managed(true)
+   ),
+   Message invalid_study_type_or_subtype__v(
+      label(),
+      active(true),
+      default_value('Active Dossier record failed to create because the ${study_type_field_label} and ${study_subtype_field_label} on the ${submission_study_join_label} do not match any Active Dossier Templates.'),
+      system_managed(true)
+   ),
+   Message invalid_xml_fields_in_archive__v(
+      label(),
+      active(true),
+      default_value('Invalid or incomplete XML field values on ${object_label}. Active Dossier requires a match between the XML fields on the Submission and the XML metadata in the archived submission''s Submission Details.'),
+      system_managed(true)
+   ),
+   Message job_status__v(
+      label(),
+      active(true),
+      default_value('Job Status'),
+      system_managed(true)
+   ),
+   Message missing_document_metadata__v(
+      label(),
+      active(true),
+      default_value('Failed to match to Active Dossier Item Detail due to missing metadata on the Document.'),
+      system_managed(true)
+   ),
+   Message missing_product_information_joins__v(
+      label(),
+      active(true),
+      default_value('Active Dossier Item Detail record may have been created with missing ${registration_plural_label} or registered product information due to the document''s metadata. Download the Warning File for more details: ${error_detail} This link will expire in 7 days on ${date}.'),
+      system_managed(true)
+   ),
+   Message missing_successor__v(
+      label(),
+      active(true),
+      default_value('${object_label} record was updated to ${pending_superseded_label} or ${replaced_label}, but there is no related ${field_name}.'),
+      system_managed(true)
+   ),
+   Message no_active_substance_for_token_section__v(
+      label(),
+      active(true),
+      default_value('Active Dossier Item Detail record may have been created with missing metadata. The ${field_name} field is blank on the record created under an Active Substance Template Section.'),
+      system_managed(true)
+   ),
+   Message no_country_language_for_doc__v(
+      label(),
+      active(true),
+      default_value('Missing Country Language for the document''s Language ''${record_name}''. Unable to set the Translation Document field on the Active Dossier Item Detail.'),
+      system_managed(true)
+   ),
+   Message no_inactive_ingredient_for_token_section__v(
+      label(),
+      active(true),
+      default_value('Active Dossier Item Detail record may have been created with missing metadata. The ${field_name} field is blank on the record created under an Inactive Ingredient Template Section.'),
+      system_managed(true)
+   ),
+   Message no_indication_on_study_join__v(
+      label(),
+      active(true),
+      default_value('Active Dossier record failed to create because the ${submission_indication_label} is not assigned to any ${submission_clinical_study_plural_label}.'),
+      system_managed(true)
+   ),
+   Message no_product_for_token_section__v(
+      label(),
+      active(true),
+      default_value('Active Dossier Item Detail record may have been created with missing metadata. The ${field_name} field is blank on the record created under a Product Template Section.'),
+      system_managed(true)
+   ),
+   Message no_product_on_inactive_ingredient_join__v(
+      label(),
+      active(true),
+      default_value('Active Dossier record failed to create because the ${submission_inactive_ingredient_label} is not assigned to any ${submission_product_plural_object_label}.'),
+      system_managed(true)
+   ),
+   Message no_valid_ro_relationship__v(
+      label(),
+      active(true),
+      default_value('Not in scope of the ${regulatory_objective_label}. No valid matching ${regulatory_objective_label} relationship or ${application_label} ${product_family_label} found based on the ${item_detail_label}.'),
+      system_managed(true)
+   ),
+   Message originates_from_limit_reached__v(
+      label(),
+      active(true),
+      default_value('The query limit was reached when processing the document''s "Originates From" relationship. Some documents may have been skipped during Active Dossier processing.'),
+      system_managed(true)
+   ),
+   Message referenced_registration_id_header__v(
+      label(),
+      active(true),
+      default_value('Referenced Registration ID'),
+      system_managed(true)
+   ),
+   Message referenced_relationship_id_header__v(
+      label(),
+      active(true),
+      default_value('Referenced Relationship ID'),
+      system_managed(true)
+   ),
+   Message referenced_relationship_object_header__v(
+      label(),
+      active(true),
+      default_value('Referenced Relationship Object'),
+      system_managed(true)
+   ),
+   Message rlcp_no_source_doc__v(
+      label(),
+      active(true),
+      default_value('Unable to determine source document for the published report document. Missing or invalid document set in the Source References relationship.'),
+      system_managed(true)
+   ),
+   Message source_object_header__v(
+      label(),
+      active(true),
+      default_value('Source Object'),
+      system_managed(true)
+   ),
+   Message source_object_id_header__v(
+      label(),
+      active(true),
+      default_value('Source Object ID'),
+      system_managed(true)
+   ),
+   Message source_object_name_header__v(
+      label(),
+      active(true),
+      default_value('Source Object Name'),
+      system_managed(true)
+   ),
+   Message sub_country_excluded_from_ad__v(
+      label(),
+      active(true),
+      default_value('Active Dossier population was skipped for ''${record_name}'' because the Submission Country is excluded from Active Dossier generation.'),
+      system_managed(true)
+   ),
+   Message unsupported_doc_type__v(
+      label(),
+      active(true),
+      default_value('Unsupported Document Type: ${doc_type_label}.'),
+      system_managed(true)
+   ),
+   Message view_more__v(
+      label(),
+      active(true),
+      default_value('View More'),
+      system_managed(true)
+   )
+);

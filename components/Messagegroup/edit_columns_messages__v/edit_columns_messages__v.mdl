@@ -1,0 +1,88 @@
+RECREATE Messagegroup edit_columns_messages__v (
+   label('Edit Column Messages'),
+   active(true),
+   Message column_limit_error__v(
+      label(),
+      active(true),
+      default_value('You may only select up to ${limit} columns.'),
+      system_managed(true)
+   ),
+   Message edit_columns_available_columns_title__v(
+      label(),
+      active(true),
+      default_value('Available Columns'),
+      system_managed(true)
+   ),
+   Message edit_columns_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Select Columns to Display'),
+      system_managed(true)
+   ),
+   Message edit_columns_move_all_to_source_text__v(
+      label(),
+      active(true),
+      default_value('Remove all columns'),
+      system_managed(true)
+   ),
+   Message edit_columns_move_all_to_target_text__v(
+      label(),
+      active(true),
+      default_value('Add all columns'),
+      system_managed(true)
+   ),
+   Message edit_columns_move_bottom_text__v(
+      label(),
+      active(true),
+      default_value('Move selected columns to the bottom of the list'),
+      system_managed(true)
+   ),
+   Message edit_columns_move_down_text__v(
+      label(),
+      active(true),
+      default_value('Move selected columns down'),
+      system_managed(true)
+   ),
+   Message edit_columns_move_to_source_text__v(
+      label(),
+      active(true),
+      default_value('Remove selected columns'),
+      system_managed(true)
+   ),
+   Message edit_columns_move_to_target_text__v(
+      label(),
+      active(true),
+      default_value('Add selected columns'),
+      system_managed(true)
+   ),
+   Message edit_columns_move_top_text__v(
+      label(),
+      active(true),
+      default_value('Move selected columns to the top of the list'),
+      system_managed(true)
+   ),
+   Message edit_columns_move_up_text__v(
+      label(),
+      active(true),
+      default_value('Move selected columns up'),
+      system_managed(true)
+   ),
+   Message edit_columns_restore_button_title__v(
+      label(),
+      active(true),
+      default_value('Restore defaults'),
+      system_managed(true)
+   ),
+   Message edit_columns_search_placeholder__v(
+      label(),
+      active(true),
+      default_value('Search columns to add...'),
+      system_managed(true)
+   ),
+   Message edit_columns_selected_columns_title__v(
+      label(),
+      active(true),
+      default_value('Selected Columns'),
+      system_managed(true)
+   )
+);

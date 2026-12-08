@@ -1,0 +1,95 @@
+RECREATE Objecttype shelf_life__rim.device_storage_and_handling_condition__v (
+   label('Device Storage and Handling Condition'),
+   label_plural('Device Storage and Handling Conditions'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield autoname_calc__c(
+      source('custom'),
+      required(false),
+      default_value('Left(shelf_life_type__rimr.name__v,60)')
+   ),
+   Typefield condition_type_source__c(
+      source('custom'),
+      required(false),
+      pickentries('Picklist.ha_code_source__rim.ec__v',
+         'Picklist.ha_code_source__rim.fda__rim',
+         'Picklist.ha_code_source__rim.other__rim')
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield external_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield high_value__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield low_value__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield shelf_life_type__rim(
+      source('custom'),
+      required(false),
+      relationship_criteria([controlled_vocabulary_type__rim = 'storage_and_handling_type__v' AND ha_code_source__rim = {{this.condition_type_source__c}}])
+   ),
+   Typefield shelf_life_unit_of_measurement__v(
+      source('custom'),
+      required(false),
+      relationship_criteria([controlled_vocabulary_type__rim = 'device_unit_of_measure__v' AND ha_code_source__rim = {{this.condition_type_source__c}}])
+   ),
+   Typefield special_precautions_for_storage__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

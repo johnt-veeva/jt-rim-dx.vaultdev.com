@@ -1,0 +1,8 @@
+RECREATE Aitool retrieve_cp_readiness_status__v (
+   label('Retrieve CP Readiness Status'),
+   active(true),
+   configuration(),
+   description('Returns the overall readiness status and high level summary details for one or more Content Plan nodes and their descendants.'),
+   input(),
+   tool_type('Aitooltype.cp_readiness_status_retrieval__v')
+);

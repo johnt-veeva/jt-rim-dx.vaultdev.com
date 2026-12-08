@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="event_with_activity__c.activity__rim___event__rim.id" joinKey="activity_with_ro_and_subs__c.activity__rim.id" nameRef="join_ref_1__v" joinType="outer" />
+    </vrt:joinRelationships>
+</vrt:reportType>

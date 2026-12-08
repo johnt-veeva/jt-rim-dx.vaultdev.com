@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_pm_brand_inbound__v (
+   label('Brand Inbound Job (RIM-PromoMats)'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Process Brand Integration inbound messages.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimpromomats.brand.BrandInboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

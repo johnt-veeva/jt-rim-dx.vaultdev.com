@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate subs_archive_export_to_fss_complete__v (
+   label('Subs Archive Export on FSS Complete'),
+   active(true),
+   description('Submissions Archive export is complete and available for download from the Vault’s File Staging server.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Submissions Archive Export Complete - ${Custom.appName} - ${Custom.sequenceId} - ${Custom.subName}'),
+   notification('Submission: <a href="${Custom.subURL}">${Custom.sequenceId} - ${Custom.subName}</a> of Application: <a href="${Custom.appURL}">${Custom.appName}</a> completed export (<b>${Custom.fileSize} GB</b>). Your export is available for download on the File Staging Server in the following location: <b>${Custom.fssLocation}</b>'),
+   email_body('Submission: <a href="${Custom.subURL}">${Custom.sequenceId} - ${Custom.subName}</a> of Application: <a href="${Custom.appURL}">${Custom.appName}</a> completed export (<b>${Custom.fileSize} GB</b>). Your export is available for download on the File Staging Server in the following location: <b>${Custom.fssLocation}</b>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

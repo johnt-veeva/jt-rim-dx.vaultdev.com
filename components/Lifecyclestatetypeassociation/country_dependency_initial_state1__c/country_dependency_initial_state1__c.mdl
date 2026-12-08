@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation country_dependency_initial_state1__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.country_dependency_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.active_state__c'),
+   state_type('Lifecyclestatetype.initial_state__sys')
+);

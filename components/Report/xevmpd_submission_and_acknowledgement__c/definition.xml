@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.medicinal_product__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.message_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.message_dispatch__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.message_due_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.operation_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_submission__v.product_report__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.as2_message_id__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.ev_code__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_1_acknowledgement_received__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_1_result__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_2_acknowledgement_received__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_2_result__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_3_acknowledgement_received__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.level_3_result__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.mdn_received__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.message_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.message_dispatch__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.product_data_submission__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.submitted_by__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_data_message__v___product_data_submission__v.xevprm_submission_status__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="INNER" leftValue="InnerJoin.product_data_submission__v" rightValue="product_data_message__v___product_data_submission__v" labelValues="reportTypeRef1599170858006" labelLanguage="en" type="INNER" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="INLASTDAYS" leftValue="product_data_message__v___product_data_submission__v.message_dispatch__v" rightValue="5" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="product_data_submission__v.state__v" groupBySortOn="product_data_submission__v.state__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="product_data_submission__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

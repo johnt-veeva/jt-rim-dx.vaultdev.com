@@ -1,0 +1,70 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.idmp_container__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="idmp_product_data_submission__v" />
+            <vault:field reference="idmp_packaged_medicinal_product_element__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="container__v" />
+            <vault:field reference="parent_container__v" />
+            <vault:field reference="container_type__v" />
+            <vault:field reference="container_type_term__v" />
+            <vault:field reference="container_type_term_text__v" />
+            <vault:field reference="container_type_code__v" />
+            <vault:field reference="container_type_code_text__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="PDS Container References" name="idmp_container_references__c">
+        <vault:relatedObject relationship="idmp_container_references__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="197px" />
+            <vault:field reference="idmp_product_data_submission__v" width="197px" />
+            <vault:field reference="idmp_container__v" width="197px" />
+            <vault:field reference="idmp_container_parent__v" width="197px" />
+            <vault:field reference="packaging_product_variant__v" width="197px" />
+            <vault:field reference="packaging_administration_device__v" width="197px" />
+            <vault:field reference="manufactured_item__v" width="197px" />
+            <vault:field reference="device__v" width="197px" />
+            <vault:field reference="packaging_container__v" width="197px" />
+            <vault:field reference="container__v" width="197px" />
+            <vault:field reference="quantity_value__v" width="197px" />
+            <vault:field reference="quantity_unit__v" width="197px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="PDS Container Data Carriers" name="idmp_container_data_carriers1__c">
+        <vault:relatedObject relationship="idmp_container_data_carriers__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="197px" />
+            <vault:field reference="idmp_container__v" width="197px" />
+            <vault:field reference="packaging__v" width="197px" />
+            <vault:field reference="container__v" width="197px" />
+            <vault:field reference="data_carrier__v" width="197px" />
+            <vault:field reference="data_carrier_id__v" width="197px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="PDS Container Materials" name="idmp_container_materials__c">
+        <vault:relatedObject relationship="idmp_container_materials__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="197px" />
+            <vault:field reference="container__v" width="197px" />
+            <vault:field reference="container_material__v" width="197px" />
+            <vault:field reference="material__v" width="197px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="PDS Components" name="idmp_components__c">
+        <vault:relatedObject relationship="idmp_components__vr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="name__v" width="198px" />
+            <vault:field reference="packaging__v" width="198px" />
+            <vault:field reference="container__v" width="198px" />
+            <vault:field reference="component__v" width="198px" />
+            <vault:field reference="component_type__v" width="198px" />
+            <vault:field reference="idmp_container__v" width="198px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="modified_by__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

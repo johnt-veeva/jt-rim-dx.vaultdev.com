@@ -1,0 +1,14 @@
+RECREATE Notificationtemplate multibinders_export_complete__v (
+   label('Multibinders Export Complete'),
+   active(true),
+   description('RIM Multibinders Export job complete notification template'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Submissions Archive bulk export completed.'),
+   notification('<p>Submissions Archive bulk export successfully exported ${bindersCount} application binders. The exported package is delivered to your FTP folder.</p>
+<p>Job id: ${jobId}</p>'),
+   email_body('<p>Submissions Archive bulk export successfully exported ${bindersCount} application binders. The exported package is delivered to your FTP folder.</p>
+<p>Job id: ${jobId}</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

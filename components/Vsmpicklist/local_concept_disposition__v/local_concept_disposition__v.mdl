@@ -1,0 +1,35 @@
+RECREATE Vsmpicklist local_concept_disposition__v (
+   label('Local Concept Disposition'),
+   active(true),
+   description('Indicates the disposition or resolution status assigned to a local concept within a RIM regulatory context, capturing how a locally defined term or concept has been reviewed, accepted, rejected, or otherwise acted upon at the local or regional level.'),
+   synonyms('local concept status',
+      'regional concept decision',
+      'local term disposition',
+      'concept review outcome',
+      'local classification decision'),
+   target('Picklist.local_concept_disposition__v'),
+   target_label('Local Concept Disposition'),
+   Vsmvalue accepted__v(
+      label('Accepted'),
+      active(true),
+      description('Indicates that the local market has reviewed and accepted the global concept without modification, agreeing to implement it as defined.'),
+      synonyms('approved',
+         'confirmed',
+         'aligned',
+         'adopted locally'),
+      target('accepted__v'),
+      target_label('Accepted')
+   ),
+   Vsmvalue rejected__v(
+      label('Deviated'),
+      active(true),
+      description('Indicates that the local market has deviated from or rejected the global concept, applying a local variation that differs from the globally defined standard.'),
+      synonyms('deviated',
+         'not adopted',
+         'local variation',
+         'overridden',
+         'non-conforming'),
+      target('rejected__v'),
+      target_label('Deviated')
+   )
+);

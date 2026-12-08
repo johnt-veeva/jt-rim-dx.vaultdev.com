@@ -1,0 +1,16 @@
+RECREATE Picklist event_qms_auto_create_format__v (
+   label('Event QMS Auto Create Format'),
+   active(true),
+   Picklistentry change_control__v(
+      value('Change Control'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry change_control_product_family__v(
+      value('Change Control/Product Family'),
+      order(1),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('order_asc__sys')
+);

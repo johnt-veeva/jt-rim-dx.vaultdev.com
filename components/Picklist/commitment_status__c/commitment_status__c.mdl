@@ -1,0 +1,31 @@
+RECREATE Picklist commitment_status__c (
+   label('Commitment Status'),
+   active(true),
+   Picklistentry submitted__c(
+      value('Submitted'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry fulfilled__c(
+      value('Fulfilled'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry released__c(
+      value('Released'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry canceled__c(
+      value('Canceled'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry pending__c(
+      value('Pending'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.country__rim" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.pharmaceutical_product__rim" type="documentProperty" index="2" columnWidth="200" />
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.presentation__rim" type="documentProperty" index="3" columnWidth="200" />
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.application__rim" type="documentProperty" index="4" columnWidth="200" />
+        <vrp:column key="registration_for_impact_assessment__c.registration__rim.state__v" type="documentProperty" index="5" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registered_clinical_study__v.name__v" type="documentProperty" index="6" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registered_clinical_study__v.clinical_study__v" type="documentProperty" index="7" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registered_clinical_study__v.state__v" type="documentProperty" index="8" columnWidth="200" />
+        <vrp:column key="join_ref_1__v.registered_clinical_study__v.regulatory_objective__v" type="documentProperty" index="9" columnWidth="200" />
+        <vrp:column key="join_ref_2__v.registered_indication__rim.name__v" type="documentProperty" index="10" columnWidth="200" />
+        <vrp:column key="join_ref_2__v.registered_indication__rim.indication__rim" type="documentProperty" index="11" columnWidth="200" />
+        <vrp:column key="join_ref_2__v.registered_indication__rim.idmp_full_indication_text__v" type="documentProperty" index="12" columnWidth="200" />
+        <vrp:column key="join_ref_2__v.registered_indication__rim.orphan_designation__v" type="documentProperty" index="13" columnWidth="200" />
+        <vrp:column key="join_ref_2__v.registered_indication__rim.state__v" type="documentProperty" index="14" columnWidth="200" />
+        <vrp:column key="join_ref_2__v.registered_indication__rim.indication_translation__v" type="documentProperty" index="15" columnWidth="200" />
+        <vrp:column key="join_ref_2__v.registered_indication__rim.regulatory_objective__rim" type="documentProperty" index="16" columnWidth="200" />
+    </vrp:columns>
+</vrp:reportFormat>

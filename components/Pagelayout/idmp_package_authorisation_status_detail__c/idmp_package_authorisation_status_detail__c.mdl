@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_package_authorisation_status_detail__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP Package Authorisation Status Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

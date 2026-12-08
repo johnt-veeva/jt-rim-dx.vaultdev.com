@@ -1,0 +1,20 @@
+RECREATE Report vault_usage_performance_statistics_n2__c (
+   label('Vault Usage & Performance Statistics - New Snap Document Count'),
+   active(true),
+   description('Number of documents uploaded to this vault from Veeva Snap in a day'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.performance_statistics__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

@@ -1,0 +1,14 @@
+RECREATE Atomicsecurity activity__rim.activity_lifecycle__c.waiting_for_reference_country_state__c.atomic_security__c (
+   label('Activity-Activity-Waiting for Refere'),
+   active(true),
+   object('Object.activity__rim'),
+   object_lifecycle('Objectlifecycle.activity_lifecycle__c'),
+   state('Objectlifecyclestate.waiting_for_reference_country_state__c'),
+   Fieldsecurity DEFAULT.hide__v.field_security__c(
+      label('DEFAULT-Hide'),
+      active(true),
+      role('Objectlifecyclerole.DEFAULT'),
+      type('hide__v'),
+      fields('Field.reference_country__rim')
+   )
+);

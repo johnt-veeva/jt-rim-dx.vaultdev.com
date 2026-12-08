@@ -1,0 +1,32 @@
+RECREATE Vsmpicklist special_record_classification__v (
+   label('Special Record Classification'),
+   active(true),
+   description('Defines special record classification values used by drug_product__v.special_record_classification__v, including All, Compendial, and Non-Compendial, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.special_record_classification__v'),
+   target_label('Special Record Classification'),
+   Vsmvalue all__v(
+      label('All'),
+      active(true),
+      description('Used to denote that a drug product or drug substance section contains information about all of the drug product or active substance manufacturers.'),
+      synonyms('All Manufacturers'),
+      target('all__v'),
+      target_label('All')
+   ),
+   Vsmvalue compendial__v(
+      label('Compendial'),
+      active(true),
+      description('Used to denote a 3.2.P module section dedicated to all compendial excipients included within a drug product..'),
+      synonyms('compendial excipients'),
+      target('compendial__v'),
+      target_label('Compendial')
+   ),
+   Vsmvalue noncompendial__v(
+      label('Non-Compendial'),
+      active(true),
+      description('Used to denote a 3.2.P module section dedicated to all non-compendial excipients included within a drug product.'),
+      synonyms('novel excipients'),
+      target('noncompendial__v'),
+      target_label('Non-Compendial')
+   )
+);

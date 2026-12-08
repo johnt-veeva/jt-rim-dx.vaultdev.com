@@ -1,0 +1,9 @@
+RECREATE Reporttype application_chronology__c (
+   label('Application Chronology'),
+   active(true),
+   description(),
+   primary_object('date__c.date__sys'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

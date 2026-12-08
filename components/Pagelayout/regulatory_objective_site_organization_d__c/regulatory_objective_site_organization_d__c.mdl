@@ -1,0 +1,8 @@
+RECREATE Pagelayout regulatory_objective_site_organization_d__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Regulatory Objective Site Organization Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

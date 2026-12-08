@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_qual_event_cre_by_pf_from_ci_job__v (
+   label('Event auto create by Prod Family from CI Job (Qual to RIM)'),
+   active(true),
+   chunk_size(100),
+   continue_on_error(true),
+   description('Auto create Events and Event Change Items from Change Items, grouped by Product Family and Change Control. Part of the Enhanced Change Control Integration.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimqms.enhancedchangecontrol.RimQualityAutoCreateEventByProductFamilyWorkerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

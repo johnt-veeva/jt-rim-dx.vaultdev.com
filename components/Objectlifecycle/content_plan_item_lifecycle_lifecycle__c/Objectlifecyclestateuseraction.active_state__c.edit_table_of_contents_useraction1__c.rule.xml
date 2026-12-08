@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.edl_item__v.xml_node_type__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>table_of_contents__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="Objectaction.edl_item__v.rim_edit_table_of_contents__v">
+            <lcActionLabelXmlIdentifier>Edit Table of Contents</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

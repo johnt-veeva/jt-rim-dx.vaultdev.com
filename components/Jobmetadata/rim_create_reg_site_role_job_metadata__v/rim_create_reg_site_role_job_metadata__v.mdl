@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_create_reg_site_role_job_metadata__v (
+   label('Create Registered Site Role Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Creates Registered Site Role records when triggered by creation of a related record'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.CreateRegSiteRoleRecords.jobs.RimCreateRegSiteRoleRecordTriggerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

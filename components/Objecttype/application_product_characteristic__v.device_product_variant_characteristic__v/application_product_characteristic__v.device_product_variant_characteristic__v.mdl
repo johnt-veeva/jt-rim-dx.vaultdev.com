@@ -1,0 +1,128 @@
+RECREATE Objecttype application_product_characteristic__v.device_product_variant_characteristic__v (
+   label('Product UDI Characteristics (Deprecated)'),
+   label_plural('Product UDI Characteristics'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield application__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield autoname_calculation_app__c(
+      source('custom'),
+      required(false),
+      default_value('Concat( If(IsBlank(product_variant__vr.name__v), Left(product__vr.name__v,79), Left(product_variant__vr.name__v,79) ), "-", Left(characteristic_type__vr.name__v,48) )')
+   ),
+   Typefield characteristic_type__v(
+      source('custom'),
+      required(true),
+      relationship_criteria([id IN (SELECT cv_1__rim FROM constraints__rimr WHERE region__rim = {{this.application__vr.region__v}} AND ( country__rim = {{this.application__vr.lead_market__rim}} OR country__rim = NULL ) AND status__v != 'inactive__v') AND controlled_vocabulary_type__rim = 'product_characteristic_type__v' AND cv_value_filter__rimr.name__v = 'Device Product Variant Characteristics' AND status__v != 'inactive__v'])
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_is_a_combination_product__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_is_a_kit__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield device_model_or_version__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield exempt_from_direct_marking__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield exempt_from_premarket_submission__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield for_singleuse__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield maximum_number_of_reuses__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield new_device_according_to_eu_ivdr__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield over_the_counter__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield prescription_use__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield product_information_url__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield product_variant__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield unique_combination_check__c(
+      source('custom'),
+      required(false),
+      default_value('Concat( If(IsBlank(product_variant__vr.name__v), product__vr.global_id__sys, product_variant__vr.global_id__sys ), "-", characteristic_type__vr.global_id__sys )')
+   ),
+   Typefield use_for_udi__v(
+      source('custom'),
+      required(false)
+   )
+);

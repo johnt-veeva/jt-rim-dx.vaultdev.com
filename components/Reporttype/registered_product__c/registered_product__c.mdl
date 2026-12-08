@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_product__c (
+   label('Registered Product for Impact'),
+   active(true),
+   description('Registered Product for Impact'),
+   primary_object('registered_drug_product__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

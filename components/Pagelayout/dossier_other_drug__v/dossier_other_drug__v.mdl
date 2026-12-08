@@ -1,0 +1,8 @@
+RECREATE Pagelayout dossier_other_drug__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Dossier (Other Drug)'),
+   page_markup(@page_markup.xml)
+);

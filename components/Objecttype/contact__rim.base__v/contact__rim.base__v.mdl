@@ -1,0 +1,101 @@
+RECREATE Objecttype contact__rim.base__v (
+   label('Base Contact'),
+   label_plural('Base Contacts'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield contact_subtype__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_type__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield contact_uuid__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield email_address__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield family_name__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield given_name__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield middle_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield organization__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield prefix__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield qppv_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield suffix__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield telephone_number__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield telephone_number_type__rim(
+      source('standard'),
+      required(false)
+   )
+);

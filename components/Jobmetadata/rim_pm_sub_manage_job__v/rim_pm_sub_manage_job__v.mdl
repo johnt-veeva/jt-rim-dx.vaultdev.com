@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_pm_sub_manage_job__v (
+   label('Submission Management Inbound Job (RIM-PromoMats)'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Management of submission content plans and documents (RIM) from compliance packages (PromoMats).'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimpromomats.compliancepackage.SubmissionManagementControlJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata link_packaging_to_mp_reg_job__v (
+   label('Link Packaging to MP-Registration'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Link packaging from registered packaging to mp-registration based on the registration'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.GenerateRelatedSourceRecords.jobs.LinkPackagingToMpRegJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

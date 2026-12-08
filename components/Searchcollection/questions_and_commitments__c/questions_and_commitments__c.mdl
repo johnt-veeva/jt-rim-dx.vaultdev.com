@@ -1,0 +1,27 @@
+RECREATE Searchcollection questions_and_commitments__c (
+   label('Questions and Commitments'),
+   active(true),
+   description('Search Health Authority Questions and Commitments.'),
+   Searchcollectionsection osy000000000605__c(
+      label(),
+      active(true),
+      document_type(),
+      include_on_tab(true),
+      object('Object.commitment__rim'),
+      object_relationships(),
+      object_type(),
+      tab_assignments(),
+      vql_criteria()
+   ),
+   Searchcollectionsection osy000000000703__c(
+      label(),
+      active(true),
+      document_type(),
+      include_on_tab(true),
+      object('Object.health_authority_question__rim'),
+      object_relationships(),
+      object_type(),
+      tab_assignments(),
+      vql_criteria()
+   )
+);

@@ -1,0 +1,14 @@
+RECREATE Page registration_edit_and_verify_page__v (
+   label('Edit and Verify Registration Data'),
+   active(true),
+   client_distribution(),
+   default_client_code('registration_edit_and_verify_page__v'),
+   description('Edit and Verify Registration Data'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.registrations.verificationworkflow.RegistrationEditAndVerifyPage'),
+   url_path_name('edit-and-verify-registration-data')
+);

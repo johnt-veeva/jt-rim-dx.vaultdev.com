@@ -1,0 +1,18 @@
+RECREATE Notificationtemplate create_edl_complete__v (
+   label('Create Content Plan Complete'),
+   active(true),
+   description('Message Template for Create Content Plan completion'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Create ${edlObjectLabel} job completed'),
+   notification('<p>Create ${edlObjectLabel} has completed for ${objectLabel}: ${objectRecordName}.</p>
+      <p>Plan Name: ${edlNameHierarchyLink}</p>
+      <ul><li>Plan Sections:</li><ul><li>${numCreatedPlans} Created</li><li>${numFailedPlans} Failed</li></ul></ul><ul><li>Plan Items:</li><ul><li>${numCreatedPlanItems} Created</li><li>${numFailedPlanItems} Failed</li></ul></ul>
+<p>${templateConstraints}</p>'),
+   email_body('<p>Create ${edlObjectLabel} has completed for ${objectLabel}: ${objectRecordName}.</p>
+      <p>Plan Name: ${edlNameHierarchyLink}</p>
+      <ul><li>Plan Sections:</li><ul><li>${numCreatedPlans} Created</li><li>${numFailedPlans} Failed</li></ul></ul><ul><li>Plan Items:</li><ul><li>${numCreatedPlanItems} Created</li><li>${numFailedPlanItems} Failed</li></ul></ul>
+<p>${templateConstraints}</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

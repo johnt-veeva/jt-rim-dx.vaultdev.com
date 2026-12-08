@@ -1,0 +1,9 @@
+RECREATE Reporttype medicinal_product_full_name_with_med1__c (
+   label('Medicinal Product Full Name - Multi-pass'),
+   active(true),
+   description('Medicinal Product Full Name with Medicinal Product (Parent) and Medicinal Product Name Parts (Child)'),
+   primary_object('medicinal_product_full_name__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

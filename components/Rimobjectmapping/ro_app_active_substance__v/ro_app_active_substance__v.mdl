@@ -1,0 +1,105 @@
+RECREATE Rimobjectmapping ro_app_active_substance__v (
+   label(),
+   active(true),
+   source_object('Object.regulatory_objective_active_substance__v'),
+   target_object('Object.application_active_substance__v'),
+   Rimfieldmapping active_substance__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.active_substance__v'),
+      source_object('Object.regulatory_objective_active_substance__v'),
+      target_field('Field.active_substance__v'),
+      target_object('Object.application_active_substance__v')
+   ),
+   Rimfieldmapping active_substance_name__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.active_substance_name__v'),
+      source_object('Object.regulatory_objective_active_substance__v'),
+      target_field('Field.active_substance_name__v'),
+      target_object('Object.application_active_substance__v')
+   ),
+   Rimfieldmapping active_substance_strength__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.active_substance_strength__v'),
+      source_object('Object.regulatory_objective_active_substance__v'),
+      target_field('Field.active_substance_strength__v'),
+      target_object('Object.application_active_substance__v')
+   ),
+   Rimfieldmapping manufacturer__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturer__v'),
+      source_object('Object.regulatory_objective_active_substance__v'),
+      target_field('Field.manufacturer__v'),
+      target_object('Object.application_active_substance__v')
+   ),
+   Rimfieldmapping manufacturing_site_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_site_role__v'),
+      source_object('Object.regulatory_objective_active_substance__v'),
+      target_field('Field.manufacturing_site_role__v'),
+      target_object('Object.application_active_substance__v')
+   ),
+   Rimfieldmapping registered_site_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.registered_site_role__v'),
+      source_object('Object.regulatory_objective_active_substance__v'),
+      target_field('Field.registered_site_role__v'),
+      target_object('Object.application_active_substance__v')
+   ),
+   Rimfieldmapping role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.role__v'),
+      source_object('Object.regulatory_objective_active_substance__v'),
+      target_field('Field.role__v'),
+      target_object('Object.application_active_substance__v')
+   ),
+   Rimfieldmapping site_product_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_product_type__v'),
+      source_object('Object.regulatory_objective_active_substance__v'),
+      target_field('Field.site_product_type__v'),
+      target_object('Object.application_active_substance__v')
+   ),
+   Rimfieldmapping site_registration__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_registration__v'),
+      source_object('Object.regulatory_objective_active_substance__v'),
+      target_field('Field.site_registration__v'),
+      target_object('Object.application_active_substance__v')
+   ),
+   Rimfieldmapping substance_classification__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.substance_classification__v'),
+      source_object('Object.regulatory_objective_active_substance__v'),
+      target_field('Field.substance_classification__v'),
+      target_object('Object.application_active_substance__v')
+   ),
+   Rimfieldmapping use_for_udi__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.use_for_udi__v'),
+      source_object('Object.regulatory_objective_active_substance__v'),
+      target_field('Field.use_for_udi__v'),
+      target_object('Object.application_active_substance__v')
+   )
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_pack_pack_pv_with_pv_multipass__c (
+   label('eAF - Pack - Pack Product Variant with PV - Multipass'),
+   active(false),
+   description('Packaging with Packaging Product Variants (Child) and Product Variant'),
+   primary_object('packaging__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,18 @@
+RECREATE Notificationtemplate scp_created_from_dispatch__v (
+   label('SCP Created from Dispatch'),
+   active(true),
+   description('Message sent to Submission Owners when a Submission Content Plan has been created for a submission'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.submission__v'),
+   subject('Notification: A ${edlObjectLabel} for ${submissionLabel} ${applicationName}-${submissionName} has been created from dispatch.'),
+   notification('<p>A ${edlObjectLabel} for ${submissionLabel} ${applicationLink}-${submissionLink} has been created from dispatch.</p>
+<p><b>Details:</b></p>
+<p>${comparisonDetails}</p>
+<p>You are receiving this notification because you are a ${submissionOwnerLabel} for this ${submissionLabel}.</p>'),
+   email_body('<p>A ${edlObjectLabel} for ${submissionLabel} ${applicationLink}-${submissionLink} has been created from dispatch.</p>
+<p><b>Details:</b></p>
+<p>${comparisonDetails}</p>
+<p>You are receiving this notification because you are a ${submissionOwnerLabel} for this ${submissionLabel}.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

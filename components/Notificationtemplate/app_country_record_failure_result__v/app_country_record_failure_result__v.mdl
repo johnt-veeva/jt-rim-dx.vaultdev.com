@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate app_country_record_failure_result__v (
+   label('Unable to create Application Country'),
+   active(true),
+   description('Notification used in Application and Country join records creation failure.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Unable to create ${Custom.applicationCountry} record'),
+   notification('<p>Unable to create ${Custom.applicationCountry} record for <a href="${uiBaseExtUrl}/${Custom.applicationUrl}">${Custom.applicationName}</a> due to errors:</p><p>${Custom.errorMessage}</p>'),
+   email_body('<p>Unable to create ${Custom.applicationCountry} record for <a href="${uiBaseExtUrl}/${Custom.applicationUrl}">${Custom.applicationName}</a> due to errors:</p><p>${Custom.errorMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

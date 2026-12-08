@@ -1,0 +1,19 @@
+RECREATE Rimeventchangetype inactive_manufacturer_change__v (
+   label('Inactive Ingredient Manufacturer Change'),
+   active(true),
+   primary_event_change_detail('Rimeventchangedetail.inactive_ingredient_manufacturing_detail__v'),
+   related_change_type_add('Picklistentry.add_ii_manuf_details__v'),
+   related_change_type_picklist('Picklist.related_change_type__v'),
+   related_change_type_replaced_by('Picklistentry.replaced_ii_manuf_details__v'),
+   related_change_type_replacing('Picklistentry.replacing_ii_manuf_details__v'),
+   related_change_type_update('Picklistentry.update_ii_manuf_details__v'),
+   related_change_type_withdraw('Picklistentry.withdraw_ii_manuf_details__v'),
+   type_description('Can be used to add details to an event for a change related to inactive ingredient manufacturer.'),
+   Rimeventchangetypedetail inactive_ingredient_manufacturing_detail__c(
+      label('Inactive Ingredient Manufacturing Detail'),
+      active(true),
+      detail_is_required(true),
+      detail_order(1),
+      type_detail('Rimeventchangedetail.inactive_ingredient_manufacturing_detail__v')
+   )
+);

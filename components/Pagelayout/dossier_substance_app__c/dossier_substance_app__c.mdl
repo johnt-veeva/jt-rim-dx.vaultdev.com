@@ -1,0 +1,8 @@
+RECREATE Pagelayout dossier_substance_app__c (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Dossier (Substance)'),
+   page_markup(@page_markup.xml)
+);

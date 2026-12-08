@@ -1,0 +1,22 @@
+RECREATE Report report_level_publishing_validation_re__c (
+   label('Report Level Publishing Validation Results'),
+   active(true),
+   description('Returns a list of report level publishing validation results, for a report, and grouped by Validation Result Status and Severity'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.report_pub_validation_result_with_cpi__c'),
+   editors('Group.business_administrators__v'),
+   viewers('Group.all_internal_users__v',
+      'Group.business_administrators__v'),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('report_level_content_plan__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

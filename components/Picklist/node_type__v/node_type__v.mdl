@@ -1,0 +1,51 @@
+RECREATE Picklist node_type__v (
+   label('Node Type'),
+   active(true),
+   Picklistentry leaf__v(
+      value('Leaf'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry reference_leaf__v(
+      value('Reference-Leaf'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry stf_leaf__v(
+      value('STF-Leaf'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry index_leaf__v(
+      value('Index-Leaf'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry regional_leaf__v(
+      value('Regional-Leaf'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry table_of_contents__v(
+      value('Table of Contents'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry document_metadata_update__v(
+      value('Document Metadata Update'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry submission_unit__v(
+      value('Submission-Unit'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry r022__v(
+      value('R.022'),
+      order(8),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

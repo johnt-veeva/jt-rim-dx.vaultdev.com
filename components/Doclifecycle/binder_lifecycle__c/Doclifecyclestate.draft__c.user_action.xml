@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <expression operator="eq">
+            <expression operator="field" type="boolean">
+                <value>Document.binder__v</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>true</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="RunWorkflow" workflowKey="direct_approval__c" flowType="object" label="Direct Approval" publicKey="set_to_approved__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

@@ -1,0 +1,16 @@
+RECREATE Picklist registration_scope__rim (
+   label('Registration Scope'),
+   active(true),
+   Picklistentry product_detail__rim(
+      value('Product Variant'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry pack_size__rim(
+      value('Pack Size'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

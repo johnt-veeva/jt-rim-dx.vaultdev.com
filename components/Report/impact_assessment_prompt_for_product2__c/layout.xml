@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="registration__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="registration__rim.state__v" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="registration__rim.application__rim" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="registration__rim.country__rim" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="registered_clinical_study__v___registration__v.name__v" type="documentProperty" index="4" columnWidth="200" />
+        <vrp:column key="registered_clinical_study__v___registration__v.state__v" type="documentProperty" index="5" columnWidth="155" />
+        <vrp:column key="registered_indication__rim___registration__rim.name__v" type="documentProperty" index="6" columnWidth="200" />
+        <vrp:column key="registered_indication__rim___registration__rim.state__v" type="documentProperty" index="7" columnWidth="155" />
+        <vrp:column key="registered_drug_product__rim___registration__rim.name__v" type="documentProperty" index="8" columnWidth="200" />
+        <vrp:column key="registered_drug_product__rim___registration__rim.state__v" type="documentProperty" index="9" columnWidth="155" />
+    </vrp:columns>
+    <vrp:relationshipObjectJoinTypes>
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1625835404943" vobjectJoinType="COMPLEX" />
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1625835404944" vobjectJoinType="COMPLEX" />
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1625835404945" vobjectJoinType="COMPLEX" />
+    </vrp:relationshipObjectJoinTypes>
+</vrp:reportFormat>

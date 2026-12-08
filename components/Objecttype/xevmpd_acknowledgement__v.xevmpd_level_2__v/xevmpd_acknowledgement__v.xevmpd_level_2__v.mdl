@@ -1,0 +1,97 @@
+RECREATE Objecttype xevmpd_acknowledgement__v.xevmpd_level_2__v (
+   label('XEVMPD Level 2'),
+   label_plural('XEVMPD Level 2'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield acknowledgement_received__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield as2_message_id__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield attachment_ev_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_ev_code__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield level_1_result__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield level_2_result__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield local_number__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield medicinal_product__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_data_message__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield product_data_submission__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield version__v(
+      source('custom'),
+      required(false)
+   )
+);

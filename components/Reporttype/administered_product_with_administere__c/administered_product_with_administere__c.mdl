@@ -1,0 +1,9 @@
+RECREATE Reporttype administered_product_with_administere__c (
+   label('eAF - AP with AP Active Substance - Multi-pass'),
+   active(false),
+   description('Administered Product with Administered Product Active Substances (Child)'),
+   primary_object('administered_product__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction udi_submission__v.review_udi_submission__c (
+   label('Review UDI Submission'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.udi.action.ReviewUDISubmissionRecordAction'),
+   active(true),
+   available_all_states(false)
+);

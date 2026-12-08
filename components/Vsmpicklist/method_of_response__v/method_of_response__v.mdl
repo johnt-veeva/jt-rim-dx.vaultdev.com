@@ -1,0 +1,82 @@
+RECREATE Vsmpicklist method_of_response__v (
+   label('Method of Response'),
+   active(true),
+   description('Defines method of response options used by health_authority_response__v.method_of_response__v, including Submission, Agency Portal, Email, and In Person, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.method_of_response__v'),
+   target_label('Method of Response'),
+   Vsmvalue agency_portal__v(
+      label('Agency Portal'),
+      active(true),
+      description('Indicates that a health authority response was transmitted through an agency-owned portal.'),
+      synonyms('nextgen portal',
+         'HA portal'),
+      target('agency_portal__v'),
+      target_label('Agency Portal')
+   ),
+   Vsmvalue email__v(
+      label('Email'),
+      active(true),
+      description('Indicates that a response was emailed to the Health Authority.'),
+      synonyms('electronic mail',
+         'email correspondence'),
+      target('email__v'),
+      target_label('Email')
+   ),
+   Vsmvalue in_person__v(
+      label('In Person'),
+      active(true),
+      description('Indicates that the response was given during a face-to-face interaction.'),
+      synonyms('live',
+         'face-to-face'),
+      target('in_person__v'),
+      target_label('In Person')
+   ),
+   Vsmvalue letter__v(
+      label('Letter'),
+      active(true),
+      description('Indicates that a formal letter was sent as a response.'),
+      synonyms('mail',
+         'correspondence',
+         'paper'),
+      target('letter__v'),
+      target_label('Letter')
+   ),
+   Vsmvalue meeting__v(
+      label('Meeting'),
+      active(true),
+      description('Indicates that a response was given during a health authority meeting.'),
+      synonyms('session',
+         'briefing'),
+      target('meeting__v'),
+      target_label('Meeting')
+   ),
+   Vsmvalue other__v(
+      label('Other'),
+      active(true),
+      description('Indicates that some alternative method was used to provide a response to a health authority question. Examples would be fax or text message.'),
+      synonyms('miscellaneous',
+         'alternative'),
+      target('other__v'),
+      target_label('Other')
+   ),
+   Vsmvalue phone_call__v(
+      label('Phone Call'),
+      active(true),
+      description('Indicates that a response was given over the phone.'),
+      synonyms('telephone',
+         'telephone call',
+         'by phone'),
+      target('phone_call__v'),
+      target_label('Phone Call')
+   ),
+   Vsmvalue submission__v(
+      label('Submission'),
+      active(true),
+      description('Indicates that a response was formally submitted to an application.'),
+      synonyms('regulatory submission',
+         'formal submission'),
+      target('submission__v'),
+      target_label('Submission')
+   )
+);

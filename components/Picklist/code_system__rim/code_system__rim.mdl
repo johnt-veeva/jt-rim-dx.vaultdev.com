@@ -1,0 +1,56 @@
+RECREATE Picklist code_system__rim (
+   label('Code System'),
+   active(true),
+   Picklistentry upc__rim(
+      value('UPC'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry qr_code__rim(
+      value('QR Code'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry ean__v(
+      value('EAN'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry other__rim(
+      value('Other'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry code_39__v(
+      value('Code 39'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry code_128__v(
+      value('Code 128'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry itf__v(
+      value('ITF'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry codabar__v(
+      value('Codabar'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry gs1_databar__v(
+      value('GS1 DataBar'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry datamatrix__v(
+      value('Datamatrix'),
+      order(9),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,118 @@
+RECREATE Messagegroup verification_workflow_msg__v (
+   label('Verification Workflow Message'),
+   active(true),
+   Message apply_column_filter_msg__v(
+      label(),
+      active(true),
+      default_value('Apply column filter'),
+      system_managed(true)
+   ),
+   Message clear_filter_msg__v(
+      label(),
+      active(true),
+      default_value('Clear filter'),
+      system_managed(true)
+   ),
+   Message failed_to_start_workflow__v(
+      label(),
+      active(true),
+      default_value('Failed to start Verification Workflow'),
+      system_managed(true)
+   ),
+   Message has_more__v(
+      label(),
+      active(true),
+      default_value('Displaying partial list of items. Type into the field to find additional items.'),
+      system_managed(true)
+   ),
+   Message invalid_edit_permission_msg__v(
+      label(),
+      active(true),
+      default_value('The record you are attempting to edit is subject to verification and either has an active workflow or needs to progress through the edit and verify process, please click the edit and verify button or user action to edit this record.'),
+      system_managed(true)
+   ),
+   Message null_value_label_msg__v(
+      label(),
+      active(true),
+      default_value('(undefined)'),
+      system_managed(true)
+   ),
+   Message object_field_input_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Edit ${0}'),
+      system_managed(true)
+   ),
+   Message record_updated_msg__v(
+      label(),
+      active(true),
+      default_value('This record has been updated.'),
+      system_managed(true)
+   ),
+   Message required_field_error__v(
+      label(),
+      active(true),
+      default_value('This field is required.'),
+      system_managed(true)
+   ),
+   Message save_and_verify_button_msg__v(
+      label(),
+      active(true),
+      default_value('Save and Verify'),
+      system_managed(true)
+   ),
+   Message save_and_verify_title_msg__v(
+      label(),
+      active(true),
+      default_value('Save and Verify Registered Data'),
+      system_managed(true)
+   ),
+   Message select_all_exceed_threshold_msg__v(
+      label(),
+      active(true),
+      default_value('Select All is allowed for a maximum of ${0} records. Please apply filters to proceed.'),
+      system_managed(true)
+   ),
+   Message selection_count_message_plural_msg__v(
+      label(),
+      active(true),
+      default_value('${0} records selected'),
+      system_managed(true)
+   ),
+   Message selection_count_message_singular_msg__v(
+      label(),
+      active(true),
+      default_value('${0} record selected'),
+      system_managed(true)
+   ),
+   Message submitting_data__v(
+      label(),
+      active(true),
+      default_value('Submitting data to Verification Workflow'),
+      system_managed(true)
+   ),
+   Message update_fields_msg__v(
+      label(),
+      active(true),
+      default_value('Update ${object_singular_label} Fields'),
+      system_managed(true)
+   ),
+   Message update_msg__v(
+      label(),
+      active(true),
+      default_value('Update ${object_singular_label}'),
+      system_managed(true)
+   ),
+   Message workflow_participant_description__v(
+      label(),
+      active(true),
+      default_value('This record and any changes you have applied will be evaluated for verification processing. Please indicate the workflow participants.'),
+      system_managed(true)
+   ),
+   Message workflow_participant_error__v(
+      label(),
+      active(true),
+      default_value('There are no active users in the selected user groups.'),
+      system_managed(true)
+   )
+);

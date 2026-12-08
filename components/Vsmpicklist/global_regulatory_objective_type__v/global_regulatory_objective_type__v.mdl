@@ -1,0 +1,49 @@
+RECREATE Vsmpicklist global_regulatory_objective_type__v (
+   label('Global Regulatory Objective Type'),
+   active(true),
+   description('Defines global regulatory objective type categories used by change_item__v.change_item_type__v, including Application Change, Application Status Change, Consultation with Authorities, and Initial Application, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.global_regulatory_objective_type__v'),
+   target_label('Global Regulatory Objective Type'),
+   Vsmvalue application_change__v(
+      label('Application Change'),
+      active(true),
+      description('This value is used when there is a change to an Application - typically this is used for Investigational Application amendments.'),
+      synonyms('application update',
+         'change to application',
+         'amendment'),
+      target('application_change__v'),
+      target_label('Application Change')
+   ),
+   Vsmvalue application_status_change__v(
+      label('Application Status Change'),
+      active(true),
+      description('This is used to identify a change which impacts the status of an Application, for example, an Application withdrawal or expiry.'),
+      synonyms('application withdrawal',
+         'application transfer',
+         'application status update',
+         'application expiry'),
+      target('application_status_change__v'),
+      target_label('Application Status Change')
+   ),
+   Vsmvalue consultation_with_authorities__v(
+      label('Consultation with Authorities'),
+      active(true),
+      description('This value is used to denote a health authority interaction, like a meeting or scientific advice.'),
+      synonyms('health authority interaction',
+         'scientific advice',
+         'health authority meeting'),
+      target('consultation_with_authorities__v'),
+      target_label('Consultation with Authorities')
+   ),
+   Vsmvalue initial_application__v(
+      label('Initial Application'),
+      active(true),
+      description('This value indicates that an initial application is being filed. This can be used for both marketing and investigational applications.'),
+      synonyms('new application',
+         'initial marketing authorization',
+         'initial investigational application'),
+      target('initial_application__v'),
+      target_label('Initial Application')
+   )
+);

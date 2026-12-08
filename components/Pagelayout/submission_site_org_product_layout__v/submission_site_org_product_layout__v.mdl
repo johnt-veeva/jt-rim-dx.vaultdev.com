@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_site_org_product_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Product Organization Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

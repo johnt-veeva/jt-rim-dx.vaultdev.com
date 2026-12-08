@@ -1,0 +1,16 @@
+RECREATE Layoutrule drug_cp_pub_investigation_submission__c.hide_euspecific_fields__c (
+   active(true),
+   description('This rule hides fields specific to EU submissions when the Region is not European Union, and the Lead Market is not UK, UK (excluding GB-NIR) or Bosnia.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('(application_region__rimr.name__v != ''European Union'' && application_lead_market__vr.name__v != ''United Kingdom'' && application_lead_market__vr.name__v != ''Bosnia and Herzegovina''&& application_lead_market__vr.name__v != ''United Kingdom (excluding Northern Ireland)'' )'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('procedure_number__rim',
+      'procedure_tracking_number__rim'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide EU-specific fields'),
+   order(200)
+);

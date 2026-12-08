@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_regulatory_event__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device (Regulatory)'),
+   page_markup(@page_markup.xml)
+);

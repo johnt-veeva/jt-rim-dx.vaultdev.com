@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate upd_element_generation_results__v (
+   label('UPD Element Generation Results'),
+   active(true),
+   description('UPD Element Generation Results'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('UPD Element Generation Results'),
+   notification('<p>The ${actionLabel} action for ${idmpProductDataSubmission} has been completed.</p> <p>Details: <ul> <li> <a href="${updResults}">UPD Element Generation Result</a></li> </ul></p>'),
+   email_body('<p>The ${actionLabel} action for ${idmpProductDataSubmission} has been completed.</p> <p>Details: <ul> <li> <a href="${updResults}">UPD Element Generation Result</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

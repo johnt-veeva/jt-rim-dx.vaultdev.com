@@ -1,0 +1,15 @@
+RECREATE Tab idmp_product_data_submission__c (
+   active(true),
+   all_view_label('All IDMP Product Data Submission '),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('IDMP Product Data Submission '),
+   modal_create_record(false),
+   my_view_label('My IDMP Product Data Submission '),
+   object('idmp_product_data_submission__v'),
+   order(5000),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent IDMP Product Data Submission ')
+);

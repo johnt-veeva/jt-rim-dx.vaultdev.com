@@ -1,0 +1,55 @@
+RECREATE Processview 3_time_to_prepare_and_approve_docume__c (
+   label('3. Time to prepare and approve document'),
+   description('Measures the lead time to prepare and approve submission documents. Use this view to monitor the performance by owning function, document classification, and translation.'),
+   process('Doclifecycle.general_lifecycle__c'),
+   subprocess(),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   settings(@settings.xml),
+   Chart cycle_time_trend__sys(
+      label('Cycle Time Trend'),
+      type('line'),
+      metrics('Processmetric.cycle_time_average__sys,Processmetric.cycle_time_median__sys,Processmetric.cycle_time_1st_quartile__sys,Processmetric.cycle_time_3rd_quartile__sys'),
+      grouping_field('pm_entered_end_date__sys'),
+      sort('asc'),
+      sort_field('grouping.pm_entered_end_date__sys'),
+      order(1)
+   ),
+   Chart cycle_time_distribution__sys(
+      label('Cycle Time Distribution'),
+      type('distribution'),
+      metrics('Processmetric.cycle_time_average__sys,Processmetric.cycle_time_median__sys,Processmetric.cycle_time_1st_quartile__sys,Processmetric.cycle_time_3rd_quartile__sys'),
+      grouping_field('pm_cycle_time__sys'),
+      sort('asc'),
+      sort_field('grouping.pm_cycle_time__sys'),
+      order(2)
+   ),
+   Chart document_type_distribution__c(
+      label('Cycle time distribution by Document Type'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('type__v'),
+      sort('asc'),
+      sort_field('grouping.type__v'),
+      order(3)
+   ),
+   Chart document_classification_distribution__c(
+      label('Cycle time distribution by Document Classification'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('classification__v'),
+      sort('asc'),
+      sort_field('grouping.classification__v'),
+      order(4)
+   ),
+   Chart cycle_time_distribution_for_translated_v__c(
+      label('Cycle time distribution for Translated versions'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('is_a_translation__c'),
+      sort('asc'),
+      sort_field('grouping.is_a_translation__c'),
+      order(5)
+   )
+);

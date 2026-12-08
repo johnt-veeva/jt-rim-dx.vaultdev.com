@@ -1,0 +1,8 @@
+RECREATE Pagelayout storage_and_handling_condition_detail_pa__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Storage and Handling Condition Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

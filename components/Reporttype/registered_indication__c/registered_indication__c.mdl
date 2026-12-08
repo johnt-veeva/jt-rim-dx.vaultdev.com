@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_indication__c (
+   label('Registered Indication for Impact'),
+   active(true),
+   description('Registered Indication for Impact'),
+   primary_object('registered_indication__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

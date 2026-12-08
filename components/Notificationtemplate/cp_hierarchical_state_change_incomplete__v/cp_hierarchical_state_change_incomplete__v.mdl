@@ -1,0 +1,32 @@
+RECREATE Notificationtemplate cp_hierarchical_state_change_incomplete__v (
+   label('Content Plan State Change Incomplete'),
+   active(true),
+   description('Message Template for Content Plan Hierarchical State Change With Errors'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.edl__v'),
+   subject('Notification: ${edlObjectLabel} State Change Incomplete'),
+   notification('<p>The ${edlObjectLabel} hierarchical state change has not completed due to errors encountered for ${edlObjectLabel}: ${edlNameHierarchyLink}.</p>
+    <p>Details:</p>
+    <ul>
+    <li><b>Next state:</b> ${nextState}</li>
+    <li>${numSucesses} Successes</li>
+    <li>${numFailures} Failures</li>
+    <li>Start Time: ${startTime}</li>
+    <li>Duration: ${stateChangeDuration}</li>
+    </ul>
+    <p><b>Errors:</b></p>
+    <blockquote>${hierarchyStateChangeErrorsWarnings}</blockquote>'),
+   email_body('<p>The ${edlObjectLabel} hierarchical state change has not completed due to errors encountered for ${edlObjectLabel}: ${edlNameHierarchyLink}.</p>
+    <p>Details:</p>
+    <ul>
+    <li><b>Next state:</b> ${nextState}</li>
+    <li>${numSucesses} Successes</li>
+    <li>${numFailures} Failures</li>
+    <li>Start Time: ${startTime}</li>
+    <li>Duration: ${stateChangeDuration}</li>
+    </ul>
+    <p><b>Errors:</b></p>
+    <blockquote>${hierarchyStateChangeErrorsWarnings}</blockquote>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

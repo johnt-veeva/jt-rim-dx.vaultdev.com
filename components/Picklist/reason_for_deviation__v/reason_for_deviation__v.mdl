@@ -1,0 +1,46 @@
+RECREATE Picklist reason_for_deviation__v (
+   label('Reason for Deviation'),
+   active(true),
+   Picklistentry deferred__v(
+      value('Deferred'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry ha_requests_prac__v(
+      value('HA Request - PRAC recommendation'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry ha_requests_diff_section__v(
+      value('HA Requests Different Section'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry not_in_reference_text__v(
+      value('Not included in reference text'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry rejected_by_ha__v(
+      value('Rejected by HA'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry retracted_by_mah__v(
+      value('Retracted by MAH'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry supporting_data_insufficient__v(
+      value('Supporting Data is Insufficient'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

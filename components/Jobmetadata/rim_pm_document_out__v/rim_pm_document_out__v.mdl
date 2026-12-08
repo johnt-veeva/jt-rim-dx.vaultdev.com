@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_pm_document_out__v (
+   label('RIM to PromoMats Documents Outbound'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Deliver Document Integration outbound messages'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimpromomats.outbound.jobs.DocumentOutboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

@@ -1,0 +1,8 @@
+RECREATE Objectvalidation registration__rim.marketing_end_date__c (
+   label('Marketing End Date'),
+   active(true),
+   expression('if(isNull(marketing_end_date__rim), true, dateDiff(dateAdd(today("user"), days(1)), marketing_end_date__rim) >= 0 && dateDiff(marketing_start_date__rim, marketing_end_date__rim) <= 0)'),
+   description(),
+   error_message('Marketing End Date must be today or in the past and after Marketing Start Date'),
+   error_location('marketing_end_date__rim')
+);

@@ -1,0 +1,25 @@
+RECREATE Rimeventchangedetail device_trade_name_details__v (
+   label('Device Trade Name Details'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Regulatory Text records with the Device Trade Name object type.'),
+   detail_object('Object.event_regulatory_text__v'),
+   detail_object_type('Objecttype.event_regulatory_text__v.device_trade_name__v'),
+   Rimeventchangedetailfield packaging__v(
+      label('Packaging'),
+      active(true),
+      detail_field('Field.packaging__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_regulatory_text__v'),
+      detail_suppress_special_records()
+   ),
+   Rimeventchangedetailfield regulatory_text__v(
+      label('Regulatory Text'),
+      active(true),
+      detail_field('Field.regulatory_text__v'),
+      detail_field_is_required(true),
+      detail_field_order(2),
+      detail_object('Object.event_regulatory_text__v'),
+      detail_suppress_special_records()
+   )
+);

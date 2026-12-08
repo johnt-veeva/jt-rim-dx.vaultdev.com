@@ -1,0 +1,8 @@
+RECREATE Rimdoctypeconfig information_amendment_multiple_module__c (
+   label('Information Amendment - Multiple Module'),
+   active(true),
+   document_type('Doctype.regulatory__c.multidisciplinary_information__c.information_amendmentmultiple_module__c'),
+   enable_commitment_extraction(false),
+   enable_haq_panel(false),
+   response_document_type(true)
+);

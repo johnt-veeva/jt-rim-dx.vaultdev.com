@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate mdwreviewednochanges__c (
+   label('MDW-ReviewedNoChanges'),
+   active(true),
+   description('MDW Reviewed with no changes needed notification'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.envelope__sys'),
+   subject('${Object.name__v}: Review is complete, no changes required'),
+   notification('<b>${Object.name__v}</b> has completed. Changes are not required. Please determine the next steps for the documents: <p>${multiDocDocumentsList}</p>'),
+   email_body('<p>${notificationMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_validation_result__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_report_validation_result__v___product_data_submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="validation_result_detail__v___product_report_validation_result__v.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="product_report_validation_result__v.medicinal_product__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="product_report_validation_result__v.product_data_submission__v" groupBySortOn="product_report_validation_result__v.product_data_submission__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="product_report_validation_result__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

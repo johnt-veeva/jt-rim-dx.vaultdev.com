@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.assess_local_activities__v (
+   label('Assess Local Activities'),
+   description('Assess Local Activities'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.ala.AssessLocalActivitiesUserAction'),
+   active(true),
+   available_all_states(false)
+);

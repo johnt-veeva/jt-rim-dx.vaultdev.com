@@ -1,0 +1,21 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.submission_site_role__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="submission__v" />
+            <vault:field reference="manufacturing_site__v" />
+            <vault:field reference="site_role__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="site_product_type__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:control reference="originating_event_subsr__v" name="originating_event_subsr__c" />
+            <vault:field reference="originating_event_id__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

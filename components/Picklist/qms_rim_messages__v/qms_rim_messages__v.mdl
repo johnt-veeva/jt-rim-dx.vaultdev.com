@@ -1,0 +1,31 @@
+RECREATE Picklist qms_rim_messages__v (
+   label('QMS-RIM Messages'),
+   active(true),
+   Picklistentry completed_regulatory_assessment__v(
+      value('Completed Regulatory Assessment'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry completed_regulatory_assessment_activity__v(
+      value('Completed RA - Create Impacted Country'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry country_filing_update__v(
+      value('Country Filing Updated'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry update_qms_details__v(
+      value('Update QMS Details'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry update_qms_details_activity__v(
+      value('Update QMS Details - Impacted Country'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

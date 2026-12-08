@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="edl_item__v___submissions__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="edl_item__v___submissions__v.pending_acknowledgments__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="edl_item__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="edl_item__v___applications__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="matched_documents___matching_doc_id__v.name__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="edl_item__v___submissions__v.state__v" rightValue="HA Received;;;Sent to Health Authority;;;Ready for Submission" labelValues="HA Received;;;Sent to Health Authority;;;Ready for Submission" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="edl_item__v.submission__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="edl_item__v___submissions__v.pending_acknowledgments__v" groupBySortOn="COUNT" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="edl_item__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:combineReportPrompts>false</vrp:combineReportPrompts>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveFields>false</vrp:showInactiveFields>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:removeLinksFromExport>false</vrp:removeLinksFromExport>
+    <vrp:columns>
+        <vrp:column key="commitment__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="commitment__rim.commitment_type__rim" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="commitment__rim.commitment_due_date__rim" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="commitment__rim.full_commitment_text__v" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="commitment__rim.commitment_owner__rim" type="documentProperty" index="4" columnWidth="155" />
+        <vrp:column key="commitment__rim.country__v" type="documentProperty" index="5" columnWidth="155" />
+        <vrp:column key="commitment__rim.deadline_type__v" type="documentProperty" index="6" columnWidth="155" />
+        <vrp:column key="commitment__rim.conditional_details__v" type="documentProperty" index="7" columnWidth="155" />
+        <vrp:column key="commitment__rim.state__v" type="documentProperty" index="8" columnWidth="155" />
+        <vrp:column key="commitment__rim.product__v" type="documentProperty" index="9" columnWidth="158" />
+        <vrp:column key="commitment__rim.applications__v" type="documentProperty" index="10" columnWidth="155" />
+        <vrp:column key="commitment__rim.submitted_date__v" type="documentProperty" index="11" columnWidth="155" />
+        <vrp:column key="commitment__rim.closure_date__v" type="documentProperty" index="12" columnWidth="155" />
+        <vrp:column key="commitment__rim___applications__v.name__v" type="documentProperty" index="13" columnWidth="200" />
+        <vrp:column key="commitment__rim___applications__v.lead_market__rim" type="documentProperty" index="14" columnWidth="155" />
+        <vrp:column key="documents___commitment__v.name__v" type="documentProperty" index="15" columnWidth="200" />
+        <vrp:column key="documents___commitment__v.date_received__v" type="documentProperty" index="16" columnWidth="155" />
+        <vrp:column key="documents___commitment__v.regulatory_objectives__v" type="documentProperty" index="17" columnWidth="155" />
+        <vrp:column key="documents___commitment__v.submissions__v" type="documentProperty" index="18" columnWidth="155" />
+    </vrp:columns>
+    <vrp:relationshipObjectJoinTypes>
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1719865944838" vobjectJoinType="NONE" />
+    </vrp:relationshipObjectJoinTypes>
+</vrp:reportFormat>

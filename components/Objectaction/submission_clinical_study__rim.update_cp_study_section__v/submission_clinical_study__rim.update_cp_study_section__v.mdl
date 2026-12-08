@@ -1,0 +1,8 @@
+RECREATE Objectaction submission_clinical_study__rim.update_cp_study_section__v (
+   label('Update Content Plan Study Section'),
+   description('Moves associated study section in the content plan when the study type or study subtype has changed'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissions.updatestudysection.actions.UpdateContentPlanClinicalStudySection'),
+   active(true),
+   available_all_states(true)
+);

@@ -1,0 +1,33 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.registered_packaged_medicinal_product__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="registration__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="legal_status_of_supply__v" />
+            <vault:field reference="pcid__v" />
+            <vault:field reference="marketing_status__v" />
+            <vault:field reference="marketing_start_date__v" />
+            <vault:field reference="marketing_stop_date__v" />
+            <vault:field reference="marketing_authorization_number__v" />
+            <vault:field reference="authorization_status__v" />
+            <vault:field reference="authorization_status_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="regulatory_objective__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+            <vault:field reference="upd_id__v" />
+            <vault:field reference="applicable_product_type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

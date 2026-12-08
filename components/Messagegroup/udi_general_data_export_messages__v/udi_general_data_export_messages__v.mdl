@@ -1,0 +1,886 @@
+RECREATE Messagegroup udi_general_data_export_messages__v (
+   label('Export Generic UDI Data message'),
+   active(true),
+   Message active_device__v(
+      label(),
+      active(true),
+      default_value('Active Device'),
+      system_managed(true)
+   ),
+   Message active_substances__v(
+      label(),
+      active(true),
+      default_value('Active Substances'),
+      system_managed(true)
+   ),
+   Message administers_removes_medicinal_product__v(
+      label(),
+      active(true),
+      default_value('Administers or Removes Medicinal Product'),
+      system_managed(true)
+   ),
+   Message applicable_legislation__v(
+      label(),
+      active(true),
+      default_value('Applicable Legislation'),
+      system_managed(true)
+   ),
+   Message applicable_legislation_code__v(
+      label(),
+      active(true),
+      default_value('Applicable Legislation Code'),
+      system_managed(true)
+   ),
+   Message authorisation_number__v(
+      label(),
+      active(true),
+      default_value('Authorisation Number'),
+      system_managed(true)
+   ),
+   Message authorisation_type__v(
+      label(),
+      active(true),
+      default_value('Authorisation Type'),
+      system_managed(true)
+   ),
+   Message authorised_representative__v(
+      label(),
+      active(true),
+      default_value('Authorised Representative'),
+      system_managed(true)
+   ),
+   Message base_quantity__v(
+      label(),
+      active(true),
+      default_value('Base Quantity'),
+      system_managed(true)
+   ),
+   Message basic_udi_di__v(
+      label(),
+      active(true),
+      default_value('Basic UDI-DI'),
+      system_managed(true)
+   ),
+   Message basic_udi_di_issuing_agency__v(
+      label(),
+      active(true),
+      default_value('Basic UDI-DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message catalog_or_reference_number__v(
+      label(),
+      active(true),
+      default_value('Catalog or Reference Number'),
+      system_managed(true)
+   ),
+   Message certificate_or_listing_type__v(
+      label(),
+      active(true),
+      default_value('Certificate Type'),
+      system_managed(true)
+   ),
+   Message certificate_or_listing_type_code__v(
+      label(),
+      active(true),
+      default_value('Certificate Type Code'),
+      system_managed(true)
+   ),
+   Message certificates_listings__v(
+      label(),
+      active(true),
+      default_value('Certificates'),
+      system_managed(true)
+   ),
+   Message clinical_size_description__v(
+      label(),
+      active(true),
+      default_value('Clinical Size Description'),
+      system_managed(true)
+   ),
+   Message clinical_size_description_language__v(
+      label(),
+      active(true),
+      default_value('Clinical Size Description Language'),
+      system_managed(true)
+   ),
+   Message clinical_studies__v(
+      label(),
+      active(true),
+      default_value('Clinical Studies'),
+      system_managed(true)
+   ),
+   Message clinical_study_country__v(
+      label(),
+      active(true),
+      default_value('Clinical Study Country'),
+      system_managed(true)
+   ),
+   Message clinical_study_country_code__v(
+      label(),
+      active(true),
+      default_value('Clinical Study Country Code'),
+      system_managed(true)
+   ),
+   Message clinical_study_number__v(
+      label(),
+      active(true),
+      default_value('Clinical Study Number'),
+      system_managed(true)
+   ),
+   Message companion_diagnostic__v(
+      label(),
+      active(true),
+      default_value('Companion Diagnostic'),
+      system_managed(true)
+   ),
+   Message contact_email__v(
+      label(),
+      active(true),
+      default_value('Contact Email'),
+      system_managed(true)
+   ),
+   Message contact_phone__v(
+      label(),
+      active(true),
+      default_value('Contact Phone'),
+      system_managed(true)
+   ),
+   Message contains_animal_tissue__v(
+      label(),
+      active(true),
+      default_value('Contains Animal Tissue or Cells'),
+      system_managed(true)
+   ),
+   Message contains_human_medicinal__v(
+      label(),
+      active(true),
+      default_value('Contains Human-Derived Medicinal Product'),
+      system_managed(true)
+   ),
+   Message contains_human_tissue__v(
+      label(),
+      active(true),
+      default_value('Contains Human Tissue or Cells'),
+      system_managed(true)
+   ),
+   Message contains_medicinal_product__v(
+      label(),
+      active(true),
+      default_value('Contains Medicinal Product Substance'),
+      system_managed(true)
+   ),
+   Message contains_microbial__v(
+      label(),
+      active(true),
+      default_value('Contains Substance of Microbial Origin'),
+      system_managed(true)
+   ),
+   Message contains_natural_latex__v(
+      label(),
+      active(true),
+      default_value('Contains Natural Latex or Dry Rubber'),
+      system_managed(true)
+   ),
+   Message count_summary__v(
+      label(),
+      active(true),
+      default_value('Count Summary'),
+      system_managed(true)
+   ),
+   Message country__v(
+      label(),
+      active(true),
+      default_value('Country'),
+      system_managed(true)
+   ),
+   Message critical_warnings__v(
+      label(),
+      active(true),
+      default_value('Critical Warnings'),
+      system_managed(true)
+   ),
+   Message description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(true)
+   ),
+   Message descriptions_trade_names__v(
+      label(),
+      active(true),
+      default_value('Descriptions & Trade Names'),
+      system_managed(true)
+   ),
+   Message device_instrument__v(
+      label(),
+      active(true),
+      default_value('Device is an Instrument'),
+      system_managed(true)
+   ),
+   Message device_is_a_kit__v(
+      label(),
+      active(true),
+      default_value('Device is a Kit'),
+      system_managed(true)
+   ),
+   Message device_is_combination_product__v(
+      label(),
+      active(true),
+      default_value('Device is a Combination Product'),
+      system_managed(true)
+   ),
+   Message device_model__v(
+      label(),
+      active(true),
+      default_value('Device Model'),
+      system_managed(true)
+   ),
+   Message device_name__v(
+      label(),
+      active(true),
+      default_value('Device Name'),
+      system_managed(true)
+   ),
+   Message device_reagent__v(
+      label(),
+      active(true),
+      default_value('Device is a Reagent'),
+      system_managed(true)
+   ),
+   Message direct_mark_di__v(
+      label(),
+      active(true),
+      default_value('Direct Mark DI'),
+      system_managed(true)
+   ),
+   Message direct_mark_di_issuing_agency__v(
+      label(),
+      active(true),
+      default_value('Direct Mark DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message download_help_text__v(
+      label(),
+      active(true),
+      default_value('Click on the link below to download the export file.'),
+      system_managed(true)
+   ),
+   Message download_link_text__v(
+      label(),
+      active(true),
+      default_value('${registrationName} UDI Data'),
+      system_managed(true)
+   ),
+   Message exempt_from_direct_marking__v(
+      label(),
+      active(true),
+      default_value('Exempt from Direct Marking'),
+      system_managed(true)
+   ),
+   Message exempt_from_premarket_submission__v(
+      label(),
+      active(true),
+      default_value('Exempt from Premarket Submission'),
+      system_managed(true)
+   ),
+   Message expiry_date__v(
+      label(),
+      active(true),
+      default_value('Expiry Date'),
+      system_managed(true)
+   ),
+   Message for_single_use__v(
+      label(),
+      active(true),
+      default_value('For Single Use'),
+      system_managed(true)
+   ),
+   Message high_value__v(
+      label(),
+      active(true),
+      default_value('High Value'),
+      system_managed(true)
+   ),
+   Message identifier_type__v(
+      label(),
+      active(true),
+      default_value('Identifier Type'),
+      system_managed(true)
+   ),
+   Message implantable_device__v(
+      label(),
+      active(true),
+      default_value('Implantable Device'),
+      system_managed(true)
+   ),
+   Message implantable_iib__v(
+      label(),
+      active(true),
+      default_value('Implantable IIb Exception'),
+      system_managed(true)
+   ),
+   Message intended_uses__v(
+      label(),
+      active(true),
+      default_value('Intended Uses'),
+      system_managed(true)
+   ),
+   Message ivd_kit__v(
+      label(),
+      active(true),
+      default_value('IVD Kit'),
+      system_managed(true)
+   ),
+   Message labeled_not_natural_latex__v(
+      label(),
+      active(true),
+      default_value('Labeled as Not Made with Natural Latex'),
+      system_managed(true)
+   ),
+   Message labeler__v(
+      label(),
+      active(true),
+      default_value('Labeler'),
+      system_managed(true)
+   ),
+   Message language__v(
+      label(),
+      active(true),
+      default_value('Language'),
+      system_managed(true)
+   ),
+   Message legal_manufacturer__v(
+      label(),
+      active(true),
+      default_value('Legal Manufacturer'),
+      system_managed(true)
+   ),
+   Message listings_premarket__v(
+      label(),
+      active(true),
+      default_value('Listings & Premarket Subs'),
+      system_managed(true)
+   ),
+   Message low_value__v(
+      label(),
+      active(true),
+      default_value('Low Value'),
+      system_managed(true)
+   ),
+   Message make_contact_details_public__v(
+      label(),
+      active(true),
+      default_value('Make Contact Details Public'),
+      system_managed(true)
+   ),
+   Message marketing_end_date__v(
+      label(),
+      active(true),
+      default_value('Marketing End Date'),
+      system_managed(true)
+   ),
+   Message marketing_start_date__v(
+      label(),
+      active(true),
+      default_value('Marketing Start Date'),
+      system_managed(true)
+   ),
+   Message marketing_status__v(
+      label(),
+      active(true),
+      default_value('Marketing Status'),
+      system_managed(true)
+   ),
+   Message maximum_number_of_reuses__v(
+      label(),
+      active(true),
+      default_value('Maximum Number of Reuses'),
+      system_managed(true)
+   ),
+   Message maximum_value__v(
+      label(),
+      active(true),
+      default_value('Maximum Value'),
+      system_managed(true)
+   ),
+   Message measuring_device__v(
+      label(),
+      active(true),
+      default_value('Measuring Device'),
+      system_managed(true)
+   ),
+   Message medical_device_type__v(
+      label(),
+      active(true),
+      default_value('Medical Device Type'),
+      system_managed(true)
+   ),
+   Message medical_device_type_code__v(
+      label(),
+      active(true),
+      default_value('Medical Device Type Code'),
+      system_managed(true)
+   ),
+   Message medical_purpose__v(
+      label(),
+      active(true),
+      default_value('Medical Purpose'),
+      system_managed(true)
+   ),
+   Message model_or_version__v(
+      label(),
+      active(true),
+      default_value('Model or Version'),
+      system_managed(true)
+   ),
+   Message mri_safety_status__v(
+      label(),
+      active(true),
+      default_value('MRI Safety Status'),
+      system_managed(true)
+   ),
+   Message near_patient_testing__v(
+      label(),
+      active(true),
+      default_value('For Near Patient Testing'),
+      system_managed(true)
+   ),
+   Message new_device_eu_ivdr__v(
+      label(),
+      active(true),
+      default_value('New Device According to EU IVDR'),
+      system_managed(true)
+   ),
+   Message nomenclature_code__v(
+      label(),
+      active(true),
+      default_value('Nomenclature Code'),
+      system_managed(true)
+   ),
+   Message nomenclature_codes__v(
+      label(),
+      active(true),
+      default_value('Nomenclature Codes'),
+      system_managed(true)
+   ),
+   Message nomenclature_system__v(
+      label(),
+      active(true),
+      default_value('Nomenclature System'),
+      system_managed(true)
+   ),
+   Message non_medical_purpose__v(
+      label(),
+      active(true),
+      default_value('Non-Medical Purpose'),
+      system_managed(true)
+   ),
+   Message notified_body__v(
+      label(),
+      active(true),
+      default_value('Notified Body'),
+      system_managed(true)
+   ),
+   Message over_the_counter__v(
+      label(),
+      active(true),
+      default_value('Over the Counter'),
+      system_managed(true)
+   ),
+   Message packaged_as_sterile__v(
+      label(),
+      active(true),
+      default_value('Packaged as Sterile'),
+      system_managed(true)
+   ),
+   Message packaging__v(
+      label(),
+      active(true),
+      default_value('Packaging'),
+      system_managed(true)
+   ),
+   Message patient_self_testing__v(
+      label(),
+      active(true),
+      default_value('For Patient Self Testing'),
+      system_managed(true)
+   ),
+   Message prescription_use__v(
+      label(),
+      active(true),
+      default_value('Prescription Use'),
+      system_managed(true)
+   ),
+   Message previous_udi_di__v(
+      label(),
+      active(true),
+      default_value('Previous UDI-DI'),
+      system_managed(true)
+   ),
+   Message previous_udi_di_issuing_agency__v(
+      label(),
+      active(true),
+      default_value('Previous UDI-DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message product__v(
+      label(),
+      active(true),
+      default_value('Product'),
+      system_managed(true)
+   ),
+   Message product_designer__v(
+      label(),
+      active(true),
+      default_value('Product Designer'),
+      system_managed(true)
+   ),
+   Message product_designer_address_complement__v(
+      label(),
+      active(true),
+      default_value('Product Designer Address Complement'),
+      system_managed(true)
+   ),
+   Message product_designer_city__v(
+      label(),
+      active(true),
+      default_value('Product Designer City'),
+      system_managed(true)
+   ),
+   Message product_designer_country_code__v(
+      label(),
+      active(true),
+      default_value('Product Designer Country Code'),
+      system_managed(true)
+   ),
+   Message product_designer_po_box__v(
+      label(),
+      active(true),
+      default_value('Product Designer PO Box'),
+      system_managed(true)
+   ),
+   Message product_designer_postal_code__v(
+      label(),
+      active(true),
+      default_value('Product Designer Postal Code'),
+      system_managed(true)
+   ),
+   Message product_designer_street__v(
+      label(),
+      active(true),
+      default_value('Product Designer Street'),
+      system_managed(true)
+   ),
+   Message product_designer_street_number__v(
+      label(),
+      active(true),
+      default_value('Product Designer Street Number'),
+      system_managed(true)
+   ),
+   Message product_information_url__v(
+      label(),
+      active(true),
+      default_value('Product Information URL'),
+      system_managed(true)
+   ),
+   Message product_variant__v(
+      label(),
+      active(true),
+      default_value('Product Variant'),
+      system_managed(true)
+   ),
+   Message professional_testing__v(
+      label(),
+      active(true),
+      default_value('For Professional Testing'),
+      system_managed(true)
+   ),
+   Message registration__v(
+      label(),
+      active(true),
+      default_value('Registration'),
+      system_managed(true)
+   ),
+   Message registration_information__v(
+      label(),
+      active(true),
+      default_value('${registration_object_label} Information'),
+      system_managed(true)
+   ),
+   Message related_to_ro__v(
+      label(),
+      active(true),
+      default_value('Related to ${roObjectLabel}'),
+      system_managed(true)
+   ),
+   Message reprocessed_single_use_device__v(
+      label(),
+      active(true),
+      default_value('Reprocessed Single-Use Device'),
+      system_managed(true)
+   ),
+   Message requires_sterilization__v(
+      label(),
+      active(true),
+      default_value('Requires Sterilization Prior to Use'),
+      system_managed(true)
+   ),
+   Message reusable_surgical_instrument__v(
+      label(),
+      active(true),
+      default_value('Reusable Surgical Instrument'),
+      system_managed(true)
+   ),
+   Message revision_number__v(
+      label(),
+      active(true),
+      default_value('Revision Number'),
+      system_managed(true)
+   ),
+   Message risk_class__v(
+      label(),
+      active(true),
+      default_value('Risk Class'),
+      system_managed(true)
+   ),
+   Message risk_class_code__v(
+      label(),
+      active(true),
+      default_value('Risk Class Code'),
+      system_managed(true)
+   ),
+   Message ro_selected_in_dialog__v(
+      label(),
+      active(true),
+      default_value('${roObjectLabel} selected in dialog:'),
+      system_managed(true)
+   ),
+   Message secondary_udi_di__v(
+      label(),
+      active(true),
+      default_value('Secondary UDI-DI'),
+      system_managed(true)
+   ),
+   Message secondary_udi_di_issuing_agency__v(
+      label(),
+      active(true),
+      default_value('Secondary UDI-DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message single_or_minimum_value__v(
+      label(),
+      active(true),
+      default_value('Single or Minimum Value'),
+      system_managed(true)
+   ),
+   Message size_precision__v(
+      label(),
+      active(true),
+      default_value('Size Precision'),
+      system_managed(true)
+   ),
+   Message size_text__v(
+      label(),
+      active(true),
+      default_value('Size Text'),
+      system_managed(true)
+   ),
+   Message size_type__v(
+      label(),
+      active(true),
+      default_value('Size Type'),
+      system_managed(true)
+   ),
+   Message special_conditions__v(
+      label(),
+      active(true),
+      default_value('Special Conditions'),
+      system_managed(true)
+   ),
+   Message special_device_type__v(
+      label(),
+      active(true),
+      default_value('Special Device Type'),
+      system_managed(true)
+   ),
+   Message special_device_type_code__v(
+      label(),
+      active(true),
+      default_value('Special Device Type Code'),
+      system_managed(true)
+   ),
+   Message sterilization_methods__v(
+      label(),
+      active(true),
+      default_value('Sterilization Methods'),
+      system_managed(true)
+   ),
+   Message storage_and_handling__v(
+      label(),
+      active(true),
+      default_value('Storage and Handling'),
+      system_managed(true)
+   ),
+   Message substance_cas_number__v(
+      label(),
+      active(true),
+      default_value('Substance CAS Number'),
+      system_managed(true)
+   ),
+   Message substance_classification__v(
+      label(),
+      active(true),
+      default_value('Substance Classification'),
+      system_managed(true)
+   ),
+   Message substance_classification_code__v(
+      label(),
+      active(true),
+      default_value('Substance Classification Code'),
+      system_managed(true)
+   ),
+   Message substance_inn__v(
+      label(),
+      active(true),
+      default_value('Substance INN'),
+      system_managed(true)
+   ),
+   Message substance_name__v(
+      label(),
+      active(true),
+      default_value('Substance Name'),
+      system_managed(true)
+   ),
+   Message substance_name_language__v(
+      label(),
+      active(true),
+      default_value('Substance Name Language'),
+      system_managed(true)
+   ),
+   Message supplement_number__v(
+      label(),
+      active(true),
+      default_value('Supplement Number'),
+      system_managed(true)
+   ),
+   Message system_procedure_pack_producer__v(
+      label(),
+      active(true),
+      default_value('System or Procedure Pack Producer'),
+      system_managed(true)
+   ),
+   Message tab_label__v(
+      label(),
+      active(true),
+      default_value('Tab Label'),
+      system_managed(true)
+   ),
+   Message text__v(
+      label(),
+      active(true),
+      default_value('Text'),
+      system_managed(true)
+   ),
+   Message trade_name__v(
+      label(),
+      active(true),
+      default_value('Trade Name'),
+      system_managed(true)
+   ),
+   Message type__v(
+      label(),
+      active(true),
+      default_value('Type'),
+      system_managed(true)
+   ),
+   Message udi_attributes__v(
+      label(),
+      active(true),
+      default_value('UDI Attributes (Packaging)'),
+      system_managed(true)
+   ),
+   Message udi_clinical_sizes__v(
+      label(),
+      active(true),
+      default_value('UDI Clinical Sizes'),
+      system_managed(true)
+   ),
+   Message udi_di__v(
+      label(),
+      active(true),
+      default_value('UDI-DI'),
+      system_managed(true)
+   ),
+   Message udi_di_issuing_agency__v(
+      label(),
+      active(true),
+      default_value('UDI-DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message udi_group_attributes__v(
+      label(),
+      active(true),
+      default_value('UDI Group Attributes (Product)'),
+      system_managed(true)
+   ),
+   Message udi_group_di__v(
+      label(),
+      active(true),
+      default_value('UDI Group DI'),
+      system_managed(true)
+   ),
+   Message udi_group_di_issuing_agency__v(
+      label(),
+      active(true),
+      default_value('UDI Group DI Issuing Agency'),
+      system_managed(true)
+   ),
+   Message udi_group_identifier_type__v(
+      label(),
+      active(true),
+      default_value('UDI Group DI Identifier Type'),
+      system_managed(true)
+   ),
+   Message udi_identifier_type__v(
+      label(),
+      active(true),
+      default_value('UDI-DI Identifier Type'),
+      system_managed(true)
+   ),
+   Message udi_source_object__v(
+      label(),
+      active(true),
+      default_value('UDI Source Object'),
+      system_managed(true)
+   ),
+   Message unit_of_measure__v(
+      label(),
+      active(true),
+      default_value('Unit of Measure'),
+      system_managed(true)
+   ),
+   Message unit_of_measure_description__v(
+      label(),
+      active(true),
+      default_value('Unit of Measure Description'),
+      system_managed(true)
+   ),
+   Message unit_of_measure_description_language__v(
+      label(),
+      active(true),
+      default_value('Unit of Measure Description Language'),
+      system_managed(true)
+   ),
+   Message unit_of_use_di__v(
+      label(),
+      active(true),
+      default_value('Unit of Use DI'),
+      system_managed(true)
+   ),
+   Message unit_of_use_di_issuing_agency__v(
+      label(),
+      active(true),
+      default_value('Unit of Use DI Issuing Agency'),
+      system_managed(true)
+   )
+);

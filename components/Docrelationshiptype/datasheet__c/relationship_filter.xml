@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<filter>
+    <expression type="TargetHasSpecifiedValue" required="false">
+        <expression operator="field" type="string">
+            <value>status__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>general_lifecycle__c.approved__c</value>
+        </expression>
+    </expression>
+    <expression type="SourceAndTargetSameValues" required="false">
+        <expression operator="field" type="string">
+            <value>product__v</value>
+        </expression>
+    </expression>
+</filter>

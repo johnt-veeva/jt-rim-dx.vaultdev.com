@@ -1,0 +1,12 @@
+RECREATE Jobmetadata update_fhir_submission_status_job__v (
+   label('Update FHIR Submission Status'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Update FHIR Submission Status'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.pms.responsepolling.jobs.UpdateFhirSubmissionStatusJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

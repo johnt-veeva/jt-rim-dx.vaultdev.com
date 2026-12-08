@@ -1,0 +1,8 @@
+RECREATE Objectaction edl__v.edl_collapse_action__v (
+   label('Collapse'),
+   description('Collapse all items on the Content Plan record in the hierarchy viewer'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.EdlCollapseAction'),
+   active(true),
+   available_all_states(true)
+);

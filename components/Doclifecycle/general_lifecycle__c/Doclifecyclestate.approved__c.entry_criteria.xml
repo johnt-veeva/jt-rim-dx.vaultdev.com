@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="platform.all.validateCheckedOutDocumentLife">
+                <publicKey>validate_checked_out_document79e1c5af621c41cc97aaa0e681967485__c</publicKey>
+            </action>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="eq">
+                        <expression operator="field" type="number">
+                            <value>Document.annotations_unresolved__v</value>
+                        </expression>
+                        <expression operator="value" type="number">
+                            <value>0</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="isNotBlank">
+            <expression operator="field" type="string">
+                <value>Document.medicinal_product__v</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="isNotBlank">
+                        <expression operator="field" type="string">
+                            <value>Document.language_for_submission__v</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="isNotBlank">
+                        <expression operator="field" type="string">
+                            <value>Document.attachment_version_for_submission__v</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="isNotBlank">
+                        <expression operator="field" type="date">
+                            <value>Document.attachment_version_date_for_submission__v</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="eq">
+            <expression operator="field" type="boolean">
+                <value>Document.is_a_translation__c</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>true</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="RelationshipExists" property="translation__v" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="eq">
+            <expression operator="field" type="boolean">
+                <value>Document.crosslink__v</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>false</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="ContentHasBeenUploaded" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="eq">
+            <expression operator="field" type="boolean">
+                <value>Document.redacted__v</value>
+            </expression>
+            <expression operator="value" type="boolean">
+                <value>true</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="RelationshipExists" property="redaction__v" />
+            </action>
+        </actions>
+    </rule>
+</rules>

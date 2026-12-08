@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_storage_and_handling_condition_de__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Storage and Handling Condition Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,15 @@
+RECREATE Layoutrule development_classification_element_detai__c.reason_for_nullification__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('name__v!=''Reason for Nullification'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('details4__c'),
+   hide_layout(false),
+   label('Reason for Nullification Section'),
+   order(200)
+);

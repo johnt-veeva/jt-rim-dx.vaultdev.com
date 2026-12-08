@@ -1,0 +1,33 @@
+RECREATE Rimobjectconfiguration application_contact__v (
+   label(),
+   active(true),
+   object('Object.application_contact__v'),
+   Rimfieldconfig application__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.application__v'),
+      object('Object.application_contact__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig contact__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.contact__v'),
+      object('Object.application_contact__v'),
+      unique_across_applications(true),
+      unique_across_events(),
+      unique_within_application(true),
+      update_display_order(),
+      use_in_comparison()
+   )
+);

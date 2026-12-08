@@ -1,0 +1,26 @@
+RECREATE Picklist operation__v (
+   label('Operation'),
+   active(true),
+   Picklistentry new__v(
+      value('New'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry append__v(
+      value('Append'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry delete__v(
+      value('Delete'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry replace__v(
+      value('Replace'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

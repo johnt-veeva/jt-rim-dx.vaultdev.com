@@ -1,0 +1,61 @@
+RECREATE Rimobjectconfiguration event_indication__v (
+   label(),
+   active(true),
+   object('Object.event_indication__rim'),
+   Rimfieldconfig event__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.event__rim'),
+      object('Object.event_indication__rim'),
+      unique_across_applications(),
+      unique_across_events(true),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig full_indication_text__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.full_indication_text__v'),
+      object('Object.event_indication__rim'),
+      unique_across_applications(),
+      unique_across_events(true),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig indication__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.indication__rim'),
+      object('Object.event_indication__rim'),
+      unique_across_applications(),
+      unique_across_events(true),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig orphan_designation__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.orphan_designation__v'),
+      object('Object.event_indication__rim'),
+      unique_across_applications(),
+      unique_across_events(true),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   )
+);

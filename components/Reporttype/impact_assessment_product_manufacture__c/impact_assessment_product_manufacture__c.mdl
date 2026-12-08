@@ -1,0 +1,9 @@
+RECREATE Reporttype impact_assessment_product_manufacture__c (
+   label('Impact Assessment - Product Manufacturers and Packaging Sites'),
+   active(true),
+   description('Impact Assessment - Product Manufacturers and Packaging Sites'),
+   primary_object('registration_for_impact_assessment__c.registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

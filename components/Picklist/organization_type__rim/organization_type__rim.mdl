@@ -1,0 +1,86 @@
+RECREATE Picklist organization_type__rim (
+   label('Organization Type'),
+   active(true),
+   Picklistentry clinical_research_organization__rim(
+      value('Contract Research Organization'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry educational_institution__v(
+      value('Educational Institution'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry hw_or_sw_platform_manufacturer__v(
+      value('Hardware/Software Platform Maker'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry health_authority__rim(
+      value('Health Authority'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry health_care__v(
+      value('Health care'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry industry__v(
+      value('Industry'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry issuing_agency__v(
+      value('Issuing Agency'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry manufacturer__rim(
+      value('Manufacturer'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry notified_body__v(
+      value('Certification Body'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry other__rim(
+      value('Other'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry regulatory_authority__v(
+      value('Regulatory Authority'),
+      order(10),
+      active(false)
+   ),
+   Picklistentry pharmacovigilance_master_file_location__rim(
+      value('Pharmacovigilance Master File Location'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry registration_holder__rim(
+      value('Registration Holder'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry sme__v(
+      value('SME'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry distributor__v(
+      value('Distributor'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry labeler__v(
+      value('Labeler'),
+      order(15),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

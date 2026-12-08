@@ -1,0 +1,38 @@
+RECREATE Searchcollection application_submissions_and_regulatory__c (
+   label('Application, Submissions and Regulatory Objectives'),
+   active(true),
+   description('Searches Applications, Submissions and Regulatory Objectives.'),
+   Searchcollectionsection application__c(
+      label(),
+      active(true),
+      document_type(),
+      include_on_tab(true),
+      object('Object.application__v'),
+      object_relationships(),
+      object_type(),
+      tab_assignments(),
+      vql_criteria()
+   ),
+   Searchcollectionsection osy000000000r02__c(
+      label(),
+      active(true),
+      document_type(),
+      include_on_tab(false),
+      object('Object.regulatory_objective__rim'),
+      object_relationships(),
+      object_type(),
+      tab_assignments(),
+      vql_criteria()
+   ),
+   Searchcollectionsection submission__c(
+      label(),
+      active(true),
+      document_type(),
+      include_on_tab(false),
+      object('Object.submission__v'),
+      object_relationships(),
+      object_type(),
+      tab_assignments(),
+      vql_criteria()
+   )
+);

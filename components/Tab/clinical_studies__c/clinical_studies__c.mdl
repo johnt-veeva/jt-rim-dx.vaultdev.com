@@ -1,0 +1,13 @@
+RECREATE Tab clinical_studies__c (
+   active(true),
+   all_view_label('All Clinical Studies'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Clinical Studies'),
+   my_view_label('My Clinical Studies'),
+   object('clinical_study__v'),
+   order(1600),
+   parent(),
+   recent_view_label('Recent Clinical Studies'),
+   related_object_ids('product__v,submission__v,regulatory_objective__rim,clinical_site__v,event__rim')
+);

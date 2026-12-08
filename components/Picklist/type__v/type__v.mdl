@@ -1,0 +1,16 @@
+RECREATE Picklist type__v (
+   label('Type'),
+   active(true),
+   Picklistentry source__v(
+      value('Source'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry destination__v(
+      value('Destination'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

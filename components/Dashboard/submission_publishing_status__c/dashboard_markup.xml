@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vault:dashboard xmlns:vault="VeevaVault" type="Two-Columns">
+    <vault:chart name="document_status_by_module__c" label="Document Status by Module" type="column" featured="false" report="Report.content_plan_status_for_a_submission__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Content Plan Item Type" yaxislabel="Record Count (Application)" stacking="normal" />
+        <vault:series metric="RecordCount.edl_item__v___application__rim">
+            <vault:grouping key="edl_item__v.object_type__v" value="" />
+            <vault:grouping key="matched_documents___matching_doc_id__v.status__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="documents_still_missing__c" label="Documents Still Missing" type="column" featured="false" report="Report.content_plan_items_without_matched_do__c">
+        <vault:format showlegend="true" showvalue="true" xaxislabel="Content Plan Item Type" yaxislabel="Record Count (Application)" />
+        <vault:series metric="RecordCount.edl_item__v___application__rim">
+            <vault:grouping key="edl_item__v.object_type__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="overmatched_cpis__c" label="Over-matched CPIs" type="number" featured="false" report="Report.content_plan_items_with_multiple_matc__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.edl_item__v___application__rim" unitlabel="    ">
+            <vault:grouping key="edl_item__v.object_type__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+    <vault:spacer />
+    <vault:spacer />
+    <vault:chart name="high_fail_error__c" label="High / Fail / Error" type="number" featured="false" report="Report.open_submission_validation_results__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#B71307" min="0.0" max="30.0" />
+            <vault:range color="#B71307" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.submission_validation_result__v___edl_item__v" unitlabel="    ">
+            <vault:grouping key="submission_validation_result__v.severity__v" value="high__v" labelLanguage="en" />
+            <vault:grouping key="submission_validation_result__v.edl_item__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="medium_warning__c" label="Medium / Warning" type="number" featured="false" report="Report.open_submission_validation_results__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#D9780D" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#D9780D" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.submission_validation_result__v___edl_item__v" unitlabel="    ">
+            <vault:grouping key="submission_validation_result__v.severity__v" value="medium__v" labelLanguage="en" />
+            <vault:grouping key="submission_validation_result__v.edl_item__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="low_best_practice_informational__c" label="Low / Best Practice / Informational" type="number" featured="false" report="Report.open_submission_validation_results__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.submission_validation_result__v___edl_item__v" unitlabel="   ">
+            <vault:grouping key="submission_validation_result__v.severity__v" value="low__v" labelLanguage="en" />
+            <vault:grouping key="submission_validation_result__v.edl_item__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="other__c" label="Other" type="number" featured="false" report="Report.open_submission_validation_results__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#000000" min="0.0" max="30.0" />
+            <vault:range color="#000000" min="31.0" max="70.0" />
+            <vault:range color="#000000" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.submission_validation_result__v___edl_item__v" unitlabel="   ">
+            <vault:grouping key="submission_validation_result__v.severity__v" value="other__v" labelLanguage="en" />
+            <vault:grouping key="submission_validation_result__v.edl_item__v" value="" />
+        </vault:series>
+    </vault:chart>
+    <vault:chart name="pending_esg_acknowledgements__c" label="Pending ESG Acknowledgements" type="number" featured="false" report="Report.esg_acknowledgements1__c">
+        <vault:format showmetrics="true" showgroupings="true" showpercentage="false">
+            <vault:range color="#427B2E" min="0.0" max="30.0" />
+            <vault:range color="#D9780D" min="31.0" max="70.0" />
+            <vault:range color="#B71307" min="71.0" max="100.0" />
+        </vault:format>
+        <vault:series metric="RecordCount.edl_item__v___applications__v" unitlabel="  ">
+            <vault:grouping key="edl_item__v___submissions__v.pending_acknowledgments__v" value="AllValues" />
+        </vault:series>
+    </vault:chart>
+</vault:dashboard>

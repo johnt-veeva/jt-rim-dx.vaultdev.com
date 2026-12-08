@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.health_authority_question__rim.initiate_response__v">
+            <lcActionLabelXmlIdentifier>Initiate Response</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

@@ -1,0 +1,15 @@
+RECREATE Layoutrule commitment__v.require_conditional_details__v (
+   active(true),
+   description('Require Conditional Details when Deadline Type is Conditional'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields('conditional_details__v'),
+   expression('deadline_type__v = ''conditional__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections(),
+   hide_layout(false),
+   label('Require Conditional Details'),
+   order(200)
+);

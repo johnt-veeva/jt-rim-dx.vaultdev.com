@@ -1,0 +1,53 @@
+RECREATE Vsmpicklist event_type__v (
+   label('Event Type'),
+   active(true),
+   description('Defines event type categories used by event__rim.event_type__rim, including Safety Change, Regulatory Change, Other Event, and Manufacturing Change, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.event_type__rim'),
+   target_label('Event Type'),
+   Vsmvalue investigational_change__v(
+      label('Investigational Change'),
+      active(true),
+      description('Event to support an investigational application and clinical trial updates. Used for protocol tracking.'),
+      synonyms('clinical trial update',
+         'investigational update'),
+      target('investigational_change__rim'),
+      target_label('Investigational Change')
+   ),
+   Vsmvalue manufacturing_change__v(
+      label('Manufacturing Change'),
+      active(true),
+      description('Event resulting from a manufacturing update / change control.'),
+      synonyms('CMC change',
+         'manufacturing update',
+         'CMC update'),
+      target('manufacturing_change__rim'),
+      target_label('Manufacturing Change')
+   ),
+   Vsmvalue other_event__v(
+      label('Other Event'),
+      active(true),
+      description('Used to capture Events which do not fall neatly into other available types.'),
+      synonyms('miscellaneous event'),
+      target('other_event__rim'),
+      target_label('Other Event')
+   ),
+   Vsmvalue regulatory_change__v(
+      label('Regulatory Change'),
+      active(true),
+      description('Change type used for initial filings, and in response to regulatory requests impacting multiple modules.'),
+      synonyms('regulatory update',
+         'compliance update'),
+      target('regulatory_change__rim'),
+      target_label('Regulatory Change')
+   ),
+   Vsmvalue safety_change__v(
+      label('Safety Change'),
+      active(true),
+      description('Change type resulting from a drug safety finding, or initiated to provide new safety information about a particular product.'),
+      synonyms('PV change',
+         'drug safety change'),
+      target('safety_change__rim'),
+      target_label('Safety Change')
+   )
+);

@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation events_lifecycle_change_control_clo__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.events_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.closed_state__c'),
+   state_type('Lifecyclestatetype.change_control_closed_state_type__v')
+);

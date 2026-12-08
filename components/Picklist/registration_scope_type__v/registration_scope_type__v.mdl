@@ -1,0 +1,56 @@
+RECREATE Picklist registration_scope_type__v (
+   label('Registration Scope Type'),
+   active(true),
+   Picklistentry marketed_product_variant__v(
+      value('Marketed Product Variant'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry marketed_pack_size__v(
+      value('Marketed Pack Size'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry marketed_product__v(
+      value('Marketed Product'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry marketed_product_by_site__v(
+      value('Marketed Product by Site'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry marketed_product_group__v(
+      value('Marketed Product Group'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry investigational_product__v(
+      value('Investigational Product'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry investigational_study__v(
+      value('Investigational Study'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry investigational_site__v(
+      value('Investigational Site'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry active_substance__v(
+      value('Active Substance'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry manufacturing_site__v(
+      value('Manufacturing Site'),
+      order(9),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

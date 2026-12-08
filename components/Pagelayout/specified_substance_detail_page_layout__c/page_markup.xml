@@ -1,0 +1,42 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.drug_substance__v.specified_substance__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="substance_id__v" />
+            <vault:field reference="confidentiality_indicator__rim" />
+            <vault:field reference="parent_substance__rim" />
+            <vault:field reference="specified_substance_group__rim" />
+            <vault:field reference="product__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Manufacturers" name="manufacturers__c">
+        <vault:relatedObject relationship="active_substance_manufacturers__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="manufacturer__rimr.name__v" width="200px" />
+            <vault:field reference="manufacturer__rimr.organization__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Product Families" name="products__c">
+        <vault:relatedObject relationship="product_active_substances__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="product__rimr.name__v" width="195px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Product Variant Active Substances" name="product_detail_active_substances__c">
+        <vault:relatedObject relationship="product_detail_active_substances__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="197px" />
+            <vault:field reference="pharmaceutical_product_name__rim" width="197px" />
+            <vault:field reference="product_detail__rimr.name__v" width="197px" />
+            <vault:field reference="product_detail__rimr.unit_of_presentation__rim" width="197px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

@@ -1,0 +1,94 @@
+RECREATE Tabcollection affiliate_medtech__c (
+   label('Affiliate MedTech'),
+   active(false),
+   help_content(),
+   Tabcollectionitem affiliate_home1__c(
+      label(),
+      active(false),
+      tabs(),
+      order(0),
+      tab('Tab.affiliate_home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem applications_m__c(
+      label(),
+      active(false),
+      tabs(),
+      order(5),
+      tab('Tab.medtech_applications__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem ha_interactions__c(
+      label('HA Interactions'),
+      active(false),
+      tabs('Tab.commitments__c',
+         'Tab.correspondence__c',
+         'Tab.health_authority_questions__c',
+         'Tab.health_authority_meetings__c',
+         'Tab.health_authority_responses__c'),
+      order(3),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem home1__c(
+      label(),
+      active(false),
+      tabs(),
+      order(1),
+      tab('Tab.home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem library1__c(
+      label(),
+      active(false),
+      tabs(),
+      order(2),
+      tab('Tab.library__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem registrations__c(
+      label('Registrations'),
+      active(false),
+      tabs('Tab.registrations__c',
+         'Tab.events__c',
+         'Tab.activities__c',
+         'Tab.change_items__c'),
+      order(4),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem regulatory_objectives_m__c(
+      label(),
+      active(false),
+      tabs(),
+      order(6),
+      tab('Tab.medtech_regulatory_objectives__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem submissions_m__c(
+      label(),
+      active(false),
+      tabs(),
+      order(7),
+      tab('Tab.medtech_submissions__c'),
+      type('Tab')
+   ),
+   Tabcollectionitem udi1__c(
+      label('UDI'),
+      active(false),
+      tabs('Tab.udi_submissions_in_progress__c',
+         'Tab.udi_submissions_completed__c',
+         'Tab.registered_device_identifiers__c'),
+      order(9),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem viewer__c(
+      label(),
+      active(false),
+      tabs(),
+      order(8),
+      tab('Tab.submissions_archive_viewer_tab__v'),
+      type('Tab')
+   )
+);

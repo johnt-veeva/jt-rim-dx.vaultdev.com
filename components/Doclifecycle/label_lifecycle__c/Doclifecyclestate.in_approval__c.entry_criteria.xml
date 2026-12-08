@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_ENTRY_CRITERIA">
+                <EntryCriterion type="PropertyMeetsRuleCondition">
+                    <expression operator="eq">
+                        <expression operator="field" type="number">
+                            <value>Document.annotations_unresolved__v</value>
+                        </expression>
+                        <expression operator="value" type="number">
+                            <value>0</value>
+                        </expression>
+                    </expression>
+                </EntryCriterion>
+            </action>
+        </actions>
+    </rule>
+</rules>

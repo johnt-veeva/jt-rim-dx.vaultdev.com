@@ -1,0 +1,7 @@
+RECREATE Link correspondence_with_commitments_report__c (
+   label('Correspondence with Commitments Report'),
+   component('Document'),
+   target('blank'),
+   url('https://${Vault.domain}/ui/#reporting/viewer/0RP00000001N003?commitment_with_correspondence1__c.documents___commitment__v.document_number__v%2C%2C%2CEQ=${Document.document_number__v}'),
+   send_session_via_post_message(false)
+);

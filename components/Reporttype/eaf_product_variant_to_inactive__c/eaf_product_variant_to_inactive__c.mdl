@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_product_variant_to_inactive__c (
+   label('eAF - Product Variant to Inactive Substance - Multipass'),
+   active(false),
+   description('Product Variant with Product Variant Inactive Ingredients (Child) and Inactive Ingredient for use in the eAF product report for product variant.'),
+   primary_object('product_detail__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

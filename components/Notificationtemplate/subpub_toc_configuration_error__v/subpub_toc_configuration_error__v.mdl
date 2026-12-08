@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate subpub_toc_configuration_error__v (
+   label('Table of Contents Configuration Errors'),
+   active(true),
+   description('A notification used to inform users that their Table of Contents are incorrectly configured and could not be generated'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Create Table of Contents Failed'),
+   notification('<p>The Table of Contents for ${objectLabel} could not be generated for the following reasons:</p><ul>${failureMessage}</ul></p>.<p>Correct these errors and execute <i>Generate Table of Contents</i> on ${objectLabel} again.</p>'),
+   email_body('<p>The Table of Contents for ${objectLabel} could not be generated for the following reasons:</p><ul>${failureMessage}</ul></p>.<p>Correct these errors and execute <i>Generate Table of Contents</i> on ${objectLabel} again.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

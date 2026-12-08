@@ -1,0 +1,8 @@
+RECREATE Pagelayout application_ii_manufacturing_detail__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Application II Manufacturing Detail Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,19 @@
+RECREATE Queue rim_to_clinical_outbound_queue__v (
+   label('RIM to Clinical outbound queue'),
+   active(true),
+   description(),
+   message_delivery_event_handler(),
+   message_delivery_event_handler_user(''),
+   message_processor(),
+   message_processor_user(),
+   rollback_on_error(true),
+   sequential(false),
+   type('outbound'),
+   Queueconnection rim_to_clinical_queue_connection__v(
+      label('RIM to Clinical queue connection'),
+      active(true),
+      connection_name('rim_to_clinical_connection__v'),
+      connection_type('vault_to_vault__sys'),
+      deliver_to_queue('rim_to_clinical_inbound_queue__v')
+   )
+);

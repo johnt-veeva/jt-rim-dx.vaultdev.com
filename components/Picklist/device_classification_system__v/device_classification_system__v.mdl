@@ -1,0 +1,46 @@
+RECREATE Picklist device_classification_system__v (
+   label('Device Nomenclature System'),
+   active(true),
+   Picklistentry gmdn__v(
+      value('GMDN'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry fda_product_classification__v(
+      value('FDA'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry umdns__v(
+      value('UMDNS'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry amdns__v(
+      value('AMDNS'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry jmdn__v(
+      value('JMDN'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry eaeu__v(
+      value('EAEU'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry emdn__v(
+      value('EMDN'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry nmpa__v(
+      value('NMPA'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,211 @@
+RECREATE Picklist question_topic__v (
+   label('Question Topic'),
+   active(true),
+   Picklistentry acceptance_criteria__v(
+      value('Acceptance Criteria'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry admin_procedural_other__v(
+      value('Admin / Procedural / Other'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry bse_tse__v(
+      value('BSE / TSE'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry clinical_pharmacology__v(
+      value('Clinical Pharmacology'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry comparability__v(
+      value('Comparability'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry compatibility__v(
+      value('Compatibility'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry container_closure_integrity__v(
+      value('Container Closure Integrity'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry crfs__v(
+      value('CRFs'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry dose_schedule_treatment_duration__v(
+      value('Dose / Schedule / Treatment Duration'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry dose_escalation_expansion__v(
+      value('Dose Escalation / Expansion'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry drug_product__v(
+      value('Drug Product'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry drug_substance__v(
+      value('Drug Substance'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry efficacy__v(
+      value('Efficacy'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry eligibility_criteria__v(
+      value('Eligibility Criteria'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry end_of_study_continuation_of_therapy__v(
+      value('End of study / Continuation of therapy'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry exclusivity_patents__v(
+      value('Exclusivity / Patents'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry expiry__v(
+      value('Expiry'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry genotoxicity__v(
+      value('Genotoxicity'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry icf__v(
+      value('ICF'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry in_process_analytical_methods__v(
+      value('In Process Analytical Methods'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry in_process_controls__v(
+      value('In Process Controls'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry labeling__v(
+      value('Labeling'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry narratives__v(
+      value('Narratives'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry orphan__v(
+      value('Orphan'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry pediatric__v(
+      value('Pediatric'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry periodic_reports__v(
+      value('Periodic Reports'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry pharmacokinetics__v(
+      value('Pharmacokinetics'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry pharmacology__v(
+      value('Pharmacology'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry post_marketing_measures__v(
+      value('Post Marketing Measures'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry pros_qol__v(
+      value('PROs / QoL'),
+      order(29),
+      active(true)
+   ),
+   Picklistentry quality_assurance__v(
+      value('Quality Assurance'),
+      order(30),
+      active(true)
+   ),
+   Picklistentry reproductive_developmental__v(
+      value('Reproductive / Developmental'),
+      order(31),
+      active(true)
+   ),
+   Picklistentry risk_management__v(
+      value('Risk Management'),
+      order(32),
+      active(true)
+   ),
+   Picklistentry safety__v(
+      value('Safety'),
+      order(33),
+      active(true)
+   ),
+   Picklistentry shelf_life__v(
+      value('Shelf Life'),
+      order(34),
+      active(true)
+   ),
+   Picklistentry stability__v(
+      value('Stability'),
+      order(35),
+      active(true)
+   ),
+   Picklistentry statistics__v(
+      value('Statistics'),
+      order(36),
+      active(true)
+   ),
+   Picklistentry study_design__v(
+      value('Study Design'),
+      order(37),
+      active(true)
+   ),
+   Picklistentry study_endpointsobjectives__v(
+      value('Study Endpoints/Objectives'),
+      order(38),
+      active(true)
+   ),
+   Picklistentry toxicology__v(
+      value('Toxicology'),
+      order(39),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(40),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

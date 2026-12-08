@@ -1,0 +1,8 @@
+RECREATE Vsmpicklist meeting_format__v (
+   label('Format'),
+   active(true),
+   description('Defines format options used by ha_meeting__v.meeting_format__v, including In Person, Virtual, and Written Response, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.meeting_format__v'),
+   target_label('Format')
+);

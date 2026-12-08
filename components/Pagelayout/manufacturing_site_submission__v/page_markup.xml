@@ -1,0 +1,134 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.submission__v.manufacturing_site_submission__v">
+    <vault:page label="Submission Details" name="submission_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="xml_submission_id__v" />
+                <vault:field reference="application__v" />
+                <vault:field reference="application_type__v" />
+                <vault:field reference="submission_type__rim" />
+                <vault:field reference="submission_subtype__rim" />
+                <vault:field reference="dossier_format__v" />
+                <vault:control reference="publishing_status_submission__v" name="publishing_status_submission__c" label="Publishing Status" helpContent="Displays the progress of the publishing. Hovering over the Harvey ball will display more details. Refresh will refresh the Harvey ball and hovercard." />
+                <vault:field reference="dossier_status__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Important Dates" name="important_dates__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="planned_submission_date__rim" />
+                <vault:field reference="actual_submission_date__rim" />
+                <vault:field reference="dispatch_date__rim" />
+                <vault:field reference="last_dispatch_date__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Countries" name="submission_countries__c">
+            <vault:relatedObject relationship="submission_countries__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="country__rim" width="200px" />
+                <vault:field reference="country__rimr.region__v" width="200px" />
+                <vault:field reference="xml_country_code__v" width="200px" />
+                <vault:field reference="use_for_content_planning__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Languages" name="submission_languages__c">
+            <vault:relatedObject relationship="submission_languages__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="country__rim" width="200px" />
+                <vault:field reference="language__rimr.created_by__v" width="200px" />
+                <vault:field reference="language__rimr.language_code__rim" width="200px" />
+                <vault:field reference="xml_language_code__v" width="200px" />
+                <vault:field reference="use_for_content_planning__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Transactions" name="related_transactions__c">
+        <vault:section title="Regulatory Objectives" name="submission_regulatory_objectives__c">
+            <vault:relatedObject relationship="submission_regulatory_objectives__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="true">
+                <vault:field reference="regulatory_objective__vr.name__v" width="200px" />
+                <vault:field reference="regulatory_objective__vr.actual_approval_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.application__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.description_of_change__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.expected_ha_response_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.initial_submission_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.target_approval_date__rim" width="200px" />
+                <vault:field reference="regulatory_objective__vr.regulatory_objective_type__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Related Submission" name="related_submission__c">
+            <vault:relatedObject relationship="related_submission__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="lead_submission__rim" width="200px" />
+                <vault:field reference="related_application__rim" width="200px" />
+                <vault:field reference="related_submission_id__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Inbound Related Submission" name="inbound_related_submission__c">
+            <vault:relatedObject relationship="related_submission1__rimr" preventRecordCreate="true" modalCreateRecord="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="lead_submission__rim" width="200px" />
+                <vault:field reference="related_application__rim" width="200px" />
+                <vault:field reference="related_submission_id__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Site Details" name="site_details__c">
+        <vault:section title="Site Roles" name="submission_site_roles__c">
+            <vault:relatedObject relationship="submission_site_roles__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="application_source__v" width="200px" />
+                <vault:field reference="manufacturing_site__v" width="200px" />
+                <vault:field reference="site_product_type__v" width="200px" />
+                <vault:field reference="site_role__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Site Contacts" name="submission_site_contacts__c">
+            <vault:relatedObject relationship="submission_site_contacts__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="application_source__v" width="200px" />
+                <vault:field reference="manufacturing_site__v" width="200px" />
+                <vault:field reference="site_product_type__v" width="200px" />
+                <vault:field reference="contact__v" width="200px" />
+                <vault:field reference="contact_role__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Site Organizations" name="submission_site_organizations__c">
+            <vault:relatedObject relationship="submission_site_organizations__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="application_source__v" width="200px" />
+                <vault:field reference="manufacturing_site__v" width="200px" />
+                <vault:field reference="site_product_type__v" width="200px" />
+                <vault:field reference="organization__v" width="200px" />
+                <vault:field reference="organization_role__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Contacts" name="contacts__c">
+            <vault:relatedObject relationship="submission_contacts__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="contact__rimr.name__v" width="200px" />
+                <vault:field reference="application_source__v" width="200px" />
+                <vault:field reference="contact__rimr.contact_type__rim" width="200px" />
+                <vault:field reference="contact__rimr.email_address__rim" width="200px" />
+                <vault:field reference="contact__rimr.organization__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="system_information__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="dossier_details__v" />
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="external_id__v" />
+                <vault:field reference="object_type__v" />
+                <vault:field reference="applicable_product_type__v" />
+                <vault:field reference="application_region__rim" />
+                <vault:field reference="application_lead_market__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

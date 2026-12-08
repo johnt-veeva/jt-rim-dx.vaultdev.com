@@ -1,0 +1,14 @@
+RECREATE Jobmetadata fix_ads_unique_keys__v (
+   label('Fix Active Dossier Structure Uniqueness Keys'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Checks for incorrect Active Dossier Structure Uniqueness Keys and regenerates them if necessary.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.activedossier.dataconsistency.FixAdsUniquenessKeysJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued',
+      'running'),
+   timeout_duration()
+);

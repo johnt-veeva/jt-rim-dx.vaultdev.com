@@ -1,0 +1,15 @@
+RECREATE Layoutrule email_detail_page_layout__c.hide_error_details__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(bounce_reason__sys) && IsBlank(failure_reason__sys)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('details__c'),
+   hide_layout(false),
+   label('Hide Error Details'),
+   order(100)
+);

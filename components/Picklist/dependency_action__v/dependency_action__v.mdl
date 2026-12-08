@@ -1,0 +1,16 @@
+RECREATE Picklist dependency_action__v (
+   label('Dependency Action'),
+   active(true),
+   Picklistentry on_submission__v(
+      value('On Submission'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry on_approval__v(
+      value('On Approval'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

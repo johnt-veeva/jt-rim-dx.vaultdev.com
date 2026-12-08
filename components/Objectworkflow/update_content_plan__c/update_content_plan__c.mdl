@@ -1,0 +1,62 @@
+RECREATE Objectworkflow update_content_plan__c (
+   label('Update Content Plan'),
+   active(true),
+   object_lifecycles('Objectlifecycle.submission_lifecycle_lifecycle__c'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description('This workflow allows Update Content Plan action to be triggered without prompting for Content Plan Template selection.'),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(@workflow_variables.xml),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep decision_update_as_inactive__c(
+      label('Decision: Update as Inactive'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.decision_update_as_inactive__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.decision_update_as_inactive__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep update_content_plan__c(
+      label('Update Content Plan'),
+      type('action'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.update_content_plan__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep update_cp_as_inactive__c(
+      label('Update CP as Inactive'),
+      type('action'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.update_cp_as_inactive__c.step_detail.xml),
+      description()
+   )
+);

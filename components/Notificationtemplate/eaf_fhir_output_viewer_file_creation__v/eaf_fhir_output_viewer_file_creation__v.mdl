@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate eaf_fhir_output_viewer_file_creation__v (
+   label('eAF FHIR Output Viewer File'),
+   active(true),
+   description('Communicates the results of the Generate Data Viewer Files action.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('eAF FHIR Output Viewer File creation completed with ${Custom.totalFhirSectionWarningsLogged} warnings and ${Custom.totalFhirSectionFailuresLogged} failures'),
+   notification('<p>The data viewer file for <a href="${Custom.documentUrl}">${Custom.documentName}</a> has been created. You may now open the data viewer from the document.</p><p>For details, see <a href="${Custom.fileInfo}">results log</a>.</p>'),
+   email_body('<p>The data viewer file for <a href="${Custom.documentUrl}">${Custom.documentName}</a> has been created. You may now open the data viewer from the document.</p><p>For details, see <a href="${Custom.fileInfo}">results log</a>.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

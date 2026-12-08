@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="NONE" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>true</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>false</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="registration_packaging__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="registration_packaging__rim.packaging__rim" type="documentProperty" index="1" columnWidth="155" />
+        <vrp:column key="registration_packaging__rim.packaging_site__rim" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="registration_packaging__rim.shelf_life1__rim" type="documentProperty" index="3" columnWidth="155" />
+        <vrp:column key="registration_packaging__rim.manufacturing_site_role__v" type="documentProperty" index="4" columnWidth="161" />
+        <vrp:column key="registration_packaging__rim.drug_product__rim" type="documentProperty" index="5" columnWidth="155" />
+        <vrp:column key="registration_packaging__rim.product_detail__rim" type="documentProperty" index="6" columnWidth="155" />
+        <vrp:column key="registration_packaging__rim.state__v" type="documentProperty" index="7" columnWidth="155" />
+        <vrp:column key="registration_packaging__rim.packaging_udidi__v" type="documentProperty" index="8" columnWidth="155" />
+        <vrp:column key="registration_packaging__rim.regulatory_objective__rim" type="documentProperty" index="9" columnWidth="155" />
+    </vrp:columns>
+</vrp:reportFormat>

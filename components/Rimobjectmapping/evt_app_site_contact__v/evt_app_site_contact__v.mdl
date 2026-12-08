@@ -1,0 +1,42 @@
+RECREATE Rimobjectmapping evt_app_site_contact__v (
+   label(),
+   active(true),
+   source_object('Object.event_site_contact__v'),
+   target_object('Object.application_site_contact__v'),
+   Rimfieldmapping contact__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.contact__v'),
+      source_object('Object.event_site_contact__v'),
+      target_field('Field.contact__v'),
+      target_object('Object.application_site_contact__v')
+   ),
+   Rimfieldmapping contact_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.contact_role__v'),
+      source_object('Object.event_site_contact__v'),
+      target_field('Field.contact_role__v'),
+      target_object('Object.application_site_contact__v')
+   ),
+   Rimfieldmapping manufacturing_site__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_site__v'),
+      source_object('Object.event_site_contact__v'),
+      target_field('Field.manufacturing_site__v'),
+      target_object('Object.application_site_contact__v')
+   ),
+   Rimfieldmapping site_product_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_product_type__v'),
+      source_object('Object.event_site_contact__v'),
+      target_field('Field.site_product_type__v'),
+      target_object('Object.application_site_contact__v')
+   )
+);

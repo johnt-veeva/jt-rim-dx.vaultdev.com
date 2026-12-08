@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate extract_pack_level_reg_records_failed__v (
+   label('Extract Pack-Level Reg Records Failed'),
+   active(true),
+   description('Message template for unsuccessful extract of pack-level Registration Records in RIM Maintenance'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Pack-Level Registration Records Extract has failed.'),
+   notification('<p>Extract of Pack-Level Registration Records has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.packLevelRegExtractErrors}</p>'),
+   email_body('<p>Extract of Pack-Level Registration Records has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.packLevelRegExtractErrors}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

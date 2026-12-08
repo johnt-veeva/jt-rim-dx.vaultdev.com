@@ -1,0 +1,16 @@
+RECREATE Layoutrule device_marketing_reg__c.hide_renewal_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('renewal_required__v !=true'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('renewal_due_date__v',
+      'expiration_date__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Renewal Fields'),
+   order(600)
+);

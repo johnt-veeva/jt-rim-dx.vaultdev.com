@@ -1,0 +1,190 @@
+RECREATE Messagegroup document_set_management_messages__v (
+   label('Improved Document Set Management Message'),
+   active(true),
+   Message all_doc_set_templates_invalid__v(
+      label(),
+      active(true),
+      default_value('All selected ${documentSetTemplatePluralObjectLabel} are invalid for creation.'),
+      system_managed(true)
+   ),
+   Message all_doc_sets_invalid__v(
+      label(),
+      active(true),
+      default_value('All selected ${documentSetObjectPluralLabel} are invalid for ${editType} edit type.'),
+      system_managed(true)
+   ),
+   Message bulk_edit_notification_edit_type__v(
+      label(),
+      active(true),
+      default_value('Edit Type'),
+      system_managed(true)
+   ),
+   Message bulk_edit_notification_invalid_doc_set__v(
+      label(),
+      active(true),
+      default_value('${count} invalid ${documentSetObjectLabel}'),
+      system_managed(true)
+   ),
+   Message bulk_edit_notification_results_plural__v(
+      label(),
+      active(true),
+      default_value('${resultsLabel} with ${count} failures'),
+      system_managed(true)
+   ),
+   Message bulk_edit_notification_results_singular__v(
+      label(),
+      active(true),
+      default_value('${resultsLabel} with ${count} failure'),
+      system_managed(true)
+   ),
+   Message conflicting_job_running__v(
+      label(),
+      active(true),
+      default_value('An operation is currently processing this ${objectLabel}. Please try again later once the operation completes.'),
+      system_managed(true)
+   ),
+   Message doc_set_related_to_plan_record_limit__v(
+      label(),
+      active(true),
+      default_value('Cannot relate more than ${limit} ${documentSetObjectPluralLabel} to a ${objectLabel}.'),
+      system_managed(true)
+   ),
+   Message document_set_template_selection_limit__v(
+      label(),
+      active(true),
+      default_value('${eventObjectLabel} has ${docSetCount} ${documentSetPluralObjectLabel}. Cannot create more than ${limit} total ${documentSetPluralObjectLabel} for ${eventObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message duplicate_document_set_record__v(
+      label(),
+      active(true),
+      default_value('This ${documentSetTemplateObjectLabel} is already used on this ${eventObjectLabel}. ${documentSetObjectLabel} ID: ${documentSetRecordId}.'),
+      system_managed(true)
+   ),
+   Message edit_activity_on_inactive_document_set__v(
+      label(),
+      active(true),
+      default_value('Cannot assign ${activityPluralLabel} to an inactive ${documentSetObjectLabel} record.'),
+      system_managed(true)
+   ),
+   Message exceeds_plan_record_limit__v(
+      label(),
+      active(true),
+      default_value('Limit of ${limit} records for selection.'),
+      system_managed(true)
+   ),
+   Message existing_document_set_name__v(
+      label(),
+      active(true),
+      default_value('${documentSetObjectLabel} with this ${nameFieldLabel} already exists. Populate the existing record with this ${documentSetTemplateObjectLabel} or rename the existing record and try again.'),
+      system_managed(true)
+   ),
+   Message feature_not_enabled__v(
+      label(),
+      active(true),
+      default_value('Cannot create, edit, or delete ${objectLabel} records without enabling Improved Document Set Management.'),
+      system_managed(true)
+   ),
+   Message inaccessible_document_set_template__v(
+      label(),
+      active(true),
+      default_value('This ${documentSetTemplateObjectLabel} record no longer exists.'),
+      system_managed(true)
+   ),
+   Message inaccessible_record__v(
+      label(),
+      active(true),
+      default_value('Record no longer exists.'),
+      system_managed(true)
+   ),
+   Message inaccessible_record_with_label__v(
+      label(),
+      active(true),
+      default_value('This ${objectLabel} record is no longer accessible.'),
+      system_managed(true)
+   ),
+   Message inactive_record__v(
+      label(),
+      active(true),
+      default_value('Record is inactive and can only be removed, not added.'),
+      system_managed(true)
+   ),
+   Message inactive_record_with_label__v(
+      label(),
+      active(true),
+      default_value('This ${objectLabel} record is inactive.'),
+      system_managed(true)
+   ),
+   Message insufficient_doc_set_field_permissions__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to ${documentSetObjectPluralLabel}.'),
+      system_managed(true)
+   ),
+   Message invalid_global_submission__v(
+      label(),
+      active(true),
+      default_value('The root ${edlObjectLabel} record must reference a valid active ${globalSubmissionTypeLabel} record.'),
+      system_managed(true)
+   ),
+   Message invalid_related_event__v(
+      label(),
+      active(true),
+      default_value('Record is child of a different ${eventObjectLabel} and can only be removed, not added.'),
+      system_managed(true)
+   ),
+   Message invalid_related_event_with_label__v(
+      label(),
+      active(true),
+      default_value('This ${objectLabel} record is related to a different ${eventObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message missing_create_from_template_permission__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to create ${documentSetObjectPluralLabel} from template.'),
+      system_managed(true)
+   ),
+   Message missing_doc_set_assignment_permission__v(
+      label(),
+      active(true),
+      default_value('Insufficient permission to assign ${documentSetObjectPluralLabel}.'),
+      system_managed(true)
+   ),
+   Message missing_view_permissions__v(
+      label(),
+      active(true),
+      default_value('Insufficient permission to view object: ${objectLabels}.'),
+      system_managed(true)
+   ),
+   Message no_bulk_edit_changes__v(
+      label(),
+      active(true),
+      default_value('No changes needed to achieve desired ${documentSetObjectLabel} edits.'),
+      system_managed(true)
+   ),
+   Message reached_document_set_limit__v(
+      label(),
+      active(true),
+      default_value('Cannot create more than ${limit} ${objectPluralLabel} for a ${parentObjectLabel}.'),
+      system_managed(true)
+   ),
+   Message sys_managed_doc_set_cp_comparison__v(
+      label(),
+      active(true),
+      default_value('${documentSetContentPlanComparisonObjectLabel} relationships are system-managed.'),
+      system_managed(true)
+   ),
+   Message sys_managed_document_set_activity__v(
+      label(),
+      active(true),
+      default_value('Cannot create, edit, or delete ${documentSetActivityObjectLabel} relationships. Please use the ${documentSetObjectLabel} section on the ${eventObjectLabel} details page.'),
+      system_managed(true)
+   ),
+   Message sys_managed_document_set_edl__v(
+      label(),
+      active(true),
+      default_value('Cannot create, edit, or delete ${documentSetRelatedObjectLabel} relationships. Please use the ${documentSetObjectLabel} column in the ${edlObjectLabel} Viewer.'),
+      system_managed(true)
+   )
+);

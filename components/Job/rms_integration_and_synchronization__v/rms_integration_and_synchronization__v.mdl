@@ -1,0 +1,29 @@
+RECREATE Job rms_integration_and_synchronization__v (
+   active(false),
+   active_after_clone(false),
+   auto_complete_workflow_step(false),
+   day_of_month(0),
+   hourly_interval(),
+   label('RMS Integration and Synchronization'),
+   month_repeat_type(),
+   owner('group:Group.vault_owners__v'),
+   priority('normal'),
+   repeat_on_days('Mon'),
+   Rmsintegrationjobaction rms_integration_and_synchronization__c(
+      conditions('"\"\\\"{\\\\\\\"listValues\\\\\\\":\\\\\\\"100000000002,100000000004,100000072049,100000072050,100000072051,100000072052,100000072057,100000073343,100000073344,100000073345,100000073347,100000110633,100000154441,100000154442,100000155688,100000160406,200000000004,200000000006,200000000014,200000000120,200000000323,200000000324,200000003199,100000155531,220000000000,220000000017,100000072054,100000108853,100000000008,100000000003,200000000008,200000000007\\\\\\\"}\\\"\""',
+         '"\"\\\"{\\\\\\\"termStatusValue\\\\\\\":\\\\\\\"CURRENT,PROVISIONAL,NON_CURRENT,\\\\\\\"}\\\"\""',
+         '"\"\\\"{\\\\\\\"domainValue\\\\\\\":\\\\\\\"humanUse,veterinaryUse,\\\\\\\"}\\\"\""',
+         '"\"\\\"{\\\\\\\"updateInactiveTerms\\\\\\\":true}\\\"\""'),
+      label('RMS Integration and Synchronization'),
+      primary_action(true)
+   ),
+   schedule('weekly'),
+   time('4:00'),
+   timezone('America/New_York'),
+   trigger_date(),
+   type('rms_external_url__v'),
+   usages(),
+   use_vault_time(false),
+   week_day(),
+   week_number(0)
+);

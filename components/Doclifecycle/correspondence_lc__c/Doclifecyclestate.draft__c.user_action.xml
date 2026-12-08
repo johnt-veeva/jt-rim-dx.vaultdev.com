@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="final__c" label="Mark as Final" publicKey="mark_as_final__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

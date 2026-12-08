@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate central_data_sync_success__v (
+   label('RIM Standard Reference Data Sync Success'),
+   active(true),
+   description('Message template for successful completion of the RIM Standard Reference Data Sync job'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('RIM Standard Reference Data Sync Successfully Completed'),
+   notification('<p>The job for RIM Standard Reference Data Sync has successfully completed.</p>
+<p><b>Successfully Updated Objects:</b></p>
+<ul>${Custom.updated_objects}</ul>'),
+   email_body('<p>The job for RIM Standard Reference Data Sync has successfully completed.</p>
+<p><b>Successfully Updated Objects:</b></p>
+<ul>${Custom.updated_objects}</ul>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

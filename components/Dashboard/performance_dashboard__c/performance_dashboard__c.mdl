@@ -1,0 +1,10 @@
+RECREATE Dashboard performance_dashboard__c (
+   active(true),
+   label('Performance Dashboard'),
+   description(),
+   editors(),
+   viewers('Group.all_internal_users__v'),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

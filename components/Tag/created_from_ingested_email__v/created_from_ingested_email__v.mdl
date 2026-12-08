@@ -1,0 +1,7 @@
+RECREATE Tag created_from_ingested_email__v (
+   label('Created from Ingested Email'),
+   phrases(),
+   auto_tag(false),
+   include_archive(false),
+   active(true)
+);

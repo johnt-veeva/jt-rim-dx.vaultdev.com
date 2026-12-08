@@ -1,0 +1,8 @@
+RECREATE Objectvalidation classification_system__rim.check_paediatric_use__c (
+   label('Check Paediatric use'),
+   active(true),
+   expression('(paediatric_use_indication__vr.vault_rim_uuid__v=''85d1eed4-a256-49d0-854f-e0aa15e47947'' && paediatric_use__v=true) || (paediatric_use_indication__vr.vault_rim_uuid__v=''583a5996-876b-4598-8cc3-39a597e5eb57'' && paediatric_use__v=false)'),
+   description(),
+   error_message('Please ensure Paediatric Use and Paediatric Indiction get the same value.'),
+   error_location('paediatric_use_indication__v')
+);

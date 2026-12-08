@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="workflow.workflow_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="workflow.workflow_status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="workflow.workflow_dueDate__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="workflow.workflow_initiator__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="INLASTDAYS" leftValue="task.task_dueDate__v" rightValue="180" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="task.task_status__v" rightValue="assigned" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="task.task_name__v" rightValue="approval_mdw_label_lifecycle__c.approval_task__c" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="task.task_assignee__v" groupBySortOn="task.task_assignee__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="workflow.workflow_name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

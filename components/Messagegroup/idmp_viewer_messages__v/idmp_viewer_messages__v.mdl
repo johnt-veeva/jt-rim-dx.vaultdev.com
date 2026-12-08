@@ -1,0 +1,826 @@
+RECREATE Messagegroup idmp_viewer_messages__v (
+   label('IDMP Viewer Message'),
+   active(true),
+   Message all__v(
+      label(),
+      active(true),
+      default_value('All'),
+      system_managed(true)
+   ),
+   Message all_elements__v(
+      label(),
+      active(true),
+      default_value('All Elements'),
+      system_managed(true)
+   ),
+   Message apply__v(
+      label(),
+      active(true),
+      default_value('Apply'),
+      system_managed(true)
+   ),
+   Message cell_highlight_help_text__v(
+      label(),
+      active(true),
+      default_value('Highlighted values indicate a difference among like records. Some differences are expected.'),
+      system_managed(true)
+   ),
+   Message clear_all__v(
+      label(),
+      active(true),
+      default_value('Clear All'),
+      system_managed(true)
+   ),
+   Message collapse_mp__v(
+      label(),
+      active(true),
+      default_value('Collapse Medicinal Product'),
+      system_managed(true)
+   ),
+   Message commit__v(
+      label(),
+      active(true),
+      default_value('Commit'),
+      system_managed(true)
+   ),
+   Message commit_error__v(
+      label(),
+      active(true),
+      default_value('Failure: Error occurred while applying your changes to the IDMP output records.'),
+      system_managed(true)
+   ),
+   Message commit_idmp_data_view_action_label__v(
+      label(),
+      active(true),
+      default_value('Commit IDMP Data View'),
+      system_managed(true)
+   ),
+   Message commit_idmp_data_view_csv_title__v(
+      label(),
+      active(true),
+      default_value('Commit IDMP Data View job results'),
+      system_managed(true)
+   ),
+   Message commit_success__v(
+      label(),
+      active(true),
+      default_value('Applying your changes to the IDMP output records. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message compare__v(
+      label(),
+      active(true),
+      default_value('Compare'),
+      system_managed(true)
+   ),
+   Message compare_data__v(
+      label(),
+      active(true),
+      default_value('Compare Data'),
+      system_managed(true)
+   ),
+   Message confirm_change__v(
+      label(),
+      active(true),
+      default_value('Confirm Change'),
+      system_managed(true)
+   ),
+   Message confirm_change_description2__v(
+      label(),
+      active(true),
+      default_value('This action permanently ends the session and inactivates the session link. Click Continue to save changes. Click Cancel to return to the viewer and continue your current session.'),
+      system_managed(true)
+   ),
+   Message confirm_change_description__v(
+      label(),
+      active(true),
+      default_value('This action permanently ends the session and inactivates the session link. Click Commit to save changes. Click Cancel to return to the viewer and continue your current session.'),
+      system_managed(true)
+   ),
+   Message could_not_load_view__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred. IDMP Data View could not be loaded.'),
+      system_managed(true)
+   ),
+   Message data_set_limit__v(
+      label(),
+      active(true),
+      default_value('Dataset limit has been reached'),
+      system_managed(true)
+   ),
+   Message data_set_limit_error__v(
+      label(),
+      active(true),
+      default_value('No more than 20 medicinal product data sets may be included in the IDMP data view. A data set may be IDMP data generated from RIM for a Medicinal Product, a FHIR message or PMS data for a medicinal product.'),
+      system_managed(true)
+   ),
+   Message data_view_selection__v(
+      label(),
+      active(true),
+      default_value('Data View Selection'),
+      system_managed(true)
+   ),
+   Message different_user_commit_idmp_viewer__v(
+      label(),
+      active(true),
+      default_value('The user running commit operation is not the user owning the product data submission'),
+      system_managed(true)
+   ),
+   Message differing_values__v(
+      label(),
+      active(true),
+      default_value('Differing Values'),
+      system_managed(true)
+   ),
+   Message differing_values_tooltip__v(
+      label(),
+      active(true),
+      default_value('View Only Values that are not the same'),
+      system_managed(true)
+   ),
+   Message displaying_fhir_only__v(
+      label(),
+      active(true),
+      default_value('Displaying FHIR Only'),
+      system_managed(true)
+   ),
+   Message displaying_values_description__v(
+      label(),
+      active(true),
+      default_value('Displaying values for ${0}. Validate if these are correct.'),
+      system_managed(true)
+   ),
+   Message duplicate_field_value_warning__v(
+      label(),
+      active(true),
+      default_value('XML Parser Warning: Duplicate field value for object: ${object_name}, field: ${field_key}, field value: ${field_value}'),
+      system_managed(true)
+   ),
+   Message duplicate_matched_fhir_record_warning__v(
+      label(),
+      active(true),
+      default_value('External data matched to multiple IDMP output records for object name: ${object_name}, with matching IDMP output records: ${record_name}'),
+      system_managed(true)
+   ),
+   Message duplicate_reference_id_warning__v(
+      label(),
+      active(true),
+      default_value('XML Parser Warning: Duplicate reference value for object: ${object_name}, reference key: ${reference_key}, reference id: ${reference_id}'),
+      system_managed(true)
+   ),
+   Message empty_pms_response_body__v(
+      label(),
+      active(true),
+      default_value('Empty response body retrieved for ${medicinalProductName} with the PMS ID ${pmsId} in PMS Server'),
+      system_managed(true)
+   ),
+   Message expand_mp__v(
+      label(),
+      active(true),
+      default_value('Expand Medicinal Product'),
+      system_managed(true)
+   ),
+   Message failed_to_fetch_pms_data__v(
+      label(),
+      active(true),
+      default_value('Failed to retrieve PMS data for ${medicinalProductName} with the PMS ID ${pmsId} in PMS Server with the following response: ${responseMessage}'),
+      system_managed(true)
+   ),
+   Message failed_to_parse_pms_data__v(
+      label(),
+      active(true),
+      default_value('Failed to parse PMS data for ${medicinalProductName} with the PMS ID ${pmsId} fetched from the PMS Server'),
+      system_managed(true)
+   ),
+   Message failed_to_save_pms_response__v(
+      label(),
+      active(true),
+      default_value('Failed to save PMS response for ${medicinalProductName} with the PMS ID ${pmsId} fetched from the PMS Server'),
+      system_managed(true)
+   ),
+   Message failure_error_list__v(
+      label(),
+      active(true),
+      default_value('Idmp viewer commit failure error list'),
+      system_managed(true)
+   ),
+   Message fhir__v(
+      label(),
+      active(true),
+      default_value('FHIR'),
+      system_managed(true)
+   ),
+   Message fhir_data__v(
+      label(),
+      active(true),
+      default_value('FHIR Data'),
+      system_managed(true)
+   ),
+   Message fhir_message__v(
+      label(),
+      active(true),
+      default_value('Fhir Message'),
+      system_managed(true)
+   ),
+   Message fhir_message_limit__v(
+      label(),
+      active(true),
+      default_value('No more than ${limit} FHIR Message(s) can be selected'),
+      system_managed(true)
+   ),
+   Message fhir_messages__v(
+      label(),
+      active(true),
+      default_value('FHIR Messages'),
+      system_managed(true)
+   ),
+   Message field_label__v(
+      label(),
+      active(true),
+      default_value('Field Label: '),
+      system_managed(true)
+   ),
+   Message filters__v(
+      label(),
+      active(true),
+      default_value('Filters'),
+      system_managed(true)
+   ),
+   Message filters_with_count__v(
+      label(),
+      active(true),
+      default_value('Filters (${0})'),
+      system_managed(true)
+   ),
+   Message generate_data_view_from_idmp_pds__v(
+      label(),
+      active(true),
+      default_value('Generate IDMP Data View was triggered on IDMP PDS record'),
+      system_managed(true)
+   ),
+   Message generate_data_view_warning_message__v(
+      label(),
+      active(true),
+      default_value('IDMP PDS are skipped because multiple IDMP PDS records associated with the same combination of MP and RO'),
+      system_managed(true)
+   ),
+   Message generate_idmp_data_view_action_label__v(
+      label(),
+      active(true),
+      default_value('Generate IDMP Data View'),
+      system_managed(true)
+   ),
+   Message generate_idmp_data_view_success_message__v(
+      label(),
+      active(true),
+      default_value('successfully'),
+      system_managed(true)
+   ),
+   Message generate_idmp_data_view_warning_message__v(
+      label(),
+      active(true),
+      default_value('with warnings'),
+      system_managed(true)
+   ),
+   Message generate_idmp_records_job_success__v(
+      label(),
+      active(true),
+      default_value('Generating IDMP records. You will be notified when the job completes.'),
+      system_managed(true)
+   ),
+   Message generating_idmp_view_dialog__v(
+      label(),
+      active(true),
+      default_value('Generating IDMP View. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message grid_save_error__v(
+      label(),
+      active(true),
+      default_value('Unexpected error occurred while saving. Please try again at a later time.'),
+      system_managed(true)
+   ),
+   Message hide_navigation__v(
+      label(),
+      active(true),
+      default_value('Hide Navigation'),
+      system_managed(true)
+   ),
+   Message id_label__v(
+      label(),
+      active(true),
+      default_value('ID'),
+      system_managed(true)
+   ),
+   Message idmp_changes_saved__v(
+      label(),
+      active(true),
+      default_value('Changes to IDMP output data have been saved.'),
+      system_managed(true)
+   ),
+   Message idmp_changes_saved_conflict__v(
+      label(),
+      active(true),
+      default_value('Changes include edits in this session that have not yet been saved.'),
+      system_managed(true)
+   ),
+   Message idmp_data_view_owner__v(
+      label(),
+      active(true),
+      default_value('IDMP Data View Owner'),
+      system_managed(true)
+   ),
+   Message idmp_grouping__v(
+      label(),
+      active(true),
+      default_value('IDMP Grouping'),
+      system_managed(true)
+   ),
+   Message idmp_grouping_relate_to_pds_err_msg__v(
+      label(),
+      active(true),
+      default_value('IDMP Grouping association with at least 1 IDMP Product Data Submission record is required'),
+      system_managed(true)
+   ),
+   Message idmp_pds_fhir_skipped_warning_message__v(
+      label(),
+      active(true),
+      default_value('IDMP PDS and Fhir Message are skipped because multiple IDMP PDS records associated with the same combination of MP and RO'),
+      system_managed(true)
+   ),
+   Message idmp_pds_locked__v(
+      label(),
+      active(true),
+      default_value('Unable to generate the IDMP data viewer. This ${object_name} is currently being used by another job.'),
+      system_managed(true)
+   ),
+   Message idmp_refresh_viewer_link__v(
+      label(),
+      active(true),
+      default_value('Refresh the viewer to see updates.'),
+      system_managed(true)
+   ),
+   Message idmp_viewer_max_edits_reached__v(
+      label(),
+      active(true),
+      default_value('Cannot save changes. Viewer session has reached the maximum of ${edit_limit} edits.'),
+      system_managed(true)
+   ),
+   Message idmp_viewer_take_lock_failed__v(
+      label(),
+      active(true),
+      default_value('IDMP Viewer was not able to take a lock with message'),
+      system_managed(true)
+   ),
+   Message impacted_fhir_message__v(
+      label(),
+      active(true),
+      default_value('Impacted Fhir Message'),
+      system_managed(true)
+   ),
+   Message impacted_idmp_pds__v(
+      label(),
+      active(true),
+      default_value('Impacted IDMP PDS'),
+      system_managed(true)
+   ),
+   Message include_pms_data_help_text__v(
+      label(),
+      active(true),
+      default_value('When selected, available PMS data will be included in the IDMP Data View for the Medicinal Products included in the IDMP Grouping.'),
+      system_managed(true)
+   ),
+   Message include_pms_data_label__v(
+      label(),
+      active(true),
+      default_value('Include PMS Data'),
+      system_managed(true)
+   ),
+   Message invalid_connection_details_found_for_mp__v(
+      label(),
+      active(true),
+      default_value('Invalid connection details found for ${medicinalProductName}'),
+      system_managed(true)
+   ),
+   Message invalid_document_warning__v(
+      label(),
+      active(true),
+      default_value('Warning: Invalid documents were removed from the selection'),
+      system_managed(true)
+   ),
+   Message invalid_reference_warning__v(
+      label(),
+      active(true),
+      default_value('RegulatedAuthorization has been ignored due to an invalid reference: ${reference_id}'),
+      system_managed(true)
+   ),
+   Message launch_idmp_view_dialog__v(
+      label(),
+      active(true),
+      default_value('Launching IDMP View User Selection Dialog'),
+      system_managed(true)
+   ),
+   Message load_next__v(
+      label(),
+      active(true),
+      default_value('Load next ${size}'),
+      system_managed(true)
+   ),
+   Message lookup_pds_by_grouping_failed__v(
+      label(),
+      active(true),
+      default_value('Unable to lookup pds records for IDMP Grouping with id: ${source_id}, with error: '),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_action_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred. IDMP Data View Owners could not be updated'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_action_label__v(
+      label(),
+      active(true),
+      default_value('Manage IDMP Data View Owners'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_actually_added__v(
+      label(),
+      active(true),
+      default_value('Actually Added'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_actually_removed__v(
+      label(),
+      active(true),
+      default_value('Actually Removed'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_error__v(
+      label(),
+      active(true),
+      default_value('Error'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_failure_details__v(
+      label(),
+      active(true),
+      default_value('The Manage IDMP Data View Owners action failed to complete.'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_intended_to_add__v(
+      label(),
+      active(true),
+      default_value('Intended to Add'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_intended_to_remove__v(
+      label(),
+      active(true),
+      default_value('Intended to Remove'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_job_schedule_error__v(
+      label(),
+      active(true),
+      default_value('Failed to update data viewers because another Manage Data Viewers job is running.'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_job_success__v(
+      label(),
+      active(true),
+      default_value('Updating IDMP Data Viewers. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_none__v(
+      label(),
+      active(true),
+      default_value('None'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_users_added__v(
+      label(),
+      active(true),
+      default_value('Users Added'),
+      system_managed(true)
+   ),
+   Message manage_data_viewers_users_removed__v(
+      label(),
+      active(true),
+      default_value('Users Removed'),
+      system_managed(true)
+   ),
+   Message max_data_view_owners_error__v(
+      label(),
+      active(true),
+      default_value('No more than ${max_selected_users} data view owners may be assigned'),
+      system_managed(true)
+   ),
+   Message max_medicinal_product_exceeded__v(
+      label(),
+      active(true),
+      default_value('Error: The number of Medicinal Products associated with 1 IDMP Grouping exceeds the limit of 20'),
+      system_managed(true)
+   ),
+   Message medicinal_product__v(
+      label(),
+      active(true),
+      default_value('Medicinal Product'),
+      system_managed(true)
+   ),
+   Message medicinal_products__v(
+      label(),
+      active(true),
+      default_value('Medicinal Products'),
+      system_managed(true)
+   ),
+   Message medicinal_products_in__v(
+      label(),
+      active(true),
+      default_value('Medicinal Products in'),
+      system_managed(true)
+   ),
+   Message multiple_values__v(
+      label(),
+      active(true),
+      default_value('Multiple values'),
+      system_managed(true)
+   ),
+   Message multiple_values_for__v(
+      label(),
+      active(true),
+      default_value('Multiple values for ${0}'),
+      system_managed(true)
+   ),
+   Message name__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message name_label__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message new_value__v(
+      label(),
+      active(true),
+      default_value('New Value'),
+      system_managed(true)
+   ),
+   Message no_access_to_idmp_viewer_session__v(
+      label(),
+      active(true),
+      default_value('You do not have access to this IDMP viewer session.'),
+      system_managed(true)
+   ),
+   Message no_access_to_idmp_viewer_session_title__v(
+      label(),
+      active(true),
+      default_value('Access Denied'),
+      system_managed(true)
+   ),
+   Message no_connection_details_found_for_mp__v(
+      label(),
+      active(true),
+      default_value('No connection details found for ${medicinalProductName}'),
+      system_managed(true)
+   ),
+   Message no_documents_available__v(
+      label(),
+      active(true),
+      default_value('No documents available for selection'),
+      system_managed(true)
+   ),
+   Message not_found__v(
+      label(),
+      active(true),
+      default_value('Not found'),
+      system_managed(true)
+   ),
+   Message object_document__v(
+      label(),
+      active(true),
+      default_value('Object/Document'),
+      system_managed(true)
+   ),
+   Message object_name__v(
+      label(),
+      active(true),
+      default_value('Object Name: '),
+      system_managed(true)
+   ),
+   Message original_value__v(
+      label(),
+      active(true),
+      default_value('Original Value'),
+      system_managed(true)
+   ),
+   Message pms__v(
+      label(),
+      active(true),
+      default_value('PMS'),
+      system_managed(true)
+   ),
+   Message pms_data__v(
+      label(),
+      active(true),
+      default_value('PMS Data'),
+      system_managed(true)
+   ),
+   Message pms_fhir_message__v(
+      label(),
+      active(true),
+      default_value('PMS FHIR Message'),
+      system_managed(true)
+   ),
+   Message pms_id_not_found_for_mp__v(
+      label(),
+      active(true),
+      default_value('PMS ID is not assigned for ${medicinalProductName}'),
+      system_managed(true)
+   ),
+   Message record_id__v(
+      label(),
+      active(true),
+      default_value('Record Id'),
+      system_managed(true)
+   ),
+   Message release_lock_failed__v(
+      label(),
+      active(true),
+      default_value('Unable to release locks for the pds records related to: ${source_object_name} - ${source_id}'),
+      system_managed(true)
+   ),
+   Message release_lock_with_pds_failed__v(
+      label(),
+      active(true),
+      default_value('Unable to release a lock for pds record: ${pds_id}, with error: '),
+      system_managed(true)
+   ),
+   Message remove_pivot_files_failed__v(
+      label(),
+      active(true),
+      default_value('Unable to remove idmp viewer files related to: ${user_id} - ${source_id}'),
+      system_managed(true)
+   ),
+   Message result_summary__v(
+      label(),
+      active(true),
+      default_value('Result Summary'),
+      system_managed(true)
+   ),
+   Message return__v(
+      label(),
+      active(true),
+      default_value('Return'),
+      system_managed(true)
+   ),
+   Message return_to_selections__v(
+      label(),
+      active(true),
+      default_value('Return to selections.'),
+      system_managed(true)
+   ),
+   Message select_idmp_data_view_owner__v(
+      label(),
+      active(true),
+      default_value('Select IDMP Data View Owner'),
+      system_managed(true)
+   ),
+   Message select_idmp_data_view_owners__v(
+      label(),
+      active(true),
+      default_value('Select IDMP Data View Owner(s)'),
+      system_managed(true)
+   ),
+   Message select_idmp_element__v(
+      label(),
+      active(true),
+      default_value('Select IDMP Element'),
+      system_managed(true)
+   ),
+   Message select_related_record_type__v(
+      label(),
+      active(true),
+      default_value('Select related record type'),
+      system_managed(true)
+   ),
+   Message select_up_to__v(
+      label(),
+      active(true),
+      default_value('Select up to ${limit} rows and click the compare button to see records in compare view.'),
+      system_managed(true)
+   ),
+   Message selected__v(
+      label(),
+      active(true),
+      default_value('Selected'),
+      system_managed(true)
+   ),
+   Message show_navigation__v(
+      label(),
+      active(true),
+      default_value('Show Navigation'),
+      system_managed(true)
+   ),
+   Message skipped_fhir_message_warning__v(
+      label(),
+      active(true),
+      default_value('FHIR message was skipped because more than one MP is related to a IDMP PDS on IDMP Grouping'),
+      system_managed(true)
+   ),
+   Message skipped_fhir_mpid_mismatch_warning__v(
+      label(),
+      active(true),
+      default_value('FHIR Message skipped, medicinal product data in FHIR Message does not match provided ${mpid_field_label} in document field'),
+      system_managed(true)
+   ),
+   Message skipped_fhir_pms_id_mismatch_warning__v(
+      label(),
+      active(true),
+      default_value('FHIR Message has been skipped because its PMS ID and MP ID do not match the expected PMS ID or MP ID.'),
+      system_managed(true)
+   ),
+   Message summary__v(
+      label(),
+      active(true),
+      default_value('Summary'),
+      system_managed(true)
+   ),
+   Message text_fields__v(
+      label(),
+      active(true),
+      default_value('Only Text Fields'),
+      system_managed(true)
+   ),
+   Message text_fields_tooltip__v(
+      label(),
+      active(true),
+      default_value('View Only Text Fields'),
+      system_managed(true)
+   ),
+   Message unable_to_open_viewer__v(
+      label(),
+      active(true),
+      default_value('Unable to open viewer: ${source_object_name} - ${source_id}'),
+      system_managed(true)
+   ),
+   Message unmatched__v(
+      label(),
+      active(true),
+      default_value('Unmatched'),
+      system_managed(true)
+   ),
+   Message unmatched_fhir_record_data_warning__v(
+      label(),
+      active(true),
+      default_value('Unable to match the FHIR record with any of the Vault records for object name: ${object_name}, with matching parent data and field combination: ${field_names}'),
+      system_managed(true)
+   ),
+   Message unmatched_fhir_record_warning__v(
+      label(),
+      active(true),
+      default_value('Unable to match the FHIR record with any of the Vault records for object name: ${object_name}, with field combination: ${field_names}'),
+      system_managed(true)
+   ),
+   Message unmatched_pms_fhir_record_data_warning__v(
+      label(),
+      active(true),
+      default_value('Unable to match the PMS FHIR record with any of the Vault records for object name: ${object_name}, with matching parent data and field combination: ${field_names}'),
+      system_managed(true)
+   ),
+   Message unmatched_pms_fhir_record_warning__v(
+      label(),
+      active(true),
+      default_value('Unable to match the PMS FHIR record with any of the Vault records for object name: ${object_name}, with field combination: ${field_names}'),
+      system_managed(true)
+   ),
+   Message value__v(
+      label(),
+      active(true),
+      default_value('Value'),
+      system_managed(true)
+   ),
+   Message value_exceed_max_length__v(
+      label(),
+      active(true),
+      default_value('Please enter no more than ${0} characters for ${1}.'),
+      system_managed(true)
+   ),
+   Message vault_data_only__v(
+      label(),
+      active(true),
+      default_value('Vault Data Only'),
+      system_managed(true)
+   ),
+   Message warnings__v(
+      label(),
+      active(true),
+      default_value('Warnings'),
+      system_managed(true)
+   )
+);

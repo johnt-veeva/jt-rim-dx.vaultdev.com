@@ -1,0 +1,11 @@
+RECREATE Lifecyclestatetype cascade_activation_state_type__v (
+   label('Cascade Activation'),
+   active(true),
+   description('This state type should be assigned to the Activate Parent Intermediate state in the CPI lifecycle. This will enable the drop of a document onto an Inactive CPI to trigger the activation of the CPI and parents up the tree prior to matching.'),
+   document_lifecycle(),
+   label_message_key(),
+   lifecycle_scope('AvailableToAll'),
+   lifecycle_type('Object'),
+   object_lifecycle(),
+   state_required(true)
+);

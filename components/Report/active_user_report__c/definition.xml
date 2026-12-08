@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="user__sys.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="user__sys.last_login__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="user__sys.first_name__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="user__sys.last_name__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="user__sys.email__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="user__sys.office_phone__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="user__sys.mobile_phone__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="user__sys.title__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="user__sys.company__sys" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="user__sys.status__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="user__sys.status__v" rightValue="active__v" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="user__sys.last_login__sys" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

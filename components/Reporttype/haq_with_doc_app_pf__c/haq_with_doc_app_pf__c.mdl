@@ -1,0 +1,9 @@
+RECREATE Reporttype haq_with_doc_app_pf__c (
+   label('Health Authority Question with Docs, Apps and PF'),
+   active(true),
+   description('Health Authority Question with Document (Question Source Document) and Application and Product Family'),
+   primary_object('health_authority_question__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

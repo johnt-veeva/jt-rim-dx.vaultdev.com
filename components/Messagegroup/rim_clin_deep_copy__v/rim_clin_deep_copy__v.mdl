@@ -1,0 +1,28 @@
+RECREATE Messagegroup rim_clin_deep_copy__v (
+   label('RIM-Clinical Connection Deep Copy Message'),
+   active(true),
+   Message confirmation_message__v(
+      label(),
+      active(true),
+      default_value('This action will create a new connection record and copy all related settings, including field rules and custom configurations. Do you want to continue?'),
+      system_managed(true)
+   ),
+   Message confirmation_title__v(
+      label(),
+      active(true),
+      default_value('Copy Connection'),
+      system_managed(true)
+   ),
+   Message connection_copy_error__v(
+      label(),
+      active(true),
+      default_value('An error occurred attempting to copy the connection.'),
+      system_managed(true)
+   ),
+   Message max_connections_reached__v(
+      label(),
+      active(true),
+      default_value('You have reached the maximum number of RIM-Clinical connections allowed for this Vault. To request a limit increase, please contact Veeva Support.'),
+      system_managed(true)
+   )
+);

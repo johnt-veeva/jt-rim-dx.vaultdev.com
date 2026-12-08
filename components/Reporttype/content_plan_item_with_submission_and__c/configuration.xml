@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:upRelationships>
+        <vrt:upRelationship key="edl_item__v.primary_submission__v" />
+    </vrt:upRelationships>
+    <vrt:downRelationships>
+        <vrt:downRelationship key="matched_documents.edl_item_id__v">
+            <vrt:upRelationships>
+                <vrt:upRelationship key="matched_documents.matching_doc_id__v" />
+            </vrt:upRelationships>
+        </vrt:downRelationship>
+    </vrt:downRelationships>
+</vrt:reportType>

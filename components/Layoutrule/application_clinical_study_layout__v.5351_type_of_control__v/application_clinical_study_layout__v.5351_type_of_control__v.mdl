@@ -1,0 +1,15 @@
+RECREATE Layoutrule application_clinical_study_layout__v.5351_type_of_control__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('clinical_study_subtype__vr.name__v != ''Controlled Clinical Studies'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('xml_type_of_control__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('5.3.5.1 Type of control'),
+   order(200)
+);

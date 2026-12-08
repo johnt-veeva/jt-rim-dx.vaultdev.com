@@ -1,0 +1,8 @@
+RECREATE Objectaction activity__rim.update_impacted_country_details__c (
+   label('Update Impacted Country Details'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.rimqms.actions.RIMQMSActivityRecordAction'),
+   active(true),
+   available_all_states(false)
+);

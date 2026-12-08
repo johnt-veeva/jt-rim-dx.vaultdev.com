@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impact_assessment_prompt_for_clinical__c (
+   label(),
+   active(true),
+   filename('Impact Assessment - Prompt for Clinical Study For Investigational Registrations.xlsx'),
+   template_file('255ae2cce7a459066b7b4604b705d8ba')
+);

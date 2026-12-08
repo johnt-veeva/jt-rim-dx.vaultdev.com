@@ -1,0 +1,15 @@
+RECREATE Tab withdrawal_periods__c (
+   active(false),
+   all_view_label('All Withdrawal Periods'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Withdrawal Periods'),
+   modal_create_record(true),
+   my_view_label('My Withdrawal Periods'),
+   object('withdrawal_period__v'),
+   order(3500),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Withdrawal Periods')
+);

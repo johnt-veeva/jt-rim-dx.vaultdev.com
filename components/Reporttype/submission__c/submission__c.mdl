@@ -1,0 +1,9 @@
+RECREATE Reporttype submission__c (
+   label('Submission'),
+   active(true),
+   description('Submission'),
+   primary_object('submission__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

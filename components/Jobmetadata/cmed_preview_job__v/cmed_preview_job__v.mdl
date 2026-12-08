@@ -1,0 +1,12 @@
+RECREATE Jobmetadata cmed_preview_job__v (
+   label('Create and Manage Event Details Preview Job'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job generates a preview from the Create/Manage Event Details action, deletes the preview file and/or commits changes to the selected records during Review Event Details'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.preview.jobs.CMEDPreviewJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

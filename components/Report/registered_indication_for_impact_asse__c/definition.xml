@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_indication__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_indication__rim.indication__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_indication__rim.idmp_full_indication_text__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_indication__rim.orphan_designation__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_indication__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_indication__rim.indication_translation__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registered_indication__rim.regulatory_objective__rim" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="registered_indication__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

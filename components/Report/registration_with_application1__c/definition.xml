@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.root_marketing_authorisation_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.registration_number__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.idmp_procedure_number__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim.registration_holder__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___application__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___application__rim.lead_market__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration__rim___application__rim.application_procedure__rim" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="registration__rim.object_type__v" rightValue="Marketed Drug Product Registration" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="registration__rim.state__v" rightValue="Approved/Authorized" labelValues="Approved/Authorized" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="registration__rim.region__v" rightValue="European Union" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="INNER" leftValue="InnerJoin.registration__rim" rightValue="registration__rim___application__rim" labelLanguage="en" type="INNER" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="registration__rim.pharmaceutical_product__rim" groupBySortOn="registration__rim.pharmaceutical_product__rim" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="registration__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

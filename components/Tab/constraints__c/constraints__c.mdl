@@ -1,0 +1,12 @@
+RECREATE Tab constraints__c (
+   active(true),
+   all_view_label('All Constraints'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Constraints'),
+   my_view_label('My Constraints'),
+   object('constraint__rim'),
+   order(5400),
+   parent(),
+   recent_view_label('Recent Constraints')
+);

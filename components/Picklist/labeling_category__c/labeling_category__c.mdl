@@ -1,0 +1,16 @@
+RECREATE Picklist labeling_category__c (
+   label('Labeling Category'),
+   active(true),
+   Picklistentry working__c(
+      value('Working (General Lifecycle)'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry master__c(
+      value('Master (Master Label Lifecycle)'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

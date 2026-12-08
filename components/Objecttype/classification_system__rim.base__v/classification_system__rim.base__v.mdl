@@ -1,0 +1,97 @@
+RECREATE Objecttype classification_system__rim.base__v (
+   label('Base Classification System'),
+   label_plural('Base Classification Systems'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield atc__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield atc_flag__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield classification_system__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield classification_value__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield gmo__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield legal_basis__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medicinal_product__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield medicinal_product_category__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield medicinal_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield paediatric_use__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield paediatric_use_indication__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

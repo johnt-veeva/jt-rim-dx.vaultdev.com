@@ -1,0 +1,6 @@
+RECREATE Rolepermissionset rolepermset17302288474557097__c (
+   label('xEVMPD/IDMP Contributor'),
+   active(true),
+   application_role('xevmpd_idmp_contributor__c'),
+   permission_sets('Permissionset.xevmpdidmp_contributors__c')
+);

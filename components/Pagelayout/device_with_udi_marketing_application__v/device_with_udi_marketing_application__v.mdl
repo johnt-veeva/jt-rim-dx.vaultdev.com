@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_with_udi_marketing_application__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device with UDI (Marketing)'),
+   page_markup(@page_markup.xml)
+);

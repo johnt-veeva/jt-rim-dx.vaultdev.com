@@ -1,0 +1,8 @@
+RECREATE Pagelayout commitment__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Commitment'),
+   page_markup(@page_markup.xml)
+);

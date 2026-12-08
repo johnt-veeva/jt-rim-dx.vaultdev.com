@@ -1,0 +1,20 @@
+RECREATE Securityprofile full_rim_viewer__c (
+   label('Full RIM - Viewer'),
+   active(true),
+   description('Users with this profile can view all RIM objects. They can participate in “Read And Understand” workflows and can only read documents. Applicable to: Registrations, Submissions, Archive, Publishing.'),
+   permission_sets('active_dossier_read__c',
+      'change_management_consumer__c',
+      'copy_of_report_level_content_planning__c',
+      'document_user_consumer__c',
+      'ha_interaction__c',
+      'registration_consumer__c',
+      'report_and_dashboard_contributors__c',
+      'study_data__c',
+      'submissions_archive_consumer__c',
+      'submissions_foundational_data_manager__c',
+      'submissions_publishing_read__c',
+      'submission_content_planing_consumer__c',
+      'submission_planning_tracking__c',
+      'udi_read__c',
+      'xevmpdidmp_read_permission_sets__c')
+);

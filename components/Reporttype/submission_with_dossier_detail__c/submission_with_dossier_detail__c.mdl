@@ -1,0 +1,9 @@
+RECREATE Reporttype submission_with_dossier_detail__c (
+   label('Submission with Dossier Detail'),
+   active(true),
+   description('Submission with Dossier Details'),
+   primary_object('submission__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

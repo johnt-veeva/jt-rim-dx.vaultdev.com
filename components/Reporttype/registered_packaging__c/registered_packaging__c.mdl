@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_packaging__c (
+   label('Registered Packaging for Impact'),
+   active(true),
+   description('Registered Packaging'),
+   primary_object('registration_packaging__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

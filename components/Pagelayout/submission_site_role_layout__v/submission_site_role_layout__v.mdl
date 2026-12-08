@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_site_role_layout__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Submission Site Role Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

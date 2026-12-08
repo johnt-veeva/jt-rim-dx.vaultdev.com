@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_container_reference_item_pv__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP - PDS Container Reference Item - Manufactured Item'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,61 @@
+RECREATE Vsmpicklist labeling_concept_origin__v (
+   label('Origin'),
+   active(true),
+   description('Defines origin values used by labeling_concept__v.origin__v, including Health Authority, Internal - CMC, Internal - Safety, and Internal - Other, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.labeling_concept_origin__v'),
+   target_label('Origin'),
+   Vsmvalue health_authority__v(
+      label('Health Authority'),
+      active(true),
+      description('Indicates that an update to a label was requested by a health authority.'),
+      synonyms('HA',
+         'regulatory authority',
+         'reg authority',
+         'competent authority',
+         'NCA'),
+      target('health_authority__v'),
+      target_label('Health Authority')
+   ),
+   Vsmvalue internal_cmc__v(
+      label('Internal - CMC'),
+      active(true),
+      description('Indicates that a change originating from a CMC update requires an update to the label (shelf-life or storage condition update, for example).'),
+      synonyms('quality',
+         'manufacturing',
+         'shelf life',
+         'composition'),
+      target('internal_cmc__v'),
+      target_label('Internal - CMC')
+   ),
+   Vsmvalue internal_other__v(
+      label('Internal - Other'),
+      active(true),
+      description('Label change instigated from an internal update. Often these are administrative changes, such as an additional patent number, or a change to distributor name or address.'),
+      synonyms('miscellaneous',
+         'administrative'),
+      target('internal_other__v'),
+      target_label('Internal - Other')
+   ),
+   Vsmvalue internal_safety__v(
+      label('Internal - Safety'),
+      active(true),
+      description('An internally identified safety signal or data supporting a lowered risk profile results in a label change.'),
+      synonyms('safety signal',
+         'postmarketing surveillance',
+         'AE',
+         'adverse events'),
+      target('internal_safety__v'),
+      target_label('Internal - Safety')
+   ),
+   Vsmvalue partner__v(
+      label('Partner'),
+      active(true),
+      description('Label change was instigated by a partner.'),
+      synonyms('developer',
+         'distributor',
+         'licensed vendor'),
+      target('partner__v'),
+      target_label('Partner')
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_update_reg_det_results__v (
+   label('Update Registered Details Results'),
+   active(true),
+   description('Message template for communicating the results of the update registered details action.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Update Registered Details Results'),
+   notification('<b>Update Registered Details Results:</b><br>${updateDetailsResults}<li>Results File: <a href="${rimUpdateDetailsFileLink}">Registered Details Results</a></li>'),
+   email_body('<b>Update Registered Details Results:</b><br>${updateDetailsResults}<li>Results File: <a href="${rimUpdateDetailsFileLink}">Registered Details Results</a></li>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

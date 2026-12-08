@@ -1,0 +1,9 @@
+RECREATE Reporttype mp_with_mpreg__v (
+   label('Medicinal Product with Medicinal Product Registration'),
+   active(true),
+   description('Report type connecting Medicinal Product with Medicinal Product Registration. Users with XEVMPD Bulk Update permission using reports of this type have the option to bulk update XEVPMD product reports.'),
+   primary_object('medicinal_product__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

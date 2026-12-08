@@ -1,0 +1,21 @@
+RECREATE Picklist requested_by__v (
+   label('Requested by'),
+   active(true),
+   Picklistentry ha__c(
+      value('HA'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry sponsor__c(
+      value('Sponsor'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry other__c(
+      value('Other'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

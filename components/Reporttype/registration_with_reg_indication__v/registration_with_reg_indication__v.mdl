@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_reg_indication__v (
+   label('Impact Assessment - Indications'),
+   active(true),
+   description('Registration with Registered Indications (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_site_contact__c (
+   label('Registered Site Contact for Impact'),
+   active(true),
+   description('Registered Site Contact for Impact'),
+   primary_object('registered_site_contact__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

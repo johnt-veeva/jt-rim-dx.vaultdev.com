@@ -1,0 +1,21 @@
+RECREATE Picklist reason_for_inactivation__v (
+   label('Reason for Inactivation'),
+   active(true),
+   Picklistentry product_discontinued__v(
+      value('Product Discontinued'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry ha_approval_in_future__v(
+      value('HA Approval on Later Date'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry removed_from_ccds__v(
+      value('Statement Removed from CCDS'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

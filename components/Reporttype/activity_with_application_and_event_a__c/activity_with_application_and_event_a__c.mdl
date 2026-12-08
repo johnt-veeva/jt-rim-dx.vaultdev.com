@@ -1,0 +1,9 @@
+RECREATE Reporttype activity_with_application_and_event_a__c (
+   label('Activity + Event, Appl and Submission'),
+   active(true),
+   description('Activity with Related Application and Event (Parent) and Related Submission'),
+   primary_object('activity__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

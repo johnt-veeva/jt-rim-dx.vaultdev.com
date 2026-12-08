@@ -1,0 +1,31 @@
+RECREATE Picklist safety_product_type__v (
+   label('Safety Product Type'),
+   active(true),
+   Picklistentry drug__v(
+      value('Drug'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry biologic__v(
+      value('Biologic'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry vaccine__v(
+      value('Vaccine'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry device__v(
+      value('Device'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry combination__v(
+      value('Combination'),
+      order(4),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

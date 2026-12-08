@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.medicinal_product__rim.authorisation_type__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="platform.all.updateRecordAction">
+            <targetField>Object.medicinal_product__rim.authorisation_type__v</targetField>
+            <expression>RecordByLabel('Authorised Medicinal Product')</expression>
+            <updateType>formula_builder</updateType>
+        </action>
+    </actions>
+</rule>

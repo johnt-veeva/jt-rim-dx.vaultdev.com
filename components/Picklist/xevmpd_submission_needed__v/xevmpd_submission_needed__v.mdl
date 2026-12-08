@@ -1,0 +1,26 @@
+RECREATE Picklist xevmpd_submission_needed__v (
+   label('XEVMPD Submission Needed'),
+   active(true),
+   Picklistentry yes__v(
+      value('Yes'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry no__v(
+      value('No'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry submission_ongoing__v(
+      value('Submission Ongoing'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry submission_complete__v(
+      value('Submission Complete'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate manage_idmp_data_viewers_results_success__v (
+   label('Manage IDMP Data Viewers Results'),
+   active(true),
+   description('Results message for manage IDMP data viewers'),
+   email_preferences('summary__sys'),
+   referenced_component('Object.idmp_grouping__v'),
+   subject('Manage IDMP Data Viewers Success'),
+   notification('<p>The ${Custom.actionlabel} action for ${Custom.recordname} has been completed successfully.</p><p><ul><li><a href="${Custom.resulturl}" target="_blank">Result File</a></li></ul></p>'),
+   email_body('<p>The ${Custom.actionlabel} action for ${Custom.recordname} has been completed successfully.</p><p><ul><li><a href="${Custom.resulturl}">Result File</a></li></ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

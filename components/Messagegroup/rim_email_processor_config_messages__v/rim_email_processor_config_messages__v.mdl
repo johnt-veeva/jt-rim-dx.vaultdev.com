@@ -1,0 +1,118 @@
+RECREATE Messagegroup rim_email_processor_config_messages__v (
+   label('RIM Correspondence Email Processor Messages'),
+   active(true),
+   Message rdr_groups__v(
+      label(),
+      active(true),
+      default_value('Groups'),
+      system_managed(false)
+   ),
+   Message rdr_help_content__v(
+      label(),
+      active(true),
+      default_value('Use this page to view and manage RIM Correspondence Email Document Roles.'),
+      system_managed(false)
+   ),
+   Message rdr_label__v(
+      label(),
+      active(true),
+      default_value('RIM Email Document Role'),
+      system_managed(false)
+   ),
+   Message rdr_lifecycle_role__v(
+      label(),
+      active(true),
+      default_value('Lifecycle Role'),
+      system_managed(false)
+   ),
+   Message rdr_max_allowed_configs_error_message__v(
+      label(),
+      active(true),
+      default_value('Cannot exceed the maximum active RIM Email Document Role configurations (${count})'),
+      system_managed(false)
+   ),
+   Message rdr_max_allowed_groups_error_message__v(
+      label(),
+      active(true),
+      default_value('Cannot exceed the maximum number of Group assignments (${count})'),
+      system_managed(false)
+   ),
+   Message rdr_plural_label__v(
+      label(),
+      active(true),
+      default_value('RIM Email Document Roles'),
+      system_managed(false)
+   ),
+   Message rep_description__v(
+      label(),
+      active(true),
+      default_value('Description'),
+      system_managed(false)
+   ),
+   Message rep_document_type__v(
+      label(),
+      active(true),
+      default_value('Document Type'),
+      system_managed(false)
+   ),
+   Message rep_help_content__v(
+      label(),
+      active(true),
+      default_value('Use this page to view and manage RIM Correspondence Email Processors.'),
+      system_managed(false)
+   ),
+   Message rep_inbound_email_address__v(
+      label(),
+      active(true),
+      default_value('Inbound Email Address'),
+      system_managed(false)
+   ),
+   Message rep_inbound_email_in_use_error_message__v(
+      label(),
+      active(true),
+      default_value('RIM Email Processor configuration cannot be saved. There is already an active RIM Email Processor for the Inbound Email Address ${record_name}.'),
+      system_managed(false)
+   ),
+   Message rep_label__v(
+      label(),
+      active(true),
+      default_value('RIM Email Processor'),
+      system_managed(false)
+   ),
+   Message rep_plural_label__v(
+      label(),
+      active(true),
+      default_value('RIM Email Processors'),
+      system_managed(false)
+   ),
+   Message rep_workflow__v(
+      label(),
+      active(true),
+      default_value('Workflow'),
+      system_managed(false)
+   ),
+   Message rep_workflow_description__v(
+      label(),
+      active(true),
+      default_value('Enter the Name of an active Document Workflow that is configured for the ${object_label} Document Lifecycle. For example, ''correspondence_workflow__c''.'),
+      system_managed(false)
+   ),
+   Message rep_workflow_max_character_error_message__v(
+      label(),
+      active(true),
+      default_value('Workflow must not exceed ${count} characters. Enter the Name of an active Document Workflow that is configured for the ${object_label} Document Lifecycle.'),
+      system_managed(false)
+   ),
+   Message rep_workflow_pattern_error_message__v(
+      label(),
+      active(true),
+      default_value('Workflow is invalid and must end in __c, __v, __rim, or __sys. Enter the Name of an active Document Workflow that is configured for the ${object_label} Document Lifecycle.'),
+      system_managed(false)
+   ),
+   Message workflow_description__v(
+      label(),
+      active(true),
+      default_value('Initiated by Correspondence Email Intake Processor: ${record_name}'),
+      system_managed(false)
+   )
+);

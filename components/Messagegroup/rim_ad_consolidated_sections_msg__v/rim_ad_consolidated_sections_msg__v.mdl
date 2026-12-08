@@ -1,0 +1,28 @@
+RECREATE Messagegroup rim_ad_consolidated_sections_msg__v (
+   label('RIM Active Dossier Consolidated Sections Message'),
+   active(true),
+   Message admin_setting_label__v(
+      label(),
+      active(true),
+      default_value('Active Dossier Template Consolidation'),
+      system_managed(true)
+   ),
+   Message admin_setting_section_label__v(
+      label(),
+      active(true),
+      default_value('Active Dossier Settings'),
+      system_managed(true)
+   ),
+   Message error_text__v(
+      label(),
+      active(true),
+      default_value('You must delete all existing Active Dossier Item and Active Dossier Item Detail records in this Vault in order to enable this setting.'),
+      system_managed(true)
+   ),
+   Message help_text__v(
+      label(),
+      active(true),
+      default_value('Enables consolidated sections within the Active Dossier Template. Requires the Vault to have no Active Dossier Item records in order to enable. This flag is temporary until auto-on migration of existing Active Dossier records is completed, at which point the updated template will be enabled in all Vaults and the flag removed.'),
+      system_managed(true)
+   )
+);

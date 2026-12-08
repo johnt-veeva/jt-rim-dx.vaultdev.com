@@ -1,0 +1,156 @@
+RECREATE Picklist nonclinical_study_subtype__rim (
+   label('Nonclinical Study Subtype (Deprecated)'),
+   active(true),
+   Picklistentry primary_pharmacodynamics__v(
+      value('Primary Pharmacodynamics'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry secondary_pharmacodynamics__v(
+      value('Secondary Pharmacodynamics'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry safety_pharmacology__v(
+      value('Safety Pharmacology'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry pharma_dyn_drug_interactions__v(
+      value('Pharmacodynamic Drug Interactions'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry analytical_methods_val_rep__v(
+      value('Analytical Methods and Validation Reports'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry absorption__v(
+      value('Absorption'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry distribution__v(
+      value('Distribution'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry metabolism__v(
+      value('Metabolism'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry excretion__v(
+      value('Excretion'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry pharma_kin_drug_interactions__v(
+      value('Pharmacokinetic Drug Interactions'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry other_pharma_kin_studies__v(
+      value('Other Pharmacokinetic Studies'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry singledose_toxicity__v(
+      value('Single-Dose Toxicity'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry repeatdose_toxicity__v(
+      value('Repeat-Dose Toxicity'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry in_vitro_genotoxicity__v(
+      value('In vitro Genotoxicity'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry in_vivo_genotoxicity__v(
+      value('In vivo Genotoxicity'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry longterm_carcinogenicity__v(
+      value('Long-term Carcinogenicity'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry short_med_term_carcinogenicity__v(
+      value('Short and medium term Carcinogenicity'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry other_carcinogenicity__v(
+      value('Other Carcinogenicity'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry fertility_early_embryonic_dev__v(
+      value('Fertility and early embryonic development'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry embryofetal_development__v(
+      value('Embryo-fetal development'),
+      order(19),
+      active(true)
+   ),
+   Picklistentry prenatal_postnatal_dev__v(
+      value('Prenatal and postnatal development'),
+      order(20),
+      active(true)
+   ),
+   Picklistentry studies_offspring_juvenile__v(
+      value('Studies in which the offspring (juvenile animals) are dosed'),
+      order(21),
+      active(true)
+   ),
+   Picklistentry local_tolerance__v(
+      value('Local Tolerance'),
+      order(22),
+      active(true)
+   ),
+   Picklistentry antigenicity__v(
+      value('Antigenicity'),
+      order(23),
+      active(true)
+   ),
+   Picklistentry immunotoxicity__v(
+      value('Immunotoxicity'),
+      order(24),
+      active(true)
+   ),
+   Picklistentry mechanistic_studies__v(
+      value('Mechanistic studies'),
+      order(25),
+      active(true)
+   ),
+   Picklistentry dependence__v(
+      value('Dependence'),
+      order(26),
+      active(true)
+   ),
+   Picklistentry metabolites__v(
+      value('Metabolites'),
+      order(27),
+      active(true)
+   ),
+   Picklistentry impurities__v(
+      value('Impurities'),
+      order(28),
+      active(true)
+   ),
+   Picklistentry other_toxicity_studies__v(
+      value('Other Toxicity Studies'),
+      order(29),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

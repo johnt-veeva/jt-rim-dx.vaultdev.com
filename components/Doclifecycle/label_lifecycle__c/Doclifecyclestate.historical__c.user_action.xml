@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="current_inuse__c" label="Change state to Current In-Use" publicKey="change_state_to_current_inuse__c" />
+            </action>
+        </actions>
+    </rule>
+</rules>

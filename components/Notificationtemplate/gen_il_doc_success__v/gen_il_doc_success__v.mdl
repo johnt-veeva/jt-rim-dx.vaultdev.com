@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gen_il_doc_success__v (
+   label('Generate Document Notification'),
+   active(true),
+   description('Results for Generate Ingredient List Document'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Generate Ingredient List Document for ${Custom.ingredientListName} Successful'),
+   notification('<p>Generate Ingredient List Document <a href=${uiBaseExtUrl}${Custom.documentPath}>${Custom.ingredientListName}</a> has completed for <b>${Custom.ingredientListName}</b>.</p>'),
+   email_body('<p>Generate Ingredient List Document <a href=${uiBaseExtUrl}${Custom.documentPath}>${Custom.ingredientListName}</a> has completed for <b>${Custom.ingredientListName}</b>.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

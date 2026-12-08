@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="edl_item__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="matched_documents___matching_doc_id__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="matched_documents___matching_doc_id__v.status__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="edl_item__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

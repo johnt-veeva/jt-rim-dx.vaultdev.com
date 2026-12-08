@@ -1,0 +1,8 @@
+RECREATE Pagelayout publishing_validation_status_detail_page__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Publishing Validation Status Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate formula_ingredient_rollup_success__v (
+   label('Formula Ingredient Rollup Success'),
+   active(true),
+   description('Gather Raw Material Variant Active Substances Success Notification.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Gather Raw Material Variant Active Substances for ${Custom.productVariantName} was successful'),
+   notification('<p>${Custom.numFormulaIngredients} ${Custom.FormulaIngredientsPluralLabel} were generated for ${Custom.ProductVariantLabel} <a href="${uiBaseExtUrl}/${Custom.productVariantUrl}">${Custom.productVariantName}</a>.</p>'),
+   email_body('<p>${Custom.numFormulaIngredients} ${Custom.FormulaIngredientsPluralLabel} were generated for ${Custom.ProductVariantLabel} <a href="${uiBaseExtUrl}/${Custom.productVariantUrl}">${Custom.productVariantName}</a>.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Objectaction edl_item__v.set_document_update_operation__v (
+   label('Set Document Update Operation'),
+   description('Action to perform a Document Metadata Update on a Content Plan Item in an eCTD 4.X Submission.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissionspublishing.ectd4.recordaction.SetDocumentUpdateOperationRecordAction'),
+   active(true),
+   available_all_states(true)
+);

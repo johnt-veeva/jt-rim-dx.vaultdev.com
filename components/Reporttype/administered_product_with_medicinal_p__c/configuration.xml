@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:downRelationships>
+        <vrt:downRelationship key="medicinal_product_administered_product__rim.administered_product__rim">
+            <vrt:upRelationships>
+                <vrt:upRelationship key="medicinal_product_administered_product__rim.medicinal_product__rim" />
+            </vrt:upRelationships>
+        </vrt:downRelationship>
+    </vrt:downRelationships>
+</vrt:reportType>

@@ -1,0 +1,8 @@
+RECREATE Objectvalidation registration__rim.renewal_due_date_required__c (
+   label('Renewal Due Date Required'),
+   active(true),
+   expression('if(renewal_required__v=TRUE,not(IsBlank(renewal_due_date__v)),IsBlank(renewal_due_date__v))'),
+   description(),
+   error_message('Mandatory if Renewal Required is set to Yes.'),
+   error_location('renewal_due_date__v')
+);

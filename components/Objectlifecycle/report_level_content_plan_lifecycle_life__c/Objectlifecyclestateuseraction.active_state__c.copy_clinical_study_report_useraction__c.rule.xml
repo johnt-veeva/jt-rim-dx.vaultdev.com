@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.report_level_content_plan__v.object_type__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Clinical Study Report</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="LIFECYCLE_RUN_WORKFLOW_ACTION" objectWorkflow="Objectworkflow.copy_content_plan_rlcp__c" displayInAllActionsMenu="true" actionIcon="create__sys" />
+    </actions>
+</rule>

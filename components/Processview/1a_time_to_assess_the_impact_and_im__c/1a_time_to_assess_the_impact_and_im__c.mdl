@@ -1,0 +1,60 @@
+RECREATE Processview 1a_time_to_assess_the_impact_and_im__c (
+   label('1.a. Time to assess the impact and implement regulatory activities in all related markets'),
+   description('Overarching view monitoring the end-to-end process from regulatory assessment initiation to completion of all market activities. Use for initial performance discovery and comparison across change/event types and products to guide deeper investigation.'),
+   process('Objectlifecycle.events_lifecycle__c'),
+   subprocess('Objecttype.event__rim.investigational_event__v',
+      'Objecttype.event__rim.labeling__rim',
+      'Objecttype.event__rim.manufacturing__rim',
+      'Objecttype.event__rim.other__rim',
+      'Objecttype.event__rim.regulatory_event__rim',
+      'Objecttype.event__rim.safety_event__v'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   settings(@settings.xml),
+   Chart cycle_time_trend__sys(
+      label('Cycle Time Trend'),
+      type('line'),
+      metrics('Processmetric.cycle_time_average__sys,Processmetric.cycle_time_median__sys,Processmetric.cycle_time_1st_quartile__sys,Processmetric.cycle_time_3rd_quartile__sys'),
+      grouping_field('pm_entered_end_date__sys'),
+      sort('asc'),
+      sort_field('grouping.pm_entered_end_date__sys'),
+      order(1)
+   ),
+   Chart cycle_time_distribution__sys(
+      label('Cycle Time Distribution'),
+      type('distribution'),
+      metrics('Processmetric.cycle_time_average__sys,Processmetric.cycle_time_median__sys,Processmetric.cycle_time_1st_quartile__sys,Processmetric.cycle_time_3rd_quartile__sys'),
+      grouping_field('pm_cycle_time__sys'),
+      sort('asc'),
+      sort_field('grouping.pm_cycle_time__sys'),
+      order(2)
+   ),
+   Chart event_type_distribution__c(
+      label('Cycle time distribution by Event Type'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('event_type__rim'),
+      sort('asc'),
+      sort_field('grouping.event_type__rim'),
+      order(3)
+   ),
+   Chart safety_category_distribution__c(
+      label('Cycle time distribution by Safety Category'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('safety_category__v'),
+      sort('asc'),
+      sort_field('grouping.safety_category__v'),
+      order(4)
+   ),
+   Chart cycle_time_distribution_by_product_famil__c(
+      label('Cycle time distribution by Product Family'),
+      type('column'),
+      metrics('Processmetric.cycle_time_average__sys'),
+      grouping_field('impacted_product__rim'),
+      sort('asc'),
+      sort_field('grouping.impacted_product__rim'),
+      order(5)
+   )
+);

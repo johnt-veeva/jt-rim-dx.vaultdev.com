@@ -1,0 +1,81 @@
+RECREATE Objecttype administered_product__rim.modified_after_manufacturing__rim (
+   label('Modified or Mixed After Manufacturing'),
+   label_plural('Modified or Mixed After Manufacturing'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield administrable_dosage_form__rim(
+      source('application'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield medical_device_type__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield quantity_of_administered_product__rim(
+      source('application'),
+      required(false)
+   ),
+   Typefield quantity_of_administered_product_uom__rim(
+      source('application'),
+      required(false)
+   ),
+   Typefield reference_drug_product__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield reference_product_detail__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield unit_of_presentation__rim(
+      source('application'),
+      required(false)
+   )
+);

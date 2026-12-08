@@ -1,0 +1,574 @@
+RECREATE Messagegroup rim_link_evaluator_msg__v (
+   label('RIM link evaluator messages'),
+   active(true),
+   Message all__v(
+      label(),
+      active(true),
+      default_value('All'),
+      system_managed(true)
+   ),
+   Message all_cpi_filter_message__v(
+      label(),
+      active(true),
+      default_value('Show all content plan items'),
+      system_managed(true)
+   ),
+   Message all_links__v(
+      label(),
+      active(true),
+      default_value('All Links'),
+      system_managed(true)
+   ),
+   Message application__v(
+      label(),
+      active(true),
+      default_value('Application'),
+      system_managed(true)
+   ),
+   Message automated_hyperlinking_status__v(
+      label(),
+      active(true),
+      default_value('Automated Hyperlinking Status'),
+      system_managed(true)
+   ),
+   Message automated_link_cpi_filter_message__v(
+      label(),
+      active(true),
+      default_value('Only show content plan items with automated links'),
+      system_managed(true)
+   ),
+   Message automated_links__v(
+      label(),
+      active(true),
+      default_value('Automated Links'),
+      system_managed(true)
+   ),
+   Message back_to_content_plan__v(
+      label(),
+      active(true),
+      default_value('Back to Content Plan'),
+      system_managed(true)
+   ),
+   Message broken_link_cpi_filter_message__v(
+      label(),
+      active(true),
+      default_value('Only show content plan items with broken links'),
+      system_managed(true)
+   ),
+   Message broken_links__v(
+      label(),
+      active(true),
+      default_value('Broken Links'),
+      system_managed(true)
+   ),
+   Message bulk_retarget_selected_links__v(
+      label(),
+      active(true),
+      default_value('Retarget Selected Items'),
+      system_managed(true)
+   ),
+   Message bulk_retarget_success_message__v(
+      label(),
+      active(true),
+      default_value('Bulk Retarget success. Continuous Publishing task created for the document(s)'),
+      system_managed(true)
+   ),
+   Message bulk_revert_retargeted_links__v(
+      label(),
+      active(true),
+      default_value('Revert Retargeted Links'),
+      system_managed(true)
+   ),
+   Message bulk_revert_suppressed_links__v(
+      label(),
+      active(true),
+      default_value('Revert Suppressed Links'),
+      system_managed(true)
+   ),
+   Message bulk_suppress_selected_links__v(
+      label(),
+      active(true),
+      default_value('Suppress Selected Items'),
+      system_managed(true)
+   ),
+   Message delete__v(
+      label(),
+      active(true),
+      default_value('Delete'),
+      system_managed(true)
+   ),
+   Message delete_links__v(
+      label(),
+      active(true),
+      default_value('Delete Links'),
+      system_managed(true)
+   ),
+   Message deselect_all__v(
+      label(),
+      active(true),
+      default_value('Deselect All'),
+      system_managed(true)
+   ),
+   Message error_encountered_message__v(
+      label(),
+      active(true),
+      default_value('Error encountered, please refresh the page'),
+      system_managed(true)
+   ),
+   Message external_links__v(
+      label(),
+      active(true),
+      default_value('External Links'),
+      system_managed(true)
+   ),
+   Message inactive__v(
+      label(),
+      active(true),
+      default_value('Inactive'),
+      system_managed(true)
+   ),
+   Message last_updated__v(
+      label(),
+      active(true),
+      default_value('Last updated'),
+      system_managed(true)
+   ),
+   Message link_override_information__v(
+      label(),
+      active(true),
+      default_value('Link Override Information'),
+      system_managed(true)
+   ),
+   Message link_path__v(
+      label(),
+      active(true),
+      default_value('Link Path'),
+      system_managed(true)
+   ),
+   Message link_source__v(
+      label(),
+      active(true),
+      default_value('Link Source'),
+      system_managed(true)
+   ),
+   Message link_source_embedded_bookmark__v(
+      label(),
+      active(true),
+      default_value('Embedded Bookmark'),
+      system_managed(true)
+   ),
+   Message link_source_embedded_link__v(
+      label(),
+      active(true),
+      default_value('Embedded Link'),
+      system_managed(true)
+   ),
+   Message link_source_embedded_link_to_vault__v(
+      label(),
+      active(true),
+      default_value('Embedded Link to Vault'),
+      system_managed(true)
+   ),
+   Message link_source_vault_link__v(
+      label(),
+      active(true),
+      default_value('Vault Link'),
+      system_managed(true)
+   ),
+   Message link_status__v(
+      label(),
+      active(true),
+      default_value('Link Status'),
+      system_managed(true)
+   ),
+   Message link_status_auto_suppressed__v(
+      label(),
+      active(true),
+      default_value('Auto-Suppressed'),
+      system_managed(true)
+   ),
+   Message link_status_broken_coordinate__v(
+      label(),
+      active(true),
+      default_value('Broken Coordinate'),
+      system_managed(true)
+   ),
+   Message link_status_broken_destination__v(
+      label(),
+      active(true),
+      default_value('Broken Destination'),
+      system_managed(true)
+   ),
+   Message link_status_broken_doc__v(
+      label(),
+      active(true),
+      default_value('Broken Document'),
+      system_managed(true)
+   ),
+   Message link_status_broken_page__v(
+      label(),
+      active(true),
+      default_value('Broken Page'),
+      system_managed(true)
+   ),
+   Message link_status_corrupt_link__v(
+      label(),
+      active(true),
+      default_value('Corrupt Link'),
+      system_managed(true)
+   ),
+   Message link_status_invalid_annotation__v(
+      label(),
+      active(true),
+      default_value('Invalid Annotation'),
+      system_managed(true)
+   ),
+   Message link_status_valid__v(
+      label(),
+      active(true),
+      default_value('Valid'),
+      system_managed(true)
+   ),
+   Message link_type__v(
+      label(),
+      active(true),
+      default_value('Link Type'),
+      system_managed(true)
+   ),
+   Message link_type_destination__v(
+      label(),
+      active(true),
+      default_value('Destination'),
+      system_managed(true)
+   ),
+   Message link_type_doc__v(
+      label(),
+      active(true),
+      default_value('Document'),
+      system_managed(true)
+   ),
+   Message link_type_invalid__v(
+      label(),
+      active(true),
+      default_value('Invalid'),
+      system_managed(true)
+   ),
+   Message link_type_other_doc__v(
+      label(),
+      active(true),
+      default_value('Other Document'),
+      system_managed(true)
+   ),
+   Message link_type_other_doc_destination__v(
+      label(),
+      active(true),
+      default_value('Other Document Destination'),
+      system_managed(true)
+   ),
+   Message link_type_other_doc_page__v(
+      label(),
+      active(true),
+      default_value('Other Document Page'),
+      system_managed(true)
+   ),
+   Message link_type_page__v(
+      label(),
+      active(true),
+      default_value('Page'),
+      system_managed(true)
+   ),
+   Message link_type_url__v(
+      label(),
+      active(true),
+      default_value('URL'),
+      system_managed(true)
+   ),
+   Message not_applicable__v(
+      label(),
+      active(true),
+      default_value('Not Applicable'),
+      system_managed(true)
+   ),
+   Message open_cpi__v(
+      label(),
+      active(true),
+      default_value('Open Content Plan Item'),
+      system_managed(true)
+   ),
+   Message original_link_url__v(
+      label(),
+      active(true),
+      default_value('Link URL'),
+      system_managed(true)
+   ),
+   Message override__v(
+      label(),
+      active(true),
+      default_value('Override'),
+      system_managed(true)
+   ),
+   Message override_added__v(
+      label(),
+      active(true),
+      default_value('Override Added'),
+      system_managed(true)
+   ),
+   Message override_level__v(
+      label(),
+      active(true),
+      default_value('Override Level'),
+      system_managed(true)
+   ),
+   Message override_level_option_application__v(
+      label(),
+      active(true),
+      default_value('All active submissions within current application'),
+      system_managed(true)
+   ),
+   Message override_level_option_submission__v(
+      label(),
+      active(true),
+      default_value('Current submission'),
+      system_managed(true)
+   ),
+   Message override_status__v(
+      label(),
+      active(true),
+      default_value('Override Status'),
+      system_managed(true)
+   ),
+   Message override_status_applied__v(
+      label(),
+      active(true),
+      default_value('Applied'),
+      system_managed(true)
+   ),
+   Message override_status_pending__v(
+      label(),
+      active(true),
+      default_value('Pending'),
+      system_managed(true)
+   ),
+   Message override_status_revert_pending__v(
+      label(),
+      active(true),
+      default_value('Revert Pending'),
+      system_managed(true)
+   ),
+   Message quick_filters__v(
+      label(),
+      active(true),
+      default_value('Quick Filters'),
+      system_managed(true)
+   ),
+   Message refresh_all__v(
+      label(),
+      active(true),
+      default_value('Refresh All'),
+      system_managed(true)
+   ),
+   Message retarget__v(
+      label(),
+      active(true),
+      default_value('Retarget'),
+      system_managed(true)
+   ),
+   Message retarget_error_message__v(
+      label(),
+      active(true),
+      default_value('Error encountered, please try again'),
+      system_managed(true)
+   ),
+   Message retarget_link_confirmation_title__v(
+      label(),
+      active(true),
+      default_value('Retarget Link'),
+      system_managed(true)
+   ),
+   Message retarget_link_message__v(
+      label(),
+      active(true),
+      default_value('Retarget this link'),
+      system_managed(true)
+   ),
+   Message retarget_link_select_level__v(
+      label(),
+      active(true),
+      default_value('Select level to Retarget link:'),
+      system_managed(true)
+   ),
+   Message retarget_success_message__v(
+      label(),
+      active(true),
+      default_value('Link retarget success. Continuous Publishing task created for the document'),
+      system_managed(true)
+   ),
+   Message retarget_to_different_location__v(
+      label(),
+      active(true),
+      default_value('Retarget to different location'),
+      system_managed(true)
+   ),
+   Message retargeted__v(
+      label(),
+      active(true),
+      default_value('Retargeted'),
+      system_managed(true)
+   ),
+   Message retargeted_links__v(
+      label(),
+      active(true),
+      default_value('Retargeted Links'),
+      system_managed(true)
+   ),
+   Message revert__v(
+      label(),
+      active(true),
+      default_value('Undo Last Action'),
+      system_managed(true)
+   ),
+   Message revert_link_confirmation_message_part_1__v(
+      label(),
+      active(true),
+      default_value('You are about to undo a ${0} link.'),
+      system_managed(true)
+   ),
+   Message revert_link_confirmation_message_part_2__v(
+      label(),
+      active(true),
+      default_value('Do you wish to continue?'),
+      system_managed(true)
+   ),
+   Message revert_link_confirmation_title__v(
+      label(),
+      active(true),
+      default_value('Undo Link Override'),
+      system_managed(true)
+   ),
+   Message revert_link_select_level__v(
+      label(),
+      active(true),
+      default_value('Select level to undo ${0} link:'),
+      system_managed(true)
+   ),
+   Message revert_success_message__v(
+      label(),
+      active(true),
+      default_value('Link ${0} undo success. Continuous Publishing task created for the document'),
+      system_managed(true)
+   ),
+   Message select_all__v(
+      label(),
+      active(true),
+      default_value('Select All'),
+      system_managed(true)
+   ),
+   Message show_in_sa_viewer__v(
+      label(),
+      active(true),
+      default_value('Show in Submissions Archive'),
+      system_managed(true)
+   ),
+   Message source_coordinates__v(
+      label(),
+      active(true),
+      default_value('Source Coordinates'),
+      system_managed(true)
+   ),
+   Message source_page__v(
+      label(),
+      active(true),
+      default_value('Source Page'),
+      system_managed(true)
+   ),
+   Message source_text__v(
+      label(),
+      active(true),
+      default_value('Source Text'),
+      system_managed(true)
+   ),
+   Message submission__v(
+      label(),
+      active(true),
+      default_value('Submission'),
+      system_managed(true)
+   ),
+   Message suppress__v(
+      label(),
+      active(true),
+      default_value('Suppress'),
+      system_managed(true)
+   ),
+   Message suppress_link_confirmation_title__v(
+      label(),
+      active(true),
+      default_value('Suppress Link'),
+      system_managed(true)
+   ),
+   Message suppress_link_select_level__v(
+      label(),
+      active(true),
+      default_value('Select level to Suppress link:'),
+      system_managed(true)
+   ),
+   Message suppress_success_message__v(
+      label(),
+      active(true),
+      default_value('Link suppress success. Continuous Publishing task created for the document'),
+      system_managed(true)
+   ),
+   Message suppressed__v(
+      label(),
+      active(true),
+      default_value('Suppressed'),
+      system_managed(true)
+   ),
+   Message suppressed_links_filter__v(
+      label(),
+      active(true),
+      default_value('Suppressed Links'),
+      system_managed(true)
+   ),
+   Message target_content_plan_item__v(
+      label(),
+      active(true),
+      default_value('Target Content Plan Item'),
+      system_managed(true)
+   ),
+   Message target_coordinates__v(
+      label(),
+      active(true),
+      default_value('Target Coordinates'),
+      system_managed(true)
+   ),
+   Message target_document__v(
+      label(),
+      active(true),
+      default_value('Target Document'),
+      system_managed(true)
+   ),
+   Message target_named_destination__v(
+      label(),
+      active(true),
+      default_value('Target Named Destination'),
+      system_managed(true)
+   ),
+   Message target_page__v(
+      label(),
+      active(true),
+      default_value('Target Page'),
+      system_managed(true)
+   ),
+   Message title__v(
+      label(),
+      active(true),
+      default_value('Link Evaluation'),
+      system_managed(true)
+   ),
+   Message valid_link_cpi_filter_message__v(
+      label(),
+      active(true),
+      default_value('Only show content plan items with valid links'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_pm_scp_creation_worker__v (
+   label('Content Plan Creation Worker Job (RIM-PromoMats)'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Creates Content Plans for any Submissions created for PromoMats.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimpromomats.compliancepackage.ContentPlanCreationWorkerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

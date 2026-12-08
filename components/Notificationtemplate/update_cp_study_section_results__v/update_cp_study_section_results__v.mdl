@@ -1,0 +1,26 @@
+RECREATE Notificationtemplate update_cp_study_section_results__v (
+   label('Update Content Plan Study Section Result'),
+   active(true),
+   description('Result of the Update Content Plan Study Section action'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Update Content Plan Study Section ${updateResult}.'),
+   notification('<p>The Update Content Plan Study Section action for Submission ${submissionLink} ${updateResult}.</p>
+    <b>Details:</b>
+        <li>Application: ${applicationLink}</li>
+        <li>Submission: ${submissionLink}</li>
+        <li>${submissionStudyLink}</li>
+        <li>${movedCount}</li>
+        <li>${resultDetails}</li>
+'),
+   email_body('<p>The Update Content Plan Study Section action for Submission ${submissionLink} ${updateResult}.</p>
+    <b>Details:</b>
+        <li>Application: ${applicationLink}</li>
+        <li>Submission: ${submissionLink}</li>
+        <li>${submissionStudyLink}</li>
+        <li>${movedCount}</li>
+        <li>${resultDetails}</li>
+'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

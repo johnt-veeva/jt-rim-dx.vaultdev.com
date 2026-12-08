@@ -1,0 +1,14 @@
+RECREATE Page bulk_submit_fhir_wizard_page__v (
+   label('Bulk Submit FHIR Messages'),
+   active(true),
+   client_distribution(),
+   default_client_code('bulk_submit_fhir_wizard_page__v'),
+   description('Bulk Submit FHIR Messages Page'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.registrations.idmp.pms.submission.BulkSubmitFhirMessagesWizardPage'),
+   url_path_name('bulk-submit-fhir')
+);

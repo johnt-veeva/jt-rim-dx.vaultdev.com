@@ -1,0 +1,9 @@
+RECREATE Reporttype regulatory_objective_with_country_de1__c (
+   label('Regulatory Objective with Country Decision Detail and Country'),
+   active(true),
+   description('Regulatory Objective with Country Decision Details (Child) and Country'),
+   primary_object('regulatory_objective__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

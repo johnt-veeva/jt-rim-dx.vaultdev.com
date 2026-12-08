@@ -1,0 +1,7 @@
+RECREATE Searchablefield nonclinicalstudy_osf000000001r22__c (
+   label(),
+   active(true),
+   field('Field.study_subtype__rim'),
+   object('Object.nonclinical_study__v'),
+   required(false)
+);

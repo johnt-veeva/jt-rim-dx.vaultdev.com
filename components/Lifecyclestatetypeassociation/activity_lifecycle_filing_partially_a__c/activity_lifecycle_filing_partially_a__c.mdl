@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation activity_lifecycle_filing_partially_a__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.activity_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.partially_approved_state__c'),
+   state_type('Lifecyclestatetype.filing_partially_approved_state_type__v')
+);

@@ -1,0 +1,9 @@
+RECREATE Reporttype psmf_annex_h11__c (
+   label('PSMF Annex H1'),
+   active(true),
+   description(),
+   primary_object('registration_with_application1__c.registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

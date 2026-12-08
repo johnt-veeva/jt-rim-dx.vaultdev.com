@@ -1,0 +1,15 @@
+RECREATE Tab health_authority_responses__c (
+   active(true),
+   all_view_label('All Health Authority Responses'),
+   enable_global_search(false),
+   filter_criteria('[]'),
+   global_search_placeholder(''),
+   label('Health Authority Responses'),
+   modal_create_record(false),
+   my_view_label('My Health Authority Responses'),
+   object('health_authority_response__v'),
+   order(600),
+   parent(),
+   prevent_create(false),
+   recent_view_label('Recent Health Authority Responses')
+);

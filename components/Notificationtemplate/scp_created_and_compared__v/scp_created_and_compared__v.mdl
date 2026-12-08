@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate scp_created_and_compared__v (
+   label('SCP Created & Compared'),
+   active(true),
+   description('Message sent to the initiating user & submission owner after running the Compare & Merge action on a Submission record where an SCP was created for the first time.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component('Object.submission__v'),
+   subject('${edlObjectLabel} created and ${actionLabel} to ${submissionLabel} ${submissionName}.'),
+   notification('<p>${edlObjectLabel} created, ${actionLabel} to target ${submissionLabel}: ${submissionLink} initiated, and ${viewComparison} from source is ${comparisonStatus}.</p> <p><b>Details:</b></p> <p>${comparisonDetails}</p>${submissionOwnerMessage}'),
+   email_body('<p>${edlObjectLabel} created, ${actionLabel} to target ${submissionLabel}: ${submissionLink} initiated, and ${viewComparison} from source is ${comparisonStatus}.</p> <p><b>Details:</b></p> <p>${comparisonDetails}</p>${submissionOwnerMessage}'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

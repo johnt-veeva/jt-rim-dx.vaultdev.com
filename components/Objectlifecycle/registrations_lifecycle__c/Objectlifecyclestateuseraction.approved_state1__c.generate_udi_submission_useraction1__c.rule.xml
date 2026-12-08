@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="in" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.registration__rim.country__rim</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>European Union</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Switzerland</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>United States</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="Objectaction.registration__rim.generate_udi_submission__c">
+            <lcActionLabelXmlIdentifier>Generate UDI Submission</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

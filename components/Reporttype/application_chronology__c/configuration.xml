@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="date__c.date__sys.date__sys" joinKey="submission_view__c.submission__v.reporting_date__v" nameRef="join_ref_1__v" joinType="inner" />
+        <vrt:joinRelationship key="date__c.date__sys.date__sys" joinKey="regulatory_objective_view__c.regulatory_objective__rim.reporting_date__v" nameRef="join_ref_2__v" joinType="inner" />
+        <vrt:joinRelationship key="date__c.date__sys.date__sys" joinKey="commitment_view__c.commitment__rim.commitment_due_date__rim" nameRef="join_ref_3__v" joinType="inner" />
+        <vrt:joinRelationship key="date__c.date__sys.date__sys" joinKey="regulatory_correspondence_view__c.documents.issued_start_date__v" nameRef="join_ref_4__v" joinType="inner" />
+    </vrt:joinRelationships>
+</vrt:reportType>

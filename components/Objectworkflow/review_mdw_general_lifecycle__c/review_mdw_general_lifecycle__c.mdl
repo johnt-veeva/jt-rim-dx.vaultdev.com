@@ -1,0 +1,94 @@
+RECREATE Objectworkflow review_mdw_general_lifecycle__c (
+   label('Review Workflow'),
+   active(true),
+   object_lifecycles('Objectlifecycle.envelope_lifecycle__sys'),
+   document_content_lifecycle('Doclifecycle.general_lifecycle__c'),
+   record_content_lifecycle(),
+   description('Route document for review (prior to approval), if necessary.'),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Document'),
+   class(),
+   cardinality('OneOrMany'),
+   show_fields(),
+   bound_create_draft(false),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep change_state_to_in_review__c(
+      label('Change State to In Review'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.review_and_provide_annotations__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_to_in_review__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep change_status_to_draft__c(
+      label('Change status to Draft'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_status_to_draft__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep notification_review_changes_needed__c(
+      label('Notification: Review-Changes Needed'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.notification_review_changes_needed__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep notification_review_completeno_changes__c(
+      label('Notification: Review Complete-No Changes'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.notification_review_completeno_changes__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep review_and_provide_annotations__c(
+      label('Review and Provide Annotations'),
+      type('contenttask'),
+      next_steps('Objectworkflowstep.review_task_state_change__c'),
+      tags('Review'),
+      step_detail(@Objectworkflowstep.review_and_provide_annotations__c.step_detail.xml),
+      description('Review task')
+   ),
+   Objectworkflowstep review_outcome__c(
+      label('Review Outcome'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.review_outcome__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep review_task_state_change__c(
+      label('Review task state change'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.review_outcome__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.review_task_state_change__c.step_detail.xml),
+      description('Change state on individual documents in the MDW based on the verdicts selected.')
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.change_state_to_in_review__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   )
+);

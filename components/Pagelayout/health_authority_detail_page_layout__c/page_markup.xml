@@ -1,0 +1,40 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.health_authority__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="abbreviation__rim" />
+            <vault:field reference="country__rim" />
+            <vault:field reference="contact__rim" />
+            <vault:field reference="organization__v" />
+            <vault:field reference="health_authority_code__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Health Authority Centers" name="health_authority_centers__c">
+        <vault:relatedObject relationship="health_authority_divisions__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="health_authority_code__v" width="200px" />
+            <vault:field reference="acknowledgments__v" width="200px" />
+            <vault:field reference="gateway_profile__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Health Authority Roles" name="health_authority_roles__c" helpContent="Specifies which center regulates Drugs and/or Medical Devices. Optionally specifies which Center regulates a particular submission type (CV_1).">
+        <vault:relatedObject relationship="constraints__vr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'health_authority__v'" applyOnCreate="true" />
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="country__rim" width="200px" />
+            <vault:field reference="health_authority__v" width="200px" />
+            <vault:field reference="health_authority_division__v" width="200px" />
+            <vault:field reference="cv_1__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

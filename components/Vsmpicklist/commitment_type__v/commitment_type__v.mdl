@@ -1,0 +1,30 @@
+RECREATE Vsmpicklist commitment_type__v (
+   label('Commitment Type'),
+   active(true),
+   description('Defines commitment type categories used by commitment__rim.commitment_type__rim, including Regulatory, Safety, Quality, and Clinical, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.commitment_type__rim'),
+   target_label('Commitment Type'),
+   Vsmvalue labeling__v(
+      label('Labeling'),
+      active(true),
+      description('Indicates that a Label update may be required in order to fulfill a commitment.'),
+      synonyms('label',
+         'labelling',
+         'product information',
+         'product monograph',
+         'SMPC',
+         'PI'),
+      target('labeling__rim'),
+      target_label('Labeling')
+   ),
+   Vsmvalue other__v(
+      label('Other'),
+      active(true),
+      description('Indicates that some other form of expertise is required in order to fulfill a commitment.'),
+      synonyms('alternate',
+         'miscellaneous'),
+      target('other__rim'),
+      target_label('Other')
+   )
+);

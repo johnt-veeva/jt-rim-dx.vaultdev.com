@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate global_registrations_report1__c (
+   label(),
+   active(true),
+   filename('Global Registrations Report.xlsx'),
+   template_file('27af4f414416582666b870c8930e906a')
+);

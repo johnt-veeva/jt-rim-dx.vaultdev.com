@@ -1,0 +1,8 @@
+RECREATE Pagelayout admin_product_ref_strength_country_detai__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Admin Product Ref Strength Country Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

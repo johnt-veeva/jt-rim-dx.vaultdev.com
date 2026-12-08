@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.application__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.description_of_change__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.initial_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.actual_approval_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___regulatory_objective__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___regulatory_objective__rim.submission_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___regulatory_objective__rim.application__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___regulatory_objective__rim.application_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___regulatory_objective__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___regulatory_objective__rim.planned_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission__v___regulatory_objective__rim.actual_submission_date__rim" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="regulatory_objective__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

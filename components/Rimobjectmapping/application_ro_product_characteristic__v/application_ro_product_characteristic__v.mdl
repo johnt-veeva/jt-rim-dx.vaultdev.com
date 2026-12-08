@@ -1,0 +1,285 @@
+RECREATE Rimobjectmapping application_ro_product_characteristic__v (
+   label(),
+   active(true),
+   source_object('Object.application_product_characteristic__v'),
+   target_object('Object.reg_objective_product_characteristic__v'),
+   Rimfieldmapping administers_or_removes_medicinal_product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.administers_or_removes_medicinal_product__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.administers_or_removes_medicinal_product__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping basic_udi_attribute_set__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.basic_udi_attribute_set__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.basic_udi_attribute_set__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping characteristic_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.characteristic_type__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.characteristic_type__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping characteristic_value__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.characteristic_value__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.characteristic_value__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping clinical_size__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.clinical_size__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.clinical_size__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping companion_diagnostic__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.companion_diagnostic__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.companion_diagnostic__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping device_is_a_combination_product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.device_is_a_combination_product__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.device_is_a_combination_product__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping device_is_a_kit__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.device_is_a_kit__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.device_is_a_kit__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping device_model_or_version__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.device_model_or_version__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.device_model_or_version__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping device_name__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.device_name__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.device_name__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping exempt_from_direct_marking__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.exempt_from_direct_marking__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.exempt_from_direct_marking__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping exempt_from_premarket_submission__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.exempt_from_premarket_submission__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.exempt_from_premarket_submission__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping for_nearpatient_testing__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.for_nearpatient_testing__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.for_nearpatient_testing__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping for_patient_selftesting__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.for_patient_selftesting__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.for_patient_selftesting__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping for_professional_testing__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.for_professional_testing__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.for_professional_testing__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping for_singleuse__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.for_singleuse__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.for_singleuse__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping implantable_iib_exception__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.implantable_iib_exception__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.implantable_iib_exception__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping manufactured_dosage_form__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufactured_dosage_form__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.manufactured_dosage_form__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping maximum_number_of_reuses__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.maximum_number_of_reuses__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.maximum_number_of_reuses__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping new_device_according_to_eu_ivdr__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.new_device_according_to_eu_ivdr__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.new_device_according_to_eu_ivdr__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping nonmedical_purpose__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.nonmedical_purpose__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.nonmedical_purpose__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping over_the_counter__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.over_the_counter__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.over_the_counter__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping physical_characteristic__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.physical_characteristic__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.physical_characteristic__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping prescription_use__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.prescription_use__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.prescription_use__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.product__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping product_information_url__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_information_url__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.product_information_url__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping product_variant__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_variant__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.product_variant__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping production_identification_method__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.production_identification_method__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.production_identification_method__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping reusable_surgical_instrument__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.reusable_surgical_instrument__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.reusable_surgical_instrument__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping special_device_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.special_device_type__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.special_device_type__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   ),
+   Rimfieldmapping use_for_udi__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.use_for_udi__v'),
+      source_object('Object.application_product_characteristic__v'),
+      target_field('Field.use_for_udi__v'),
+      target_object('Object.reg_objective_product_characteristic__v')
+   )
+);

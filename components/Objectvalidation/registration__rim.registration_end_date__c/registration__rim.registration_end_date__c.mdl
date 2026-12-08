@@ -1,0 +1,8 @@
+RECREATE Objectvalidation registration__rim.registration_end_date__c (
+   label('Registration End Date'),
+   active(true),
+   expression('if(isNull(registration_end_date__rim), true, dateDiff(dateAdd(today("user"), days(1)), registration_end_date__rim) >= 0 && dateDiff(registration_start_date__rim, registration_end_date__rim) <= 0)'),
+   description(),
+   error_message('Registration End Date must be today or in the past and after Registration Start Date'),
+   error_location('registration_end_date__rim')
+);

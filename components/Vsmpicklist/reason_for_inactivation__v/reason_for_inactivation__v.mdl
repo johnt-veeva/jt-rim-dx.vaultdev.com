@@ -1,0 +1,33 @@
+RECREATE Vsmpicklist reason_for_inactivation__v (
+   label('Reason for Inactivation'),
+   active(true),
+   description('Defines reason for inactivation values used by labeling_deviation__v.reason_for_inactivation__v, including Product Discontinued, HA Approval on Later Date, and Statement Removed from CCDS, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.reason_for_inactivation__v'),
+   target_label('Reason for Inactivation'),
+   Vsmvalue ha_approval_in_future__v(
+      label('HA Approval on Later Date'),
+      active(true),
+      description('Health Authority eventually accepted the proposed change as part of a different Event.'),
+      synonyms('deferred approval'),
+      target('ha_approval_in_future__v'),
+      target_label('HA Approval on Later Date')
+   ),
+   Vsmvalue product_discontinued__v(
+      label('Product Discontinued'),
+      active(true),
+      description('Product is no longer available on the market and labeling is no longer being tracked or updated.'),
+      synonyms('product withdrawn'),
+      target('product_discontinued__v'),
+      target_label('Product Discontinued')
+   ),
+   Vsmvalue removed_from_ccds__v(
+      label('Statement Removed from CCDS'),
+      active(true),
+      description('Deviation no longer exists because the Labeling Concept is no longer in alignment to the CCDS.'),
+      synonyms('moot',
+         'labeling deviation no longer applicable'),
+      target('removed_from_ccds__v'),
+      target_label('Statement Removed from CCDS')
+   )
+);

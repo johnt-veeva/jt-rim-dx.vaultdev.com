@@ -1,0 +1,8 @@
+RECREATE Objectaction application__v.create_registrations__v (
+   label('Create Registrations'),
+   description('Runs create registrations wizard to create registrations and related join records'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.CreateRegistrationsAction'),
+   active(true),
+   available_all_states(true)
+);

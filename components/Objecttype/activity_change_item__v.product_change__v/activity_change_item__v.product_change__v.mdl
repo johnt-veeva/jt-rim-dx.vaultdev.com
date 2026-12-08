@@ -1,0 +1,166 @@
+RECREATE Objecttype activity_change_item__v.product_change__v (
+   label('Activity Product Change'),
+   label_plural('Activity Product Changes'),
+   active(true),
+   description('Tracks local status and assessment of product changes'),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields('product__v',
+      'product_variant__v',
+      'local_disposition__v'),
+   Typefield activity__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield activity_change_item__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield artwork_impact__v(
+      source('standard'),
+      required(false),
+      default_value('If(change_item__vr.assess_for_artwork_impact__v = false, Picklist.local_disposition__rim.not_applicable__rim, null)')
+   ),
+   Typefield authorization_effective_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_item__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield change_item_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield change_summary__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield cmc_impact__v(
+      source('standard'),
+      required(false),
+      default_value('If(change_item__vr.assess_for_cmc_impact__v = false, Picklist.local_disposition__rim.not_applicable__rim, null)')
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield due_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield impacted_market__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield initial_submission__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield labeling_impact__v(
+      source('standard'),
+      required(false),
+      default_value('If(change_item__vr.assess_for_labeling_impact__v = false, Picklist.local_disposition__rim.not_applicable__rim, null)')
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield local_disposition__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield originating_event_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield other_impact__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_family__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_variant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield regulatory_objective__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_application__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_change_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('custom'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

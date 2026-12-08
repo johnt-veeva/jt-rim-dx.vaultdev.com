@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:upRelationships>
+        <vrt:upRelationship key="product_data_submission__v.medicinal_product__v" />
+    </vrt:upRelationships>
+    <vrt:downRelationships>
+        <vrt:downRelationship key="product_data_message__v.product_data_submission__v" />
+        <vrt:downRelationship key="product_report_validation_result__v.product_data_submission__v" />
+    </vrt:downRelationships>
+</vrt:reportType>

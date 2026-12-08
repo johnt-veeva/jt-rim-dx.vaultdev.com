@@ -1,0 +1,16 @@
+RECREATE Layoutrule substance_application__v.hide_gateway_fields__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('(lead_market__rimr.name__v != ''United States'' && lead_market__rimr.name__v != ''Canada'' ) || applicable_product_type__v != ''drug__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('expected_acknowledgments__v',
+      'gateway_format__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Gateway Fields'),
+   order(500)
+);

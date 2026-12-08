@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v.problem__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v.occurrences__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v.description__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v.corrective_action__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v.validation_result_status__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v.object_count__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v___edl_item__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v___edl_item__v.edl__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v___edl_item__v.xml_xlinkhref__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v___edl_item__v.source_for_published_document__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v___edl_item__v.xml_title__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="submission_validation_result__v.report_level_content_plan__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="submission_validation_result__v.validation_result_status__v" groupBySortOn="submission_validation_result__v.validation_result_status__v" groupBySortOrder="ASCENDING">
+            <vrp:function>
+                <vrp:selectItem type="FUNCTION" action="SUM" property="SUM" display="NUMBER">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v.object_count__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+            </vrp:function>
+        </vrp:groupItem>
+        <vrp:groupItem index="1" name="submission_validation_result__v.severity__v" groupBySortOn="submission_validation_result__v.severity__v" groupBySortOrder="ASCENDING">
+            <vrp:function>
+                <vrp:selectItem type="FUNCTION" action="SUM" property="SUM" display="NUMBER">
+                    <vrp:children>
+                        <vrp:selectItem type="PROPERTY" action="NONE" property="submission_validation_result__v.object_count__v" />
+                    </vrp:children>
+                </vrp:selectItem>
+            </vrp:function>
+        </vrp:groupItem>
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="submission_validation_result__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

@@ -1,0 +1,9 @@
+RECREATE Reporttype registration_with_registered_clinical__c (
+   label('Impact Assessment - All Investigational'),
+   active(true),
+   description('Registration with Registered Clinical Studies (Child) and Registered Indications (Child) and Registered Products (Child)'),
+   primary_object('registration__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

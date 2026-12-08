@@ -1,0 +1,37 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.application_indication__rim.full_indication_text__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="application__rim" />
+            <vault:field reference="therapeutic_indication__rim" />
+            <vault:field reference="full_indication_text__v" />
+            <vault:field reference="indication_translation__v" />
+            <vault:field reference="use_for_registrations__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Regulatory Objective Indications" name="regulatory_objective_indications__c">
+        <vault:relatedObject relationship="regulatory_objective_indications__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="regulatory_objective__v" width="200px" />
+            <vault:field reference="related_change_type__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Submission Indications" name="submission_indications__c">
+        <vault:relatedObject relationship="submission_indications__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="submission__rim" width="200px" />
+            <vault:field reference="related_change_type__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:control reference="originating_event_appi__v" name="originating_event_appi__c" />
+            <vault:field reference="originating_event_id__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

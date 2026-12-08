@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="LIFECYCLE_ENTRY_CRITERIA_FIELD" actionPublicKey="lifecycle_entry_criteria_f_1ttdzl4ftu1ih__c">
+            <expression operator="in">
+                <expression operator="field" type="string">
+                    <value>Object.idmp_product_data_submission__v.submission_status__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>message_sent__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>queued_for_submission__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>submission_accepted__v</value>
+                </expression>
+                <expression operator="value" type="string">
+                    <value>submission_rejected__v</value>
+                </expression>
+            </expression>
+        </action>
+    </actions>
+</rule>

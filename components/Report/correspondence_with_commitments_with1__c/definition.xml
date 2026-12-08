@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.commitment_owner__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.commitment_due_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.deadline_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.conditional_details__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.commitment_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.full_commitment_text__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.country__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.product__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.applications__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.submitted_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.commitment__rim.closure_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.documents___commitment__v.correspondence_scope__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="commitment_with_correspondence1__c.documents___commitment__v.date_received__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="commitment_with_correspondence1__c.documents___commitment__v.document_number__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order />
+</vrp:query>

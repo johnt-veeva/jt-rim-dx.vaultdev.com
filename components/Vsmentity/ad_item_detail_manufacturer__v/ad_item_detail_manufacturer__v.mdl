@@ -1,0 +1,39 @@
+RECREATE Vsmentity ad_item_detail_manufacturer__v (
+   label('AD Item Detail Manufacturer'),
+   active(true),
+   description('Represents an additional Manufacturer associated with the Active Dossier Item Detail that is auto-populated based on the match between related registrations, fields on the Active Dossier Item Detail, and the referenced document metadata. This allows users to track and identify where a specific manufacturer is relevant in the Active Dossier.'),
+   synonyms('ad item manufacturer',
+      'item manufacturer',
+      'adid manufacturer'),
+   target('Object.ad_item_detail_manufacturer__v'),
+   target_label('AD Item Detail Manufacturer'),
+   Vsmfield active_dossier_item_detail__v(
+      label('Active Dossier Item Detail'),
+      active(true),
+      description('Reference to the Active Dossier Item Detail record that this manufacturer entry is associated with. Use this to link manufacturer information back to the specific dossier item detail it supports.'),
+      example_values(),
+      synonyms('dossier item detail',
+         'item detail',
+         'AD item detail',
+         'active dossier detail',
+         'ADID'),
+      target('active_dossier_item_detail__v'),
+      target_label('Active Dossier Item Detail'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield manufacturer__v(
+      label('Manufacturer'),
+      active(true),
+      description('Reference to the Manufacturer object record associated with this dossier item detail. This links the item detail to a specific registered manufacturing entity in the system.'),
+      example_values(),
+      synonyms('mfr',
+         'manufacturing site',
+         'manufacturer reference',
+         'linked manufacturer'),
+      target('manufacturer__v'),
+      target_label('Manufacturer'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

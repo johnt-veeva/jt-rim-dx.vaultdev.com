@@ -1,0 +1,40 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.activity_change_item__v.inactive_ingredient_change__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="event__v" />
+            <vault:field reference="activity__v" />
+            <vault:field reference="impacted_market__v" />
+            <vault:field reference="regulatory_objective__v" />
+            <vault:field reference="initial_submission__v" />
+            <vault:field reference="activity_change_item__v" />
+            <vault:field reference="change_item__v" />
+            <vault:field reference="change_item_type__v" />
+            <vault:field reference="change_summary__v" />
+            <vault:field reference="related_change_type__v" />
+            <vault:field reference="product_family__v" />
+            <vault:field reference="inactive_ingredient__v" />
+            <vault:field reference="due_date__v" />
+            <vault:field reference="authorization_effective_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Local Assessments" name="local_assessments__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="cmc_impact__v" />
+            <vault:field reference="labeling_impact__v" />
+            <vault:field reference="artwork_impact__v" />
+            <vault:field reference="other_impact__v" />
+            <vault:field reference="local_disposition__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="status__v" />
+            <vault:control reference="originating_event_actci__v" name="originating_event_actci__c" />
+            <vault:field reference="originating_event_id__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

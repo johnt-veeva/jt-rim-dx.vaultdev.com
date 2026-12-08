@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gen_il_doc_multiple_lifecycle_error__v (
+   label('Generate Document Error Notification'),
+   active(true),
+   description('Results for Generate Ingredient List Document'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Generate Ingredient List Document for ${Custom.ingredientListName} had errors'),
+   notification('Cannot create an Ingredient List for ${Custom.ingredientListName} with a document type that has multiple lifecycles. Please contact your administrator'),
+   email_body('Cannot create an Ingredient List for ${Custom.ingredientListName} with a document type that has multiple lifecycles. Please contact your administrator'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Recordaction.com.veeva.vault.app.regulatory.activedossier.status.actions.RoStatusCalculationsLifecycleEntryAction">
+            <configParameters>
+                <configParameter valueType="Picklist" name="decisionStatus">
+                    <configParameterValue><![CDATA[current__v]]></configParameterValue>
+                </configParameter>
+                <configParameter valueType="Picklist" name="approvalType">
+                    <configParameterValue><![CDATA[explicit_approval__v]]></configParameterValue>
+                </configParameter>
+            </configParameters>
+        </action>
+    </actions>
+</rule>

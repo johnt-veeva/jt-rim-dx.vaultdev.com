@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_async_query_failed__v (
+   label('RIM Async Query Failed'),
+   active(true),
+   description('Message template used to show user error result of asynchronous RIM query job.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: RIM Query has failed'),
+   notification('<b>Request Summary:</b><br>${requestedQueryName} ${queryFailuresHeader}'),
+   email_body('<b>Request Summary:</b><br>${requestedQueryName}<br><b>Results:</b> ${queryFailuresHeader}'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

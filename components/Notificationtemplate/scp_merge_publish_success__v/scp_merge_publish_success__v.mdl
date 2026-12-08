@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate scp_merge_publish_success__v (
+   label('SCP Merge and Publish - Success'),
+   active(true),
+   description('Success message sent when merging and publishing Submission Content Plan to a single file'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${mergeAndPublishSCPActionLabel} job completed'),
+   notification('<p> <b>${docName}</b>, created from ${edlObjectLabel} <b>${edlNameHierarchyLink}</b> is now available in Vault.</p>'),
+   email_body('<p> <b>${docName}</b>, created from ${edlObjectLabel} <b>${edlNameHierarchyLink}</b> is now available in Vault.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

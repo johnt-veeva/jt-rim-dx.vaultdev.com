@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.idmp_product_data_submission__v.generate_idmp_data_view__c">
+            <lcActionLabelXmlIdentifier>Generate IDMP Data View</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

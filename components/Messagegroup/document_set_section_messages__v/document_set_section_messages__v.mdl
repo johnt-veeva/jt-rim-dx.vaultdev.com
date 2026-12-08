@@ -1,0 +1,58 @@
+RECREATE Messagegroup document_set_section_messages__v (
+   label('Document Set Section Message'),
+   active(true),
+   Message concurrency_error_message__v(
+      label(),
+      active(true),
+      default_value('Record is undergoing changes from another edit. Please wait and try again.'),
+      system_managed(true)
+   ),
+   Message create_from_template_banner_message__v(
+      label(),
+      active(true),
+      default_value('Processing Create ${documentSetObjectPluralLabel} from Template action. This action may take a while to complete.'),
+      system_managed(true)
+   ),
+   Message create_from_template_info_message__v(
+      label(),
+      active(true),
+      default_value('${documentSetTemplateObjectPluralLabel} already used on this ${eventObjectLabel} are not available for re-use.'),
+      system_managed(true)
+   ),
+   Message create_from_template_label__v(
+      label(),
+      active(true),
+      default_value('Create from Template'),
+      system_managed(true)
+   ),
+   Message currently_selected_activity_label__v(
+      label(),
+      active(true),
+      default_value('Currently-selected ${activityObjectPluralLabel}'),
+      system_managed(true)
+   ),
+   Message currently_selected_docset_template_label__v(
+      label(),
+      active(true),
+      default_value('Currently-selected ${documentSetTemplateObjectPluralLabel}'),
+      system_managed(true)
+   ),
+   Message inline_edit_limit_error_message__v(
+      label(),
+      active(true),
+      default_value('In-line editing only supported up to 100 values. Use Show More dialog instead.'),
+      system_managed(true)
+   ),
+   Message missing_edit_permissions_error_message__v(
+      label(),
+      active(true),
+      default_value('Insufficient permissions to assign ${documentSetActivityObjectLabel} relationships.'),
+      system_managed(true)
+   ),
+   Message total_selected_label__v(
+      label(),
+      active(true),
+      default_value('Total Selected'),
+      system_managed(true)
+   )
+);

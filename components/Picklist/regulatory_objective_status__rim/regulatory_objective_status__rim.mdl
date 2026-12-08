@@ -1,0 +1,26 @@
+RECREATE Picklist regulatory_objective_status__rim (
+   label('Activity Status'),
+   active(true),
+   Picklistentry planned__rim(
+      value('Planned'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry submitted__rim(
+      value('Submitted'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry responding_to_questions__rim(
+      value('Responding to Questions'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry health_authority_approved__rim(
+      value('Health Authority Approved'),
+      order(3),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

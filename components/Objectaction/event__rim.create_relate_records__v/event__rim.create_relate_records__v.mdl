@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.create_relate_records__v (
+   label('Create Related Records'),
+   description('Runs create related records wizard to create submission, regulatory objective and related join records'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.CreateRelatedEventRecordsAction'),
+   active(true),
+   available_all_states(true)
+);

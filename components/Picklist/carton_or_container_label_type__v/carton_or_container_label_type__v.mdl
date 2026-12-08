@@ -1,0 +1,21 @@
+RECREATE Picklist carton_or_container_label_type__v (
+   label('Carton or Container Label Type'),
+   active(true),
+   Picklistentry immediate__v(
+      value('Immediate'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry intermediate__v(
+      value('Intermediate'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry outer__v(
+      value('Outer'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,16 @@
+RECREATE Layoutrule drug_cp_pub_investigation_submission__v.hide_gateway_fields__v (
+   active(true),
+   description('This rule hides Gateway-related fields when the Lead Market is not United States or Canada.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('( application_lead_market__vr.name__v != ''United States'' && application_lead_market__vr.name__v != ''Canada'')'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('submission_format__v',
+      'pending_acknowledgments__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Gateway fields'),
+   order(800)
+);

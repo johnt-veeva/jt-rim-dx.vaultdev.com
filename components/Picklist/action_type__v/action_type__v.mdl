@@ -1,0 +1,16 @@
+RECREATE Picklist action_type__v (
+   label('Action Type'),
+   active(true),
+   Picklistentry update__v(
+      value('Update Existing Data'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry add__v(
+      value('Add New Record'),
+      order(1),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

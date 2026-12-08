@@ -1,0 +1,86 @@
+RECREATE Objectworkflow approve_published_content__c (
+   label('Approve Published Content'),
+   active(false),
+   object_lifecycles('Objectlifecycle.envelope_lifecycle__sys'),
+   document_content_lifecycle('Doclifecycle.submission_ready_lifecycle__v'),
+   record_content_lifecycle(),
+   description('Route binder and its published documents for approval.'),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Document'),
+   class(),
+   cardinality('OneOrMany'),
+   show_fields(),
+   bound_create_draft(false),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep change_state_to_in_approval__c(
+      label('Change State to In Approval'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.approval_task__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.change_state_to_in_approval__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep notification_rejected__c(
+      label('Notification: At least one Rejection'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.notification_rejected__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep notification_approved__c(
+      label('Notification: Approved'),
+      type('notification'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.notification_approved__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep approval_task__c(
+      label('Approval Task'),
+      type('contenttask'),
+      next_steps('Objectworkflowstep.approval_task_state_change__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.approval_task__c.step_detail.xml),
+      description('Approval Task')
+   ),
+   Objectworkflowstep approval_outcome__c(
+      label('Approval Outcome'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.approval_outcome__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep approval_task_state_change__c(
+      label('Approval task state change'),
+      type('contentaction'),
+      next_steps('Objectworkflowstep.approval_outcome__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.approval_task_state_change__c.step_detail.xml),
+      description('Change state based on verdicts selected')
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.change_state_to_in_approval__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   )
+);

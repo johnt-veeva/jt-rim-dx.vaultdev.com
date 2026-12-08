@@ -1,0 +1,15 @@
+RECREATE Layoutrule application_country_layout__c.hide_content_planning_publishing__c (
+   active(true),
+   description('This rule hides the "Content Planning & Publishing Details" section when "Use for Content Planning" equals "No"'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('use_for_content_planning__v=false'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('content_plan_publishing_deatils__c'),
+   hide_layout(false),
+   label('Hide Content Planning & Publishing'),
+   order(100)
+);

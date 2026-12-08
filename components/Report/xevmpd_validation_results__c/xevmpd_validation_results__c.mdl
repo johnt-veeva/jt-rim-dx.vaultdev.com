@@ -1,0 +1,21 @@
+RECREATE Report xevmpd_validation_results__c (
+   label('XEVMPD Validation Results'),
+   active(true),
+   description('Allows for review of all validation results at once as it brings all results into a single view.'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.validation_results_pds_validation_det__c'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('xevmpd__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

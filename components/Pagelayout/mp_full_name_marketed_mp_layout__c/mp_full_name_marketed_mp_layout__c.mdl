@@ -1,0 +1,8 @@
+RECREATE Pagelayout mp_full_name_marketed_mp_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Marketed Medicinal Product Layout'),
+   page_markup(@page_markup.xml)
+);

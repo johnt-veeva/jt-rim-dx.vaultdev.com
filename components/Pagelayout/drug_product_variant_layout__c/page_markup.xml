@@ -1,0 +1,152 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Objecttype.product_detail__v.drug_product_variant__v">
+    <vault:page label="Product Variant Details" name="product_variant_details1__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="name__v" />
+                <vault:field reference="drug_product__v" />
+                <vault:field reference="object_type__v" />
+                <vault:field reference="special_record_classification__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Physical Characteristics" name="physical_characteristics__c">
+            <vault:relatedObject relationship="product_detail_physical_characteristics__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="physical_characteristics__rimr.name__v" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.color__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.shape__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.imprint__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.depth__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.depth_unit__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.external_diameter__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.external_diameter_unit__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.height__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.height_unit__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.nominal_value__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.nominal_volume_unit__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.weight__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.weight_unit__rim" width="193px" />
+                <vault:field reference="physical_characteristics__rimr.width__rim" width="193px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Related Records" name="related_records__c">
+        <vault:section title="Submissions" name="submissions_products__c">
+            <vault:relatedObject relationship="submissions_pharma_prod__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="197px" />
+                <vault:field reference="manufacturer__rim" width="197px" />
+                <vault:field reference="pharmaceutical_product__rim" width="197px" />
+                <vault:field reference="product_detail__rim" width="197px" />
+                <vault:field reference="submission__rim" width="197px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Administered Products" name="administered_products__c">
+            <vault:relatedObject relationship="administered_products__rimr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="object_type__v" width="200px" />
+                <vault:field reference="administrable_dosage_form__rim" width="200px" />
+                <vault:field reference="unit_of_presentation__rim" width="200px" />
+                <vault:field reference="reference_drug_product__rim" width="200px" />
+                <vault:field reference="reference_product_detail__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Active Substances" name="page__c">
+        <vault:section title="Active Substance Preferred Values" name="active_substances_preferred_values__c">
+            <vault:relatedObject relationship="product_detail_active_substances__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'active_substance_preferred_value__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="active_substance__rim" width="200px" />
+                <vault:field reference="active_substance_alias__v" width="200px" />
+                <vault:field reference="preferred_value__v" width="200px" />
+                <vault:field reference="concentration_type__v" width="200px" />
+                <vault:field reference="presentation_strength_lower_range_value__rim" width="200px" />
+                <vault:field reference="presentation_strength_lower_range_unit__rim" width="200px" />
+                <vault:field reference="concentration_strength_lower_range_value__rim" width="200px" />
+                <vault:field reference="concentration_strength_lower_range_unit__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Active Substance Strength Exceptions" name="active_substance_strength_exceptions__c">
+            <vault:relatedObject relationship="product_detail_active_substances__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'active_substance_strength_exception__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="active_substance__rim" width="200px" />
+                <vault:field reference="country__v" width="200px" />
+                <vault:field reference="concentration_type__v" width="200px" />
+                <vault:field reference="concentration_strength_lower_range_value__rim" width="200px" />
+                <vault:field reference="concentration_strength_lower_range_unit__rim" width="200px" />
+                <vault:field reference="presentation_strength_lower_range_value__rim" width="200px" />
+                <vault:field reference="presentation_strength_lower_range_unit__rim" width="200px" />
+                <vault:field reference="presentation_strength_upper_range_value__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Active Substance Name Exceptions" name="active_substance_name_exceptions__c">
+            <vault:relatedObject relationship="product_detail_active_substances__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'active_substance_name_exception__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="active_substance__rim" width="200px" />
+                <vault:field reference="country__v" width="200px" />
+                <vault:field reference="active_substance_alias__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Inactive Ingredient" name="inactive_ingredients__c">
+        <vault:section title="Inactive Ingredient Preferred Values" name="inactive_ingredient_preferred_values__c">
+            <vault:relatedObject relationship="product_detail_inactive_ingredients__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'inactive_ingredient_preferred_value__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="inactive_ingredient__rim" width="200px" />
+                <vault:field reference="inactive_ingredient_alias__v" width="200px" />
+                <vault:field reference="preferred_term__v" width="200px" />
+                <vault:field reference="concentration_type__v" width="200px" />
+                <vault:field reference="presentation_strength_lower_range_value__rim" width="200px" />
+                <vault:field reference="presentation_strength_lower_range_unit__rim" width="200px" />
+                <vault:field reference="concentration_strength_lower_range_value__rim" width="200px" />
+                <vault:field reference="concentration_strength_lower_range_unit__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Inactive Ingredient Strength Exceptions" name="inactive_ingredient_strength_exceptio__c">
+            <vault:relatedObject relationship="product_detail_inactive_ingredients__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'inactive_ingredient_strength_exceptio__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="inactive_ingredient__rim" width="200px" />
+                <vault:field reference="country__v" width="200px" />
+                <vault:field reference="concentration_type__v" width="200px" />
+                <vault:field reference="presentation_strength_lower_range_value__rim" width="200px" />
+                <vault:field reference="presentation_strength_lower_range_unit__rim" width="200px" />
+                <vault:field reference="concentration_strength_lower_range_value__rim" width="200px" />
+                <vault:field reference="concentration_strength_lower_range_unit__rim" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Inactive Ingredients Name Exceptions" name="inactive_ingredients_name_exceptions__c">
+            <vault:relatedObject relationship="product_detail_inactive_ingredients__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:vqlFilterCriteria query="object_type__vr.api_name__v = 'inactive_ingredient_name_exception__v'" applyOnCreate="true" />
+                <vault:field reference="name__v" width="200px" />
+                <vault:field reference="inactive_ingredient__rim" width="200px" />
+                <vault:field reference="inactive_ingredient_alias__v" width="200px" />
+                <vault:field reference="country__v" width="200px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="Packaging" name="packaging__c">
+        <vault:section title="Packaging" name="packaging_product_variants__c">
+            <vault:relatedObject relationship="packaging_product_details__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+                <vault:field reference="packaging__rimr.name__v" width="197px" />
+                <vault:field reference="quantity__rim" width="197px" />
+                <vault:field reference="quantity_unit__v" width="197px" />
+                <vault:field reference="packaging__rimr.package_description__rim" width="197px" />
+                <vault:field reference="packaging__rimr.package_size__rim" width="197px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="system_information__c">
+        <vault:section title="System Information" name="details1__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="external_id__v" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+    </vault:page>
+</vault:pages>

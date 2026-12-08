@@ -1,0 +1,9 @@
+RECREATE Reporttype site_with_country__c (
+   label('Site with Country'),
+   active(true),
+   description('Site with Site Country'),
+   primary_object('clinical_site__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

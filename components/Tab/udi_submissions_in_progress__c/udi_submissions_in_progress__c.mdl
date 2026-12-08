@@ -1,0 +1,16 @@
+RECREATE Tab udi_submissions_in_progress__c (
+   active(false),
+   all_view_label('All UDI Submissions - In Progress'),
+   enable_global_search(false),
+   filter_criteria('[{"filter":"state__v:[\"ready_to_review_state__c\",\"ready_to_submit_state__c\",\"active_state__c\"]"}]'),
+   global_search_placeholder(''),
+   label('UDI Submissions - In Progress'),
+   modal_create_record(false),
+   my_view_label('My UDI Submissions - In Progress'),
+   object('udi_submission__v'),
+   order(5100),
+   parent(),
+   prevent_create(true),
+   recent_view_label('Recent UDI Submissions - In Progress'),
+   related_object_ids('device_identifier__v')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout submission_shelf_life_packaged_product__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Packaged Product Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

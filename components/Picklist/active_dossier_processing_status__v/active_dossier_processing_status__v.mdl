@@ -1,0 +1,31 @@
+RECREATE Picklist active_dossier_processing_status__v (
+   label('Active Dossier Processing Status'),
+   active(true),
+   Picklistentry completed__v(
+      value('Completed'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry error__v(
+      value('Error'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry in_progress__v(
+      value('In Progress'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry queued__v(
+      value('Queued'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry skipped__v(
+      value('Skipped'),
+      order(4),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('order_asc__sys')
+);

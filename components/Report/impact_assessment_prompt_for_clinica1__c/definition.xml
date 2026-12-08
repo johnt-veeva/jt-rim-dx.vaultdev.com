@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_for_impact_assessment__c.registration__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_for_impact_assessment__c.registration__rim.country__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_for_impact_assessment__c.registration__rim.pharmaceutical_product__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_for_impact_assessment__c.registration__rim.presentation__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_for_impact_assessment__c.registration__rim.application__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="registration_for_impact_assessment__c.registration__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registered_clinical_study__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registered_clinical_study__v.clinical_study__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registered_clinical_study__v.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.registered_clinical_study__v.regulatory_objective__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.registered_indication__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.registered_indication__rim.indication__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.registered_indication__rim.idmp_full_indication_text__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.registered_indication__rim.orphan_designation__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.registered_indication__rim.state__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.registered_indication__rim.indication_translation__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.registered_indication__rim.regulatory_objective__rim" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="IN" leftValue="join_ref_1__v.registered_clinical_study__v.clinical_study__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="IN" leftValue="join_ref_2__v.registered_indication__rim.indication__rim" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="IN" leftValue="registration_for_impact_assessment__c.registration__rim.object_type__v" rightValue="Investigational Device Registration;;;Investigational Drug Registration" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="IN" leftValue="registration_for_impact_assessment__c.registration__rim.state__v" rightValue="Planned;;;Approved/Authorized" labelValues="Planned;;;Approved/Authorized" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="registration_for_impact_assessment__c.registration__rim.country__rim" groupBySortOn="registration_for_impact_assessment__c.registration__rim.country__rim" groupBySortOrder="ASCENDING" />
+        <vrp:groupItem index="1" name="registration_for_impact_assessment__c.registration__rim.state__v" groupBySortOn="registration_for_impact_assessment__c.registration__rim.state__v" groupBySortOrder="ASCENDING" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="registration_for_impact_assessment__c.registration__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

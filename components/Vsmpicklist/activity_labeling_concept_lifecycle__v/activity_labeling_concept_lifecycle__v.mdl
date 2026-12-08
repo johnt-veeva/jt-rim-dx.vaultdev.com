@@ -1,0 +1,12 @@
+RECREATE Vsmpicklist activity_labeling_concept_lifecycle__v (
+   label('Activity Labeling Concept'),
+   active(true),
+   description('Defines the lifecycle states and transitions governing Activity Labeling Concept objects, controlling how labeling concepts progress through review, approval, and other workflow stages within the RIM Vault.'),
+   synonyms('activity labeling concept lifecycle',
+      'labeling concept workflow states',
+      'labeling activity status',
+      'labeling concept object lifecycle',
+      'labeling concept stages'),
+   target('Objectlifecycle.activity_labeling_concept_lifecycle__v'),
+   target_label('Activity Labeling Concept')
+);

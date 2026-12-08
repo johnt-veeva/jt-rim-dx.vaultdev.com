@@ -1,0 +1,8 @@
+RECREATE Objectaction regulatory_objective__rim.view_active_dossier__v (
+   label('View Active Dossier'),
+   description('View Active Dossier'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.RegulatoryObjectiveViewActiveDossier'),
+   active(true),
+   available_all_states(true)
+);

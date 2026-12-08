@@ -1,0 +1,38 @@
+RECREATE Documentstagegroup general_lifecycle__c (
+   label('General Lifecycle'),
+   active(true),
+   description(),
+   document_lifecycle('Doclifecycle.general_lifecycle__c'),
+   Documentstage approve__c(
+      label('Approve'),
+      active(true),
+      description(),
+      document_lifecycle_states_ref('Doclifecyclestate.approved__c',
+         'Doclifecyclestate.in_approval__c'),
+      order(4)
+   ),
+   Documentstage authoring__c(
+      label('Authoring'),
+      active(true),
+      description(),
+      document_lifecycle_states_ref('Doclifecyclestate.in_authoring__c',
+         'Doclifecyclestate.in_translation__c',
+         'Doclifecyclestate.translated__c'),
+      order(2)
+   ),
+   Documentstage draft__c(
+      label('Draft'),
+      active(true),
+      description(),
+      document_lifecycle_states_ref('Doclifecyclestate.draft__c'),
+      order(1)
+   ),
+   Documentstage review__c(
+      label('Review'),
+      active(true),
+      description(),
+      document_lifecycle_states_ref('Doclifecyclestate.in_review__c',
+         'Doclifecyclestate.reviewed__c'),
+      order(3)
+   )
+);

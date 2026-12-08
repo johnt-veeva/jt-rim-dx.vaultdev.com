@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:enablePersonalLayout>true</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="binder_section.bndr_section_name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="documents____binder_section__v.name__v" type="documentProperty" index="1" columnWidth="200" />
+        <vrp:column key="documents____binder_section__v.doc_version__v" type="documentProperty" index="2" columnWidth="85" />
+        <vrp:column key="documents____binder_section__v.latest_version__v" type="documentProperty" index="3" columnWidth="123" />
+        <vrp:column key="role.BusinessOwner" type="documentProperty" index="4" columnWidth="85" />
+        <vrp:column key="documents____binder_section__v.document_creation_date__v" type="documentProperty" index="5" columnWidth="103" />
+        <vrp:column key="documents____binder_section__v.last_modified_by__v" type="documentProperty" index="6" columnWidth="124" />
+        <vrp:column key="documents____binder_section__v.version_modified_date__v" type="documentProperty" index="7" columnWidth="134" />
+    </vrp:columns>
+</vrp:reportFormat>

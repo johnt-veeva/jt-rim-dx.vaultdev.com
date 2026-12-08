@@ -1,0 +1,273 @@
+RECREATE Objecttype idmp_attachment__v.base__v (
+   label('Base IDMP Attachment'),
+   label_plural('Base IDMP Attachments'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield alternate_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield alternate_id_system__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield alternate_id_system_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield alternate_id_system_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield alternate_id_system_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield alternate_id_system_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield alternate_id_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield attached_document__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield attached_document_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_type_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_type_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_type_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield document_type_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield effective_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield effective_date_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield file_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield file_type_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield file_type_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield file_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield file_version_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield identifier_system__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield identifier_system_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield identifier_system_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield identifier_system_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield identifier_system_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield idmp_medicinal_product_element__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield idmp_product_data_submission__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield language__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield language_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield permanent_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield permanent_id_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pms_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pms_id_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pms_url__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield pms_url_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield region__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield region_code__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield region_code_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield region_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield region_term_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield title__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield title_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield upd_identifier__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield upd_identifier_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield upd_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield upd_status_text__v(
+      source('standard'),
+      required(false)
+   )
+);

@@ -1,0 +1,7 @@
+RECREATE Link correspondence_with_haq_report__c (
+   label('Correspondence with HAQ Report'),
+   component('Document'),
+   target('blank'),
+   url('https://${Vault.domain}/ui/#reporting/viewer/0RP00000001O002?correspondence_with_haqs1__c.documents___health_authority_question__v.document_number__v%2C%2C%2CEQ=${Document.document_number__v}'),
+   send_session_via_post_message(false)
+);

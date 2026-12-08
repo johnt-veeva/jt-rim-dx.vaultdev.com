@@ -1,0 +1,192 @@
+RECREATE Doclifecycle binder_lifecycle__c (
+   label('Binder Lifecycle'),
+   active(true),
+   description('This lifecycle includes review and approval workflows that cascade state changes to the binder content.'),
+   state_labels('base:general:superseded',
+      'base:general:steady',
+      'base:general:starting',
+      'base:batch:rejected',
+      'rim:submission:inbound_doc_state_type_label',
+      'base:general:planned'),
+   labeled_states('Doclifecyclestate.superseded__c',
+      'Doclifecyclestate.approved__c',
+      'Doclifecyclestate.draft__c',
+      'Doclifecyclestate.draft__c',
+      'Doclifecyclestate.approved__c',
+      'Doclifecyclestate.planned__v'),
+   expiration(),
+   signature_pages(@signature_pages.xml),
+   overlays(),
+   Doclifecyclerole approver__c(
+      label('Approver'),
+      active(true),
+      description('System Provided Role'),
+      application_role('approver__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.approver__c.security_options.xml)
+   ),
+   Doclifecyclerole consumer__c(
+      label('Consumer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('consumer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.consumer__c.security_options.xml)
+   ),
+   Doclifecyclerole coordinator__c(
+      label('Coordinator'),
+      active(true),
+      description('System Provided Role'),
+      application_role('coordinator__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.coordinator__c.security_options.xml)
+   ),
+   Doclifecyclerole editor__c(
+      label('Editor'),
+      active(true),
+      description('System Provided Role'),
+      application_role('editor__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.editor__c.security_options.xml)
+   ),
+   Doclifecyclerole owner__c(
+      label('Owner'),
+      active(true),
+      description('System Provided Role'),
+      application_role('owner__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.owner__c.security_options.xml)
+   ),
+   Doclifecyclerole reviewer__c(
+      label('Reviewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('reviewer__c'),
+      note_color(),
+      security_options(@Doclifecyclerole.reviewer__c.security_options.xml)
+   ),
+   Doclifecyclerole viewer__c(
+      label('Viewer'),
+      active(true),
+      description('System Provided Role'),
+      application_role('viewer__v'),
+      note_color(),
+      security_options(@Doclifecyclerole.viewer__c.security_options.xml)
+   ),
+   Doclifecyclestate approved__c(
+      label('Approved'),
+      active(true),
+      description('Steady state for a binder'),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(@Doclifecyclestate.approved__c.entry_criteria.xml),
+      entry_action(@Doclifecyclestate.approved__c.entry_action.xml),
+      user_action(),
+      security_settings(@Doclifecyclestate.approved__c.security_settings.xml)
+   ),
+   Doclifecyclestate draft__c(
+      label('Draft'),
+      active(true),
+      description('Starting state for a binder'),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(@Doclifecyclestate.draft__c.entry_action.xml),
+      user_action(@Doclifecyclestate.draft__c.user_action.xml),
+      security_settings(@Doclifecyclestate.draft__c.security_settings.xml)
+   ),
+   Doclifecyclestate in_approval__c(
+      label('In Approval'),
+      active(false),
+      description('State where the binder is in approval'),
+      order(7),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(@Doclifecyclestate.in_approval__c.entry_action.xml),
+      user_action(),
+      security_settings(@Doclifecyclestate.in_approval__c.security_settings.xml)
+   ),
+   Doclifecyclestate in_review__c(
+      label('In Review'),
+      active(false),
+      description('State where the binder is in review'),
+      order(4),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(@Doclifecyclestate.in_review__c.entry_criteria.xml),
+      entry_action(@Doclifecyclestate.in_review__c.entry_action.xml),
+      user_action(),
+      security_settings(@Doclifecyclestate.in_review__c.security_settings.xml)
+   ),
+   Doclifecyclestate obsolete__c(
+      label('Obsolete'),
+      active(false),
+      description('Obsolete state for a binder'),
+      order(8),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(@Doclifecyclestate.obsolete__c.entry_action.xml),
+      user_action(),
+      security_settings(@Doclifecyclestate.obsolete__c.security_settings.xml)
+   ),
+   Doclifecyclestate planned__v(
+      label('Planned'),
+      active(false),
+      description(''),
+      order(100),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings()
+   ),
+   Doclifecyclestate reviewed__c(
+      label('Reviewed'),
+      active(false),
+      description('State where the binder has completed review'),
+      order(5),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(@Doclifecyclestate.reviewed__c.entry_criteria.xml),
+      entry_action(@Doclifecyclestate.reviewed__c.entry_action.xml),
+      user_action(),
+      security_settings(@Doclifecyclestate.reviewed__c.security_settings.xml)
+   ),
+   Doclifecyclestate superseded__c(
+      label('Superseded'),
+      active(true),
+      description('Superseded state for a binder'),
+      order(0),
+      cancel_state(),
+      skip_cancel_state(false),
+      skip_entry_actions_cancel_state(false),
+      entry_criteria(),
+      entry_action(),
+      user_action(),
+      security_settings(@Doclifecyclestate.superseded__c.security_settings.xml)
+   ),
+   Doclifecycleevent create_copy5__c(
+      active(true),
+      event('create_copy'),
+      rule(@Doclifecycleevent.create_copy5__c.rule.xml),
+      order(0)
+   ),
+   Doclifecycleevent create_draft5__c(
+      active(true),
+      event('create_draft'),
+      rule(@Doclifecycleevent.create_draft5__c.rule.xml),
+      order(0)
+   )
+);

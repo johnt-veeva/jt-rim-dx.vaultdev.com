@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.event__rim.change_event_guid__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="Objectaction.event__rim.update_qms_impact_details__c">
+            <lcActionLabelXmlIdentifier>Update QMS Impact Details</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

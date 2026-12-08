@@ -1,0 +1,222 @@
+RECREATE Rimobjectmapping evt_app_product__v (
+   label(),
+   active(true),
+   source_object('Object.event_drug_product__rim'),
+   target_object('Object.application_pharmaceutical_product__v'),
+   Rimfieldmapping authorisation_effective_date__v(
+      label(),
+      active(true),
+      exclude_from_matching(true),
+      source_field('Field.authorisation_effective_date__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.authorisation_effective_date__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping confidentiality_indicator__v(
+      label(),
+      active(true),
+      exclude_from_matching(true),
+      source_field('Field.confidentiality_indicator__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.confidentiality_indicator__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping container__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.container__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.container__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping copackaged_or_integral_device__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.copackaged_or_integral_device__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.copackaged_or_integral_device__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping device_drug_product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.device_drug_product__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.device_drug_product__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping device_drug_product_variant__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.device_drug_product_variant__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.device_drug_product_variant__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping drug_product__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.drug_product__rim'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.pharmaceutical_product__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping health_authority__v(
+      label(),
+      active(true),
+      exclude_from_matching(true),
+      source_field('Field.health_authority__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.health_authority__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping manufacturer__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturer__rim'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.manufacturer__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping manufacturing_authorisation_number__v(
+      label(),
+      active(true),
+      exclude_from_matching(true),
+      source_field('Field.manufacturing_authorisation_number__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.manufacturing_authorisation_number__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping manufacturing_operation_start_date__v(
+      label(),
+      active(true),
+      exclude_from_matching(true),
+      source_field('Field.manufacturing_operation_start_date__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.manufacturing_operation_start_date__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping manufacturing_operation_stop_date__v(
+      label(),
+      active(true),
+      exclude_from_matching(true),
+      source_field('Field.manufacturing_operation_stop_date__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.manufacturing_operation_stop_date__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping manufacturing_site_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.manufacturing_site_role__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.manufacturing_site_role__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping medical_device_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.medical_device_type__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.medical_device_type__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping product_detail__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_detail__rim'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.product_detail__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping product_information_url__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.product_information_url__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.product_information_url__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping registered_site_role__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.registered_site_role__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.registered_site_role__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping risk_class__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.risk_class__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.risk_class__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping site_product_type__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_product_type__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.site_product_type__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping site_registration__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.site_registration__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.site_registration__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping species__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.species__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.species__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping use_for_content_planning__v(
+      label(),
+      active(true),
+      exclude_from_matching(true),
+      source_field('Field.use_for_content_planning__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.use_for_content_planning__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping use_for_registrations__v(
+      label(),
+      active(true),
+      exclude_from_matching(true),
+      source_field('Field.use_for_registrations__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.use_for_registrations__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   ),
+   Rimfieldmapping withdrawal_period__v(
+      label(),
+      active(true),
+      exclude_from_matching(),
+      source_field('Field.withdrawal_period__v'),
+      source_object('Object.event_drug_product__rim'),
+      target_field('Field.withdrawal_period__v'),
+      target_object('Object.application_pharmaceutical_product__v')
+   )
+);

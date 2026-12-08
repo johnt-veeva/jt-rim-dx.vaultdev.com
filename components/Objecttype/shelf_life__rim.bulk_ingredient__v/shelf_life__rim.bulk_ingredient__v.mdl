@@ -1,0 +1,72 @@
+RECREATE Objecttype shelf_life__rim.bulk_ingredient__v (
+   label('Bulk Ingredient'),
+   label_plural('Bulk Ingredient'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield autoname_calc__c(
+      source('custom'),
+      required(false),
+      default_value('Concat(Left(shelf_life_type__rimr.name__v,60), ''-'', Left(shelf_life_period__rim,5), ''-'',Left(shelf_life_unit_of_measurement__vr.name__v,20))')
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield shelf_life_period__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield shelf_life_type__rim(
+      source('custom'),
+      required(false),
+      relationship_criteria([controlled_vocabulary_type__rim = 'shelf_life_type__rim'])
+   ),
+   Typefield shelf_life_unit_of_measurement__v(
+      source('custom'),
+      required(false),
+      relationship_criteria([controlled_vocabulary_type__rim = 'unit_of_measurement__rim' AND cv_value_filter__rimr.name__v = 'Shelf Life Unit of Measure'])
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   )
+);

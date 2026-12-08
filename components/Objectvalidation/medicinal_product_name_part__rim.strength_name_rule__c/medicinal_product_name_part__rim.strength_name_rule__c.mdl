@@ -1,0 +1,8 @@
+RECREATE Objectvalidation medicinal_product_name_part__rim.strength_name_rule__c (
+   label('Strength Name Rule'),
+   active(true),
+   expression('case(((picklistEquals(name_part_type__rim, Picklist.name_part_type__rim.strength__rim)) && (length(name_part_text__v) > 250)), true, false, true)'),
+   description(),
+   error_message('According to xEVMPD, the strength name of the medicinal product cannot exceed 250 characters'),
+   error_location('name_part_text__v')
+);

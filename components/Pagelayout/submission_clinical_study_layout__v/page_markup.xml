@@ -1,0 +1,38 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.submission_clinical_study__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="application_source__v" />
+            <vault:field reference="clinical_study__rim" />
+            <vault:field reference="submission__rim" />
+            <vault:field reference="submission_indication__rim" />
+            <vault:field reference="report_level_content_plan__v" />
+            <vault:field reference="clinical_study_type__rim" />
+            <vault:field reference="clinical_study_subtype__rim" />
+            <vault:field reference="use_for_content_planning__rim" />
+            <vault:field reference="use_for_registrations__v" />
+            <vault:field reference="use_for_udi__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Content Plan &amp; Publishing Details" name="content_plan_publishing__c" helpContent="These XML details will be pulled into the XMLs created by Submissions Publishing">
+        <vault:detailform type="One-Column">
+            <vault:field reference="xml_clinical_study_id__v" />
+            <vault:field reference="xml_clinical_study_title__v" />
+            <vault:field reference="xml_type_of_control__v" />
+            <vault:field reference="output_name__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:spacer />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="application__v" />
+            <vault:field reference="event_source__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:control reference="originating_event_subcs__v" name="originating_event_subcs__c" />
+            <vault:field reference="originating_event_id__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

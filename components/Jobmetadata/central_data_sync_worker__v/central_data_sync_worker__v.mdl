@@ -1,0 +1,12 @@
+RECREATE Jobmetadata central_data_sync_worker__v (
+   label('Central RIM Standard Reference Data Sync Worker'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Single-object worker queued by central_data_sync__v. Syncs one registered object then chains to the next.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.centraldatasync.CentralDataSyncWorkerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration(1380)
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout administered_product_strength_country_de__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Administered Product Strength Country Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

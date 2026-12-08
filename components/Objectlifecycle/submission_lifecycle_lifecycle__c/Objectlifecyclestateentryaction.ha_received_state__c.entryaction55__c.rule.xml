@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.ha_response_submission__v.health_authority_response__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.health_authority_response_lifecycle__v.closed_state__v</targetLifecycle>
+            <direction>JOIN</direction>
+        </action>
+        <action type="objectLifecycleEntryAction.all.asyncRelatedRecordStateChange">
+            <relationshipField>Object.health_authority_question_submission__v.health_authority_question__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.health_authority_question_lc_lifecycle__c.closed_state__c</targetLifecycle>
+            <direction>JOIN</direction>
+        </action>
+    </actions>
+</rule>

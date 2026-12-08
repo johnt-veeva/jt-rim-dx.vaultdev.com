@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:reportFormat xmlns:vrp="VaultReport" joinObjectType="PASSTHROUGH" generateComponentEvents="true">
+    <vrp:docType>base_document__v</vrp:docType>
+    <vrp:targetDocumentAlias>Target Document</vrp:targetDocumentAlias>
+    <vrp:sourceDocumentAlias>Source Document</vrp:sourceDocumentAlias>
+    <vrp:enableFilterAliases>false</vrp:enableFilterAliases>
+    <vrp:enablePersonalLayout>false</vrp:enablePersonalLayout>
+    <vrp:showInactiveUsers>true</vrp:showInactiveUsers>
+    <vrp:columns>
+        <vrp:column key="regulatory_objective__rim.name__v" type="documentProperty" index="0" columnWidth="200" />
+        <vrp:column key="regulatory_objective__rim.product_family__v" type="documentProperty" index="2" columnWidth="155" />
+        <vrp:column key="regulatory_objective__rim.regulatory_objective_type__rim" type="documentProperty" index="3" columnWidth="173" />
+        <vrp:column key="submission_regulatory_objective__v___submission__v.name__v" type="documentProperty" index="4" columnWidth="200" />
+        <vrp:column key="submission_regulatory_objective__v___submission__v.submission_type__rim" type="documentProperty" index="6" columnWidth="155" />
+        <vrp:column key="submission_regulatory_objective__v___submission__v.submission_subtype__rim" type="documentProperty" index="7" columnWidth="155" />
+        <vrp:column key="submission_regulatory_objective__v___submission__v.archive_status__v" type="documentProperty" index="8" columnWidth="184" />
+    </vrp:columns>
+    <vrp:relationshipObjectJoinTypes>
+        <vrp:relationshipObjectJoinType relationshipKeyRef="reportTypeRef1557157896710" vobjectJoinType="PASSTHROUGH" />
+    </vrp:relationshipObjectJoinTypes>
+</vrp:reportFormat>

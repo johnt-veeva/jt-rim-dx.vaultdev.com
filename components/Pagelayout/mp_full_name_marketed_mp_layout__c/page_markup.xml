@@ -1,0 +1,28 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.medicinal_product_full_name__rim.marketed_medicinal_product__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="medicinal_product__rim" />
+            <vault:field reference="medicinal_product_full_name__v" />
+            <vault:field reference="country__rim" />
+            <vault:field reference="language__rim" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Medicinal Product Name Parts" name="medicinal_product_name_parts__c">
+        <vault:relatedObject relationship="medicinal_product_name_parts__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="name_part_type_idmp__v" width="200px" />
+            <vault:field reference="name_part_type__rim" width="200px" />
+            <vault:field reference="name_part_text__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

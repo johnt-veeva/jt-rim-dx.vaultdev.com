@@ -1,0 +1,21 @@
+RECREATE Report daily_user_login_average__c (
+   label('Daily User Login Average'),
+   active(true),
+   description(),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.performance_statistics__c'),
+   editors(),
+   viewers('Group.all_internal_users__v'),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags('performance_stats__c',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

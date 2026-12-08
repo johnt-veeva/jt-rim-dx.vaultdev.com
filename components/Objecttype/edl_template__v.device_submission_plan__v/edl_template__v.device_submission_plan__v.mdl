@@ -1,0 +1,125 @@
+RECREATE Objecttype edl_template__v.device_submission_plan__v (
+   label('Device Submission Plan'),
+   label_plural('Device Submission Plans'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield clinical_study_subtype__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield clinical_study_type__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield copied_from__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield country__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__c(
+      source('custom'),
+      required(false)
+   ),
+   Typefield exclude_from_automatching__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield external_id__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield folder_path__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield hierarchy_path__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('system'),
+      required(false)
+   ),
+   Typefield matching_fields__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield nonclinical_study_subtype__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield nonclinical_study_type__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield parent__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield region__rim(
+      source('custom'),
+      required(false)
+   ),
+   Typefield root_content_plan_template__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield vault_rim_uuid__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_element_name__v(
+      source('custom'),
+      required(false)
+   ),
+   Typefield xml_title__v(
+      source('custom'),
+      required(false)
+   )
+);

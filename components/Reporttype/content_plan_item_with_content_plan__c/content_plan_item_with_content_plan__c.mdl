@@ -1,0 +1,9 @@
+RECREATE Reporttype content_plan_item_with_content_plan__c (
+   label('Content Plan Item with Content Plan'),
+   active(true),
+   description('Content Plan Item with Content Plan (Parent)'),
+   primary_object('edl_item__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

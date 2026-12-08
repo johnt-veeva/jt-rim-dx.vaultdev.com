@@ -1,0 +1,18 @@
+RECREATE Layoutrule product_detail_active_substance_detail_p__c.hide_upper_range_fields__c (
+   active(true),
+   description('Hide upper range fields when concentration type is not range.'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('concentration_type__vr.name__v!=''Range'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('concentration_strength_upper_range_unit__rim',
+      'concentration_strength_upper_range_value__rim',
+      'presentation_strength_upper_range_unit__rim',
+      'presentation_strength_upper_range_value__rim'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Upper Range Fields'),
+   order(100)
+);

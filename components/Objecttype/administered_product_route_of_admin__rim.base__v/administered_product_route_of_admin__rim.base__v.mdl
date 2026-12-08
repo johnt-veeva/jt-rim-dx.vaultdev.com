@@ -1,0 +1,97 @@
+RECREATE Objecttype administered_product_route_of_admin__rim.base__v (
+   label('Base Administered Product Route of Admin'),
+   label_plural('Base Administered Product Routes of Adm'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield administered_product__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield applicable_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield note__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield preferred_term__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield route_of_administration__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield species__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield use_for_idmp__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield withdrawal_period__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield withdrawal_period_species__v(
+      source('standard'),
+      required(false)
+   )
+);

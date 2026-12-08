@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vwf:variables xmlns:vwf="VeevaVault">
+    <vwf:variable key="create_content_plan_as_inactive__c" label="Create Content Plan as Inactive" type="Boolean" />
+</vwf:variables>

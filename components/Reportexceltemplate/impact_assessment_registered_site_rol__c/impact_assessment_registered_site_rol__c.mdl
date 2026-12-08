@@ -1,0 +1,6 @@
+RECREATE Reportexceltemplate impact_assessment_registered_site_rol__c (
+   label(),
+   active(true),
+   filename('Impact Assessment - Registered Site Role.xlsx'),
+   template_file('0e62a32335583f99238abe303518a3e3')
+);

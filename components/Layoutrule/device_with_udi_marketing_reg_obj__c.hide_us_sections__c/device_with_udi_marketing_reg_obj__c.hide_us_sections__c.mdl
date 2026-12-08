@@ -1,0 +1,16 @@
+RECREATE Layoutrule device_with_udi_marketing_reg_obj__c.hide_us_sections__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('application_lead_market__vr.name__v != ''United States'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('reg_objective_device_listing__c',
+      'reg_objective_device_premarket_sub__c'),
+   hide_layout(false),
+   label('Hide US Sections'),
+   order(400)
+);

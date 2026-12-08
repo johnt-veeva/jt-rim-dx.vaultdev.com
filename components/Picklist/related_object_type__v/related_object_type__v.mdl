@@ -1,0 +1,11 @@
+RECREATE Picklist related_object_type__v (
+   label('Related Object Type'),
+   active(true),
+   Picklistentry grouped_submission__v(
+      value('grouped_submission__v'),
+      order(0),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

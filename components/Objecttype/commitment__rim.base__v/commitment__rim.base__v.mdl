@@ -1,0 +1,156 @@
+RECREATE Objecttype commitment__rim.base__v (
+   label('Base Commitment'),
+   label_plural('Base Commitments'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield applications__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield closure_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield comments__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield commitment_annotation_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield commitment_due_date__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield commitment_owner__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield commitment_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield commitment_source_document__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield commitment_source_document_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield commitment_source_document_unbound__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield commitment_type__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield conditional_details__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield country__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield deadline_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield description__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield full_commitment_text__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield full_text_local_lang__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_application__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield reportable_in_periodic_report__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submitted_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typeaction secure_audit_trail__sys(
+      action('commitment__rim.secure_audit_trail__sys')
+   )
+);

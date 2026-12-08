@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate content_plan_readiness_failed__v (
+   label('Content Plan Readiness Could Not Run'),
+   active(true),
+   description('Message sent to the requesting user when a content plan readiness check could not run.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Readiness check could not run on ${Custom.contentPlanRecordLink}'),
+   notification('The readiness check you asked for on ${Custom.contentPlanRecordLink} did not run, for the following reason(s):<br>${Custom.errorList}<br>Once that is sorted out, ask for the check again.'),
+   email_body('The readiness check you asked for on ${Custom.contentPlanRecordLink} did not run, for the following reason(s):<br>${Custom.errorList}<br>Once that is sorted out, ask for the check again.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

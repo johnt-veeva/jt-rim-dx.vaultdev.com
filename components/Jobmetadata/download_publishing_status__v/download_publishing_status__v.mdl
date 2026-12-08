@@ -1,0 +1,12 @@
+RECREATE Jobmetadata download_publishing_status__v (
+   label('Download Publishing Status'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('This job initiates a .csv download for Publishing Progress details '),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionspublishing.publishingstatus.job.PublishingStatusDownloadResultsJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

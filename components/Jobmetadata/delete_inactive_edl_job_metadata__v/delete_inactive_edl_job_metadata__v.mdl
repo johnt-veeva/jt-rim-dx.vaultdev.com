@@ -1,0 +1,12 @@
+RECREATE Jobmetadata delete_inactive_edl_job_metadata__v (
+   label('Delete Inactive Content Plans'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Delete Inactive Content Plans'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissions.deleteinactivecontentplans.jobs.DeleteInactiveContentPlansJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

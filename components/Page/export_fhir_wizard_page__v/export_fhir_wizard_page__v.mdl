@@ -1,0 +1,14 @@
+RECREATE Page export_fhir_wizard_page__v (
+   label('Export FHIR Messages'),
+   active(true),
+   client_distribution(),
+   default_client_code('export_fhir_wizard_page__v'),
+   description('Export FHIR Messages Page'),
+   disable_chrome(false),
+   disable_configuration(true),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.registrations.idmp.fhirmessageexport.ExportFhirMessagesWizardPage'),
+   url_path_name('export-fhir')
+);

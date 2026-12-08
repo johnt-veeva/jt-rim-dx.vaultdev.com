@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate bulk_fhir_message_export_success__v (
+   label('Bulk Export FHIR Success'),
+   active(true),
+   description('Message template for communicating results of the Bulk Export of FHIR Messages'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${Custom.actionLabel} Results'),
+   notification('Bulk Export FHIR action completed successfully. Access the file with the following link <a href="${Custom.resultFileUrl}">${Custom.resultFileName}</a>'),
+   email_body('Bulk Export FHIR action completed successfully. Access the file with the following link <a href="${Custom.resultFileUrl}">${Custom.resultFileName}</a>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate baseauthoringtask__v (
+   label('BASE-Authoring-Task'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('New Task: Author “${docNameNoLink}” due ${taskDueDate}'),
+   notification('You have been sent a task to update ${docLatestName} ${taskInstructions}.'),
+   email_body('<p>${notificationMessage}</p> Due date: ${taskDueDate}<br> Document owner: ${docOwnerName}<br> Workflow owner: ${workflowInitiatorName}<br> <p>You can see all of your tasks on your Vault home page under <a href="${taskHome}">Tasks</a>.</p>'),
+   entity_type('document'),
+   notification_category('tasks__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout ro_registered_product_classification__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Registered Product Classification Layout'),
+   page_markup(@page_markup.xml)
+);

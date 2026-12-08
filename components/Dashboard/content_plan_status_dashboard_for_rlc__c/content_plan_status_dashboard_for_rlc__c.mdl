@@ -1,0 +1,10 @@
+RECREATE Dashboard content_plan_status_dashboard_for_rlc__c (
+   active(true),
+   label('Content Plan Status Dashboard for RLCP'),
+   description(),
+   editors(),
+   viewers('Group.rlcp_authors__c'),
+   owners('Group.vault_owners__v'),
+   dashboard_markup(@dashboard_markup.xml),
+   tags()
+);

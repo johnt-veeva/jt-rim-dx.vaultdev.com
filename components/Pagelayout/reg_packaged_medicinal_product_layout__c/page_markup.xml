@@ -1,0 +1,42 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.registered_packaged_medicinal_product__v.packaged_medicinal_product__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="registration__v" />
+            <vault:field reference="packaging__v" />
+            <vault:field reference="country__v" />
+            <vault:field reference="national_code__v" />
+            <vault:field reference="pcid__v" />
+            <vault:field reference="package_pms_id__v" />
+            <vault:field reference="regulatory_objective__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Marketing Details" name="marketing_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="authorization_status__v" />
+            <vault:field reference="authorization_status_date__v" />
+            <vault:field reference="marketing_authorization_number__v" />
+            <vault:field reference="marketing_status__v" />
+            <vault:field reference="marketing_start_date__v" />
+            <vault:field reference="marketing_stop_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Supply Details" name="supply_details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="legal_status_of_supply__v" />
+            <vault:field reference="status_reason__v" />
+            <vault:field reference="risk_of_supply_shortage__v" />
+            <vault:field reference="risk_of_supply_shortage_comment__v" />
+            <vault:field reference="restore_date__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

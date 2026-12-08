@@ -1,0 +1,65 @@
+RECREATE Objecttype rim_reference_model__v.base__v (
+   label('Base RIM Reference Model'),
+   label_plural('Base RIM Reference Models'),
+   active(true),
+   description(),
+   additional_type_validations(),
+   default_type(true),
+   summary_fields(),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield parent__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield primary_document_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield vault_rim_uuid__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield version_introduced__v(
+      source('standard'),
+      required(false)
+   )
+);

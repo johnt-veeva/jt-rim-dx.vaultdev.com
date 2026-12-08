@@ -1,0 +1,8 @@
+RECREATE Objectaction dispatch_message__v.regenerate_comparison__v (
+   label('Regenerate Comparison'),
+   description('Dispatch one or more Content Plan sections of the Global Content Plan'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissions.synchronizecontentplan.actions.DispatchMessageRegenerateComparison'),
+   active(true),
+   available_all_states(true)
+);

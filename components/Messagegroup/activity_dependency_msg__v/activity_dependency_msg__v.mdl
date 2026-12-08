@@ -1,0 +1,82 @@
+RECREATE Messagegroup activity_dependency_msg__v (
+   label('Activity Dependency Message'),
+   active(true),
+   Message header_dependent_activity_msg__v(
+      label(),
+      active(true),
+      default_value('Dependent Activity'),
+      system_managed(true)
+   ),
+   Message header_errors_msg__v(
+      label(),
+      active(true),
+      default_value('Errors'),
+      system_managed(true)
+   ),
+   Message header_lifecycle_state_msg__v(
+      label(),
+      active(true),
+      default_value('Lifecycle State'),
+      system_managed(true)
+   ),
+   Message header_name_msg__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message header_record_type_msg__v(
+      label(),
+      active(true),
+      default_value('Record Type'),
+      system_managed(true)
+   ),
+   Message header_status_msg__v(
+      label(),
+      active(true),
+      default_value('Status'),
+      system_managed(true)
+   ),
+   Message header_url_msg__v(
+      label(),
+      active(true),
+      default_value('URL'),
+      system_managed(true)
+   ),
+   Message header_warnings_msg__v(
+      label(),
+      active(true),
+      default_value('Warnings'),
+      system_managed(true)
+   ),
+   Message labeling_dependency_max_depth_exceeded__v(
+      label(),
+      active(true),
+      default_value('Record has exceeded the limit of ${max_depth} levels of dependency relationships, which prevents the automation from creating Labeling Deviation records across those dependent Activities. Please contact your admin to adjust the corresponding Country Dependency records accordingly.'),
+      system_managed(true)
+   ),
+   Message no_reference_activity_msg__v(
+      label(),
+      active(true),
+      default_value('${record_name} does not have referenced Activity'),
+      system_managed(true)
+   ),
+   Message status_error_msg__v(
+      label(),
+      active(true),
+      default_value('Error'),
+      system_managed(true)
+   ),
+   Message status_success_msg__v(
+      label(),
+      active(true),
+      default_value('Success'),
+      system_managed(true)
+   ),
+   Message status_warning_msg__v(
+      label(),
+      active(true),
+      default_value('Warning'),
+      system_managed(true)
+   )
+);

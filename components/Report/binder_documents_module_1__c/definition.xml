@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="binder_section.bndr_section_name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents____binder_section__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents____binder_section__v.doc_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents____binder_section__v.latest_version__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="role.BusinessOwner" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents____binder_section__v.document_creation_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents____binder_section__v.last_modified_by__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="documents____binder_section__v.version_modified_date__v" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="binder_section.bndr_section_number__v" rightValue="1" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="binder_section.root_binder_name__v" rightValue="" type="PROPERTY" rightValueType="VALUE" runtime="true" />
+    </vrp:where>
+    <vrp:group>
+        <vrp:groupItem index="0" name="binder_section.bndr_section_number__v" />
+        <vrp:groupItem index="1" name="documents____binder_section__v.status__v" />
+    </vrp:group>
+    <vrp:order>
+        <vrp:orderItem index="0" name="binder_section.bndr_section_name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

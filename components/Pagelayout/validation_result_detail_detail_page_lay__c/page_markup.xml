@@ -1,0 +1,16 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.validation_result_detail__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="product_report_validation_result__v" />
+            <vault:field reference="product_report_item__v" />
+            <vault:field reference="ingredient_product_report_item__v" />
+            <vault:field reference="validation_criteria__v" />
+            <vault:field reference="problem__v" />
+            <vault:field reference="description__v" />
+            <vault:field reference="corrective_action__v" />
+            <vault:field reference="product_data_submission__c" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

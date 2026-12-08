@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rim_create_related_records_success__v (
+   label('Create Related Records Results - Success'),
+   active(true),
+   description('Message template for communicating the results of Create Related Records when successful.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Create Related Records for ${eventName} was Successful'),
+   notification('<p>Create Related Records has completed for event <b>${eventName}</b>.</p><p>See results file for details, including any warnings: <a href="${fileInfo}">Results</a></p>'),
+   email_body('<p>Create Related Records has completed for event <b>${eventName}</b>.</p><p>See results file for details, including any warnings: <a href="${fileInfo}">Results</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

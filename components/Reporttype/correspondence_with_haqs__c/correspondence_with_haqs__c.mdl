@@ -1,0 +1,9 @@
+RECREATE Reporttype correspondence_with_haqs__c (
+   label('Correspondence with HAQs'),
+   active(true),
+   description(),
+   primary_object('correspondence_with_haqs1__c.health_authority_question__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('MultiPass')
+);

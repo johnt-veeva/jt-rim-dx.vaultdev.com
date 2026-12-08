@@ -1,0 +1,9 @@
+RECREATE Reporttype health_authority_question_with_docum1__c (
+   label('Health Authority Question with Document'),
+   active(true),
+   description('Health Authority Question with Document (Health Authority Questions)'),
+   primary_object('health_authority_question__rim'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

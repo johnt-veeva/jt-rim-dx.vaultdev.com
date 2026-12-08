@@ -1,0 +1,8 @@
+RECREATE Objectaction registration__rim.udi_general_data_export__v (
+   label('Export Generic UDI Data'),
+   description('Action to trigger Export Generic UDI Data'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.udi.action.UDIGeneralDataExportRecordAction'),
+   active(true),
+   available_all_states(false)
+);

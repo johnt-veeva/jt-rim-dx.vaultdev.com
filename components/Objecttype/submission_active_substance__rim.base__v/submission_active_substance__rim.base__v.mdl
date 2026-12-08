@@ -1,0 +1,249 @@
+RECREATE Objecttype submission_active_substance__rim.base__v (
+   label('Base Submission Active Substance'),
+   label_plural('Base Submission Active Substances'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield active_substance__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield active_substance_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield active_substance_strength__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield active_substance_type__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield applicable_ingredient_restriction__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield application_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield authorisation_effective_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation_sub__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield compliance_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield compliance_status_icon__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_lower_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_lower_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_upper_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield concentration_strength_upper_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield confidentiality_indicator__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield drug_substance_display_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield eudamed_inn__c(
+      source('standard'),
+      required(false)
+   ),
+   Typefield event_source__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formula__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield formula_ingredient__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield health_authority__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield information_classification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturer__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_authorisation_number__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_operation_start_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_operation_stop_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield manufacturing_site_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield maximum_concentration_allowed__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield originating_event_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield output_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_lower_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_lower_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_upper_range_unit__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield presentation_strength_upper_range_value__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registered_site_role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield related_change_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield role__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield site_product_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield site_registration__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission__rim(
+      source('standard'),
+      required(true)
+   ),
+   Typefield substance_classification__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield substance_manufacturer_display_name__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield use_for_content_planning__rim(
+      source('standard'),
+      required(false)
+   ),
+   Typefield use_for_registrations__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield use_for_udi__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_drug_substance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield xml_drug_substance_manufacturer__v(
+      source('standard'),
+      required(false)
+   )
+);

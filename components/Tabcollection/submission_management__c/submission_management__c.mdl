@@ -1,0 +1,69 @@
+RECREATE Tabcollection submission_management__c (
+   label('Submission Management'),
+   active(true),
+   help_content(),
+   Tabcollectionitem active_dossier__c(
+      label(),
+      active(true),
+      tabs(),
+      order(6),
+      tab('Tab.active_dossier__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem applications1__c(
+      label('Applications'),
+      active(true),
+      tabs('Tab.applications__c',
+         'Tab.regulatory_objective__v',
+         'Tab.submissions__c'),
+      order(3),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem ha_interactions__c(
+      label('HA Interactions'),
+      active(true),
+      tabs('Tab.commitments__c',
+         'Tab.correspondence__c',
+         'Tab.health_authority_questions__c',
+         'Tab.health_authority_meetings__c',
+         'Tab.health_authority_responses__c'),
+      order(2),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem home1__c(
+      label(),
+      active(true),
+      tabs(),
+      order(0),
+      tab('Tab.home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem library1__c(
+      label(),
+      active(true),
+      tabs(),
+      order(1),
+      tab('Tab.library__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem study_reports__c(
+      label('Study Reports'),
+      active(true),
+      tabs('Tab.clinical_studies__c',
+         'Tab.nonclinical_studies__c',
+         'Tab.report_level_content_plans__c'),
+      order(4),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem viewer__c(
+      label(),
+      active(true),
+      tabs(),
+      order(5),
+      tab('Tab.submissions_archive_viewer_tab__v'),
+      type('Tab')
+   )
+);

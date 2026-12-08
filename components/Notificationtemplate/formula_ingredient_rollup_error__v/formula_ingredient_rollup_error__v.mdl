@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate formula_ingredient_rollup_error__v (
+   label('Formula Ingredient Rollup Error'),
+   active(true),
+   description('Gather Raw Material Variant Active Substances Error Notification.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Gather Raw Material Variant Active Substances for ${Custom.productVariantName} had errors.'),
+   notification('<p>Gather Raw Material Variant Active Substances for <a href="${uiBaseExtUrl}/${Custom.productVariantUrl}">${Custom.productVariantName}</a> had errors. ${Custom.additionalMessage}</p>'),
+   email_body('<p>Gather Raw Material Variant Active Substances for <a href="${uiBaseExtUrl}/${Custom.productVariantUrl}">${Custom.productVariantName}</a> had errors. ${Custom.additionalMessage}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

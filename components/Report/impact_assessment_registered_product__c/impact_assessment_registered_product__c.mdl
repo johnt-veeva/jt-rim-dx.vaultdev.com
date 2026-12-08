@@ -1,0 +1,21 @@
+RECREATE Report impact_assessment_registered_product__c (
+   label('Impact Assessment - Registered Product and Manufacturer'),
+   active(true),
+   description('For use with impact assessment action, this report includes prompts for registered product and manufacturer'),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('MultiPass'),
+   report_type('Reporttype.registration_with_registered_product1__c'),
+   editors(),
+   viewers('Group.submission_managers__c'),
+   owners('Group.vault_owners__v'),
+   class('Standard'),
+   excel_template('Reportexceltemplate.impact_assessment_registered_product__c'),
+   fit_pdf_to_page(true),
+   tags('registrations_impact_assessment__v',
+      'veeva_provided__c'),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

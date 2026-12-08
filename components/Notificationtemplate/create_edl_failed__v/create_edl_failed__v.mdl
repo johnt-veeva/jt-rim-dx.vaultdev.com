@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate create_edl_failed__v (
+   label('Create Content Plan Failure'),
+   active(true),
+   description('Message Template for Create Content Plan failure'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Content Plan Creation did not complete'),
+   notification('<p>Content plan for ${objectLabel}: ${objectRecordName} was not created for the following reasons:</p>
+<p>${contentPlanCreationValidation}</p>
+<p>Correct these errors and reinitiate the content plan creation from the submission record.</p>'),
+   email_body('<p>Content plan for ${objectLabel}: ${objectRecordName} was not created for the following reasons:</p>
+<p>${contentPlanCreationValidation}</p>
+<p>Correct these errors and reinitiate the content plan creation from the submission record.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

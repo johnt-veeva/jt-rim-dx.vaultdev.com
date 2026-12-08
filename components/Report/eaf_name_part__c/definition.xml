@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="medicinal_product_full_name__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="medicinal_product_name_part__rim___medicinal_product_full_name__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="medicinal_product_name_part__rim___medicinal_product_full_name__rim.name_part_type_idmp__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="medicinal_product_name_part__rim___medicinal_product_full_name__rim.name_part_text__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="medicinal_product_full_name__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

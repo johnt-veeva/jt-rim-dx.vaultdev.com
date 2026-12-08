@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_pm_scp_crosslink__v (
+   label('Content Plan Crosslink Creation Worker Job (RIM-PromoMats)'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Creates any crosslinks necessary for Content Plan population.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimpromomats.compliancepackage.ContentPlanCrosslinkCreationWorkerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

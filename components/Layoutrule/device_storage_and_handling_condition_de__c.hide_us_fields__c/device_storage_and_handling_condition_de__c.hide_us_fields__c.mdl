@@ -1,0 +1,18 @@
+RECREATE Layoutrule device_storage_and_handling_condition_de__c.hide_us_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('condition_type_source__c != ''fda__rim'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('low_value__v',
+      'high_value__v',
+      'special_precautions_for_storage__v',
+      'shelf_life_unit_of_measurement__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide US Fields'),
+   order(100)
+);

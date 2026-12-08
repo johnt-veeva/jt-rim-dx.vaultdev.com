@@ -1,0 +1,13 @@
+RECREATE Notificationtemplate submissionsarchive_import_complete__v (
+   label('SubmissionsArchive Import Complete'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('SubmissionsArchive import complete.'),
+   notification('Submission ${submission__v} completed importing and is available for viewing.'),
+   email_body('<p>The import of Submission ${submission__v} for Application ${application__v} completed with no warning and is available for viewing.</p>
+<p><BLOCKQUOTE>${dynamicMessage}</BLOCKQUOTE></p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

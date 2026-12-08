@@ -1,0 +1,13 @@
+RECREATE Tab commitments__c (
+   active(true),
+   all_view_label('All Commitments'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Commitments'),
+   my_view_label('My Commitments'),
+   object('commitment__rim'),
+   order(300),
+   parent(),
+   recent_view_label('Recent Commitments'),
+   related_object_ids('application__v,regulatory_objective__rim,submission__v,clinical_study__v,nonclinical_study__v,health_authority_question__rim')
+);

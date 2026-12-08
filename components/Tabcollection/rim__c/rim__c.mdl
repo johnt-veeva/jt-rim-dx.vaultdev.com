@@ -1,0 +1,143 @@
+RECREATE Tabcollection rim__c (
+   label('RIM'),
+   active(false),
+   help_content(),
+   Tabcollectionitem admin_configuration1__c(
+      label('Admin Configuration'),
+      active(false),
+      tabs('Tab.constraints__c',
+         'Tab.content_plan_templates__c',
+         'Tab.content_plan_template_constraints__c',
+         'Tab.controlled_vocabularies__c',
+         'Tab.vault_loader__v',
+         'Tab.publishing_validation_criteria__c',
+         'Tab.rim_loader__v',
+         'Tab.users__c',
+         'Tab.active_dossier_templates__c',
+         'Tab.rim_reference_models__c',
+         'Tab.rim_reference_model_mappings__c'),
+      order(11),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem affiliate_home1__c(
+      label(),
+      active(false),
+      tabs(),
+      order(1),
+      tab('Tab.affiliate_home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem applications1__c(
+      label('Applications'),
+      active(false),
+      tabs('Tab.applications__c',
+         'Tab.submissions__c',
+         'Tab.regulatory_objective__v',
+         'Tab.clinical_studies__c',
+         'Tab.nonclinical_studies__c',
+         'Tab.content_plans__c',
+         'Tab.content_plan_items__c',
+         'Tab.active_dossier__v'),
+      order(5),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem ha_interactions__c(
+      label('HA Interactions'),
+      active(false),
+      tabs('Tab.commitments__c',
+         'Tab.correspondence__c',
+         'Tab.health_authority_questions__c',
+         'Tab.health_authority_meetings__c',
+         'Tab.health_authority_responses__c'),
+      order(3),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem home1__c(
+      label(),
+      active(false),
+      tabs(),
+      order(0),
+      tab('Tab.home__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem library__c(
+      label(),
+      active(false),
+      tabs(),
+      order(2),
+      tab('Tab.library__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem packaging1__c(
+      label('Packaging'),
+      active(false),
+      tabs('Tab.packaging__c',
+         'Tab.containers__c',
+         'Tab.physical_characteristics__c',
+         'Tab.shelf_life__c',
+         'Tab.components__c'),
+      order(7),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem products1__c(
+      label('Products'),
+      active(false),
+      tabs('Tab.products__c',
+         'Tab.drug_products__c',
+         'Tab.product_details__c',
+         'Tab.active_substances__c',
+         'Tab.inactive_ingredients__c',
+         'Tab.administered_products__c',
+         'Tab.manufacturers__c',
+         'Tab.organizations__c',
+         'Tab.regulatory_text__c',
+         'Tab.indications__c',
+         'Tab.medicinal_products__c',
+         'Tab.withdrawal_periods__c'),
+      order(6),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem registrations__c(
+      label('Registrations'),
+      active(false),
+      tabs('Tab.registrations__c',
+         'Tab.events__c',
+         'Tab.activities__c',
+         'Tab.change_items__c'),
+      order(4),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem reports__c(
+      label('Reports'),
+      active(false),
+      tabs('Tab.vof_reports__v',
+         'Tab.vof_dashboards__v'),
+      order(10),
+      tab(),
+      type('Menu')
+   ),
+   Tabcollectionitem viewer1__c(
+      label(),
+      active(false),
+      tabs(),
+      order(8),
+      tab('Tab.submissions_archive_viewer_tab__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem xevmpd1__c(
+      label('XEVMPD'),
+      active(false),
+      tabs('Tab.product_data_message__c',
+         'Tab.xevmpd_product_report_validation_result__c',
+         'Tab.xevmpd_product_data_submission__c'),
+      order(9),
+      tab(),
+      type('Menu')
+   )
+);

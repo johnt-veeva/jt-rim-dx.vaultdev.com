@@ -1,0 +1,13 @@
+RECREATE Jobmetadata rim_medical_therapeutic_indication_out__v (
+   label('Therapeutic Indication Outbound Job (RIM-Medical)'),
+   active(true),
+   chunk_size(500),
+   continue_on_error(true),
+   description('Deliver Therapeutic Indication outbound messages where the Therapeutic Indication object has changed in RIM'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimmedical.product.RimMedicalTherapeuticIndicationOutboundJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate load_app_relationships_failed__v (
+   label('Load Application Relationships Failed'),
+   active(true),
+   description('Message template for unsuccessful load of Application Relationships in RIM Maintenance'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Application Relationships Load has failed.'),
+   notification('<p>Load of Application Relationships has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.appRelLoadErrors}</p>'),
+   email_body('<p>Load of Application Relationships has failed:</p>
+<p><b>Errors: </b></p>
+<p>${Custom.appRelLoadErrors}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

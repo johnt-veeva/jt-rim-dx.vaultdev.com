@@ -1,0 +1,16 @@
+RECREATE Layoutrule reg_udi_di_layout__c.hide_eu_details__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('market__vr.name__v != "European Union"'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('udi_group__v',
+      'version__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide EU Details'),
+   order(200)
+);

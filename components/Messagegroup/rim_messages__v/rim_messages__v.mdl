@@ -1,0 +1,832 @@
+RECREATE Messagegroup rim_messages__v (
+   label('RIM Message'),
+   active(true),
+   Message accept__v(
+      label(),
+      active(true),
+      default_value('Accept'),
+      system_managed(true)
+   ),
+   Message action__v(
+      label(),
+      active(true),
+      default_value('Action'),
+      system_managed(true)
+   ),
+   Message active__v(
+      label(),
+      active(true),
+      default_value('Active'),
+      system_managed(true)
+   ),
+   Message all__v(
+      label(),
+      active(true),
+      default_value('All'),
+      system_managed(true)
+   ),
+   Message all_actions_menu__v(
+      label(),
+      active(true),
+      default_value('All Actions Menu'),
+      system_managed(true)
+   ),
+   Message all_records__v(
+      label(),
+      active(true),
+      default_value('All ${objectPluralLabel}'),
+      system_managed(true)
+   ),
+   Message append__v(
+      label(),
+      active(true),
+      default_value('Append'),
+      system_managed(true)
+   ),
+   Message apply__v(
+      label(),
+      active(true),
+      default_value('Apply'),
+      system_managed(true)
+   ),
+   Message apply_column_filter_msg__v(
+      label(),
+      active(true),
+      default_value('Apply column filter'),
+      system_managed(true)
+   ),
+   Message async_export_banner__v(
+      label(),
+      active(true),
+      default_value('Export is being prepared, you will receive an email and notification when complete.'),
+      system_managed(true)
+   ),
+   Message back__v(
+      label(),
+      active(true),
+      default_value('Back'),
+      system_managed(true)
+   ),
+   Message batch_error__v(
+      label(),
+      active(true),
+      default_value('Batch Error'),
+      system_managed(true)
+   ),
+   Message cancel__v(
+      label(),
+      active(true),
+      default_value('Cancel'),
+      system_managed(true)
+   ),
+   Message clear__v(
+      label(),
+      active(true),
+      default_value('Clear'),
+      system_managed(true)
+   ),
+   Message clear_filter_msg__v(
+      label(),
+      active(true),
+      default_value('Clear filter'),
+      system_managed(true)
+   ),
+   Message close__v(
+      label(),
+      active(true),
+      default_value('Close'),
+      system_managed(true)
+   ),
+   Message common__v(
+      label(),
+      active(true),
+      default_value('Common'),
+      system_managed(true)
+   ),
+   Message complete__v(
+      label(),
+      active(true),
+      default_value('complete'),
+      system_managed(true)
+   ),
+   Message confirm__v(
+      label(),
+      active(true),
+      default_value('Confirm'),
+      system_managed(true)
+   ),
+   Message confirmation__v(
+      label(),
+      active(true),
+      default_value('Confirmation'),
+      system_managed(true)
+   ),
+   Message continue__v(
+      label(),
+      active(true),
+      default_value('Continue'),
+      system_managed(true)
+   ),
+   Message create__v(
+      label(),
+      active(true),
+      default_value('Create'),
+      system_managed(true)
+   ),
+   Message create_with_name__v(
+      label(),
+      active(true),
+      default_value('Create ${name}'),
+      system_managed(true)
+   ),
+   Message delete__v(
+      label(),
+      active(true),
+      default_value('Delete'),
+      system_managed(true)
+   ),
+   Message delete_confirm__v(
+      label(),
+      active(true),
+      default_value('Are you sure you want to delete?'),
+      system_managed(true)
+   ),
+   Message dependent_on_parent__v(
+      label(),
+      active(true),
+      default_value('Depends on ${parent_object}'),
+      system_managed(true)
+   ),
+   Message deselect_all__v(
+      label(),
+      active(true),
+      default_value('Deselect All'),
+      system_managed(true)
+   ),
+   Message discard_changes__v(
+      label(),
+      active(true),
+      default_value('Discard Changes'),
+      system_managed(true)
+   ),
+   Message document__v(
+      label(),
+      active(true),
+      default_value('Document'),
+      system_managed(true)
+   ),
+   Message done__v(
+      label(),
+      active(true),
+      default_value('Done'),
+      system_managed(true)
+   ),
+   Message download_initiated__v(
+      label(),
+      active(true),
+      default_value('File download initiated. This window can be closed.'),
+      system_managed(true)
+   ),
+   Message download_menu_group__v(
+      label(),
+      active(true),
+      default_value('Download'),
+      system_managed(true)
+   ),
+   Message edit__v(
+      label(),
+      active(true),
+      default_value('Edit'),
+      system_managed(true)
+   ),
+   Message edit_columns__v(
+      label(),
+      active(true),
+      default_value('Edit Columns'),
+      system_managed(true)
+   ),
+   Message edit_menu_group__v(
+      label(),
+      active(true),
+      default_value('Edit'),
+      system_managed(true)
+   ),
+   Message edit_with_name__v(
+      label(),
+      active(true),
+      default_value('Edit ${name}'),
+      system_managed(true)
+   ),
+   Message error__v(
+      label(),
+      active(true),
+      default_value('Error'),
+      system_managed(true)
+   ),
+   Message errors__v(
+      label(),
+      active(true),
+      default_value('Errors'),
+      system_managed(true)
+   ),
+   Message errors_encountered__v(
+      label(),
+      active(true),
+      default_value('Errors Encountered'),
+      system_managed(true)
+   ),
+   Message existing__v(
+      label(),
+      active(true),
+      default_value('Existing'),
+      system_managed(true)
+   ),
+   Message existing_records__v(
+      label(),
+      active(true),
+      default_value('Existing Records'),
+      system_managed(true)
+   ),
+   Message expand__v(
+      label(),
+      active(true),
+      default_value('Expand'),
+      system_managed(true)
+   ),
+   Message expand_collapse_section__v(
+      label(),
+      active(true),
+      default_value('Expand or collapse section'),
+      system_managed(true)
+   ),
+   Message failed__v(
+      label(),
+      active(true),
+      default_value('failed'),
+      system_managed(true)
+   ),
+   Message failure_banner__v(
+      label(),
+      active(true),
+      default_value('An unknown error has occurred.'),
+      system_managed(true)
+   ),
+   Message favorite__v(
+      label(),
+      active(true),
+      default_value('Favorite'),
+      system_managed(true)
+   ),
+   Message file_not_found__v(
+      label(),
+      active(true),
+      default_value('File not found'),
+      system_managed(true)
+   ),
+   Message filter__v(
+      label(),
+      active(true),
+      default_value('Filter'),
+      system_managed(true)
+   ),
+   Message finish__v(
+      label(),
+      active(true),
+      default_value('Finish'),
+      system_managed(true)
+   ),
+   Message generic_rim_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error occurred. Please try again at a later time.'),
+      system_managed(true)
+   ),
+   Message generic_rim_error_no_retry__v(
+      label(),
+      active(true),
+      default_value('An unexpected error occurred. Please contact your Vault administrator if this issue persists.'),
+      system_managed(true)
+   ),
+   Message generic_rim_error_with_help_link__v(
+      label(),
+      active(true),
+      default_value('For more information see ${0}.'),
+      system_managed(true)
+   ),
+   Message home__v(
+      label(),
+      active(true),
+      default_value('Home'),
+      system_managed(true)
+   ),
+   Message inactive__v(
+      label(),
+      active(true),
+      default_value('Inactive'),
+      system_managed(true)
+   ),
+   Message is_required__v(
+      label(),
+      active(true),
+      default_value('is required'),
+      system_managed(true)
+   ),
+   Message label__v(
+      label(),
+      active(true),
+      default_value('Label'),
+      system_managed(true)
+   ),
+   Message label_with_colon__v(
+      label(),
+      active(true),
+      default_value('${label}:'),
+      system_managed(true)
+   ),
+   Message label_with_colon_and_value__v(
+      label(),
+      active(true),
+      default_value('${label}: ${value}'),
+      system_managed(true)
+   ),
+   Message learn_more__v(
+      label(),
+      active(true),
+      default_value('Learn more'),
+      system_managed(true)
+   ),
+   Message lifecycle_state__v(
+      label(),
+      active(true),
+      default_value('Lifecycle State'),
+      system_managed(true)
+   ),
+   Message load_more__v(
+      label(),
+      active(true),
+      default_value('Load more'),
+      system_managed(true)
+   ),
+   Message loading_simple__v(
+      label(),
+      active(true),
+      default_value('Loading...'),
+      system_managed(true)
+   ),
+   Message manage_menu_group__v(
+      label(),
+      active(true),
+      default_value('Manage'),
+      system_managed(true)
+   ),
+   Message max_text_length__v(
+      label(),
+      active(true),
+      default_value('Please enter no more than ${0} characters.'),
+      system_managed(true)
+   ),
+   Message multiple__v(
+      label(),
+      active(true),
+      default_value('Multiple'),
+      system_managed(true)
+   ),
+   Message name__v(
+      label(),
+      active(true),
+      default_value('Name'),
+      system_managed(true)
+   ),
+   Message new__v(
+      label(),
+      active(true),
+      default_value('New'),
+      system_managed(true)
+   ),
+   Message new_records__v(
+      label(),
+      active(true),
+      default_value('New Records'),
+      system_managed(true)
+   ),
+   Message next__v(
+      label(),
+      active(true),
+      default_value('Next'),
+      system_managed(true)
+   ),
+   Message no__v(
+      label(),
+      active(true),
+      default_value('No'),
+      system_managed(true)
+   ),
+   Message no_actions_available__v(
+      label(),
+      active(true),
+      default_value('No Actions Available'),
+      system_managed(true)
+   ),
+   Message no_data__v(
+      label(),
+      active(true),
+      default_value('No data'),
+      system_managed(true)
+   ),
+   Message no_data_found__v(
+      label(),
+      active(true),
+      default_value('No data found'),
+      system_managed(true)
+   ),
+   Message not_applicable_abbr__v(
+      label(),
+      active(true),
+      default_value('n/a'),
+      system_managed(true)
+   ),
+   Message not_successfully_completed__v(
+      label(),
+      active(true),
+      default_value('Not successfully completed "${action}"'),
+      system_managed(true)
+   ),
+   Message note__v(
+      label(),
+      active(true),
+      default_value('Note'),
+      system_managed(true)
+   ),
+   Message null_value_label_msg__v(
+      label(),
+      active(true),
+      default_value('(undefined)'),
+      system_managed(true)
+   ),
+   Message object__v(
+      label(),
+      active(true),
+      default_value('Object'),
+      system_managed(true)
+   ),
+   Message object_and_object__v(
+      label(),
+      active(true),
+      default_value('${object_1} and ${object_2}'),
+      system_managed(true)
+   ),
+   Message object_creation_fail_error_message__v(
+      label(),
+      active(true),
+      default_value('${object_label} record could not be created: ${error_message}'),
+      system_managed(true)
+   ),
+   Message object_lc_state_update_error__v(
+      label(),
+      active(true),
+      default_value('The lifecycle state of the ${object_label} could not be updated'),
+      system_managed(true)
+   ),
+   Message object_record_info_creation_success__v(
+      label(),
+      active(true),
+      default_value('${object_label} record successfully created: ${record_info}'),
+      system_managed(true)
+   ),
+   Message object_update_fail_error_message__v(
+      label(),
+      active(true),
+      default_value('${object_label} could not be updated: ${error_message}'),
+      system_managed(true)
+   ),
+   Message ok__v(
+      label(),
+      active(true),
+      default_value('OK'),
+      system_managed(true)
+   ),
+   Message open__v(
+      label(),
+      active(true),
+      default_value('Open'),
+      system_managed(true)
+   ),
+   Message open_close_action_menu__v(
+      label(),
+      active(true),
+      default_value('Open or close action menu'),
+      system_managed(true)
+   ),
+   Message page_not_found__v(
+      label(),
+      active(true),
+      default_value('Page not found'),
+      system_managed(true)
+   ),
+   Message permission_denied_create_record__v(
+      label(),
+      active(true),
+      default_value('You do not have permission to create this record'),
+      system_managed(true)
+   ),
+   Message record_count__v(
+      label(),
+      active(true),
+      default_value('${count} records'),
+      system_managed(true)
+   ),
+   Message record_count_singular__v(
+      label(),
+      active(true),
+      default_value('${count} record'),
+      system_managed(true)
+   ),
+   Message records_shown_of_total__v(
+      label(),
+      active(true),
+      default_value('${loaded_count} of ${total_count} displayed'),
+      system_managed(true)
+   ),
+   Message refresh__v(
+      label(),
+      active(true),
+      default_value('Refresh'),
+      system_managed(true)
+   ),
+   Message reject__v(
+      label(),
+      active(true),
+      default_value('Reject'),
+      system_managed(true)
+   ),
+   Message required_field_error__v(
+      label(),
+      active(true),
+      default_value('This field is required.'),
+      system_managed(true)
+   ),
+   Message result__v(
+      label(),
+      active(true),
+      default_value('Result'),
+      system_managed(true)
+   ),
+   Message results__v(
+      label(),
+      active(true),
+      default_value('results'),
+      system_managed(true)
+   ),
+   Message review__v(
+      label(),
+      active(true),
+      default_value('Review'),
+      system_managed(true)
+   ),
+   Message row_selection_required_error__v(
+      label(),
+      active(true),
+      default_value('A row must be selected to proceed.'),
+      system_managed(true)
+   ),
+   Message save__v(
+      label(),
+      active(true),
+      default_value('Save'),
+      system_managed(true)
+   ),
+   Message save_changes__v(
+      label(),
+      active(true),
+      default_value('Save Changes'),
+      system_managed(true)
+   ),
+   Message search__v(
+      label(),
+      active(true),
+      default_value('Search'),
+      system_managed(true)
+   ),
+   Message select__v(
+      label(),
+      active(true),
+      default_value('Select'),
+      system_managed(true)
+   ),
+   Message select_all__v(
+      label(),
+      active(true),
+      default_value('Select All'),
+      system_managed(true)
+   ),
+   Message select_all_exceed_threshold_msg__v(
+      label(),
+      active(true),
+      default_value('Select All is allowed for a maximum of ${0} records. Please apply filters to proceed.'),
+      system_managed(true)
+   ),
+   Message select_records__v(
+      label(),
+      active(true),
+      default_value('Select ${objectPluralLabel}'),
+      system_managed(true)
+   ),
+   Message selected_count__v(
+      label(),
+      active(true),
+      default_value('${0} Selected'),
+      system_managed(true)
+   ),
+   Message selected_count_generic_entity_msg__v(
+      label(),
+      active(true),
+      default_value('${0} Selected'),
+      system_managed(true)
+   ),
+   Message selection_count_message_plural_msg__v(
+      label(),
+      active(true),
+      default_value('${0} records selected'),
+      system_managed(true)
+   ),
+   Message selection_count_message_singular_msg__v(
+      label(),
+      active(true),
+      default_value('${0} record selected'),
+      system_managed(true)
+   ),
+   Message show_less_fields_label__v(
+      label(),
+      active(true),
+      default_value('Show Less Fields'),
+      system_managed(true)
+   ),
+   Message show_less_label__v(
+      label(),
+      active(true),
+      default_value('Show Less'),
+      system_managed(true)
+   ),
+   Message show_more_fields_label__v(
+      label(),
+      active(true),
+      default_value('Show More Fields'),
+      system_managed(true)
+   ),
+   Message show_more_label__v(
+      label(),
+      active(true),
+      default_value('Show More'),
+      system_managed(true)
+   ),
+   Message start__v(
+      label(),
+      active(true),
+      default_value('Start'),
+      system_managed(true)
+   ),
+   Message status__v(
+      label(),
+      active(true),
+      default_value('Status'),
+      system_managed(true)
+   ),
+   Message success__v(
+      label(),
+      active(true),
+      default_value('Success'),
+      system_managed(true)
+   ),
+   Message success_with_warning__v(
+      label(),
+      active(true),
+      default_value('Success With Warning'),
+      system_managed(true)
+   ),
+   Message successes__v(
+      label(),
+      active(true),
+      default_value('Successes'),
+      system_managed(true)
+   ),
+   Message successfully_completed__v(
+      label(),
+      active(true),
+      default_value('Successfully completed "${action}"'),
+      system_managed(true)
+   ),
+   Message system__v(
+      label(),
+      active(true),
+      default_value('System'),
+      system_managed(true)
+   ),
+   Message total_selected__v(
+      label(),
+      active(true),
+      default_value('${count} Total Selected'),
+      system_managed(true)
+   ),
+   Message truncate_cell_text__v(
+      label(),
+      active(true),
+      default_value('Truncate Cell Text'),
+      system_managed(true)
+   ),
+   Message two_item_conjunction__v(
+      label(),
+      active(true),
+      default_value('${conjunctionItemA} & ${conjunctionItemB}'),
+      system_managed(true)
+   ),
+   Message undefined__v(
+      label(),
+      active(true),
+      default_value('undefined'),
+      system_managed(true)
+   ),
+   Message unexpected_error_message__v(
+      label(),
+      active(true),
+      default_value('Unexpected error encountered when executing ${object_label}: ${error_detail}'),
+      system_managed(true)
+   ),
+   Message unsaved_changes_dialog_body__v(
+      label(),
+      active(true),
+      default_value('You have unsaved changes. Would you like to save before proceeding?'),
+      system_managed(true)
+   ),
+   Message unsaved_changes_dialog_title__v(
+      label(),
+      active(true),
+      default_value('Unsaved Changes'),
+      system_managed(true)
+   ),
+   Message update__v(
+      label(),
+      active(true),
+      default_value('Update'),
+      system_managed(true)
+   ),
+   Message updating__v(
+      label(),
+      active(true),
+      default_value('Updating'),
+      system_managed(true)
+   ),
+   Message vault_help__v(
+      label(),
+      active(true),
+      default_value('Vault Help'),
+      system_managed(true)
+   ),
+   Message version__v(
+      label(),
+      active(true),
+      default_value('Version'),
+      system_managed(true)
+   ),
+   Message view_menu_group__v(
+      label(),
+      active(true),
+      default_value('View'),
+      system_managed(true)
+   ),
+   Message vof_error__v(
+      label(),
+      active(true),
+      default_value('VOF Error'),
+      system_managed(true)
+   ),
+   Message warning__v(
+      label(),
+      active(true),
+      default_value('Warning'),
+      system_managed(true)
+   ),
+   Message warnings__v(
+      label(),
+      active(true),
+      default_value('Warnings'),
+      system_managed(true)
+   ),
+   Message warnings_colon__v(
+      label(),
+      active(true),
+      default_value('Warnings:'),
+      system_managed(true)
+   ),
+   Message wrap_cell_text__v(
+      label(),
+      active(true),
+      default_value('Wrap Cell Text'),
+      system_managed(true)
+   ),
+   Message yes__v(
+      label(),
+      active(true),
+      default_value('Yes'),
+      system_managed(true)
+   )
+);

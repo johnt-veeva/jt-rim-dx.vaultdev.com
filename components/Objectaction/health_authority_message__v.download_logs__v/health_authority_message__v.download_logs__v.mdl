@@ -1,0 +1,8 @@
+RECREATE Objectaction health_authority_message__v.download_logs__v (
+   label('Health Authority Logs'),
+   description('Download Logs from Health Authority'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.DownloadHALogsAction'),
+   active(true),
+   available_all_states(true)
+);

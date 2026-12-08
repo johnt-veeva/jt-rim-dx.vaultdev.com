@@ -1,0 +1,8 @@
+RECREATE Objectvalidation event_inactive_ingredient__rim.event_product_requiredness__c (
+   label('Event Product Requiredness'),
+   active(true),
+   expression('If(use_for_content_planning__v != true, true, Not(IsBlank(event_pharmaceutical_product__v)))'),
+   description('Event Product is required if the record is used for content planning'),
+   error_message('Event Product is required if the record is used for content planning'),
+   error_location('event_pharmaceutical_product__v')
+);

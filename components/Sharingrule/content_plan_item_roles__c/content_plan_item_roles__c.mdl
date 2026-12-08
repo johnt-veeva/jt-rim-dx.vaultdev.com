@@ -1,0 +1,16 @@
+RECREATE Sharingrule content_plan_item_roles__c (
+   label('Content Plan Item Roles'),
+   active(true),
+   description('Adds security profiles to the ''Viewer'' and ''Editor'' roles on the Content Plan Item lifecycle'),
+   object('edl_item__v'),
+   criteria(),
+   Sharingrole document_contributor__c(
+      members('Group.content_plan_document_contributors__c')
+   ),
+   Sharingrole editor__v(
+      members('Group.content_plan_editors__c')
+   ),
+   Sharingrole viewer__v(
+      members('Group.content_plan_viewers__c')
+   )
+);

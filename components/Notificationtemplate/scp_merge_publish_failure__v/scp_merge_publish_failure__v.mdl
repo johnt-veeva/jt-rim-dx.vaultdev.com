@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate scp_merge_publish_failure__v (
+   label('SCP Merge and Publish - Failure'),
+   active(true),
+   description('Failure message sent when merging and publishing Submission Content Plan to a single file'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: ${mergeAndPublishSCPActionLabel} job failed'),
+   notification('${edlObjectLabel} <b>${edlNameHierarchyLink}</b> could not be merged.</p> <p>The PDF merge process encountered ${mergePDFValidationMessage}.</p> <p>You can view details on documents sent for merge in the results file: ${mergePublishedDocsResultsFile}.</p>'),
+   email_body('${edlObjectLabel} <b>${edlNameHierarchyLink}</b> could not be merged.</p> <p>The PDF merge process encountered ${mergePDFValidationMessage}.</p> <p>You can view details on documents sent for merge in the results file: ${mergePublishedDocsResultsFile}.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

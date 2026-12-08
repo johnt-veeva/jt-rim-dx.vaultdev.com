@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate load_app_relationships_complete__v (
+   label('Load Application Relationships Complete'),
+   active(true),
+   description('Message template for successful load of Application Relationships in RIM Maintenance'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Application Relationships Load has completed.'),
+   notification('<p>Load of Application Relationships has completed:</p>
+<p>${Custom.appRelLoadResults}</p>
+<p>Please refer to the results file for more details.</p>'),
+   email_body('<p>Load of Application Relationships has completed:</p>
+<p>${Custom.appRelLoadResults}</p>
+<p>Please refer to the results file for more details.</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,16 @@
+RECREATE Securityprofile registrations_contributor__c (
+   label('Registrations - Contributor'),
+   active(true),
+   description('Users with this profile can create and edit data needed to manage registrations. They can create all documents based on group assignment (e.g. Submission Managers). Applicable to: Registrations.'),
+   permission_sets('change_management_contributor__c',
+      'core_data_contributor__c',
+      'document_user_admin__c',
+      'ha_interaction_contributor__c',
+      'registration_contributor__c',
+      'report_and_dashboard_contributors__c',
+      'study_data__c',
+      'submissions_foundational_data_manager__c',
+      'submission_planning_tracking_contrib__c',
+      'udi_read__c',
+      'xevmpdidmp_read_permission_sets__c')
+);

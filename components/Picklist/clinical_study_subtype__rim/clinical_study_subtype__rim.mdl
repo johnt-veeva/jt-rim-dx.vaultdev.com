@@ -1,0 +1,96 @@
+RECREATE Picklist clinical_study_subtype__rim (
+   label('Clinical Study Subtype (Deprecated)'),
+   active(true),
+   Picklistentry analyses_data_more_than_one_study__v(
+      value('Analyses of Data from More than One Study'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry bioanalytical_analytical_methods__v(
+      value('Bioanalytical and Analytical Methods for Human Studies'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry bioavailability__v(
+      value('Bioavailability (BA)'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry comparative_ba_be__v(
+      value('Comparative BA and Bioequivalence (BE)'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry controlled_clinical_studies__v(
+      value('Controlled Clinical Studies'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry extrinsic_factor__v(
+      value('Extrinsic Factor PK'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry healthy_subject_pd_pkpd__v(
+      value('Healthy Subject PD and PK/PD'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry healthy_subject_pk_toler__rim(
+      value('Healthy Subject PK and Initial Tolerability'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry hepatic_metabolism_drug_inter__v(
+      value('Hepatic Metabolism and Drug Interaction'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry intrinsic_factor_pk__v(
+      value('Intrinsic Factor PK'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry in_vitro_in_vivo__v(
+      value('In Vitro - In Vivo Correlation'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry patient_pd_pkpd__v(
+      value('Patient PD and PK/PD'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry patient_pk_toler__v(
+      value('Patient PK and Initial Tolerability'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry plasma_protein_binding__v(
+      value('Plasma Protein Binding'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry population_pk_study__v(
+      value('Population PK Study'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry studies_other_human_bio__v(
+      value('Studies Using Other Human Biomaterials'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry uncontrolled_clinical_studies__v(
+      value('Uncontrolled Clinical Studies'),
+      order(17),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

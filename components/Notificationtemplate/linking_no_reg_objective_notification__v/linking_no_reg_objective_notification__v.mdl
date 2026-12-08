@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate linking_no_reg_objective_notification__v (
+   label('Regulatory Objective Scope Halt'),
+   active(true),
+   description('Sent when an Automated Hyperlinking rule uses the Regulatory Objective Sequence Search Type but the submission has no active/selected Submission Regulatory Objective.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Automated Hyperlinking completed with failed Regulatory Objective rules'),
+   notification('Automated Hyperlinking from <a href="${Custom.record_url}">${Custom.record_name}</a> is complete<br>Automated Hyperlinking rule(s) have failed (${Custom.failed_rule_names}) in the Automated Hyperlinking Group ${Custom.group_name}.<br>These rules use a Sequence Search Type of ''Regulatory Objective'' only.<br>Submission ${Custom.submission_id} Regulatory Objective relationship is inactive or missing.'),
+   email_body('Automated Hyperlinking from <a href="${Custom.record_url}">${Custom.record_name}</a> is complete<br>Automated Hyperlinking rule(s) have failed (${Custom.failed_rule_names}) in the Automated Hyperlinking Group ${Custom.group_name}.<br>These rules use a Sequence Search Type of ''Regulatory Objective'' only.<br>Submission ${Custom.submission_id} Regulatory Objective relationship is inactive or missing.'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

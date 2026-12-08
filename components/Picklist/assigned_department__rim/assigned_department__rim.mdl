@@ -1,0 +1,56 @@
+RECREATE Picklist assigned_department__rim (
+   label('Assigned Department'),
+   active(true),
+   Picklistentry regulatory__rim(
+      value('Regulatory'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry safety__rim(
+      value('Safety'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry quality_assurance__rim(
+      value('Quality'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry clinical__rim(
+      value('Clinical'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry manufacturing__rim(
+      value('Manufacturing'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry nonclinical__rim(
+      value('Nonclinical'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry labeling__v(
+      value('Labeling'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry labeling__c(
+      value('Labeling'),
+      order(8),
+      active(false)
+   ),
+   Picklistentry other__c(
+      value('Other'),
+      order(9),
+      active(false)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

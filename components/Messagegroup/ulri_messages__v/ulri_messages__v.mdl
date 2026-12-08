@@ -1,0 +1,88 @@
+RECREATE Messagegroup ulri_messages__v (
+   label('Update Local Regulatory Information Message'),
+   active(true),
+   Message confirm_finish_description__v(
+      label(),
+      active(true),
+      default_value('Selecting Finish will commit all changes immediately. Generate Preview will reserve changes until approved at a later point.'),
+      system_managed(true)
+   ),
+   Message define_activities_for_addition__v(
+      label(),
+      active(true),
+      default_value('Define ${activities} for Add Relationships'),
+      system_managed(true)
+   ),
+   Message define_activities_for_inactivation__v(
+      label(),
+      active(true),
+      default_value('Define ${activities} for Inactivate Relationships'),
+      system_managed(true)
+   ),
+   Message define_object_description__v(
+      label(),
+      active(true),
+      default_value('Select the ${objectPluralLabel} to limit the scope to be considered for updating local regulatory information. If Select ${objectPluralLabel} is not selected, all valid ${objectPluralLabel} will be considered for the update.'),
+      system_managed(true)
+   ),
+   Message define_scope_description__v(
+      label(),
+      active(true),
+      default_value('Define the scope of this update. Select whether to push new details to existing local records, inactivate existing local details, or both.'),
+      system_managed(true)
+   ),
+   Message generate_preview_success__v(
+      label(),
+      active(true),
+      default_value('Generating Update Local Regulatory Information Preview. You will receive a notification when processing is complete.'),
+      system_managed(true)
+   ),
+   Message help_description__v(
+      label(),
+      active(true),
+      default_value('This action will carry forward details from the ${event} to existing ${activities}, ${regulatory_objectives}, and ${submissions} in applicable lifecycle states.'),
+      system_managed(true)
+   ),
+   Message select_to_inactivate__v(
+      label(),
+      active(true),
+      default_value('Select existing records to mark them inactive.'),
+      system_managed(true)
+   ),
+   Message show_records_not_sent_to_markets__v(
+      label(),
+      active(true),
+      default_value('Show only records that have not been sent to impacted markets'),
+      system_managed(true)
+   ),
+   Message step_description__v(
+      label(),
+      active(true),
+      default_value('Select the relationships to carry forward to existing ${activities}, ${regulatory_objectives}, and ${submissions}. Relationships that have not yet been pushed to any ${activities}, ${regulatory_objectives}, and ${submissions} are selected by default'),
+      system_managed(true)
+   ),
+   Message summary_step_description__v(
+      label(),
+      active(true),
+      default_value('Bulk updating of existing ${activities}, ${regulatory_objectives}, and ${submissions} from an ${event}'),
+      system_managed(true)
+   ),
+   Message unexpected_error__v(
+      label(),
+      active(true),
+      default_value('An unexpected error has occurred. ${wizardTitle} could not be loaded.'),
+      system_managed(true)
+   ),
+   Message update_local_reg_info__v(
+      label(),
+      active(true),
+      default_value('Update Local Regulatory Information'),
+      system_managed(true)
+   ),
+   Message wizard_not_available__v(
+      label(),
+      active(true),
+      default_value('${wizardTitle} Not Available'),
+      system_managed(true)
+   )
+);

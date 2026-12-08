@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_submission_plan_item_detail_page1__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Submission Plan Item Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

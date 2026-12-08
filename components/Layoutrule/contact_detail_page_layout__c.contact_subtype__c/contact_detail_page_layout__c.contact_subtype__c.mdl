@@ -1,0 +1,15 @@
+RECREATE Layoutrule contact_detail_page_layout__c.contact_subtype__c (
+   active(true),
+   description('Hide Contact Subtype field when Contact Type does not equal Regulatory Contact or EU Contact'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('contact_type__rimr.name__v!=''US - Regulatory Contact'' && contact_type__rimr.name__v!=''EU Contact'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('contact_subtype__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Contact Subtype'),
+   order(100)
+);

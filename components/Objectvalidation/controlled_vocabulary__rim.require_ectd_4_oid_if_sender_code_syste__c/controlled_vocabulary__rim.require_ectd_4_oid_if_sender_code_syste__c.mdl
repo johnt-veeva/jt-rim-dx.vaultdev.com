@@ -1,0 +1,8 @@
+RECREATE Objectvalidation controlled_vocabulary__rim.require_ectd_4_oid_if_sender_code_syste__c (
+   label('Require eCTD 4 OID if Sender Code Syste'),
+   active(true),
+   expression('If(controlled_vocabulary_type__rim=''sender_code_system__v'', Not(IsBlank(ectd_4_oid__v)), TRUE)'),
+   description(),
+   error_message('The eCTD 4 OID is Required'),
+   error_location('ectd_4_oid__v')
+);

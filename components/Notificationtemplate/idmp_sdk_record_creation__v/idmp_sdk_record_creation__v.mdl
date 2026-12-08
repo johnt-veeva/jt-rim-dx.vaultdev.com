@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate idmp_sdk_record_creation__v (
+   label('IDMP SDK Record Creation Results'),
+   active(true),
+   description('Message template for communicating results of the IDMP record creation actions.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: ${Custom.actionLabel} Results'),
+   notification('<b>${Custom.actionLabel} Results:</b><br>${Custom.resultsSummary}<li><a href="${Custom.idmpResults}">Record creation result</a></li>'),
+   email_body('<b>${Custom.actionLabel} Results:</b><br>${Custom.resultsSummary}<li><a href="${Custom.idmpResults}">Record creation result</a></li>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

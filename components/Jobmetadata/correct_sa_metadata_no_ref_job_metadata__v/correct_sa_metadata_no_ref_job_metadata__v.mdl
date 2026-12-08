@@ -1,0 +1,13 @@
+RECREATE Jobmetadata correct_sa_metadata_no_ref_job_metadata__v (
+   label('Correct SA Metadata Without Reference File Info'),
+   active(false),
+   chunk_size(500),
+   continue_on_error(true),
+   description('This job does the migration of correcting SA metadata records without Reference File Info.  It gets the reference File Info from corresponding CDN database Record and save into SA Metadata Records.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissionsarchive.jobs.CorrectSAMetadataNoRefDocJob'),
+   queue(),
+   single_instance_states('scheduled',
+      'queued'),
+   timeout_duration()
+);

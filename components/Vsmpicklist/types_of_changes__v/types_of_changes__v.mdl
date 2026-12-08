@@ -1,0 +1,74 @@
+RECREATE Vsmpicklist types_of_changes__v (
+   label('Types of Changes'),
+   active(true),
+   description('Defines types of changes values used by regulatory_objective__rim.types_of_changes__v, including Annual variation for human influenza vaccines, Indication, Medical Device, and Paediatric requirements, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.types_of_changes__v'),
+   target_label('Types of Changes'),
+   Vsmvalue annual_variation_for_human_influenza_vac__v(
+      label('Annual variation for human influenza vaccines'),
+      active(true),
+      description('Annual variation to update influenza vaccines to match predicted strains of influenza virus.'),
+      synonyms('flu vaccine update'),
+      target('annual_variation_for_human_influenza_vac__v'),
+      target_label('Annual variation for human influenza vaccines')
+   ),
+   Vsmvalue indication__v(
+      label('Indication'),
+      active(true),
+      description('For addition of a new indication, or updates to an existing indication.'),
+      synonyms('therapeutic indication',
+         'intended use'),
+      target('indication__v'),
+      target_label('Indication')
+   ),
+   Vsmvalue medical_device__v(
+      label('Medical Device'),
+      active(true),
+      description('Update to a medical device.'),
+      synonyms('medtech',
+         'diagnostic',
+         'device',
+         'med device'),
+      target('medical_device__v'),
+      target_label('Medical Device')
+   ),
+   Vsmvalue paediatric_requirements__v(
+      label('Paediatric requirements'),
+      active(true),
+      description('Objectives relevant to meeting a pediatric requirement, like a PIP.'),
+      synonyms('PIP',
+         'pediatric development plan',
+         'pediatric investigational plan'),
+      target('paediatric_requirements__v'),
+      target_label('Paediatric requirements')
+   ),
+   Vsmvalue quality__v(
+      label('Quality'),
+      active(true),
+      description('Changes impacting the how a product is manufactured, a product\''s composition, or new ingredients/packaging, etc.'),
+      synonyms('CMC',
+         'manufacturing',
+         'chemistry',
+         'drug composition'),
+      target('quality__v'),
+      target_label('Quality')
+   ),
+   Vsmvalue safety__v(
+      label('Safety'),
+      active(true),
+      description('Changes impacting safety. This could be newly identified safety signals, safety-related studies (toxicology, drug-drug interactions, etc.) These will often impact the label.'),
+      synonyms('pharmacovigilance'),
+      target('safety__v'),
+      target_label('Safety')
+   ),
+   Vsmvalue variation_to_changes_related_to_the_acti__v(
+      label('Variation to changes related to the active substance'),
+      active(true),
+      description('Updates to align COVID vaccine to predicted strains of the virus.'),
+      synonyms('COVID-19 vaccine',
+         'covid vaccine update'),
+      target('variation_to_changes_related_to_the_acti__v'),
+      target_label('Variation to changes related to the active substance of a human coronavirus vaccine')
+   )
+);

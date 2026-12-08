@@ -1,0 +1,31 @@
+RECREATE Picklist user_usage_level__sys (
+   label('User Usage Level'),
+   active(true),
+   Picklistentry occasional__sys(
+      value('Occasional'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry light__sys(
+      value('Light'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry medium__sys(
+      value('Medium'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry heavy__sys(
+      value('Heavy'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry very_heavy__sys(
+      value('Very Heavy'),
+      order(4),
+      active(true)
+   ),
+   system_managed(true),
+   order_type('order_asc__sys')
+);

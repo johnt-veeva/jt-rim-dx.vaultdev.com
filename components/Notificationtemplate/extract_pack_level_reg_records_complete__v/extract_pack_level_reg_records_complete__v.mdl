@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate extract_pack_level_reg_records_complete__v (
+   label('Extract Pack-Level Reg Records Complete'),
+   active(true),
+   description('Message template for successful extract of pack-level Registration records in RIM Maintenance'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Pack-Level Registration Records Extract has completed.'),
+   notification('<p>Extract of Pack-Level Records has completed:</p>
+<p>${Custom.packLevelRegExtractLink}</p>
+<p><p>Pack-Level Registration records extracted: ${Custom.packLevelRegExtractSelection}</p></p>'),
+   email_body('<p>Extract of Pack-Level Registration Records has completed:</p>
+<p>${Custom.packLevelRegExtractLink}</p>
+<p><p>Pack-Level Registration records extracted: ${Custom.packLevelRegExtractSelection}</p></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

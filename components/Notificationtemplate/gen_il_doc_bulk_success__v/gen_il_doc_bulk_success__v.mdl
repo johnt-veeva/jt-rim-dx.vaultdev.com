@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gen_il_doc_bulk_success__v (
+   label('Bulk Update Ingredient Lists Successful'),
+   active(true),
+   description('Bulk Update of Ingredient Lists was Successful'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Bulk Update of Ingredient Lists was Successful'),
+   notification('<p>Generate Ingredient List Document has completed</p>'),
+   email_body('<p>Generate Ingredient List Document has completed</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

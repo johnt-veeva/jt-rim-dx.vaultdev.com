@@ -1,0 +1,8 @@
+RECREATE Objectaction product_application__rim.view__v (
+   label('View'),
+   description('View Submissions Archive'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.ViewSubmissionArchiveAction'),
+   active(false),
+   available_all_states(true)
+);

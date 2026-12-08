@@ -1,0 +1,8 @@
+RECREATE Objectaction event__rim.update_local_regulatory_information__v (
+   label('Update Local Regulatory Information'),
+   description('Action to trigger Updating of Local Regulatory Information'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.ulri.ULRIUserAction'),
+   active(true),
+   available_all_states(false)
+);

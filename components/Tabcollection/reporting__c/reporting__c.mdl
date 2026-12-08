@@ -1,0 +1,29 @@
+RECREATE Tabcollection reporting__c (
+   label('Reporting'),
+   active(true),
+   help_content(),
+   Tabcollectionitem dashboards__c(
+      label(),
+      active(true),
+      tabs(),
+      order(1),
+      tab('Tab.vof_dashboards__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem process_monitor__c(
+      label(),
+      active(true),
+      tabs(),
+      order(2),
+      tab('Tab.process_monitor__v'),
+      type('Tab')
+   ),
+   Tabcollectionitem reports1__c(
+      label(),
+      active(true),
+      tabs(),
+      order(0),
+      tab('Tab.vof_reports__v'),
+      type('Tab')
+   )
+);

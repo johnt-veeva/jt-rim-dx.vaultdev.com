@@ -1,0 +1,16 @@
+RECREATE Rimeventchangedetail product_changes__v (
+   label('Product Changes'),
+   active(true),
+   detail_description('Event Change Detail that can be included in an Event Change Type to populate Event Change Item records of type Product Change.'),
+   detail_object('Object.event_change_item__v'),
+   detail_object_type('Objecttype.event_change_item__v.product_change__v'),
+   Rimeventchangedetailfield change_item__v(
+      label('Change Item'),
+      active(true),
+      detail_field('Field.change_item__v'),
+      detail_field_is_required(true),
+      detail_field_order(1),
+      detail_object('Object.event_change_item__v'),
+      detail_suppress_special_records()
+   )
+);

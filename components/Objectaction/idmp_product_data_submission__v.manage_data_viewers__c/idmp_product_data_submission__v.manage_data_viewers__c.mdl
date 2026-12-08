@@ -1,0 +1,8 @@
+RECREATE Objectaction idmp_product_data_submission__v.manage_data_viewers__c (
+   label('Manage Data Viewers'),
+   description(),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.action.ManageDataViewersActionOnPds'),
+   active(true),
+   available_all_states(false)
+);

@@ -1,0 +1,23 @@
+RECREATE Permissionset submissions_archive_consumer__c (
+   label('Submissions Archive - Read'),
+   active(true),
+   description('Read Only Access to Submissions Archive. Have permission to access Viewer Tab. Should also be part of the Submission Archive Viewer.'),
+   mobile_action.notifications__sys.mobile_tab_actions('view'),
+   object.application__v.base__v.object_actions('read'),
+   object.application__v.controls('view'),
+   object.application__v.view__v.actions('execute'),
+   object.dossier_detail__v.field_actions('read'),
+   object.dossier_detail__v.object_actions('read'),
+   object.submission__v.base__v.object_actions('read'),
+   object.submission__v.controls('view'),
+   object.submission__v.export__v.actions('execute'),
+   object.submission__v.view__v.actions('execute'),
+   object.submissions_archive_content_section__rim.controls('view'),
+   object.submissions_archive_content_section__rim.field_actions('read'),
+   object.submissions_archive_content_section__rim.object_actions('read'),
+   tab.archive_viewer__v.tab_actions('view'),
+   tab.submissions_archive_viewer_tab__v.tab_actions('view'),
+   tab_collection.submission_management__c.tab_collection_actions('view'),
+   tab_collection.submission_management_medtech__c.tab_collection_actions('view'),
+   vault_actions.search('suggest')
+);

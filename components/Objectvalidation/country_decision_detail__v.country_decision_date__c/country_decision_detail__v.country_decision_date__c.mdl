@@ -1,0 +1,8 @@
+RECREATE Objectvalidation country_decision_detail__v.country_decision_date__c (
+   label('Country Decision Date'),
+   active(true),
+   expression('if(isNull(country_decision_date__v), true, dateDiff(dateAdd(today("user"), days(1)), country_decision_date__v) >= 0)'),
+   description(),
+   error_message('Country Decision Date must be in the past'),
+   error_location('country_decision_date__v')
+);

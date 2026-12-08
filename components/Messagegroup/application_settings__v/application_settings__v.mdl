@@ -1,0 +1,64 @@
+RECREATE Messagegroup application_settings__v (
+   label('Application Settings'),
+   active(true),
+   Message active_dossier_settings__v(
+      label(),
+      active(true),
+      default_value('Active Dossier Settings'),
+      system_managed(true)
+   ),
+   Message ad_product_family_default_behaviour__v(
+      label(),
+      active(true),
+      default_value('Active Dossier Viewer - Default filter by Product Family Application'),
+      system_managed(true)
+   ),
+   Message ad_product_family_default_behaviour_help__v(
+      label(),
+      active(true),
+      default_value('When selected, the default when filtering by Product Family in the Active Dossier Viewer is to filter records by Product Family Applications. When de-selected, the default is to filter records by Product Family Products, Product Family Active Substances, Product Family Clinical Studies, and Product Family Nonclinical Studies'),
+      system_managed(true)
+   ),
+   Message ad_transaction_filter_default_behav_help__v(
+      label(),
+      active(true),
+      default_value('When selected, the default when viewing or editing Active Dossier from a transaction is to filter records by the transaction. When de-selected, the default is to filter records by the transaction’s relationships'),
+      system_managed(true)
+   ),
+   Message ad_transaction_filter_default_behaviour__v(
+      label(),
+      active(true),
+      default_value('View or Edit Active Dossier from Transaction - Default filter by Transaction'),
+      system_managed(true)
+   ),
+   Message rim_ad_calculation_traceability__v(
+      label(),
+      active(true),
+      default_value('Automatic creation of Related Active Dossier Item Detail records'),
+      system_managed(true)
+   ),
+   Message rim_ad_calculation_traceability_help__v(
+      label(),
+      active(true),
+      default_value('When enabled, Related Active Dossier Item Detail records are automatically created during calculation to provide visibility into the history of documents sequenced in an application over time'),
+      system_managed(true)
+   ),
+   Message rim_publishing_admin_settings__v(
+      label(),
+      active(true),
+      default_value('Publishing Settings'),
+      system_managed(true)
+   ),
+   Message rim_publishing_ectd4_pilot_sandbox__v(
+      label(),
+      active(true),
+      default_value('Enable eCTD 4.0 Pilot (Sandbox Only)'),
+      system_managed(true)
+   ),
+   Message rim_publishing_ectd4_pilot_sandbox_help__v(
+      label(),
+      active(true),
+      default_value('This setting enables an eCTD 4.0 XML with overrides provided in the CSV template for pilot participation.'),
+      system_managed(true)
+   )
+);

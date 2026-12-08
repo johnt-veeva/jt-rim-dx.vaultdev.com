@@ -1,0 +1,38 @@
+RECREATE Vsmentity registration_regulatory_objective__v (
+   label('Registration Regulatory Objective'),
+   active(true),
+   description('Represents the link between a specific regulatory objective or goal and a Registration.'),
+   synonyms('registered regulatory objective',
+      'registration reg objective link',
+      'registrations related to objective',
+      'registrations for regulatory goal'),
+   target('Object.registration_regulatory_objective__rim'),
+   target_label('Registration Regulatory Objective'),
+   Vsmfield registration__v(
+      label('Registration'),
+      active(true),
+      description('Reference to the Registration record associated with the regulatory objective. Use this field to identify which registration is linked to a specific regulatory goal or requirement.'),
+      example_values(),
+      synonyms('registration',
+         'linked registration',
+         'associated registration'),
+      target('registration__rim'),
+      target_label('Registration'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   ),
+   Vsmfield regulatory_objective__v(
+      label('Regulatory Objective'),
+      active(true),
+      description('Reference to the Regulatory Objective record linked to the registration. Use this field to identify the specific regulatory target or milestone that a registration is intended to fulfill.'),
+      example_values(),
+      synonyms('regulatory objective',
+         'reg objective',
+         'regulatory goal',
+         'linked objective'),
+      target('regulatory_objective__rim'),
+      target_label('Regulatory Objective'),
+      vsm_picklist(),
+      vsm_picklist_local()
+   )
+);

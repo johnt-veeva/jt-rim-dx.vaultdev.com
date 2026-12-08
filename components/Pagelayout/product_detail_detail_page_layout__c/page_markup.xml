@@ -1,0 +1,65 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.product_detail__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="drug_product__v" />
+            <vault:field reference="object_type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Product Variant Active Substances" name="product_detail_active_substances__c">
+        <vault:relatedObject relationship="product_detail_active_substances__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="189px" />
+            <vault:field reference="pharmaceutical_product_name__rim" width="189px" />
+            <vault:field reference="active_substance__rimr.name__v" width="195px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Product Variant Inactive Ingredients" name="product_detail_inactive_ingredients__c">
+        <vault:relatedObject relationship="product_detail_inactive_ingredients__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="189px" />
+            <vault:field reference="pharmaceutical_product_name__rim" width="189px" />
+            <vault:field reference="inactive_ingredient__rimr.name__v" width="189px" />
+            <vault:field reference="inactive_ingredient__rimr.ingredient_role__rim" width="189px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Physical Characteristics" name="physical_characteristics__c">
+        <vault:relatedObject relationship="product_detail_physical_characteristics__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="physical_characteristics__rimr.name__v" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.color__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.shape__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.imprint__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.depth__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.depth_unit__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.external_diameter__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.external_diameter_unit__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.height__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.height_unit__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.nominal_value__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.nominal_volume_unit__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.weight__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.weight_unit__rim" width="194px" />
+            <vault:field reference="physical_characteristics__rimr.width__rim" width="194px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Manufacturers" name="manufacturers__c">
+        <vault:relatedObject relationship="product_detail_manufacturers__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="manufacturer__rimr.name__v" width="187px" />
+            <vault:field reference="manufacturer__rimr.manufacturer_type__v" width="187px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Packaging" name="packaging__c">
+        <vault:relatedObject relationship="packaging_product_details__rimr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="packaging__rimr.name__v" width="197px" />
+            <vault:field reference="packaging__rimr.package_description__rim" width="197px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

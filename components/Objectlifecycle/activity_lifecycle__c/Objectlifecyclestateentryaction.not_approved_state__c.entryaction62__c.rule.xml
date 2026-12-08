@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="objectLifecycleEntryAction.all.relatedRecordStateChange">
+            <relationshipField>Object.activity_change_item__v.activity__v</relationshipField>
+            <targetLifecycle>Objectlifecycle.activity_change_item_lifecycle__v.not_approved_state__v</targetLifecycle>
+            <direction>INBOUND</direction>
+            <relatedRecordCriteriaSection>
+                <relatedRecordCriteriaOperator>include</relatedRecordCriteriaOperator>
+                <relatedRecordLifecycleStates>
+                    <value>activity_change_item_lifecycle__v.impact_identified_state__v</value>
+                </relatedRecordLifecycleStates>
+            </relatedRecordCriteriaSection>
+        </action>
+    </actions>
+</rule>

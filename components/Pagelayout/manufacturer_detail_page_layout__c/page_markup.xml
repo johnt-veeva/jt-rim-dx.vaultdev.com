@@ -1,0 +1,52 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.manufacturer__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="organization__rim" />
+            <vault:field reference="country__rim" />
+            <vault:field reference="city__c" />
+            <vault:field reference="special_record_classification__v" />
+            <vault:field reference="ectd_4_display_name_man__v" />
+            <vault:field reference="ectd_4_code_name_man__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Products" name="products__c">
+        <vault:relatedObject relationship="pharma_product_manufacturers__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="pharmaceutical_product__rimr.name__v" width="200px" />
+            <vault:field reference="pharmaceutical_product__rimr.object_type__v" width="200px" />
+            <vault:field reference="pharmaceutical_product__rimr.eu_birthdate__rim" width="200px" />
+            <vault:field reference="pharmaceutical_product__rimr.international_birthdate__rim" width="200px" />
+            <vault:field reference="pharmaceutical_product__rimr.manufactured_dosage_form__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Active Substances" name="active_substances__c">
+        <vault:relatedObject relationship="active_substance_manufacturers__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="drug_substance__rimr.name__v" width="200px" />
+            <vault:field reference="drug_substance__rimr.substance_name_long__v" width="200px" />
+            <vault:field reference="drug_substance__rimr.product__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Inactive Ingredients" name="inactive_ingredients__c">
+        <vault:relatedObject relationship="inactive_ingredient_manufacturers__rimr" preventRecordCreate="false" modalCreateRecord="false">
+            <vault:field reference="excipient__rimr.name__v" width="200px" />
+            <vault:field reference="excipient__rimr.ingredient_role__rim" width="200px" />
+            <vault:field reference="excipient__rimr.excipient_name_long__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Packaging" name="packaging__c">
+        <vault:relatedObject relationship="packaging_manufacturers__rimr" preventRecordCreate="false" modalCreateRecord="true">
+            <vault:field reference="packaging__rimr.name__v" width="200px" />
+            <vault:field reference="packaging__rimr.package_description__rim" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

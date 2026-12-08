@@ -1,0 +1,36 @@
+RECREATE Picklist clinical_study_type__rim (
+   label('Clinical Study Type (Deprecated)'),
+   active(true),
+   Picklistentry biopharmaceutical__v(
+      value('Biopharmaceutical'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry pharmacokinetics_human_biomaterial__v(
+      value('Pharmacokinetics using Human Biomaterials'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry pharmacokinetics__v(
+      value('Pharmacokinetics'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry pharmacodynamics__v(
+      value('Pharmacodynamics'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry safety_and_efficacy__v(
+      value('Safety and Efficacy'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry post_marketing__v(
+      value('Post Marketing'),
+      order(5),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

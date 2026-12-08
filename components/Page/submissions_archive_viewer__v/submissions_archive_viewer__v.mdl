@@ -1,0 +1,14 @@
+RECREATE Page submissions_archive_viewer__v (
+   label('View Archive'),
+   active(true),
+   client_distribution(),
+   default_client_code('submissions_archive_viewer__v'),
+   description(),
+   disable_chrome(false),
+   disable_configuration(false),
+   disable_permission(true),
+   page_client_code(),
+   page_controller(),
+   server_code('Pagecontrollercode.com.veeva.vault.app.regulatory.submissionsarchive.viewer.SubmissionsArchiveViewerPage'),
+   url_path_name('submissions-archive-viewer')
+);

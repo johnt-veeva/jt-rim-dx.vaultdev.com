@@ -1,0 +1,33 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.change_item__v.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="assess_for_artwork_impact__v" />
+            <vault:field reference="assess_for_cmc_impact__v" />
+            <vault:field reference="assess_for_labeling_impact__v" />
+            <vault:field reference="assess_for_other_impact__v" />
+            <vault:field reference="autoname_calculation__v" />
+            <vault:field reference="change_item_type__v" />
+            <vault:field reference="change_summary__v" />
+            <vault:field reference="product__v" />
+            <vault:field reference="product_variant__v" />
+            <vault:field reference="qms_change_control_id__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="state__v" />
+            <vault:field reference="state_stage_id__sys" />
+            <vault:field reference="stage__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

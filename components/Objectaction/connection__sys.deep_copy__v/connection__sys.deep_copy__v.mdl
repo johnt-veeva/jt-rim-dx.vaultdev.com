@@ -1,0 +1,8 @@
+RECREATE Objectaction connection__sys.deep_copy__v (
+   label('Copy Connection'),
+   description('Creates a copy of the RIM-Clinical connection and all associated objects/components.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.connectors.rimclinical.onetomany.ConnectionDeepCopyRecordAction'),
+   active(true),
+   available_all_states(true)
+);

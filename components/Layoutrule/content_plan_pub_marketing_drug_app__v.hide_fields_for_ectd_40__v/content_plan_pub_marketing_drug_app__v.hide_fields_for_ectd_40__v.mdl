@@ -1,0 +1,16 @@
+RECREATE Layoutrule content_plan_pub_marketing_drug_app__v.hide_fields_for_ectd_40__v (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('xml_ich_dtd_xsd_version__vr.name__v=''ICH 4.0'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('xml_stf_dtd_xsd_version__v',
+      'create_node_extension__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Fields for eCTD 4.0'),
+   order(1100)
+);

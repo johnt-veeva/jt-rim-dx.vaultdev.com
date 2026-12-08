@@ -1,0 +1,7 @@
+RECREATE Searchablefield clinicalstudy_osf000000001r19__c (
+   label(),
+   active(true),
+   field('Field.study_type__rim'),
+   object('Object.clinical_study__v'),
+   required(false)
+);

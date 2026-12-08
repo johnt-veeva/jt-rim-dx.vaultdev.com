@@ -1,0 +1,75 @@
+RECREATE Vsmpicklist reason_for_deviation__v (
+   label('Reason for Deviation'),
+   active(true),
+   description('Defines reason for deviation values used by labeling_deviation__v.reason_for_deviation__v, including Deferred, HA Request - PRAC recommendation, HA Requests Different Section, and Not included in reference text, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.reason_for_deviation__v'),
+   target_label('Reason for Deviation'),
+   Vsmvalue deferred__v(
+      label('Deferred'),
+      active(true),
+      description('Labeling change has been deferred in a given market.'),
+      synonyms('delayed'),
+      target('deferred__v'),
+      target_label('Deferred')
+   ),
+   Vsmvalue ha_requests_diff_section__v(
+      label('HA Requests Different Section'),
+      active(true),
+      description('HA requests that information provided in one section of the label/ CCDS be moved to a different section.'),
+      synonyms('different section'),
+      target('ha_requests_diff_section__v'),
+      target_label('HA Requests Different Section')
+   ),
+   Vsmvalue ha_requests_prac__v(
+      label('HA Request - PRAC recommendation'),
+      active(true),
+      description('EMA Pharmacovigilance Risk Assessment Committee recommendation resulting in a deviation from the CCDS to accommodate a safety concern.'),
+      synonyms('PRAC rec',
+         'PRAC requested change'),
+      target('ha_requests_prac__v'),
+      target_label('HA Request - PRAC recommendation')
+   ),
+   Vsmvalue not_in_reference_text__v(
+      label('Not included in reference text'),
+      active(true),
+      description('Text is specific to a local requirement and is not present in the reference label or CCDS.'),
+      synonyms('local deviation'),
+      target('not_in_reference_text__v'),
+      target_label('Not included in reference text')
+   ),
+   Vsmvalue other__v(
+      label('Other'),
+      active(true),
+      description('Deviation for a reason not accounted for in this picklist.'),
+      synonyms('miscellaneous'),
+      target('other__v'),
+      target_label('Other')
+   ),
+   Vsmvalue rejected_by_ha__v(
+      label('Rejected by HA'),
+      active(true),
+      description('Proposed labeling text was not accepted by the Health Authority.'),
+      synonyms('concept rejected',
+         'not accepted by HA'),
+      target('rejected_by_ha__v'),
+      target_label('Rejected by HA')
+   ),
+   Vsmvalue retracted_by_mah__v(
+      label('Retracted by MAH'),
+      active(true),
+      description('Proposed labeling text was removed from the local label.'),
+      synonyms('internal decision to retract'),
+      target('retracted_by_mah__v'),
+      target_label('Retracted by MAH')
+   ),
+   Vsmvalue supporting_data_insufficient__v(
+      label('Supporting Data is Insufficient'),
+      active(true),
+      description('There is not enough evidence available in a given market to make the label update as proposed.'),
+      synonyms('unsupported claim',
+         'inadequate reference data'),
+      target('supporting_data_insufficient__v'),
+      target_label('Supporting Data is Insufficient')
+   )
+);

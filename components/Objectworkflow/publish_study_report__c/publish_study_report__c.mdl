@@ -1,0 +1,47 @@
+RECREATE Objectworkflow publish_study_report__c (
+   label('Publish Study Report'),
+   active(true),
+   object_lifecycles('Objectlifecycle.content_plan_lifecycle__c'),
+   document_content_lifecycle(),
+   record_content_lifecycle(),
+   description('Workflow triggers Report Level Publishing and includes published content in the Submission Ready binder.
+'),
+   auto_start(true),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('One'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep publish_study_report__c(
+      label('Publish Study Report'),
+      type('action'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.publish_study_report__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.publish_study_report__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description()
+   )
+);

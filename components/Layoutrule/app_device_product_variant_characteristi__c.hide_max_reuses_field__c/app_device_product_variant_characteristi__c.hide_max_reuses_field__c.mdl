@@ -1,0 +1,15 @@
+RECREATE Layoutrule app_device_product_variant_characteristi__c.hide_max_reuses_field__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('for_singleuse__v != false'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('maximum_number_of_reuses__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Max Reuses Field'),
+   order(300)
+);

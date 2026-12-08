@@ -1,0 +1,38 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.language__rim">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="language_code__rim" />
+            <vault:field reference="ectd_4_oid__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="SPOR Details" name="spor_details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="spor_status__v" />
+            <vault:field reference="spor_term__v" />
+            <vault:field reference="spor_rms_id__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Countries" name="countries__c" helpContent="The country language records related here default auto-creation of submission language records upon submission creation for a submission with this country.">
+        <vault:relatedObject relationship="country_languages__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="country__vr.name__v" width="200px" />
+            <vault:field reference="country__vr.region__v" width="200px" />
+            <vault:field reference="country__vr.country_code__rim" width="200px" />
+            <vault:field reference="country__vr.ectd_country_code__v" width="200px" />
+            <vault:field reference="country__vr.alternative_country_code__v" width="200px" />
+            <vault:field reference="use_for_content_planning__v" width="200px" />
+            <vault:field reference="use_for_xevmpdidmp__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

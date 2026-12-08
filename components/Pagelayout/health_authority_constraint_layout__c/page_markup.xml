@@ -1,0 +1,33 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.constraint__rim.health_authority__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:control reference="help_content_control__sys" name="cv_definition__c" label="CV Definition">
+                <vault:bind property="content" value="&lt;p&gt;&lt;i&gt;These fields determine the valid available health authority related values.&lt;/i&gt;&lt;/p&gt;&lt;p&gt;CV_1 = Gateway Format&lt;/p&gt;" />
+                <vault:bind property="contentOnly" value="false" />
+            </vault:control>
+            <vault:field reference="health_authority__v" />
+            <vault:field reference="health_authority_division__v" />
+            <vault:field reference="cv_1__rim" />
+            <vault:control reference="help_content_control__sys" name="scope_definition__c" label="Scope Definition">
+                <vault:bind property="content" value="&lt;p&gt;&lt;i&gt;The fields in this column determine the conditions or scope that the defined health authority related values are available for.&lt;/i&gt;&lt;/p&gt;" />
+                <vault:bind property="contentOnly" value="false" />
+            </vault:control>
+            <vault:field reference="applicable_product_type__v" />
+            <vault:field reference="region__rim" />
+            <vault:field reference="country__rim" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="object_type__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:spacer />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

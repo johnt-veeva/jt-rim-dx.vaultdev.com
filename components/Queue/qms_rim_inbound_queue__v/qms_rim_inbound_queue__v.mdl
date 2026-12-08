@@ -1,0 +1,19 @@
+RECREATE Queue qms_rim_inbound_queue__v (
+   label('QMS to RIM Inbound queue'),
+   active(true),
+   description(),
+   message_delivery_event_handler(),
+   message_delivery_event_handler_user(),
+   message_processor('Messageprocessor.com.veeva.vault.app.regulatory.registrations.rimqms.processors.RegulatoryRIMQMSIntegrationMessageProcessor'),
+   message_processor_user('User.vault_app_owner'),
+   rollback_on_error(true),
+   sequential(false),
+   type('inbound'),
+   Queueconnection qms_to_rim_connection__v(
+      label('QMS to RIM Connection'),
+      active(true),
+      connection_name('qms_rim_connection__v'),
+      connection_type('vault_to_vault__sys'),
+      deliver_to_queue()
+   )
+);

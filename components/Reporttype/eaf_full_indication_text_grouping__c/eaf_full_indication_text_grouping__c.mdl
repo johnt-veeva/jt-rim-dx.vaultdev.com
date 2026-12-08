@@ -1,0 +1,9 @@
+RECREATE Reporttype eaf_full_indication_text_grouping__c (
+   label('eAF - Full Indication Text - Multi-pass'),
+   active(false),
+   description('Full Indication Text with Therapeutic Indication and Indication Groupings (Child)'),
+   primary_object('full_indication_text_idmp__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

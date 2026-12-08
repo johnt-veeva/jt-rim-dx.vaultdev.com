@@ -1,0 +1,43 @@
+RECREATE Vsmpicklist operation__v (
+   label('Operation'),
+   active(true),
+   description('Defines operation values used by edl_item__v.xml_operation__v, including New, Append, Delete, and Replace, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.operation__v'),
+   target_label('Operation'),
+   Vsmvalue append__v(
+      label('Append'),
+      active(true),
+      description('Append is specifically used to update content under an existing study tagging file. Previously, it was also used to add addenda or appendices to existing files, but it is now preferred to replace the content and include the addenda or appendices rather than append.'),
+      synonyms('append stf',
+         'update stf'),
+      target('append__v'),
+      target_label('Append')
+   ),
+   Vsmvalue delete__v(
+      label('Delete'),
+      active(true),
+      description('The Delete operator will remove an existing file from the current view of an application dossier.'),
+      synonyms('withdraw',
+         'remove from current view'),
+      target('delete__v'),
+      target_label('Delete')
+   ),
+   Vsmvalue new__v(
+      label('New'),
+      active(true),
+      description('Indicates that the file has not been submitted previously and is new to the dossier.'),
+      synonyms('not previously submitted'),
+      target('new__v'),
+      target_label('New')
+   ),
+   Vsmvalue replace__v(
+      label('Replace'),
+      active(true),
+      description('A Replace operator is used to replace an existing file in an Application dossier with a new version of that file.'),
+      synonyms('supersede',
+         'upversion'),
+      target('replace__v'),
+      target_label('Replace')
+   )
+);

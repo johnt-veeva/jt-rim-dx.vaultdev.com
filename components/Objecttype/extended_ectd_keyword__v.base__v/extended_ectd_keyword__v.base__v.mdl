@@ -1,0 +1,105 @@
+RECREATE Objecttype extended_ectd_keyword__v.base__v (
+   label('Base Extended eCTD Keyword'),
+   label_plural('Base Extended eCTD Keywords'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield active_substance__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield autoname_calculation__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield component_packaging__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield container_packaging__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_4_code_name_ext_keyword__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield ectd_4_display_name_ext_keyword__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield organization__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield other_ectd_component__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield other_ectd_descriptor__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield packaging__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield product_variant__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield storage_condition__v(
+      source('standard'),
+      required(false)
+   )
+);

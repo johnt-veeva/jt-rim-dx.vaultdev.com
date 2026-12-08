@@ -1,0 +1,8 @@
+RECREATE Pagelayout idmp_manufactured_item_active__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('IDMP - Manufactured Item Active'),
+   page_markup(@page_markup.xml)
+);

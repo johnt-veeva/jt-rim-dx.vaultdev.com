@@ -1,0 +1,66 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.udi_submission__v.additional_udi_submission__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="One-Column">
+            <vault:field reference="name__v" />
+            <vault:field reference="market__v" />
+            <vault:field reference="registration__v" />
+            <vault:field reference="medical_device_type__v" />
+            <vault:field reference="validation_criteria_version__v" />
+            <vault:field reference="validation_errors__v" />
+            <vault:field reference="correlation_id__v" />
+            <vault:field reference="state__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Submission DIs" name="device_identifiers__c">
+        <vault:relatedObject relationship="udi_submission_dis__vr" preventRecordCreate="false" modalCreateRecord="true" displayAsSimple="false">
+            <vault:field reference="device_identifier__vr.name__v" width="200px" />
+            <vault:field reference="device_identifier__vr.object_type__v" width="200px" />
+            <vault:field reference="device_identifier__vr.device_identifier__v" width="200px" />
+            <vault:field reference="device_identifier__vr.udi_group__v" width="200px" />
+            <vault:field reference="device_identifier__vr.packaging__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="Submission Data Files" name="documents__c">
+        <vault:relatedDocument referenceField="udi_submission__v" preventDocumentAdd="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="document_number__v" width="200px" />
+            <vault:field reference="type__v" width="200px" />
+            <vault:field reference="subtype__v" width="200px" />
+            <vault:field reference="classification__v" width="200px" />
+            <vault:field reference="status__v" width="200px" />
+        </vault:relatedDocument>
+    </vault:section>
+    <vault:section title="Health Authority Messages" name="health_authority_messages__c">
+        <vault:relatedObject relationship="udi_submission_messages__vr" preventRecordCreate="true" modalCreateRecord="false" displayAsSimple="false">
+            <vault:field reference="message__vr.name__v" width="200px" />
+            <vault:field reference="message__vr.message_id__v" width="200px" />
+            <vault:field reference="message__vr.message_type__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="UDI Submission Errors" name="udi_submission_errors__c">
+        <vault:relatedObject relationship="udi_submission_errors__vr" preventRecordCreate="true" modalCreateRecord="false">
+            <vault:field reference="name__v" width="200px" />
+            <vault:field reference="item_with_error__v" width="200px" />
+            <vault:field reference="error_code__v" width="200px" />
+            <vault:field reference="error_details__v" width="200px" />
+        </vault:relatedObject>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="external_id__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:field reference="stage__sys" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+    <vault:section title="Attachments" name="attachments__v">
+        <vault:attachments />
+    </vault:section>
+</vault:page>

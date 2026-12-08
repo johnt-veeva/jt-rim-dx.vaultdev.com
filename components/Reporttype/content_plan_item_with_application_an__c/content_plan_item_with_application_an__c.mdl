@@ -1,0 +1,9 @@
+RECREATE Reporttype content_plan_item_with_application_an__c (
+   label('Content Plan Item, App and Matched Doc'),
+   active(true),
+   description('Content Plan Item with Application and Matched Document (Child) and Document'),
+   primary_object('edl_item__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

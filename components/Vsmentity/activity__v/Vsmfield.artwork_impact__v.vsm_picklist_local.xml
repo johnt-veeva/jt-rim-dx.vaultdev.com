@@ -1,0 +1,56 @@
+<local_disposition__vs>
+    <value_overrides>
+        <value_override>
+            <name>not_applicable__rim</name>
+            <label>Not applicable</label>
+            <description>Indicates that artwork assessment is not needed for this activity.</description>
+            <synonyms>
+                <synonym>n/a</synonym>
+                <synonym>not relevant</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>no_action__rim</name>
+            <label>No Regulatory Action Required to Implement</label>
+            <description>This change does not require a submission filing in order to implement the change.</description>
+            <synonyms>
+                <synonym>no action</synonym>
+                <synonym>no filing needed</synonym>
+                <synonym>ready to implement</synonym>
+                <synonym>no submission required</synonym>
+                <synonym>submission not required</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>prior_approval_required__rim</name>
+            <label>Prior Approval Required to Implement</label>
+            <description>Indicates that a specific change requires health authority approval before the applicant or marketing authorization holder can implement the change. This is typically used for major supplements and variations.</description>
+            <synonyms>
+                <synonym>prior approval change</synonym>
+                <synonym>PAS</synonym>
+                <synonym>prior approval supplement</synonym>
+                <synonym>prior approval required</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>implement_then_file__rim</name>
+            <label>Implement then file</label>
+            <description>Indicates that a specific change can be implemented prior to submitting the change to the health authority. These are sometimes known as Annual Reportable changes or minor variations.</description>
+            <synonyms>
+                <synonym>do then tell</synonym>
+                <synonym>variation type Ia</synonym>
+                <synonym>annual reportable change</synonym>
+                <synonym>minor change</synonym>
+                <synonym>minor variation</synonym>
+            </synonyms>
+        </value_override>
+        <value_override>
+            <name>previously_implemented__rim</name>
+            <label>Previously implemented</label>
+            <description>Indicates that an artwork change has already been implemented in a specific market.</description>
+            <synonyms>
+                <synonym>already implemented</synonym>
+            </synonyms>
+        </value_override>
+    </value_overrides>
+</local_disposition__vs>

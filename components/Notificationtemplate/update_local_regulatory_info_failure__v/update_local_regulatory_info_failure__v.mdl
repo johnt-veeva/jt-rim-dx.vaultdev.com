@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate update_local_regulatory_info_failure__v (
+   label('Update Local Regulatory Info - Failure'),
+   active(true),
+   description('Message template for communicating the results of Update Local Regulatory Information when failed.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Update Local Regulatory Information for ${Custom.eventName} Completed with Errors'),
+   notification('<p>Update Local Regulatory Information has completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> with one or more errors.</p><p>See results file for details: <a href="${fileInfo}">Results</a></p>'),
+   email_body('<p>Update Local Regulatory Information has completed for event <a href="${Custom.eventUrl}">${Custom.eventName}</a> with one or more errors.</p><p>See results file for details: <a href="${fileInfo}">Results</a></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

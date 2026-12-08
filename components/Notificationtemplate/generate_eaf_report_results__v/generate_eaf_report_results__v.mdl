@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate generate_eaf_report_results__v (
+   label('Generate eAF Report'),
+   active(true),
+   description('Generate eAF Report'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('eAF Report Generation Results'),
+   notification('<p>The ${Custom.actionLabel} action for ${Custom.RegulatoryObjective} has been completed.</p> <p>Details: <ul> <li> <a href="${Custom.eafResults}">eAF Report Generation Result</a></li> </ul></p>'),
+   email_body('<p>The ${Custom.actionLabel} action for ${Custom.RegulatoryObjective} has been completed.</p> <p>Details: <ul> <li> <a href="${Custom.eafResults}">eAF Report Generation Result</a></li> </ul></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

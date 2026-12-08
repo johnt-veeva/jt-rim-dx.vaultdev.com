@@ -1,0 +1,16 @@
+RECREATE Messagegroup rim_operation_sdk_trigger_messages__v (
+   label('RIM Operation SDK Trigger Messages'),
+   active(true),
+   Message invalid_xml_node_type_selected__v(
+      label(),
+      active(true),
+      default_value('${nodeTypeLabel} should be one of (${validNodeTypeLabels}). ${cpiObjectLabel} [${cpiId}]'),
+      system_managed(true)
+   ),
+   Message invalid_xml_operation_selected__v(
+      label(),
+      active(true),
+      default_value('${xmlOperationLabel} should be one of ${newPicklistLabel}, ${replacePicklistLabel} or ${deletePicklistLabel}. ${cpiObjectLabel} [${cpiId}]'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,32 @@
+<vault:page xmlns:vault="VeevaVault" controller="Objecttype.registration_packaging__rim.base__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="name__v" />
+            <vault:field reference="packaging__rim" />
+            <vault:field reference="registration__rim" />
+            <vault:field reference="regulatory_objective__rim" />
+            <vault:field reference="application__rim" />
+            <vault:field reference="drug_product__rim" />
+            <vault:field reference="product_detail__rim" />
+            <vault:field reference="finished_product_manufacturer__rim" />
+            <vault:field reference="packaging_site__rim" />
+            <vault:field reference="packaging_status_date__rim" />
+            <vault:field reference="object_type__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="details1__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="status__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="lifecycle__v" />
+            <vault:spacer />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+            <vault:field reference="state__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="Workflow Timeline" name="workflow_timeline__v">
+        <vault:wftimeline />
+    </vault:section>
+</vault:page>

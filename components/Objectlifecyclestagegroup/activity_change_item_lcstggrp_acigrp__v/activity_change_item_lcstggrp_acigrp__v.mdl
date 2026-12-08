@@ -1,0 +1,43 @@
+RECREATE Objectlifecyclestagegroup activity_change_item_lcstggrp_acigrp__v (
+   label('Activity Change Item Lifecycle Stage Groups'),
+   active(true),
+   description('Lifecycle stage groups for activity change items.'),
+   object_lifecycle('Objectlifecycle.activity_change_item_lifecycle__v'),
+   object_type('Objecttype.activity_change_item__v.change_item__v'),
+   Objectlifecyclestage closed__v(
+      label('Closed'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.approved_ready_for_implementation_state__v',
+         'Objectlifecyclestate.completed_state__v',
+         'Objectlifecyclestate.inactive_state__v',
+         'Objectlifecyclestate.not_applicable__v',
+         'Objectlifecyclestate.not_approved_state__v'),
+      order(4)
+   ),
+   Objectlifecyclestage in_assessment__v(
+      label('In Assessment'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.impact_identified_state__v',
+         'Objectlifecyclestate.in_assessment_state__v'),
+      order(2)
+   ),
+   Objectlifecyclestage in_progress__v(
+      label('In Progress'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.in_progress_state__v',
+         'Objectlifecyclestate.partially_approved_state__v'),
+      order(3)
+   ),
+   Objectlifecyclestage planned__v(
+      label('Planned'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.planned_state__v',
+         'Objectlifecyclestate.reference_country_submitted_approved_sta__v',
+         'Objectlifecyclestate.waiting_for_reference_country_state__v'),
+      order(1)
+   )
+);

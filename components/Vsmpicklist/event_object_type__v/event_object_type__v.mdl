@@ -1,0 +1,11 @@
+RECREATE Vsmpicklist event_object_type__v (
+   label('Event Object Type'),
+   active(true),
+   description('Picklist indicating the type of regulatory event or object (e.g., Investigational, Labeling, Manufacturing, etc.)'),
+   synonyms('event category',
+      'event classification',
+      'regulatory event type',
+      'event record type'),
+   target('Picklist.event_object_type__v'),
+   target_label('Event Object Type')
+);

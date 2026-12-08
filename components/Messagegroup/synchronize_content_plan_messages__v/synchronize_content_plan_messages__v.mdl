@@ -1,0 +1,82 @@
+RECREATE Messagegroup synchronize_content_plan_messages__v (
+   label('Synchronize Content Plan Messages'),
+   active(true),
+   Message action_type_new__v(
+      label(),
+      active(true),
+      default_value('New'),
+      system_managed(true)
+   ),
+   Message action_type_no_change__v(
+      label(),
+      active(true),
+      default_value('No Change'),
+      system_managed(true)
+   ),
+   Message action_type_remove__v(
+      label(),
+      active(true),
+      default_value('Remove'),
+      system_managed(true)
+   ),
+   Message action_type_update__v(
+      label(),
+      active(true),
+      default_value('Update'),
+      system_managed(true)
+   ),
+   Message banner_message__v(
+      label(),
+      active(true),
+      default_value('Processing ${dispatchContentPlanLabel} action. This action may take a while to complete.'),
+      system_managed(true)
+   ),
+   Message no_longer_ready_for_review__v(
+      label(),
+      active(true),
+      default_value('This ${dispatchMessageLabel} has already been processed and is no longer ${readyForReviewPicklistLabel}.'),
+      system_managed(true)
+   ),
+   Message regenerate_comparison_banner_message__v(
+      label(),
+      active(true),
+      default_value('Generating comparison for this ${dispatchMessageLabel}. This action may take a while to complete.'),
+      system_managed(true)
+   ),
+   Message regenerate_comparison_dialog_message__v(
+      label(),
+      active(true),
+      default_value('This action will generate a new comparison that will override the current comparison. Are you sure you wish to proceed?'),
+      system_managed(true)
+   ),
+   Message section_field__v(
+      label(),
+      active(true),
+      default_value('Section'),
+      system_managed(true)
+   ),
+   Message section_field_help_text__v(
+      label(),
+      active(true),
+      default_value('Select one or more sections to ${dispatchContentPlanLabel} if not sending the entire global plan. You can select up to 5 sections'),
+      system_managed(true)
+   ),
+   Message section_select_all_help_text__v(
+      label(),
+      active(true),
+      default_value('Include all sections of the ${globalContentPlanLabel}'),
+      system_managed(true)
+   ),
+   Message source_edl_label__v(
+      label(),
+      active(true),
+      default_value('Source ${contentPlanLabel}'),
+      system_managed(true)
+   ),
+   Message target_edl_label__v(
+      label(),
+      active(true),
+      default_value('Target ${contentPlanLabel}'),
+      system_managed(true)
+   )
+);

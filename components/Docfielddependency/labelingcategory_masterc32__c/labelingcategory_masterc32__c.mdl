@@ -1,0 +1,13 @@
+RECREATE Docfielddependency labelingcategory_masterc32__c (
+   doctype('Doctype.labeling__c.prescribing_information__c'),
+   docfield('Docfield.labeling_category__c'),
+   docfield_multi_value('master__c'),
+   docfield_value(),
+   deprule_docfield('Docfield.submissions__v'),
+   deprule_docfield_action('isHidden'),
+   deprule_docfield_multi_values(),
+   deprule_docfield_values(),
+   lifecycle(),
+   state(),
+   role()
+);

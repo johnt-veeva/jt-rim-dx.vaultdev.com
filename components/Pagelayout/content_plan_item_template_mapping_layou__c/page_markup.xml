@@ -1,0 +1,22 @@
+<vault:page xmlns:vault="VeevaVault" controller="Object.content_plan_item_template_mapping__v">
+    <vault:section title="Details" name="details__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="source_content_plan_template_root__v" />
+            <vault:field reference="source_content_plan_template_section__v" />
+            <vault:field reference="source_content_plan_item_template__v" />
+            <vault:field reference="target_content_plan_template_root__v" />
+            <vault:field reference="target_content_plan_template_section__v" />
+            <vault:field reference="target_content_plan_item_template__v" />
+        </vault:detailform>
+    </vault:section>
+    <vault:section title="System Information" name="system_information__c">
+        <vault:detailform type="Two-Columns">
+            <vault:field reference="vault_rim_uuid__v" />
+            <vault:field reference="created_by__v" />
+            <vault:field reference="created_date__v" />
+            <vault:field reference="status__v" />
+            <vault:field reference="modified_by__v" />
+            <vault:field reference="modified_date__v" />
+        </vault:detailform>
+    </vault:section>
+</vault:page>

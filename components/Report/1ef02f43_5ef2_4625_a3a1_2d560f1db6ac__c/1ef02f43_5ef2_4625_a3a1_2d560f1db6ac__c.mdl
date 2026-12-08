@@ -1,0 +1,20 @@
+RECREATE Report 1ef02f43_5ef2_4625_a3a1_2d560f1db6ac__c (
+   label('Registrations with Reg Objectives'),
+   active(true),
+   description(),
+   format('tabular'),
+   definition(@definition.xml),
+   layout(@layout.xml),
+   content_type('Object'),
+   report_type('Reporttype.registration_with_regulatory_objectiv__v'),
+   editors(),
+   viewers(),
+   owners('Group.vault_owners__v'),
+   class('View'),
+   excel_template(),
+   fit_pdf_to_page(true),
+   tags(),
+   include_full_longtext(false),
+   include_full_richtext(false),
+   include_richtext_html_tags(false)
+);

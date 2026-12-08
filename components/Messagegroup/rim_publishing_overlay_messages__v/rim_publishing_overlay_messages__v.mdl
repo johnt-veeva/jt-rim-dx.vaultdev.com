@@ -1,0 +1,28 @@
+RECREATE Messagegroup rim_publishing_overlay_messages__v (
+   label('RIM Publishing Overlay Message'),
+   active(true),
+   Message dialog_content__v(
+      label(),
+      active(true),
+      default_value('Changing the Overlay will not update previously published content, only future published content.'),
+      system_managed(true)
+   ),
+   Message dialog_title__v(
+      label(),
+      active(true),
+      default_value('Overlay ID change'),
+      system_managed(true)
+   ),
+   Message empty_overlay_id__v(
+      label(),
+      active(true),
+      default_value('(None)'),
+      system_managed(true)
+   ),
+   Message invalid_overlay_id_warning_message__v(
+      label(),
+      active(true),
+      default_value('The Overlay ID is invalid, please select a valid overlay and try again.'),
+      system_managed(true)
+   )
+);

@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate rms_synchronization_job_result__v (
+   label('RMS Synchronization Job Results'),
+   active(true),
+   description('Message template for communicating the results of the RMS synchronization job.'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification ${Custom.actionLabel} Results'),
+   notification('<b>${Custom.actionLabel} Results: </b><br>${Custom.resultsSummary}<li>Results File: ${Custom.fileInfo}</li>'),
+   email_body('<b>${Custom.actionLabel} Results: </b><br>${Custom.resultsSummary}<li>Results File: ${Custom.fileInfo}</li>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

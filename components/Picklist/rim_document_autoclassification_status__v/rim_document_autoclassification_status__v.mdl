@@ -1,0 +1,21 @@
+RECREATE Picklist rim_document_autoclassification_status__v (
+   label('RIM Document Autoclassification Status'),
+   active(true),
+   Picklistentry express_queued__v(
+      value('Express Queued...'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry bulk_queued__v(
+      value('Bulk Queued...'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry done__v(
+      value('Done'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

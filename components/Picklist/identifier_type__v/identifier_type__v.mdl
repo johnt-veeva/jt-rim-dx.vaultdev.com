@@ -1,0 +1,71 @@
+RECREATE Picklist identifier_type__v (
+   label('Identifier Type'),
+   active(true),
+   Picklistentry finished_product_code__v(
+      value('Product Code'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry model_or_version__v(
+      value('Model or Version'),
+      order(1),
+      active(false)
+   ),
+   Picklistentry catalog_number__v(
+      value('Catalog Number'),
+      order(2),
+      active(false)
+   ),
+   Picklistentry basic_udidi__v(
+      value('Basic UDI-DI'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry primary_udidi__v(
+      value('Primary UDI-DI'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry secondary_udidi__v(
+      value('Secondary UDI-DI'),
+      order(5),
+      active(false)
+   ),
+   Picklistentry direct_mark_udidi__v(
+      value('Direct Mark UDI-DI'),
+      order(6),
+      active(false)
+   ),
+   Picklistentry unit_of_use_udidi__v(
+      value('Unit of Use UDI-DI'),
+      order(7),
+      active(false)
+   ),
+   Picklistentry packaging_udidi__v(
+      value('Packaging UDI-DI'),
+      order(8),
+      active(false)
+   ),
+   Picklistentry udi_di__v(
+      value('UDI DI'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry eudamed_id__v(
+      value('EUDAMED ID'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry master_udidi__v(
+      value('Master UDI-DI'),
+      order(11),
+      active(false)
+   ),
+   Picklistentry national_code__v(
+      value('National Code'),
+      order(12),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

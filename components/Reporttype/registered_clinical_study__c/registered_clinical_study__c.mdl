@@ -1,0 +1,9 @@
+RECREATE Reporttype registered_clinical_study__c (
+   label('Registered Clinical Study for Impact'),
+   active(true),
+   description('Registered Clinical Study for Impact'),
+   primary_object('registered_clinical_study__v'),
+   primary_objects(),
+   configuration(@configuration.xml),
+   class('Standard')
+);

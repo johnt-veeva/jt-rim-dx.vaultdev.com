@@ -1,0 +1,28 @@
+RECREATE Objectlifecyclestagegroup ha_meeting_lifecycle_stages__c (
+   label('HA Meeting Lifecycle Stages'),
+   active(true),
+   description(),
+   object_lifecycle('Objectlifecycle.ha_meeting_lifecycle__v'),
+   object_type('Objecttype.ha_meeting__v.base__v'),
+   Objectlifecyclestage completed__c(
+      label('Completed'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.completed_state__c'),
+      order(3)
+   ),
+   Objectlifecyclestage planned__c(
+      label('Planned'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.planned_state__c'),
+      order(1)
+   ),
+   Objectlifecyclestage scheduled__c(
+      label('Scheduled'),
+      active(true),
+      description(),
+      object_lifecycle_states_ref('Objectlifecyclestate.scheduled_state__c'),
+      order(2)
+   )
+);

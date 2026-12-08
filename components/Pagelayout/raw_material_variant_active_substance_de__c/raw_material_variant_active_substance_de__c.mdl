@@ -1,0 +1,8 @@
+RECREATE Pagelayout raw_material_variant_active_substance_de__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Raw Material Variant Active Substance Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

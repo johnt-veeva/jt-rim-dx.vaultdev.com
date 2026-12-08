@@ -1,0 +1,12 @@
+RECREATE Jobmetadata event_create_doc_set_from_template__v (
+   label('Event Create Document Sets from Template'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Event Create Document Sets from Template'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.submissions.documentsetmanagement.jobs.CreateDocumentSetsFromTemplateJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

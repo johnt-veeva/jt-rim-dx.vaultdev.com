@@ -1,0 +1,8 @@
+RECREATE Pagelayout content_plan_pub_marketing_drug_app__c (
+   active(true),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Dossier (Marketing Drug)'),
+   page_markup(@page_markup.xml)
+);

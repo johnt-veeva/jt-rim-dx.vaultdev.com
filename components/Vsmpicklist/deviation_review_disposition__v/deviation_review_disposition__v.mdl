@@ -1,0 +1,27 @@
+RECREATE Vsmpicklist deviation_review_disposition__v (
+   label('Deviation Review Disposition'),
+   active(true),
+   description('Defines deviation review disposition values used by labeling_deviation__v.deviation_review_disposition__v, including Accepted and Revision Requested, so semantic queries can interpret the selected picklist values consistently.'),
+   synonyms(),
+   target('Picklist.deviation_review_disposition__v'),
+   target_label('Deviation Review Disposition'),
+   Vsmvalue accepted_for_dependent_countries__v(
+      label('Accepted'),
+      active(true),
+      description('Indicates that a labeling deviation has been accepted by the labeling committee and a label aligned to that deviation can be sent to the health authority for approval, or that a health authority requested deviation has been accepted.'),
+      synonyms('deviation accepted',
+         'approved',
+         'allowed'),
+      target('accepted_for_dependent_countries__v'),
+      target_label('Accepted')
+   ),
+   Vsmvalue request_revision__v(
+      label('Revision Requested'),
+      active(true),
+      description('Indicates that a labeling deviation needs to be revised before submitting the deviating label to a health authority, or that negotiations should continue for a health authority requested change.'),
+      synonyms('revise',
+         'update requested'),
+      target('request_revision__v'),
+      target_label('Revision Requested')
+   )
+);

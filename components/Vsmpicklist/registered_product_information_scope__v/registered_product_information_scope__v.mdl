@@ -1,0 +1,44 @@
+RECREATE Vsmpicklist registered_product_information_scope__v (
+   label('Registered Product Information Scope'),
+   active(true),
+   description('Defines which AD Item Detail join objects are applicable to auto-create for Active Dossier Item Details.'),
+   synonyms('RPI scope',
+      'product detail scope'),
+   target('Picklist.registered_product_information_scope__v'),
+   target_label('Registered Product Information Scope'),
+   Vsmvalue inactive_ingredient__v(
+      label('Inactive Ingredient'),
+      active(true),
+      description('Indicates that the registered product information scope pertains to the inactive ingredients (excipients) of a product, used when regulatory submissions or label changes involve non-active components such as fillers, binders, or preservatives.'),
+      synonyms('excipient',
+         'inactive substance',
+         'non-active component',
+         'filler',
+         'adjuvant'),
+      target('inactive_ingredient__v'),
+      target_label('Inactive Ingredient')
+   ),
+   Vsmvalue manufacturer__v(
+      label('Manufacturer'),
+      active(true),
+      description('Indicates that the registered product information scope relates to the manufacturer or manufacturing site, applicable when regulatory records reflect changes or approvals tied to where a product is produced or assembled.'),
+      synonyms('manufacturing site',
+         'contract manufacturer',
+         'CMO',
+         'production facility',
+         'maker'),
+      target('manufacturer__v'),
+      target_label('Manufacturer')
+   ),
+   Vsmvalue product_variant__v(
+      label('Product Variant'),
+      active(true),
+      description('Indicates that the registered product information scope applies to a specific variant of a product, such as a distinct dosage form, strength, or packaging configuration that is tracked separately within the registered product record.'),
+      synonyms('product variation',
+         'SKU variant',
+         'dosage form variant',
+         'pack variant'),
+      target('product_variant__v'),
+      target_label('Product Variant')
+   )
+);

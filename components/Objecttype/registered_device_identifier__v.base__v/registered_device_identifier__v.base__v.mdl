@@ -1,0 +1,113 @@
+RECREATE Objecttype registered_device_identifier__v.base__v (
+   label('Base Registered Device Identifier'),
+   label_plural('Base Registered Device Identifiers'),
+   active(false),
+   description(),
+   additional_type_validations(),
+   default_type(false),
+   summary_fields(),
+   Typefield container_packages_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield created_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield device_identifier__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield global_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield id(
+      source('standard'),
+      required(false)
+   ),
+   Typefield last_initiated_by__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield latest_submitted_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield lifecycle__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield link__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield market__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield market_information_version__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield marketing_status__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_by__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield modified_date__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield name__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield object_type__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield primary_source_record__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield registration__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield stage__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield state__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield state_stage_id__sys(
+      source('standard'),
+      required(false)
+   ),
+   Typefield status__v(
+      source('standard'),
+      required(true)
+   ),
+   Typefield submission_set_id__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield udi_group__v(
+      source('standard'),
+      required(false)
+   ),
+   Typefield version__v(
+      source('standard'),
+      required(false)
+   )
+);

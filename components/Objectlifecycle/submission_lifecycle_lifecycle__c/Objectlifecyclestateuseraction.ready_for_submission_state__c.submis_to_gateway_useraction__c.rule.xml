@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="and">
+        <expression operator="in" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="field" type="string">
+                <value>Object.submission__v.application_lead_market__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>Canada</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>European Union</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>United States</value>
+            </expression>
+        </expression>
+        <expression operator="function" qualifier="veeva.ecm.common.care.condition.metadata.field">
+            <expression operator="method" qualifier="veeva.ecm.common.care.condition.metadata.field" type="string">
+                <value>GT</value>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP0</value>
+                <expression operator="argument" type="string">
+                    <value>OUTBOUND</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP1</value>
+                <expression operator="argument" type="string">
+                    <value>Object.submission__v.dossier_details__v</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP2</value>
+                <expression operator="argument" type="string">
+                    <value>Object.dossier_detail__v.file_count__v</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP3</value>
+                <expression operator="argument" type="string">
+                    <value>0</value>
+                </expression>
+            </expression>
+            <expression operator="argumentGroup" type="string">
+                <value>ARGUMENT_GROUP4</value>
+                <expression operator="argument" type="string">
+                    <value>number</value>
+                </expression>
+            </expression>
+        </expression>
+    </expression>
+    <actions>
+        <action type="objectLifecycleUserAction.rim_v.gatewaySubmissionUserAction" />
+    </actions>
+</rule>

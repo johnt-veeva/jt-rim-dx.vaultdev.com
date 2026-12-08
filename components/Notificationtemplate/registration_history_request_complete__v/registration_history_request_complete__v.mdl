@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate registration_history_request_complete__v (
+   label('Registration History Request Complete'),
+   active(true),
+   description(),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Notification: Registration history request for ${startDate} through ${endDate} is complete and available for download.'),
+   notification('<p>Registration history request for ${startDate} through ${endDate} is complete and available for download. Click on the link below to download the history file.</p><p><a href="${regHistoryLink}">${regHistoryFileName}</a></p><p>This link will expire on ${regHistoryExpirationDate}.</p>'),
+   email_body('<p>Registration history request for ${startDate} through ${endDate} is complete and available for download. Click on the link below to download the history file.</p><p><a href="${regHistoryLink}">${regHistoryFileName}</a><p>This link will expire on ${regHistoryExpirationDate}.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

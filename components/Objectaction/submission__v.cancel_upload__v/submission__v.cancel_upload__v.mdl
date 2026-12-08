@@ -1,0 +1,8 @@
+RECREATE Objectaction submission__v.cancel_upload__v (
+   label('Cancel Upload'),
+   description('Cancels the upload of submission files.'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.system.CancelUploadSubmissionArchiveAction'),
+   active(true),
+   available_all_states(true)
+);

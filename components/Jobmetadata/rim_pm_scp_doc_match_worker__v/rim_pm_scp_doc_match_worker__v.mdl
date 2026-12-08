@@ -1,0 +1,12 @@
+RECREATE Jobmetadata rim_pm_scp_doc_match_worker__v (
+   label('Content Plan Document Matching Worker Job (RIM-PromoMats)'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Matches documents to the Content Plan Items of a Content Plan.'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.connectors.rimpromomats.compliancepackage.ContentPlanDocumentMatchingWorkerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

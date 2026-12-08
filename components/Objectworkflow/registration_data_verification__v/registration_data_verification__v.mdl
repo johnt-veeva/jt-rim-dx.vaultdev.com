@@ -1,0 +1,78 @@
+RECREATE Objectworkflow registration_data_verification__v (
+   label('Registration Data Verification'),
+   active(false),
+   object_lifecycles('Objectlifecycle.envelope_lifecycle__sys'),
+   document_content_lifecycle(),
+   record_content_lifecycle('Objectlifecycle.registrations_lifecycle__c'),
+   description('Verification workflow to facilitate multi-step review of data entered into the manage registered details wizard.'),
+   auto_start(false),
+   envelope_name_format(),
+   cancellation_comment(false),
+   workflow_variables(),
+   workflow_content_type('Object'),
+   class(),
+   cardinality('OneOrMany'),
+   show_fields(),
+   bound_create_draft(),
+   users_can_only_complete_one_task(false),
+   roles_cannot_complete_task(),
+   disallowed_workflow_owner_actions(),
+   disallowed_non_task_owner_actions(),
+   disallowed_actions(),
+   Objectworkflowstep commit_registration_data__c(
+      label('Commit Registration Data'),
+      type('action'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.commit_registration_data__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep decision__c(
+      label('Decision'),
+      type('decision'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.decision__c.step_detail.xml),
+      description('Workflow decision step to determine which notification to send.')
+   ),
+   Objectworkflowstep delete_unverified_and_rejected_data__c(
+      label('Delete Unverified and Rejected Data'),
+      type('action'),
+      next_steps('Objectworkflowstep.end__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.delete_unverified_and_rejected_data__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep end__c(
+      label('End'),
+      type('end'),
+      next_steps(),
+      tags(),
+      step_detail(@Objectworkflowstep.end__c.step_detail.xml),
+      description()
+   ),
+   Objectworkflowstep start__c(
+      label('Start'),
+      type('start'),
+      next_steps('Objectworkflowstep.verification_task_assignment__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.start__c.step_detail.xml),
+      description('Start step of the verification workflow. This step should not be altered as it takes input from the MRD wizard.')
+   ),
+   Objectworkflowstep verification_task_assignment__c(
+      label('Verification Task Assignment'),
+      type('placeholder'),
+      next_steps('Objectworkflowstep.verify_registration_data__c'),
+      tags(),
+      step_detail(),
+      description()
+   ),
+   Objectworkflowstep verify_registration_data__c(
+      label('Verify Registration Data'),
+      type('contenttask'),
+      next_steps('Objectworkflowstep.decision__c'),
+      tags(),
+      step_detail(@Objectworkflowstep.verify_registration_data__c.step_detail.xml),
+      description('Task sent to verification users to complete verification of registration data.')
+   )
+);

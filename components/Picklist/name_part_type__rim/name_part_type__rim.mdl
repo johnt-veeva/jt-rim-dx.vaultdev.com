@@ -1,0 +1,66 @@
+RECREATE Picklist name_part_type__rim (
+   label('Name Part Type'),
+   active(true),
+   Picklistentry container_or_pack_part__rim(
+      value('Container or Pack'),
+      order(0),
+      active(false)
+   ),
+   Picklistentry device_name_part__rim(
+      value('Device Name'),
+      order(1),
+      active(false)
+   ),
+   Picklistentry flavor__rim(
+      value('Flavor'),
+      order(2),
+      active(false)
+   ),
+   Picklistentry formulation_part__rim(
+      value('Formulation'),
+      order(3),
+      active(false)
+   ),
+   Picklistentry intended_use_part__rim(
+      value('Intended Use'),
+      order(4),
+      active(false)
+   ),
+   Picklistentry invented_name__rim(
+      value('Invented Name'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry pharmaceutical_dose_form_part__rim(
+      value('Pharmaceutical Dose Form'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry scientific_name__rim(
+      value('Scientific Name'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry strength__rim(
+      value('Strength'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry target_population_part__rim(
+      value('Target Population'),
+      order(9),
+      active(false)
+   ),
+   Picklistentry timeperiod_part__rim(
+      value('Time/Period'),
+      order(10),
+      active(false)
+   ),
+   Picklistentry trademark_or_company_name_part__rim(
+      value('Trademark or Company Name'),
+      order(11),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

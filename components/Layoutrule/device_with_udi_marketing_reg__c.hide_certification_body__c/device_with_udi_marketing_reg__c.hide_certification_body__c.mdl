@@ -1,0 +1,15 @@
+RECREATE Layoutrule device_with_udi_marketing_reg__c.hide_certification_body__c (
+   active(true),
+   description('Hide Certification Body field'),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('region__vr.name__v != ''European Union'' && country__rimr.name__v != "United Kingdom" && country__rimr.name__v != "United States" && country__rimr.name__v != "Japan" && country__rimr.name__v != "Switzerland" && country__rimr.name__v != "Hong Kong"'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('certification_body__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide Certification Body'),
+   order(400)
+);

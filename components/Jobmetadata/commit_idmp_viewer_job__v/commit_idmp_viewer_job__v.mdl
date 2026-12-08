@@ -1,0 +1,12 @@
+RECREATE Jobmetadata commit_idmp_viewer_job__v (
+   label('Commit IDMP Data View'),
+   active(true),
+   chunk_size(1),
+   continue_on_error(true),
+   description('Commit IDMP Data View job'),
+   is_sequential(false),
+   job_code('Sdkjob.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.job.CommitIdmpDataViewerJob'),
+   queue(),
+   single_instance_states(),
+   timeout_duration()
+);

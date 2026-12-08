@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:joinRelationships>
+        <vrt:joinRelationship key="content_plan_item_with_content_plan__c.edl_item__v.id" joinKey="441b831a_587d_4310_b206_324f240120a1__c.edl_item__v.id" nameRef="join_ref_1__v" joinType="inner" />
+    </vrt:joinRelationships>
+</vrt:reportType>

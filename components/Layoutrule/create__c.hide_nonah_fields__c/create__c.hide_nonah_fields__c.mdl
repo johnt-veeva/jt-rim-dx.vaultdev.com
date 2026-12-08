@@ -1,0 +1,20 @@
+RECREATE Layoutrule create__c.hide_nonah_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('applicable_product_type__v = ''vet_drug__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('xevmpd_combined_dosage_form__v',
+      'previous_ev_code__v',
+      'eurd_id__v',
+      'combined_dosage_form__rim',
+      'mpid__rim',
+      'pms_id__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide non-AH Fields'),
+   order(100)
+);

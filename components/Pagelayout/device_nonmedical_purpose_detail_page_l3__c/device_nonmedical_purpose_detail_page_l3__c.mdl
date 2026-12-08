@@ -1,0 +1,8 @@
+RECREATE Pagelayout device_nonmedical_purpose_detail_page_l3__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Device Non-Medical Purpose Detail Page Layout'),
+   page_markup(@page_markup.xml)
+);

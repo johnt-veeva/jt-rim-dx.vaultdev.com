@@ -1,0 +1,61 @@
+RECREATE Rimobjectconfiguration event_nonclinical_study__v (
+   label(),
+   active(true),
+   object('Object.event_nonclinical_study__v'),
+   Rimfieldconfig event__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.event__v'),
+      object('Object.event_nonclinical_study__v'),
+      unique_across_applications(),
+      unique_across_events(true),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig nonclinical_study__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.nonclinical_study__v'),
+      object('Object.event_nonclinical_study__v'),
+      unique_across_applications(),
+      unique_across_events(true),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig nonclinical_study_subtype__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.nonclinical_study_subtype__v'),
+      object('Object.event_nonclinical_study__v'),
+      unique_across_applications(),
+      unique_across_events(true),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   ),
+   Rimfieldconfig nonclinical_study_type__v(
+      label(),
+      active(true),
+      create_display_order(),
+      editable_application_detail(),
+      editable_registered_detail(),
+      field('Field.nonclinical_study_type__v'),
+      object('Object.event_nonclinical_study__v'),
+      unique_across_applications(),
+      unique_across_events(true),
+      unique_within_application(),
+      update_display_order(),
+      use_in_comparison()
+   )
+);

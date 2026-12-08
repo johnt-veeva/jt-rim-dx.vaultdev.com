@@ -1,0 +1,16 @@
+RECREATE Notificationtemplate udi_submission_response_warnings__v (
+   label('UDI Submission Response with Warnings'),
+   active(true),
+   description('Message template for communicating that a response to a UDI Submission was received from a Health Authority with one or more warnings.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('${Custom.udiSubmissionObjectLabel} Response Received with Warnings'),
+   notification('<p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p>
+<p>A response to this ${Custom.udiSubmissionObjectLabel} was received from the ${Custom.healthAuthorityObjectLabel}, ${Custom.healthAuthorityName}, with one or more warnings.</p>
+<p>${Custom.udiSubmissionWarnings}</p>'),
+   email_body('<p>${Custom.udiSubmissionObjectLabel}: <a href="${Custom.udiSubmissionUrl}">${Custom.udiSubmissionName}</a></p>
+<p>A response to this ${Custom.udiSubmissionObjectLabel} was received from the ${Custom.healthAuthorityObjectLabel}, ${Custom.healthAuthorityName} with one or more warnings:</p>
+<p>${Custom.udiSubmissionWarnings}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

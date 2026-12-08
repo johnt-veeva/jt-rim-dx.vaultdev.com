@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="Objectaction.event__rim.manage_event_details__c">
+            <lcActionLabelXmlIdentifier>Manage Event Details</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

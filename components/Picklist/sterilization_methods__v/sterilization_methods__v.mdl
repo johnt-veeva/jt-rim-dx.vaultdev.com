@@ -1,0 +1,106 @@
+RECREATE Picklist sterilization_methods__v (
+   label('Sterilization Methods'),
+   active(true),
+   Picklistentry chlorine_dioxide_clo2_sterilization__v(
+      value('Chlorine Dioxide (ClO2) Sterilization'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry dry_heat_sterilization__v(
+      value('Dry Heat Sterilization'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry ethylene_oxide_sterilization__v(
+      value('Ethylene Oxide Sterilization'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry high_intensity_light_or_pulse_light_ster__v(
+      value('High Intensity Light or Pulse Light Sterilization'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry highlevel_disinfectant_sterilization__v(
+      value('High-level Disinfectant Sterilization'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry hydrogen_peroxide_h2o2_sterilization__v(
+      value('Hydrogen Peroxide (H2O2) Sterilization'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry liquid_chemical_sterilization__v(
+      value('Liquid Chemical Sterilization'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry microwave_radiation_sterilization__v(
+      value('Microwave Radiation Sterilization'),
+      order(7),
+      active(true)
+   ),
+   Picklistentry moist_heat_or_steam_sterilization__v(
+      value('Moist Heat or Steam Sterilization'),
+      order(8),
+      active(true)
+   ),
+   Picklistentry nitrogen_dioxide_sterilization__v(
+      value('Nitrogen Dioxide Sterilization'),
+      order(9),
+      active(true)
+   ),
+   Picklistentry ozone_o3_sterilization__v(
+      value('Ozone (O3) Sterilization'),
+      order(10),
+      active(true)
+   ),
+   Picklistentry peracetic_acid_sterilization__v(
+      value('Peracetic Acid Sterilization'),
+      order(11),
+      active(true)
+   ),
+   Picklistentry radiation_sterilization__v(
+      value('Radiation Sterilization'),
+      order(12),
+      active(true)
+   ),
+   Picklistentry sound_waves_sterilization__v(
+      value('Sound Waves Sterilization'),
+      order(13),
+      active(true)
+   ),
+   Picklistentry supercritical_carbon_dioxide_sterilizati__v(
+      value('Supercritical Carbon Dioxide Sterilization'),
+      order(14),
+      active(true)
+   ),
+   Picklistentry ultraviolet_light_sterilization__v(
+      value('Ultraviolet Light Sterilization'),
+      order(15),
+      active(true)
+   ),
+   Picklistentry medical_formaldehyde_gas_sterilization__v(
+      value('Medical Formaldehyde Gas Sterilization'),
+      order(16),
+      active(true)
+   ),
+   Picklistentry medical_cold_plasma_sterilization__v(
+      value('Medical Cold Plasma Sterilization'),
+      order(17),
+      active(true)
+   ),
+   Picklistentry cold_liquid_sterilization__v(
+      value('Cold Liquid Sterilization'),
+      order(18),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(19),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

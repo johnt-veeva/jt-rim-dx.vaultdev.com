@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <actions>
+        <action type="platform.all.updateRelatedRecordAction">
+            <relationshipField>Object.country_decision_detail__v.regulatory_objective__v</relationshipField>
+            <direction>INBOUND</direction>
+            <targetField>Object.country_decision_detail__v.regulatory_objective_status__v</targetField>
+            <updateType>formula_builder</updateType>
+            <expression>Picklist.regulatory_objective_status__v.health_authority_approved_state__c</expression>
+        </action>
+    </actions>
+</rule>

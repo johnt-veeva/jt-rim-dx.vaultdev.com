@@ -1,0 +1,16 @@
+RECREATE Layoutrule active_dossier_load_detail_layout__c.hide_xml_product_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('IsBlank(product__v)'),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('xml_product__v',
+      'xml_product_dosage_form__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide XML Product Fields'),
+   order(600)
+);

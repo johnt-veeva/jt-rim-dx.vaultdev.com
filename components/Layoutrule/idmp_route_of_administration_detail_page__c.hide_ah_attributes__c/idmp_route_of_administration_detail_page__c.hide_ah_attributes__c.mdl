@@ -1,0 +1,16 @@
+RECREATE Layoutrule idmp_route_of_administration_detail_page__c.hide_ah_attributes__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('applicable_product_type__v != ''vet_drug__v'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields(),
+   hide_sections('upd_species__c',
+      'upd_withdrawal_periods__c'),
+   hide_layout(false),
+   label('Hide AH Attributes'),
+   order(100)
+);

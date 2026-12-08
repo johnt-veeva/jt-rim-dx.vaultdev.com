@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="isNotBlank" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.activity__rim.change_event_guid__v</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="Objectaction.activity__rim.update_impacted_country_details__c">
+            <lcActionLabelXmlIdentifier>Update Impacted Country Details</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

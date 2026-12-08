@@ -1,0 +1,16 @@
+RECREATE Messagegroup rim_publishing_ectd4_common_messages__v (
+   label('Common eCTD 4.0 Messages'),
+   active(true),
+   Message ectd4_docs_deleted_warning__v(
+      label(),
+      active(true),
+      default_value('ERROR: This Context of Use of ${documentName} has been suspended, please select a non-suspended CoU'),
+      system_managed(true)
+   ),
+   Message ectd4_docs_replaced_warning__v(
+      label(),
+      active(true),
+      default_value('ERROR: This Context of Use of ${documentName} has been replaced, please select the most recent CoU'),
+      system_managed(true)
+   )
+);

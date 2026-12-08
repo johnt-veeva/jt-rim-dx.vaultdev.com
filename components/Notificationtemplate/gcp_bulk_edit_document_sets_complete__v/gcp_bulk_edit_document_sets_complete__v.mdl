@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate gcp_bulk_edit_document_sets_complete__v (
+   label('GCP Bulk Edit Document Sets Complete'),
+   active(true),
+   description('Notification indicating completion & results of the bulk edit document sets asynchronous job for Global Content Plans.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Bulk Edit ${Custom.pluralDocumentSetLabel} for ${Custom.rootCPNameLink} Complete with ${Custom.bulkEditDocSetResult}'),
+   notification('<p>Bulk edit ${Custom.documentSetLabel} assignment for ${Custom.globalContentPlanLabel} ${Custom.rootCPNameLink} is complete with ${Custom.bulkEditDocSetResult}.</p><p><b>Details:</b></p><p>${Custom.bulkEditDocSetDetails}</p>'),
+   email_body('<p>Bulk edit ${Custom.documentSetLabel} assignment for ${Custom.globalContentPlanLabel} ${Custom.rootCPNameLink} is complete with ${Custom.bulkEditDocSetResult}.</p><p><b>Details:</b></p><p>${Custom.bulkEditDocSetDetails}</p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

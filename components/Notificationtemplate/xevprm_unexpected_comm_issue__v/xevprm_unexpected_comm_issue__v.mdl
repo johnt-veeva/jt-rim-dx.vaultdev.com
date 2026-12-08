@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate xevprm_unexpected_comm_issue__v (
+   label('EMA XEVMPD Gateway Unexpected Communication Issue'),
+   active(true),
+   description('This message template will be used for any unexpected issues with messages received from the EMA gateway for XEVMPD.'),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: Unexpected EMA Gateway Communication'),
+   notification('<p>A file received from the EMA Gateway cannot be processed for the following reason ${failureReason}. The file that has been received and is available for download for 14 days here: <ul> <li> <a href="${emaFile}"> EMA File </a></li></p>'),
+   email_body('<p>A file received from the EMA Gateway cannot be processed for the following reason ${failureReason}. The file that has been received and is available for download for 14 days here: <ul> <li> <a href="${emaFile}"> EMA File </a></li></p>'),
+   entity_type('object'),
+   notification_category('none__sys')
+);

@@ -1,0 +1,8 @@
+RECREATE Pagelayout ro_auth_device_premarket_submission__v (
+   active(false),
+   default_layout(false),
+   description(),
+   display_lifecycle_stages(false),
+   label('Regulatory Objective Authorization Device Premarket Submission'),
+   page_markup(@page_markup.xml)
+);

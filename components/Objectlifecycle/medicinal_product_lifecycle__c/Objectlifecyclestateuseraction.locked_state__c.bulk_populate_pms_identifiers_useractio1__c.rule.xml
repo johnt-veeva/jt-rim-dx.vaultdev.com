@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rule>
+    <expression operator="eq" qualifier="veeva.ecm.common.care.condition.metadata.field">
+        <expression operator="field" type="string">
+            <value>Object.medicinal_product__rim.authorisation_type__v</value>
+        </expression>
+        <expression operator="value" type="string">
+            <value>Authorised Medicinal Product</value>
+        </expression>
+    </expression>
+    <actions>
+        <action type="Objectaction.medicinal_product__rim.bulk_populate_pms_identifiers__c">
+            <lcActionLabelXmlIdentifier>Bulk Populate PMS Identifiers</lcActionLabelXmlIdentifier>
+        </action>
+    </actions>
+</rule>

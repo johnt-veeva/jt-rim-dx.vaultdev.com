@@ -1,0 +1,8 @@
+RECREATE Pagelayout application_pharma_form_layout__c (
+   active(true),
+   default_layout(true),
+   description(),
+   display_lifecycle_stages(false),
+   label('Application Pharmaceutical Form Layout'),
+   page_markup(@page_markup.xml)
+);

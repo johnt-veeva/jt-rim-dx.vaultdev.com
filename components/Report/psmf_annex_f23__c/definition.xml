@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="event_with_regulatory_objective__c.event__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="event_with_regulatory_objective__c.event__rim.description__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="event_with_regulatory_objective__c.event__rim.id" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.object_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.product_family__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.application__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.application_lead_market__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.regulatory_objective__rim.id" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission_regulatory_objective__v___submission__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission_regulatory_objective__v___submission__v.planned_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission_regulatory_objective__v___submission__v.actual_submission_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_1__v.submission_regulatory_objective__v___submission__v.id" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.country_decision_detail__v___regulatory_objective__v.country__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_2__v.country_decision_detail__v___regulatory_objective__v.country_decision_date__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.regulatory_objective__rim.actual_approval_date__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.regulatory_objective_drug_product__v___regulatory_objective__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.regulatory_objective_drug_product__v___regulatory_objective__v.product_detail__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="join_ref_3__v.regulatory_objective_drug_product__v___regulatory_objective__v.id" />
+    </vrp:select>
+    <vrp:where>
+        <vrp:whereItem action="EQ" leftValue="event_with_regulatory_objective__c.event__rim.applicable_product_type__v" rightValue="drug__v" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="event_with_regulatory_objective__c.event_regulatory_objective__v___regulatory_objective__v.application_region__v" rightValue="European Union" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+        <vrp:whereItem action="NONE" leftValue="" rightValue="" type="AND" runtime="false" />
+        <vrp:whereItem action="EQ" leftValue="event_with_regulatory_objective__c.event__rim.event_type__rim" rightValue="safety_change__rim" labelLanguage="en" type="PROPERTY" rightValueType="VALUE" runtime="false" />
+    </vrp:where>
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="event_with_regulatory_objective__c.event__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

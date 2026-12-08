@@ -1,0 +1,46 @@
+RECREATE Picklist xevprm_submission_status__v (
+   label('XEVPRM Submission Status'),
+   active(true),
+   Picklistentry queued_for_submission__v(
+      value('Queued for Submission'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry transmission_failed__v(
+      value('Transmission Failed'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry transmission_successful__v(
+      value('Transmission Successful'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry mdn_received__v(
+      value('MDN Received'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry level_1_acknowledgement_received__v(
+      value('Level 1 Acknowledgement Received'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry level_2_acknowledgement_received__v(
+      value('Level 2 Acknowledgement Received'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry level_3_acknowledgement_received__v(
+      value('Level 3 Acknowledgement Received'),
+      order(6),
+      active(true)
+   ),
+   Picklistentry message_sent__v(
+      value('Message Sent'),
+      order(7),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="StateChange" newState="obsolete__c" label="Change state to Obsolete" publicKey="make_obsolete__vs" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="Custom" customActionKey="where_submitted_report__c" label="Where Used in Content Plan Report" publicKey="a1528464090500__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="in">
+            <expression operator="field" type="string">
+                <value>Document.subtype__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>regulatory__c.correspondence__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="Custom" customActionKey="correspondence_with_commitments_report__c" label="Correspondence with Commitments Report" publicKey="a1614432214172__c" />
+            </action>
+            <action type="CHECK_USER_ACTION">
+                <UserAction actionType="Custom" customActionKey="correspondence_with_haq_report__c" label="Correspondence with HAQ Report" publicKey="a16144322141721__c" />
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="in">
+            <expression operator="field" type="string">
+                <value>Document.classification__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>labeling__c.prescribing_information__c.patient_information_leaflet_pil__c</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>labeling__c.prescribing_information__c.summary_of_product_characteristics_smpc__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="Documentaction.com.veeva.vault.app.regulatory.registrations.idmp.attachmentonlysubmission.action.AttachmentOnlySubmissionAction" name="Documentaction.com.veeva.vault.app.regulatory.registrations.idmp.attachmentonlysubmission.action.AttachmentOnlySubmissionAction" configuredLabel="Submit Attachment Only XEVPRM">
+                <publicKey>sdkDocLifecycleUA3d0a8qsm4njp__c</publicKey>
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <expression operator="eq">
+            <expression operator="field" type="string">
+                <value>Document.subtype__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>idmp__v.eaf_fhir_output__v</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="Documentaction.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.fhirmessagehandling.action.GeneratePivotFileAction" name="Documentaction.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.fhirmessagehandling.action.GeneratePivotFileAction" configuredLabel="Generate Data Viewer File">
+                <publicKey>sdkDocLifecycleUA1qupltgik5i49__c</publicKey>
+            </action>
+            <action type="Documentaction.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.fhirmessagehandling.action.OpenIDMPDataViewerAction" name="Documentaction.com.veeva.vault.app.regulatory.registrations.idmp.idmpviewer.fhirmessagehandling.action.OpenIDMPDataViewerAction" configuredLabel="Open Data Viewer">
+                <publicKey>sdkDocLifecycleUA1kjlqpe24ccnn__c</publicKey>
+            </action>
+        </actions>
+    </rule>
+</rules>

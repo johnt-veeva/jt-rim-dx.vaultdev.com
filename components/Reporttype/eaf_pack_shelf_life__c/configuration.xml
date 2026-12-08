@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrt:reportType xmlns:vrt="VaultReporttype">
+    <vrt:upRelationships>
+        <vrt:upRelationship key="registered_shelf_life_and_storage__v.shelf_life__v" />
+    </vrt:upRelationships>
+</vrt:reportType>

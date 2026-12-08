@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.regulatory_objective_type__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.types_of_changes__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.procedure_tracking_number__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim.application_lead_market__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim___application__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim___application__rim.domain__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="regulatory_objective__rim___application__rim.application_type__rim" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="regulatory_objective__rim.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

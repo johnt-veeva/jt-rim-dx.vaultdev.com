@@ -1,0 +1,12 @@
+RECREATE Tab users__c (
+   active(true),
+   all_view_label('All Users'),
+   enable_global_search(false),
+   global_search_placeholder(''),
+   label('Users'),
+   my_view_label('My Users'),
+   object('user__sys'),
+   order(6100),
+   parent(),
+   recent_view_label('Recent Users')
+);

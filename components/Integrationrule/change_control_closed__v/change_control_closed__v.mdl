@@ -1,0 +1,7 @@
+RECREATE Integrationrule change_control_closed__v (
+   label('Change Control Closed'),
+   active(true),
+   connection('qms_rim_connection__v'),
+   integration_point('change_control_closed__v'),
+   primary_query_object()
+);

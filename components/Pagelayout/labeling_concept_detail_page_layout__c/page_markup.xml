@@ -1,0 +1,56 @@
+<vault:pages xmlns:vault="VeevaVault" controller="Object.labeling_concept__v">
+    <vault:page label="Labeling Concept Details" name="labeling_concept_details__c">
+        <vault:section title="Details" name="details__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="event__v" />
+                <vault:field reference="name__v" />
+                <vault:field reference="ccds_section__v" />
+                <vault:field reference="labeling_concept_text__v" />
+                <vault:field reference="safety_category__v" />
+                <vault:field reference="contains_core_safety_information__v" />
+                <vault:field reference="document_to_be_updated__v" />
+                <vault:field reference="updated_document__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Activities" name="activities__c">
+            <vault:relatedObject relationship="activity_labeling_concepts__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="199px" />
+                <vault:field reference="activity__v" width="199px" />
+                <vault:field reference="local_concept_disposition__v" width="199px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Event Change Items" name="event_change_items__c">
+            <vault:relatedObject relationship="change_item_labeling_concepts__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="199px" />
+                <vault:field reference="event_change_item__v" width="199px" />
+            </vault:relatedObject>
+        </vault:section>
+        <vault:section title="Labeling Deviations" name="labeling_deviations__c">
+            <vault:relatedObject relationship="labeling_deviations__vr" preventRecordCreate="false" modalCreateRecord="true">
+                <vault:field reference="name__v" width="199px" />
+                <vault:field reference="country__v" width="199px" />
+                <vault:field reference="activity__v" width="199px" />
+                <vault:field reference="application__v" width="199px" />
+                <vault:field reference="deviation_description__v" width="199px" />
+                <vault:field reference="deviation_review_disposition__v" width="199px" />
+                <vault:field reference="reason_for_deviation__v" width="199px" />
+            </vault:relatedObject>
+        </vault:section>
+    </vault:page>
+    <vault:page label="System Information" name="page1__c">
+        <vault:section title="System Information" name="details1__c">
+            <vault:detailform type="Two-Columns">
+                <vault:field reference="status__v" />
+                <vault:field reference="created_by__v" />
+                <vault:field reference="created_date__v" />
+                <vault:field reference="last_sent_to_impacted_markets__v" />
+                <vault:field reference="id" />
+                <vault:field reference="modified_by__v" />
+                <vault:field reference="modified_date__v" />
+            </vault:detailform>
+        </vault:section>
+        <vault:section title="Attachments" name="attachments__v">
+            <vault:attachments />
+        </vault:section>
+    </vault:page>
+</vault:pages>

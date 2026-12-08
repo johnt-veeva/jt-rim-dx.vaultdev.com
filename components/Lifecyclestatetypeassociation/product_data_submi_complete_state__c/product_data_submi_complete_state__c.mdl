@@ -1,0 +1,10 @@
+RECREATE Lifecyclestatetypeassociation product_data_submi_complete_state__c (
+   label(),
+   active(true),
+   description(),
+   document_lifecycle(),
+   document_lifecycle_state(),
+   object_lifecycle('Objectlifecycle.product_data_submission_lifecycle__c'),
+   object_lifecycle_state('Objectlifecyclestate.xevmpd_submitted__c'),
+   state_type('Lifecyclestatetype.complete_state__sys')
+);

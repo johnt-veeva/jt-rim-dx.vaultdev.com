@@ -1,0 +1,41 @@
+RECREATE Picklist method_of_communication__v (
+   label('Method of Communication'),
+   active(true),
+   Picklistentry email__v(
+      value('Email'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry fax_clarifax__v(
+      value('Fax (Clarifax)'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry in_person__v(
+      value('In Person'),
+      order(2),
+      active(true)
+   ),
+   Picklistentry letter__v(
+      value('Letter'),
+      order(3),
+      active(true)
+   ),
+   Picklistentry meeting__v(
+      value('Meeting'),
+      order(4),
+      active(true)
+   ),
+   Picklistentry phone_call__v(
+      value('Phone Call'),
+      order(5),
+      active(true)
+   ),
+   Picklistentry other__v(
+      value('Other'),
+      order(6),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);

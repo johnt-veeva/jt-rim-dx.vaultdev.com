@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vrp:query xmlns:vrp="VaultReport">
+    <vrp:querySettings includeAllVersions="false" />
+    <vrp:select>
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail__v.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___product_detail__rim.name__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___product_detail__rim.active_substance__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___product_detail__rim.concentration_type__v" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___product_detail__rim.presentation_strength_lower_range_unit__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___product_detail__rim.presentation_strength_lower_range_value__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___product_detail__rim.presentation_strength_upper_range_unit__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___product_detail__rim.presentation_strength_upper_range_value__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___product_detail__rim.concentration_strength_lower_range_unit__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___product_detail__rim.concentration_strength_lower_range_value__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___product_detail__rim.concentration_strength_upper_range_unit__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___product_detail__rim.concentration_strength_upper_range_value__rim" />
+        <vrp:selectItem type="PROPERTY" action="NONE" property="product_detail_active_substance__rim___active_substance__rim.name__v" />
+    </vrp:select>
+    <vrp:where />
+    <vrp:group />
+    <vrp:order>
+        <vrp:orderItem index="0" name="product_detail__v.name__v" sortDirection="ASCENDING" />
+    </vrp:order>
+</vrp:query>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rules>
+    <rule>
+        <expression operator="in">
+            <expression operator="field" type="string">
+                <value>Document.status__v</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>in_authoring__c</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>obsolete__c</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>in_review1__c</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>draft__c</value>
+            </expression>
+            <expression operator="value" type="string">
+                <value>in_approval__c</value>
+            </expression>
+        </expression>
+        <actions>
+            <action type="CHOOSE_OVERLAY_TEMPLATE">
+                <key>current_status__c</key>
+            </action>
+        </actions>
+    </rule>
+    <rule>
+        <actions>
+            <action type="CHOOSE_OVERLAY_TEMPLATE">
+                <key>
+                </key>
+            </action>
+        </actions>
+    </rule>
+</rules>

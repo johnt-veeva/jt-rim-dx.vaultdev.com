@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate deletesubmcomplete__v (
+   label('deleteSubmComplete'),
+   active(true),
+   description('Submission archive delete submission complete template'),
+   email_preferences('summary__sys'),
+   referenced_component(),
+   subject('Removal of archive submission complete.'),
+   notification('Removal of archive submission ${submission__v} is complete.'),
+   email_body('<p>Removal of archive submission ${submission__v} is complete.</p>'),
+   entity_type('document'),
+   notification_category('none__sys')
+);

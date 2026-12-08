@@ -1,0 +1,8 @@
+RECREATE Objectaction edl__v.rim_link_evaluator__v (
+   label('Evaluate Links'),
+   description('Action to trigger link evaluator task'),
+   parameters(),
+   action('Recordaction.com.veeva.vault.app.regulatory.submissionspublishing.linkevaluator.CPLinkEvaluatorRecordAction'),
+   active(true),
+   available_all_states(true)
+);

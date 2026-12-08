@@ -1,0 +1,12 @@
+RECREATE Notificationtemplate baseapprovalrejectionnotification__c (
+   label('BASE-Approval-Rejection-Notification'),
+   active(true),
+   description(),
+   email_preferences('every_occurrence__sys'),
+   referenced_component(),
+   subject('Notification: “${docNameNoLink}” not approved, changes required'),
+   notification('"<b>${docName}</b>" is not approved; additional changes are required. Review comments from approvers and determine next steps.'),
+   email_body('<p>${notificationMessage}</p> '),
+   entity_type('document'),
+   notification_category('none__sys')
+);

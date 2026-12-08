@@ -1,0 +1,21 @@
+RECREATE Layoutrule device_product_variant_characteristics_3__c.hide_usonly_fields__c (
+   active(true),
+   description(),
+   displayed_as_readonly_fields(),
+   displayed_as_required_fields(),
+   expression('characteristic_type__vr.name__v != ''US Device Product Variant Characteristics'''),
+   focus_on_layout(false),
+   hidden_pages(),
+   hide_controls(),
+   hide_fields('device_is_a_combination_product__v',
+      'device_is_a_kit__v',
+      'device_model_or_version__v',
+      'over_the_counter__v',
+      'prescription_use__v',
+      'exempt_from_direct_marking__v',
+      'exempt_from_premarket_submission__v'),
+   hide_sections(),
+   hide_layout(false),
+   label('Hide US-Only Fields'),
+   order(400)
+);
