@@ -1,4 +1,4 @@
-CREATE Picklist color__c (
+RECREATE Picklist color__c (
    label('Color'),
    active(true),
    Picklistentry black__c(
@@ -14,6 +14,11 @@ CREATE Picklist color__c (
    Picklistentry red__c(
       value('Red'),
       order(2),
+      active(true)
+   ),
+   Picklistentry orange__c(
+      value('Orange'),
+      order(3),
       active(true)
    ),
    system_managed(false),
