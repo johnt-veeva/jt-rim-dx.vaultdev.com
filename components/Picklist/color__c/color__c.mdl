@@ -1,0 +1,21 @@
+CREATE Picklist color__c (
+   label('Color'),
+   active(true),
+   Picklistentry black__c(
+      value('Black'),
+      order(0),
+      active(true)
+   ),
+   Picklistentry green__c(
+      value('Green'),
+      order(1),
+      active(true)
+   ),
+   Picklistentry red__c(
+      value('Red'),
+      order(2),
+      active(true)
+   ),
+   system_managed(false),
+   order_type('order_asc__sys')
+);
